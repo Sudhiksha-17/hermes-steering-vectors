@@ -164,7 +164,21 @@ Subtle or graded vectors: formal, enthusiastic, gloomy, empathy (the spec requir
 ### Findings from screening
 
 1. **Phase 1's layer-18 problem is general.** For 11 of 16 behaviors, F/KL₀ is 45–65% at every α where the behavior is visible: more than half the KL is the norm effect. Only languages and lowercase have low floors (13–35%). Styles at L18 are expensive per nat of behavior, consistent with pirate L18.
-2. **Difference-of-means vectors share a large common component.** Pairwise cosines at L18 run 0.72–0.90 (cowboy/pirate 0.90, spanish/french 0.89, enthusiastic/emoji 0.85, cats/cooking 0.80). Contrasting "eliciting system prompt" with "empty system prompt" evidently captures a generic "behave as if under an unusual system prompt" direction as well as the specific behavior.
+2. ~~**Difference-of-means vectors share a large common component.** Pairwise cosines at L18 run 0.72–0.90 (cowboy/pirate 0.90, spanish/french 0.89, enthusiastic/emoji 0.85, cats/cooking 0.80). Contrasting "eliciting system prompt" with "empty system prompt" evidently captures a generic "behave as if under an unusual system prompt" direction as well as the specific behavior.~~
+
+   > **CORRECTION (2026-12-01). This supersedes the struck-through claim above, which was wrong.** It is kept in place so the error stays visible.
+   >
+   > **What the figure actually was.** 0.72–0.90 is the range of the **15 largest of the 171 pairs** among all **16 Phase 2 candidate** vectors. `build_vectors_p2.py` prints only the top 15, and that printout was misread as the whole distribution. In `runs/phase2_vecscreen_20261123_011625.json`:
+   > - Across all 171 candidate pairs: min −0.46, **median +0.23**, max +0.90. Only 15 pairs reach 0.72.
+   > - **The 6 vectors actually trained on** (french L18, pirate L8, german, formal, enthusiastic, lowercase L18) have pairwise cosines of **−0.02 to +0.77, mean +0.23, median about +0.18.**
+   > - The one high pair is french/german at 0.77. Every other training pair is at most 0.54 (pirate L8 / enthusiastic).
+   > - The four example pairs quoted above involve vectors never trained on (cowboy, cats, cooking, emoji, spanish), or a holdout against a training vector.
+   >
+   > **Direct test.** `runs/phase4_vecbuild_20261201_044615.json` (see `PHASE4_STATUS.md`) rebuilt the vectors with a pool of neutral system prompts as the negative instead of the empty one, which should cancel any "being prompted" component.
+   > - No pair moved by more than 0.05.
+   > - The offset was |d| = 1.5, against |w| = 11.3, with cos(d, −shared component) = −0.01.
+   >
+   > **Correct explanation.** The training vectors were never near-duplicates, and there is no evidence of a large shared "unusual system prompt" direction among them. The high-cosine pairs that do exist come from *related behaviors* (two Romance languages, two pirate-like personas, two upbeat styles, two topic obsessions), not from the contrast recipe. The mean-centering result below stands on its own measurements, but its motivation ("make the vectors more distinct") was based on this misreading. For what this changes downstream, see the correction in `PHASE3B_STATUS.md` and `PHASE4_SPEC_v2.md`.
 3. **Mean-centering was tried and rejected.** It subtracts the mean of the 16 raw vectors.
    - It makes the vectors more distinct: cosines become mixed-sign, and among the centered vectors most are below 0.7.
    - But it **weakens behavior per nat**: formal loses its behavior shift, and gloomy and casual need larger α with floors near 60%. So the shared component carries part of the behavior signal.
