@@ -5,9 +5,25 @@ Spec: **`PHASE4_SPEC_v2.md`** (current), which supersedes `PHASE4_SPEC.md` (v1, 
 | v2 order | Step | Status |
 |---|---|---|
 | 1 | Corrections to the status docs | **DONE in repo.** Dated, struck-through CORRECTION in `PHASE2_STATUS.md` finding 2 and a CORRECTION block in `PHASE3B_STATUS.md` (conclusion). **Not done:** the Francisco writeup and the Slack message, which live outside the repo. |
-| 2 | P1: fit the judge | not started |
+| **inserted** | **Probe: do Gaussian directions have closable signal?** (user, 2026-12-01; decides whether a Gaussian training run, as `CLAUDE.md` originally specified, comes before P1/Change 2) | **See the auto-written "Probe" section at the end of this file.** It is the live state of the run. |
+| 2 | P1: fit the judge | not started; **next if the probe finds no signal** |
 | 3 | Change 2: varied α (single training run) | not started |
 | 4 | Change 3 step 1: re-screen the failed behaviors | not started |
+
+### Picking this up on a new pod (read this first)
+
+- **Where results live.** Everything is on the persistent `/workspace` volume. The probe runner also commits and pushes its results (status doc, run dir, log) to the current branch (`phase4-corrections`) before stopping the pod.
+- **If `/workspace/PHASE4_PUSH_FAILED.txt` exists,** the final push failed. The results are committed locally; run `git push origin phase4-corrections`.
+- **Environment.**
+  - `source /workspace/hermes-steering-vectors/env.sh`.
+  - Recreate `/workspace/{vectors,runs,data}` as symlinks to the repo's directories if they are missing.
+  - Deps in `/workspace/.pylib`, all installed with `pip --target --no-deps` and pinned: transformers 5.24.0, accelerate 1.16.0, peft 0.22.0, huggingface_hub 2.4.0, pyarrow, lingua-language-detector, plus regex, tokenizers, safetensors, tqdm, typer, click, hf-xet, httpx2, httpcore2, truststore, annotated_doc and shellingham.
+  - Never let pip pull torch: base torch 2.8 / numpy 2.5.4 must stay.
+- **Git push credentials.**
+  - The repo-local config uses `credential.helper = store --file=/workspace/.git-credentials`, a file on the volume containing one line, `https://<user>:<token>@github.com`, mode 600.
+  - It survives pod restarts. Use a fine-grained token limited to this repo with Contents read/write.
+  - Commits use the author from earlier commits via `git -c`; no global identity is set.
+- **Hardware on this pod:** RTX 5090, 31.4 GiB. Qwen-14B (proposer) and Qwen-3B cannot be co-located; the probe sequences them. Phi-4 is not downloaded.
 
 The v1 record follows.
 
@@ -72,3 +88,9 @@ Per the spec's own check ("if they do not drop meaningfully … stop and be reth
 1. Whether to run Change 2 (varied α) alone. It is independent of Change 1 and still well-motivated. Old and p4 vectors are interchangeable (cos ≥ 0.96).
 2. The hardware: GRPO with the Phi-4 judge needs more than 32 GB of VRAM.
 3. Correcting the "0.72–0.90" sentence in PHASE2_STATUS.md, and the cosine section of PHASE3B_STATUS / the writeup.
+
+<!-- PHASE4_PROBE:BEGIN (auto-written by phase4_probe.py; edits inside are overwritten) -->
+## Probe (inserted ahead of P1 / Change 2): do Gaussian directions have closable signal?
+
+Status: **NOT STARTED.** Code is ready (`phase4_probe.py`, `run_phase4_probe.sh`). The runner refuses to start until git push credentials work. This section is rewritten by the run itself as it progresses.
+<!-- PHASE4_PROBE:END -->
