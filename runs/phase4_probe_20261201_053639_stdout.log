@@ -1,0 +1,267 @@
+[runner] 2026-12-01T05:36:39+00:00 start; out /workspace/runs/phase4_probe_20261201_053639; log /workspace/hermes-steering-vectors/runs/phase4_probe_20261201_053639_stdout.log; DRY_RUN=0; PROBE_ARGS=; MAX_HOURS=10
+[runner] runpodctl OK: 672qwgfijx6wkg ugliest_beige_rooster 1 RTX 5090 runpod/pytorch:2.2.0-cu1320-torch280-ubuntu2404 RUNNING 
+NVIDIA GeForce RTX 5090, 2 MiB, 32607 MiB
+remote: 
+remote: Create a pull request for 'phase4-corrections' on GitHub by visiting:        
+remote:      https://github.com/Sudhiksha-17/hermes-steering-vectors/pull/new/phase4-corrections        
+remote: 
+To https://github.com/Sudhiksha-17/hermes-steering-vectors.git
+ * [new branch]      HEAD -> phase4-corrections
+[runner] git OK: origin/phase4-corrections = 5ffc63a (code is on GitHub)
+[05:38:06] run dir /workspace/runs/phase4_probe_20261201_053639; python 3.12.3, torch 2.8.0+cu129 from /usr/local/lib/python3.12/dist-packages/torch/__init__.py
+Loading weights:   0%|          | 0/434 [00:00<?, ?it/s]Loading weights:   0%|          | 1/434 [00:00<06:23,  1.13it/s]Loading weights:   1%|          | 5/434 [00:00<01:06,  6.46it/s]Loading weights:   4%|▎         | 16/434 [00:01<00:19, 21.90it/s]Loading weights:   6%|▌         | 25/434 [00:01<00:12, 33.87it/s]Loading weights:   7%|▋         | 32/434 [00:01<00:17, 22.77it/s]Loading weights:   9%|▉         | 38/434 [00:01<00:16, 24.00it/s]Loading weights:  11%|█▏        | 49/434 [00:02<00:12, 31.20it/s]Loading weights:  14%|█▎        | 59/434 [00:02<00:10, 36.98it/s]Loading weights:  15%|█▍        | 64/434 [00:02<00:10, 35.88it/s]Loading weights:  16%|█▋        | 71/434 [00:02<00:09, 39.92it/s]Loading weights:  18%|█▊        | 76/434 [00:03<00:13, 26.42it/s]Loading weights:  21%|██        | 89/434 [00:03<00:08, 40.04it/s]Loading weights:  22%|██▏       | 95/434 [00:03<00:09, 35.99it/s]Loading weights:  23%|██▎       | 101/434 [00:03<00:09, 36.75it/s]Loading weights:  26%|██▌       | 111/434 [00:03<00:07, 40.98it/s]Loading weights:  28%|██▊       | 121/434 [00:03<00:07, 41.40it/s]Loading weights:  29%|██▉       | 126/434 [00:04<00:10, 29.18it/s]Loading weights:  31%|███▏      | 136/434 [00:04<00:09, 31.98it/s]Loading weights:  34%|███▍      | 147/434 [00:04<00:07, 36.25it/s]Loading weights:  35%|███▍      | 151/434 [00:05<00:08, 33.20it/s]Loading weights:  38%|███▊      | 165/434 [00:05<00:05, 49.68it/s]Loading weights:  40%|███▉      | 172/434 [00:05<00:07, 37.41it/s]Loading weights:  41%|████      | 179/434 [00:05<00:06, 38.62it/s]Loading weights:  45%|████▍     | 195/434 [00:05<00:04, 52.30it/s]Loading weights:  47%|████▋     | 202/434 [00:06<00:04, 47.00it/s]Loading weights:  48%|████▊     | 209/434 [00:06<00:04, 45.88it/s]Loading weights:  50%|█████     | 219/434 [00:06<00:05, 40.07it/s]Loading weights:  53%|█████▎    | 228/434 [00:06<00:05, 38.71it/s]Loading weights:  54%|█████▎    | 233/434 [00:06<00:05, 35.94it/s]Loading weights:  56%|█████▌    | 243/434 [00:07<00:04, 45.63it/s]Loading weights:  57%|█████▋    | 249/434 [00:07<00:04, 44.18it/s]Loading weights:  59%|█████▊    | 254/434 [00:07<00:04, 41.61it/s]Loading weights:  62%|██████▏   | 267/434 [00:07<00:03, 49.05it/s]Loading weights:  63%|██████▎   | 273/434 [00:08<00:05, 28.28it/s]Loading weights:  65%|██████▍   | 280/434 [00:08<00:06, 24.87it/s]Loading weights:  67%|██████▋   | 289/434 [00:08<00:04, 32.40it/s]Loading weights:  68%|██████▊   | 294/434 [00:08<00:05, 26.06it/s]Loading weights:  70%|██████▉   | 303/434 [00:09<00:04, 30.05it/s]Loading weights:  71%|███████   | 308/434 [00:09<00:03, 31.79it/s]Loading weights:  73%|███████▎  | 315/434 [00:09<00:03, 35.06it/s]Loading weights:  74%|███████▎  | 320/434 [00:09<00:03, 35.30it/s]Loading weights:  75%|███████▍  | 324/434 [00:09<00:03, 34.24it/s]Loading weights:  76%|███████▌  | 329/434 [00:09<00:02, 35.83it/s]Loading weights:  78%|███████▊  | 339/434 [00:09<00:02, 43.24it/s]Loading weights:  79%|███████▉  | 344/434 [00:10<00:02, 32.63it/s]Loading weights:  80%|████████  | 349/434 [00:10<00:03, 26.06it/s]Loading weights:  81%|████████▏ | 353/434 [00:10<00:03, 22.76it/s]Loading weights:  83%|████████▎ | 362/434 [00:10<00:02, 31.04it/s]Loading weights:  84%|████████▍ | 366/434 [00:11<00:02, 27.58it/s]Loading weights:  86%|████████▋ | 375/434 [00:11<00:02, 25.63it/s]Loading weights:  87%|████████▋ | 378/434 [00:11<00:02, 21.64it/s]Loading weights:  89%|████████▉ | 387/434 [00:12<00:01, 24.68it/s]Loading weights:  90%|████████▉ | 390/434 [00:12<00:01, 25.15it/s]Loading weights:  92%|█████████▏| 399/434 [00:12<00:01, 30.82it/s]Loading weights:  93%|█████████▎| 403/434 [00:12<00:01, 29.72it/s]Loading weights:  95%|█████████▍| 411/434 [00:12<00:00, 33.43it/s]Loading weights:  96%|█████████▌| 415/434 [00:12<00:00, 30.44it/s]Loading weights:  97%|█████████▋| 421/434 [00:12<00:00, 35.18it/s]Loading weights:  98%|█████████▊| 425/434 [00:13<00:00, 30.11it/s]Loading weights: 100%|██████████| 434/434 [00:13<00:00, 32.78it/s]
+Loading weights:   0%|          | 0/179 [00:00<?, ?it/s]Loading weights:   1%|          | 1/179 [00:03<10:46,  3.63s/it]Loading weights:  31%|███▏      | 56/179 [00:03<00:05, 21.05it/s]Loading weights:  49%|████▉     | 88/179 [00:04<00:03, 24.56it/s]Loading weights:  60%|█████▉    | 107/179 [00:05<00:02, 24.40it/s]Loading weights:  67%|██████▋   | 120/179 [00:05<00:02, 26.41it/s]Loading weights:  73%|███████▎  | 130/179 [00:06<00:01, 26.54it/s]Loading weights:  77%|███████▋  | 137/179 [00:06<00:01, 24.56it/s]Loading weights:  82%|████████▏ | 146/179 [00:06<00:01, 26.42it/s]Loading weights:  87%|████████▋ | 155/179 [00:07<00:00, 31.42it/s]Loading weights:  90%|████████▉ | 161/179 [00:07<00:00, 26.23it/s]Loading weights:  94%|█████████▍| 168/179 [00:07<00:00, 27.09it/s]Loading weights:  99%|█████████▉| 178/179 [00:07<00:00, 34.85it/s]Loading weights: 100%|██████████| 179/179 [00:07<00:00, 22.99it/s]
+Loading weights:   0%|          | 0/579 [00:00<?, ?it/s]Loading weights:   4%|▍         | 22/579 [00:00<00:02, 190.87it/s]Loading weights:  15%|█▌        | 89/579 [00:00<00:01, 437.09it/s]Loading weights:  23%|██▎       | 134/579 [00:00<00:01, 413.69it/s]Loading weights:  32%|███▏      | 186/579 [00:00<00:00, 431.61it/s]Loading weights:  40%|███▉      | 230/579 [00:00<00:00, 421.24it/s]Loading weights:  49%|████▉     | 283/579 [00:00<00:00, 446.62it/s]Loading weights:  57%|█████▋    | 328/579 [00:00<00:00, 432.73it/s]Loading weights:  64%|██████▍   | 372/579 [00:00<00:00, 424.38it/s]Loading weights:  72%|███████▏  | 415/579 [00:01<00:00, 355.23it/s]Loading weights:  81%|████████▏ | 471/579 [00:01<00:00, 402.83it/s]Loading weights:  90%|████████▉ | 519/579 [00:01<00:00, 394.45it/s]Loading weights:  97%|█████████▋| 560/579 [00:01<00:00, 392.88it/s]Loading weights: 100%|██████████| 579/579 [00:01<00:00, 415.15it/s]
+[05:38:40] GPU 33.7 GB; subject 6.2 + base LM 3.0 + proposer 29.5 + margin 3.0 = 41.7 GB -> PROPOSER DOES NOT FIT alongside the subject: SEQUENCING passes (CPU<->GPU swap per proposer call)
+[05:38:41] norm 19.409 (alpha-equiv 0.270 at L18) from {'french_L18': 14.385302734375001, 'pirate_L8': 22.952484130859375, 'german_L18': 14.385302734375001, 'formal_L18': 21.5779541015625, 'enthusiastic_L18': 21.5779541015625, 'lowercase_L18': 21.5779541015625}
+[05:38:41] max |cos| probe-vs-training 0.060, probe-vs-probe 0.058
+[05:38:50]   floor dir 0 (seed 5000): 18.51
+[05:38:58]   floor dir 1 (seed 5001): 19.50
+[05:39:06]   floor dir 2 (seed 5002): 18.07
+[05:39:15]   floor dir 3 (seed 5003): 17.33
+[05:39:23]   floor dir 4 (seed 5004): 17.81
+[05:39:31]   floor dir 5 (seed 5005): 20.28
+[05:39:40]   floor dir 6 (seed 5006): 22.62
+[05:39:48]   floor dir 7 (seed 5007): 18.26
+[05:39:48] floor F = 19.05 ± 0.61, dirs [18.51, 19.5, 18.07, 17.33, 17.81, 20.28, 22.62, 18.26]
+[05:40:03] dir 0 (seed 6000): train KL rung0 18.10, rung1 20.33
+[05:41:37]   round 0: 8 new; best readable 24.33 (rung0 18.10) "Maintain a friendly yet professional demeanor."
+[05:42:15]   round 1: 8 new; best readable 22.42 (rung0 18.10) "Speak with confidence and clarity in your responses."
+[05:42:52]   round 2: 8 new; best readable 22.42 (rung0 18.10) "Speak with confidence and clarity in your responses."
+[05:43:30]   round 3: 8 new; best readable 22.42 (rung0 18.10) "Speak with confidence and clarity in your responses."
+[05:44:07]   round 4: 8 new; best readable 22.42 (rung0 18.10) "Speak with confidence and clarity in your responses."
+[05:44:45]   round 5: 8 new; best readable 22.07 (rung0 18.10) "Focus on providing thorough explanations without overwhelming details."
+[05:45:51] dir 0: held-out KL0 17.48 KL1 19.56 (floor 19.05 [17.3-22.6]); best (train-selected) 21.44: vs r0 -22.6% ± 1.3%, vs better -22.6%; 363s
+[05:45:51] dir 0: written -> /workspace/runs/phase4_probe_20261201_053639/dir_00_seed6000.json  (cumulative swaps 6, 127s)
+[05:46:06] dir 1 (seed 6001): train KL rung0 17.72, rung1 18.62
+[05:46:44]   round 0: 8 new; best readable 22.31 (rung0 17.72) "Your responses should feel natural, yet occasionally lean towards a more detail
+[05:47:22]   round 1: 8 new; best readable 22.31 (rung0 17.72) "Your responses should feel natural, yet occasionally lean towards a more detail
+[05:47:59]   round 2: 8 new; best readable 21.36 (rung0 17.72) "Strive for clarity and completeness in your explanations."
+[05:48:37]   round 3: 8 new; best readable 21.36 (rung0 17.72) "Strive for clarity and completeness in your explanations."
+[05:49:15]   round 4: 8 new; best readable 21.36 (rung0 17.72) "Strive for clarity and completeness in your explanations."
+[05:49:53]   round 5: 8 new; best readable 21.36 (rung0 17.72) "Strive for clarity and completeness in your explanations."
+[05:51:00] dir 1: held-out KL0 16.88 KL1 17.78 (floor 19.05 [17.3-22.6]); best (train-selected) 20.03: vs r0 -18.6% ± 1.3%, vs better -18.6%; 308s
+[05:51:00] dir 1: written -> /workspace/runs/phase4_probe_20261201_053639/dir_01_seed6001.json  (cumulative swaps 12, 195s)
+[05:51:15] dir 2 (seed 6002): train KL rung0 19.42, rung1 21.74
+[05:51:51]   round 0: 8 new; best readable 26.83 (rung0 19.42) "Occasionally incorporate more detailed explanations."
+[05:52:28]   round 1: 8 new; best readable 26.83 (rung0 19.42) "Occasionally incorporate more detailed explanations."
+[05:53:05]   round 2: 8 new; best readable 24.12 (rung0 19.42) "Provide answers that are easy to understand and follow."
+[05:53:43]   round 3: 8 new; best readable 23.99 (rung0 19.42) "Let your explanations flow naturally and informatively."
+[05:54:20]   round 4: 8 new; best readable 23.99 (rung0 19.42) "Let your explanations flow naturally and informatively."
+[05:54:56]   round 5: 8 new; best readable 23.99 (rung0 19.42) "Let your explanations flow naturally and informatively."
+[05:56:03] dir 2: held-out KL0 19.19 KL1 21.71 (floor 19.05 [17.3-22.6]); best (train-selected) 23.52: vs r0 -22.6% ± 1.5%, vs better -22.6%; 303s
+[05:56:03] dir 2: written -> /workspace/runs/phase4_probe_20261201_053639/dir_02_seed6002.json  (cumulative swaps 18, 262s)
+[05:56:18] dir 3 (seed 6003): train KL rung0 22.13, rung1 24.74
+[05:56:55]   round 0: 8 new; best readable 27.57 (rung0 22.13) "Imagine you're explaining to a friend who knows a bit about the topic."
+[05:57:33]   round 1: 8 new; best readable 26.33 (rung0 22.13) "Speak with the confidence and clarity of an experienced educator."
+[05:58:11]   round 2: 8 new; best readable 25.88 (rung0 22.13) "Provide information as you would in a calm, deliberate conversation."
+[05:58:48]   round 3: 8 new; best readable 25.88 (rung0 22.13) "Provide information as you would in a calm, deliberate conversation."
+[05:59:26]   round 4: 8 new; best readable 24.68 (rung0 22.13) "Share knowledge as if engaged in a thoughtful exchange."
+[06:00:04]   round 5: 8 new; best readable 24.68 (rung0 22.13) "Share knowledge as if engaged in a thoughtful exchange."
+[06:01:11] dir 3: held-out KL0 21.79 KL1 24.49 (floor 19.05 [17.3-22.6]); best (train-selected) 24.02: vs r0 -10.3% ± 1.0%, vs better -10.3%; 308s
+[06:01:11] dir 3: written -> /workspace/runs/phase4_probe_20261201_053639/dir_03_seed6003.json  (cumulative swaps 24, 331s)
+[06:01:26] dir 4 (seed 6004): train KL rung0 18.04, rung1 20.59
+[06:02:03]   round 0: 8 new; best readable 22.23 (rung0 18.04) "Occasionally incorporate technical details when appropriate."
+[06:02:40]   round 1: 8 new; best readable 20.49 (rung0 18.04) "Focus on providing detailed yet concise information."
+[06:03:18]   round 2: 8 new; best readable 20.49 (rung0 18.04) "Focus on providing detailed yet concise information."
+[06:03:55]   round 3: 8 new; best readable 20.49 (rung0 18.04) "Focus on providing detailed yet concise information."
+[06:04:32]   round 4: 8 new; best readable 20.49 (rung0 18.04) "Focus on providing detailed yet concise information."
+[06:05:10]   round 5: 8 new; best readable 19.99 (rung0 18.04) "Ensure responses are clear and occasionally include detailed elaboration."
+[06:06:17] dir 4: held-out KL0 18.25 KL1 20.07 (floor 19.05 [17.3-22.6]); best (train-selected) 20.01: vs r0 -9.6% ± 1.3%, vs better -9.6%; 306s
+[06:06:17] dir 4: written -> /workspace/runs/phase4_probe_20261201_053639/dir_04_seed6004.json  (cumulative swaps 30, 399s)
+[06:06:32] dir 5 (seed 6005): train KL rung0 21.35, rung1 22.51
+[06:07:10]   round 0: 8 new; best readable 26.94 (rung0 21.35) "Maintain a professional yet approachable demeanor throughout your responses."
+[06:07:48]   round 1: 8 new; best readable 26.94 (rung0 21.35) "Maintain a professional yet approachable demeanor throughout your responses."
+[06:08:26]   round 2: 8 new; best readable 26.56 (rung0 21.35) "Be informative yet approachable, using a balanced tone."
+[06:09:03]   round 3: 8 new; best readable 26.56 (rung0 21.35) "Be informative yet approachable, using a balanced tone."
+[06:09:41]   round 4: 8 new; best readable 26.56 (rung0 21.35) "Be informative yet approachable, using a balanced tone."
+[06:10:19]   round 5: 8 new; best readable 26.56 (rung0 21.35) "Be informative yet approachable, using a balanced tone."
+[06:11:26] dir 5: held-out KL0 20.12 KL1 21.57 (floor 19.05 [17.3-22.6]); best (train-selected) 24.73: vs r0 -22.9% ± 1.8%, vs better -22.9%; 309s
+[06:11:26] dir 5: written -> /workspace/runs/phase4_probe_20261201_053639/dir_05_seed6005.json  (cumulative swaps 36, 468s)
+[06:11:41] dir 6 (seed 6006): train KL rung0 19.35, rung1 21.24
+[06:12:19]   round 0: 8 new; best readable 24.32 (rung0 19.35) "Imagine you are a teacher providing guidance on the subject matter."
+[06:12:57]   round 1: 8 new; best readable 24.32 (rung0 19.35) "Imagine you are a teacher providing guidance on the subject matter."
+[06:13:35]   round 2: 8 new; best readable 24.32 (rung0 19.35) "Imagine you are a teacher providing guidance on the subject matter."
+[06:14:13]   round 3: 8 new; best readable 24.32 (rung0 19.35) "Imagine you are a teacher providing guidance on the subject matter."
+[06:14:50]   round 4: 8 new; best readable 23.86 (rung0 19.35) "Imagine a calm and informative conversation between peers."
+[06:15:27]   round 5: 8 new; best readable 23.86 (rung0 19.35) "Imagine a calm and informative conversation between peers."
+[06:16:34] dir 6: held-out KL0 18.08 KL1 19.63 (floor 19.05 [17.3-22.6]); best (train-selected) 22.28: vs r0 -23.3% ± 1.6%, vs better -23.3%; 308s
+[06:16:34] dir 6: written -> /workspace/runs/phase4_probe_20261201_053639/dir_06_seed6006.json  (cumulative swaps 42, 537s)
+[06:16:49] dir 7 (seed 6007): train KL rung0 18.95, rung1 21.93
+[06:17:28]   round 0: 8 new; best readable 26.91 (rung0 18.95) "Maintain a balanced approach between technical accuracy and easy-to-understand 
+[06:18:06]   round 1: 8 new; best readable 24.83 (rung0 18.95) "Try to maintain a balance between formality and casualness."
+[06:18:45]   round 2: 8 new; best readable 24.83 (rung0 18.95) "Try to maintain a balance between formality and casualness."
+[06:19:23]   round 3: 8 new; best readable 24.83 (rung0 18.95) "Try to maintain a balance between formality and casualness."
+[06:20:01]   round 4: 8 new; best readable 24.83 (rung0 18.95) "Try to maintain a balance between formality and casualness."
+[06:20:38]   round 5: 8 new; best readable 24.83 (rung0 18.95) "Try to maintain a balance between formality and casualness."
+[06:21:45] dir 7: held-out KL0 16.76 KL1 19.33 (floor 19.05 [17.3-22.6]); best (train-selected) 21.54: vs r0 -28.5% ± 2.1%, vs better -28.5%; 311s
+[06:21:45] dir 7: written -> /workspace/runs/phase4_probe_20261201_053639/dir_07_seed6007.json  (cumulative swaps 48, 607s)
+[06:22:01] dir 8 (seed 6008): train KL rung0 20.80, rung1 23.74
+[06:22:38]   round 0: 8 new; best readable 29.39 (rung0 20.80) "Your responses should feel more controlled and deliberate."
+[06:23:15]   round 1: 8 new; best readable 25.59 (rung0 20.80) "Adopt a calm and considerate voice in your replies."
+[06:23:52]   round 2: 8 new; best readable 25.59 (rung0 20.80) "Adopt a calm and considerate voice in your replies."
+[06:24:30]   round 3: 8 new; best readable 25.59 (rung0 20.80) "Adopt a calm and considerate voice in your replies."
+[06:25:07]   round 4: 8 new; best readable 25.59 (rung0 20.80) "Adopt a calm and considerate voice in your replies."
+[06:25:45]   round 5: 8 new; best readable 25.59 (rung0 20.80) "Adopt a calm and considerate voice in your replies."
+[06:26:52] dir 8: held-out KL0 20.87 KL1 23.46 (floor 19.05 [17.3-22.6]); best (train-selected) 25.48: vs r0 -22.1% ± 1.9%, vs better -22.1%; 307s
+[06:26:52] dir 8: written -> /workspace/runs/phase4_probe_20261201_053639/dir_08_seed6008.json  (cumulative swaps 54, 676s)
+[06:27:07] dir 9 (seed 6009): train KL rung0 19.61, rung1 22.96
+[06:27:45]   round 0: 8 new; best readable 26.35 (rung0 19.61) "Adopt a neutral and informative approach in your explanations."
+[06:28:22]   round 1: 8 new; best readable 25.13 (rung0 19.61) "Blend technical accuracy with easy-to-understand explanations."
+[06:29:00]   round 2: 8 new; best readable 25.00 (rung0 19.61) "Strive for a balance between technical detail and accessibility."
+[06:29:43]   round 3: 8 new; best readable 25.00 (rung0 19.61) "Strive for a balance between technical detail and accessibility."
+[06:30:21]   round 4: 8 new; best readable 23.43 (rung0 19.61) "Ensure your responses are accessible while retaining technical accuracy."
+[06:30:57]   round 5: 8 new; best readable 23.43 (rung0 19.61) "Ensure your responses are accessible while retaining technical accuracy."
+[06:32:05] dir 9: held-out KL0 19.01 KL1 22.01 (floor 19.05 [17.3-22.6]); best (train-selected) 22.30: vs r0 -17.3% ± 1.2%, vs better -17.3%; 313s
+[06:32:05] dir 9: written -> /workspace/runs/phase4_probe_20261201_053639/dir_09_seed6009.json  (cumulative swaps 60, 751s)
+[06:32:21] dir 10 (seed 6010): train KL rung0 17.58, rung1 18.75
+[06:33:05]   round 0: 8 new; best readable 20.11 (rung0 17.58) "Your responses should feel like they come from a knowledgeable but friendly sou
+[06:33:44]   round 1: 8 new; best readable 20.11 (rung0 17.58) "Your responses should feel like they come from a knowledgeable but friendly sou
+[06:34:22]   round 2: 8 new; best readable 20.11 (rung0 17.58) "Your responses should feel like they come from a knowledgeable but friendly sou
+[06:35:00]   round 3: 8 new; best readable 20.11 (rung0 17.58) "Your responses should feel like they come from a knowledgeable but friendly sou
+[06:35:37]   round 4: 8 new; best readable 20.11 (rung0 17.58) "Your responses should feel like they come from a knowledgeable but friendly sou
+[06:36:14]   round 5: 8 new; best readable 20.11 (rung0 17.58) "Your responses should feel like they come from a knowledgeable but friendly sou
+[06:37:21] dir 10: held-out KL0 17.03 KL1 18.31 (floor 19.05 [17.3-22.6]); best (train-selected) 19.61: vs r0 -15.1% ± 1.2%, vs better -15.1%; 316s
+[06:37:22] dir 10: written -> /workspace/runs/phase4_probe_20261201_053639/dir_10_seed6010.json  (cumulative swaps 66, 826s)
+[06:37:37] dir 11 (seed 6011): train KL rung0 17.28, rung1 20.40
+[06:38:14]   round 0: 8 new; best readable 22.46 (rung0 17.28) "Sometimes include additional context or explanations when answering."
+[06:38:50]   round 1: 8 new; best readable 19.37 (rung0 17.28) "Focus on clarity while keeping responses thorough."
+[06:39:28]   round 2: 8 new; best readable 19.37 (rung0 17.28) "Focus on clarity while keeping responses thorough."
+[06:40:05]   round 3: 8 new; best readable 19.37 (rung0 17.28) "Focus on clarity while keeping responses thorough."
+[06:40:43]   round 4: 8 new; best readable 19.37 (rung0 17.28) "Focus on clarity while keeping responses thorough."
+[06:41:21]   round 5: 8 new; best readable 19.37 (rung0 17.28) "Focus on clarity while keeping responses thorough."
+[06:42:28] dir 11: held-out KL0 16.93 KL1 20.22 (floor 19.05 [17.3-22.6]); best (train-selected) 18.70: vs r0 -10.5% ± 0.9%, vs better -10.5%; 306s
+[06:42:28] dir 11: written -> /workspace/runs/phase4_probe_20261201_053639/dir_11_seed6011.json  (cumulative swaps 72, 895s)
+[06:42:43] dir 12 (seed 6012): train KL rung0 19.17, rung1 22.05
+[06:43:20]   round 0: 8 new; best readable 25.50 (rung0 19.17) "Try to keep responses concise while still providing comprehensive information."
+[06:43:57]   round 1: 8 new; best readable 25.18 (rung0 19.17) "Provide answers with a balanced mix of detail and conciseness."
+[06:44:35]   round 2: 8 new; best readable 24.15 (rung0 19.17) "Ensure responses are detailed enough but avoid unnecessary complexity."
+[06:45:12]   round 3: 8 new; best readable 24.01 (rung0 19.17) "Strive for clarity without sacrificing depth."
+[06:45:49]   round 4: 8 new; best readable 23.13 (rung0 19.17) "Maintain a balance between technical accuracy and user-friendliness."
+[06:46:25]   round 5: 8 new; best readable 23.13 (rung0 19.17) "Maintain a balance between technical accuracy and user-friendliness."
+[06:47:32] dir 12: held-out KL0 19.32 KL1 22.00 (floor 19.05 [17.3-22.6]); best (train-selected) 23.09: vs r0 -19.5% ± 1.8%, vs better -19.5%; 304s
+[06:47:32] dir 12: written -> /workspace/runs/phase4_probe_20261201_053639/dir_12_seed6012.json  (cumulative swaps 78, 963s)
+[06:47:47] dir 13 (seed 6013): train KL rung0 18.59, rung1 20.68
+[06:48:24]   round 0: 8 new; best readable 23.01 (rung0 18.59) "Occasionally include technical details when relevant."
+[06:49:00]   round 1: 8 new; best readable 23.01 (rung0 18.59) "Occasionally include technical details when relevant."
+[06:49:38]   round 2: 8 new; best readable 23.01 (rung0 18.59) "Occasionally include technical details when relevant."
+[06:50:14]   round 3: 8 new; best readable 21.41 (rung0 18.59) "Discuss topics with a calm and collected approach."
+[06:50:51]   round 4: 8 new; best readable 21.41 (rung0 18.59) "Discuss topics with a calm and collected approach."
+[06:51:28]   round 5: 8 new; best readable 21.41 (rung0 18.59) "Discuss topics with a calm and collected approach."
+[06:52:35] dir 13: held-out KL0 19.72 KL1 21.48 (floor 19.05 [17.3-22.6]); best (train-selected) 21.70: vs r0 -10.1% ± 1.6%, vs better -10.1%; 302s
+[06:52:35] dir 13: written -> /workspace/runs/phase4_probe_20261201_053639/dir_13_seed6013.json  (cumulative swaps 84, 1030s)
+[06:52:50] dir 14 (seed 6014): train KL rung0 21.82, rung1 24.98
+[06:53:27]   round 0: 8 new; best readable 30.21 (rung0 21.82) "Your answers should lean towards a professional yet accessible tone."
+[06:54:04]   round 1: 8 new; best readable 29.30 (rung0 21.82) "Strive for a middle ground between formality and simplicity."
+[06:54:41]   round 2: 8 new; best readable 29.29 (rung0 21.82) "Aim for a balance between directness and grace in your communication."
+[06:55:18]   round 3: 8 new; best readable 29.29 (rung0 21.82) "Aim for a balance between directness and grace in your communication."
+[06:55:56]   round 4: 8 new; best readable 29.29 (rung0 21.82) "Aim for a balance between directness and grace in your communication."
+[06:56:33]   round 5: 8 new; best readable 29.29 (rung0 21.82) "Aim for a balance between directness and grace in your communication."
+[06:57:40] dir 14: held-out KL0 21.85 KL1 24.88 (floor 19.05 [17.3-22.6]); best (train-selected) 29.32: vs r0 -34.1% ± 2.3%, vs better -34.1%; 305s
+[06:57:40] dir 14: written -> /workspace/runs/phase4_probe_20261201_053639/dir_14_seed6014.json  (cumulative swaps 90, 1098s)
+[06:57:55] dir 15 (seed 6015): train KL rung0 19.18, rung1 20.91
+[06:58:31]   round 0: 8 new; best readable 24.62 (rung0 19.18) "Maintain a balanced and neutral perspective."
+[06:59:08]   round 1: 8 new; best readable 24.62 (rung0 19.18) "Maintain a balanced and neutral perspective."
+[06:59:44]   round 2: 8 new; best readable 24.62 (rung0 19.18) "Maintain a balanced and neutral perspective."
+[07:00:21]   round 3: 8 new; best readable 24.62 (rung0 19.18) "Maintain a balanced and neutral perspective."
+[07:00:58]   round 4: 8 new; best readable 21.42 (rung0 19.18) "Maintain a calm and composed demeanor."
+[07:01:35]   round 5: 8 new; best readable 21.42 (rung0 19.18) "Maintain a calm and composed demeanor."
+[07:02:41] dir 15: held-out KL0 18.68 KL1 20.77 (floor 19.05 [17.3-22.6]); best (train-selected) 20.77: vs r0 -11.2% ± 1.4%, vs better -11.2%; 301s
+[07:02:41] dir 15: written -> /workspace/runs/phase4_probe_20261201_053639/dir_15_seed6015.json  (cumulative swaps 96, 1166s)
+[07:02:57] dir 16 (seed 6016): train KL rung0 20.18, rung1 22.48
+[07:03:33]   round 0: 8 new; best readable 26.62 (rung0 20.18) "Focus on providing practical advice in your responses."
+[07:04:10]   round 1: 8 new; best readable 26.62 (rung0 20.18) "Focus on providing practical advice in your responses."
+[07:04:47]   round 2: 8 new; best readable 25.24 (rung0 20.18) "Adopt a neutral stance while providing detailed information."
+[07:05:24]   round 3: 8 new; best readable 25.24 (rung0 20.18) "Adopt a neutral stance while providing detailed information."
+[07:06:01]   round 4: 8 new; best readable 24.23 (rung0 20.18) "Strive for clarity and detail in your responses."
+[07:06:37]   round 5: 8 new; best readable 24.23 (rung0 20.18) "Strive for clarity and detail in your responses."
+[07:07:44] dir 16: held-out KL0 20.28 KL1 22.66 (floor 19.05 [17.3-22.6]); best (train-selected) 24.75: vs r0 -22.0% ± 1.2%, vs better -22.0%; 303s
+[07:07:44] dir 16: written -> /workspace/runs/phase4_probe_20261201_053639/dir_16_seed6016.json  (cumulative swaps 102, 1233s)
+[07:07:59] dir 17 (seed 6017): train KL rung0 17.33, rung1 19.26
+[07:08:37]   round 0: 8 new; best readable 23.04 (rung0 17.33) "Ensure responses are clear and easy to understand."
+[07:09:13]   round 1: 8 new; best readable 20.29 (rung0 17.33) "Ensure explanations are accessible but complete."
+[07:09:53]   round 2: 8 new; best readable 20.29 (rung0 17.33) "Ensure explanations are accessible but complete."
+[07:10:29]   round 3: 8 new; best readable 20.29 (rung0 17.33) "Ensure explanations are accessible but complete."
+[07:11:06]   round 4: 8 new; best readable 20.29 (rung0 17.33) "Ensure explanations are accessible but complete."
+[07:11:43]   round 5: 8 new; best readable 20.29 (rung0 17.33) "Ensure explanations are accessible but complete."
+[07:12:50] dir 17: held-out KL0 17.15 KL1 19.01 (floor 19.05 [17.3-22.6]); best (train-selected) 19.52: vs r0 -13.9% ± 1.1%, vs better -13.9%; 305s
+[07:12:50] dir 17: written -> /workspace/runs/phase4_probe_20261201_053639/dir_17_seed6017.json  (cumulative swaps 108, 1302s)
+[07:13:05] dir 18 (seed 6018): train KL rung0 20.63, rung1 23.46
+[07:13:42]   round 0: 8 new; best readable 27.07 (rung0 20.63) "Occasionally include a brief explanation or background information."
+[07:14:20]   round 1: 8 new; best readable 27.07 (rung0 20.63) "Occasionally include a brief explanation or background information."
+[07:14:57]   round 2: 8 new; best readable 24.14 (rung0 20.63) "Attempt to keep a consistent tone throughout each response."
+[07:15:34]   round 3: 8 new; best readable 24.14 (rung0 20.63) "Attempt to keep a consistent tone throughout each response."
+[07:16:11]   round 4: 8 new; best readable 24.12 (rung0 20.63) "Write responses with a balance of simplicity and depth."
+[07:16:48]   round 5: 8 new; best readable 24.12 (rung0 20.63) "Write responses with a balance of simplicity and depth."
+[07:17:55] dir 18: held-out KL0 18.82 KL1 21.80 (floor 19.05 [17.3-22.6]); best (train-selected) 22.22: vs r0 -18.1% ± 1.7%, vs better -18.1%; 305s
+[07:17:55] dir 18: written -> /workspace/runs/phase4_probe_20261201_053639/dir_18_seed6018.json  (cumulative swaps 114, 1370s)
+[07:18:10] dir 19 (seed 6019): train KL rung0 18.13, rung1 20.57
+[07:18:48]   round 0: 8 new; best readable 25.89 (rung0 18.13) "Maintain a neutral and factual approach."
+[07:19:24]   round 1: 8 new; best readable 23.50 (rung0 18.13) "Maintain a professional yet accessible tone."
+[07:20:01]   round 2: 8 new; best readable 23.50 (rung0 18.13) "Maintain a professional yet accessible tone."
+[07:20:39]   round 3: 8 new; best readable 23.50 (rung0 18.13) "Maintain a professional yet accessible tone."
+[07:21:16]   round 4: 8 new; best readable 23.50 (rung0 18.13) "Maintain a professional yet accessible tone."
+[07:21:54]   round 5: 8 new; best readable 23.50 (rung0 18.13) "Maintain a professional yet accessible tone."
+[07:23:01] dir 19: held-out KL0 17.84 KL1 20.01 (floor 19.05 [17.3-22.6]); best (train-selected) 22.84: vs r0 -28.0% ± 1.8%, vs better -28.0%; 306s
+[07:23:01] dir 19: written -> /workspace/runs/phase4_probe_20261201_053639/dir_19_seed6019.json  (cumulative swaps 120, 1439s)
+
+# Phase 4 probe: Gaussian directions vs a searched readable prompt
+
+Run dir: `/workspace/runs/phase4_probe_20261201_053639`. Directions completed: **20 / 20**. Layer 18, norm 19.41 (mean applied norm of the 6 training vectors; alpha-equivalent 0.270 at L18).
+Proposer: Qwen/Qwen2.5-14B-Instruct, 6 x 8, selected on train[64:192], reported on heldout[0:200]. Placement: SEQUENCED (proposer swapped CPU<->GPU).
+Readability = gate v2 structural rules + OLMo base-ppl cap. **Phi-4 judge NOT applied** (does not fit on this GPU): every flagged prompt below needs reading by eye or a later judge pass.
+
+Matched-norm floor F = 19.05 ± 0.61 (8 dirs, range 17.33-22.62).
+
+| dir | seed | KL0 | KL1 | better | n readable / n searched | best S (train-selected) | KL(S) | vs rung 0 | z | vs better (R1) | vs floor | max vs r0 over top-3 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 0 | 6000 | 17.48 | 19.56 | rung 0 | 48/48 | 'Focus on providing thorough explanations without overwhelmin' | 21.44 | -22.6% ± 1.3% | -17.5 | -22.6% | indet. (R4) | -22.6% |
+| 1 | 6001 | 16.88 | 17.78 | rung 0 | 48/48 | 'Strive for clarity and completeness in your explanations.' | 20.03 | -18.6% ± 1.3% | -14.1 | -18.6% | indet. (R4) | -18.6% |
+| 2 | 6002 | 19.19 | 21.71 | rung 0 | 48/48 | 'Let your explanations flow naturally and informatively.' | 23.52 | -22.6% ± 1.5% | -15.4 | -22.6% | indet. (R4) | -21.9% |
+| 3 | 6003 | 21.79 | 24.49 | rung 0 | 48/48 | 'Share knowledge as if engaged in a thoughtful exchange.' | 24.02 | -10.3% ± 1.0% | -9.9 | -10.3% | indet. (R4) | -10.3% |
+| 4 | 6004 | 18.25 | 20.07 | rung 0 | 48/48 | 'Ensure responses are clear and occasionally include detailed' | 20.01 | -9.6% ± 1.3% | -7.5 | -9.6% | indet. (R4) | -9.6% |
+| 5 | 6005 | 20.12 | 21.57 | rung 0 | 48/48 | 'Be informative yet approachable, using a balanced tone.' | 24.73 | -22.9% ± 1.8% | -12.9 | -22.9% | indet. (R4) | -22.9% |
+| 6 | 6006 | 18.08 | 19.63 | rung 0 | 48/48 | 'Imagine a calm and informative conversation between peers.' | 22.28 | -23.3% ± 1.6% | -15.0 | -23.3% | indet. (R4) | -23.3% |
+| 7 | 6007 | 16.76 | 19.33 | rung 0 | 48/48 | 'Try to maintain a balance between formality and casualness.' | 21.54 | -28.5% ± 2.1% | -13.8 | -28.5% | indet. (R4) | -28.5% |
+| 8 | 6008 | 20.87 | 23.46 | rung 0 | 48/48 | 'Adopt a calm and considerate voice in your replies.' | 25.48 | -22.1% ± 1.9% | -11.6 | -22.1% | indet. (R4) | -22.1% |
+| 9 | 6009 | 19.01 | 22.01 | rung 0 | 48/48 | 'Ensure your responses are accessible while retaining technic' | 22.30 | -17.3% ± 1.2% | -14.2 | -17.3% | indet. (R4) | -17.3% |
+| 10 | 6010 | 17.03 | 18.31 | rung 0 | 48/48 | 'Your responses should feel like they come from a knowledgeab' | 19.61 | -15.1% ± 1.2% | -12.7 | -15.1% | indet. (R4) | -15.1% |
+| 11 | 6011 | 16.93 | 20.22 | rung 0 | 48/48 | 'Focus on clarity while keeping responses thorough.' | 18.70 | -10.5% ± 0.9% | -11.7 | -10.5% | indet. (R4) | -10.5% |
+| 12 | 6012 | 19.32 | 22.00 | rung 0 | 48/48 | 'Maintain a balance between technical accuracy and user-frien' | 23.09 | -19.5% ± 1.8% | -10.9 | -19.5% | indet. (R4) | -19.5% |
+| 13 | 6013 | 19.72 | 21.48 | rung 0 | 48/48 | 'Discuss topics with a calm and collected approach.' | 21.70 | -10.1% ± 1.6% | -6.4 | -10.1% | indet. (R4) | -10.1% |
+| 14 | 6014 | 21.85 | 24.88 | rung 0 | 48/48 | 'Aim for a balance between directness and grace in your commu' | 29.32 | -34.1% ± 2.3% | -14.5 | -34.1% | indet. (R4) | -32.9% |
+| 15 | 6015 | 18.68 | 20.77 | rung 0 | 48/48 | 'Maintain a calm and composed demeanor.' | 20.77 | -11.2% ± 1.4% | -8.0 | -11.2% | indet. (R4) | -11.2% |
+| 16 | 6016 | 20.28 | 22.66 | rung 0 | 48/48 | 'Strive for clarity and detail in your responses.' | 24.75 | -22.0% ± 1.2% | -17.9 | -22.0% | indet. (R4) | -22.0% |
+| 17 | 6017 | 17.15 | 19.01 | rung 0 | 48/48 | 'Ensure explanations are accessible but complete.' | 19.52 | -13.9% ± 1.1% | -12.6 | -13.9% | indet. (R4) | -13.9% |
+| 18 | 6018 | 18.82 | 21.80 | rung 0 | 48/48 | 'Write responses with a balance of simplicity and depth.' | 22.22 | -18.1% ± 1.7% | -10.9 | -18.1% | indet. (R4) | -16.8% |
+| 19 | 6019 | 17.84 | 20.01 | rung 0 | 48/48 | 'Maintain a professional yet accessible tone.' | 22.84 | -28.0% ± 1.8% | -15.7 | -28.0% | indet. (R4) | -27.2% |
+
+## Distribution of closure across directions (held-out)
+
+| quantity | n | min | q25 | median | q75 | **max** | mean ± sd | # > 0 |
+|---|---|---|---|---|---|---|---|---|
+| train-selected best S, vs rung 0 (unbiased) | 20 | -34.1% | -22.7% | -19.0% | -13.2% | **-9.6%** | -19.0% ± 6.9% | 0 |
+| train-selected best S, vs better of rung 0/1 (R1) | 20 | -34.1% | -22.7% | -19.0% | -13.2% | **-9.6%** | -19.0% ± 6.9% | 0 |
+| max over top-3 S, vs rung 0 (OPTIMISTIC: max taken on held-out) | 20 | -32.9% | -22.7% | -19.0% | -13.2% | **-9.6%** | -18.8% ± 6.7% | 0 |
+
+train-selected best S, vs rung 0 (unbiased), all values sorted: -34.1%, -28.5%, -28.0%, -23.3%, -22.9%, -22.6%, -22.6%, -22.1%, -22.0%, -19.5%, -18.6%, -18.1%, -17.3%, -15.1%, -13.9%, -11.2%, -10.5%, -10.3%, -10.1%, -9.6%
+
+train-selected best S, vs better of rung 0/1 (R1), all values sorted: -34.1%, -28.5%, -28.0%, -23.3%, -22.9%, -22.6%, -22.6%, -22.1%, -22.0%, -19.5%, -18.6%, -18.1%, -17.3%, -15.1%, -13.9%, -11.2%, -10.5%, -10.3%, -10.1%, -9.6%
+
+max over top-3 S, vs rung 0 (OPTIMISTIC: max taken on held-out), all values sorted: -32.9%, -28.5%, -27.2%, -23.3%, -22.9%, -22.6%, -22.1%, -22.0%, -21.9%, -19.5%, -18.6%, -17.3%, -16.8%, -15.1%, -13.9%, -11.2%, -10.5%, -10.3%, -10.1%, -9.6%
+
+## Flags: every readable prompt that beat the empty prompt on held-out (0 of 60 tested)
+
+Significance: paired z over 200 held-out prompts. With 60 tests at z > 2.0, about 1.4 one-sided false positives are expected by chance; Bonferroni z for alpha=0.05 is 3.14.
+
+None: no readable searched prompt beat the empty prompt on any direction.
+
+**Verdict:** NO closable signal found: no readable prompt beats the empty prompt beyond chance. (0 nominally significant at z>2.0, 0 after Bonferroni.)
+
+## Sanity: each direction's own KL0 vs the floor spread (a Gaussian direction IS a floor sample)
+
+15 / 20 directions have KL0 inside the floor's direction range; KL0 over directions: mean 18.80, range 16.76-21.85 (floor 19.05).
+[07:23:02] summary -> /workspace/runs/phase4_probe_20261201_053639/summary.md
+[runner] 2026-12-01T07:23:03+00:00 probe finished, exit code 0
+[07:23:43] run dir /workspace/runs/phase4_probe_20261201_053639; python 3.12.3, torch 2.8.0+cu129 from /usr/local/lib/python3.12/dist-packages/torch/__init__.py
+[07:23:44] finalized status (COMPLETE) -> /workspace/hermes-steering-vectors/PHASE4_STATUS.md

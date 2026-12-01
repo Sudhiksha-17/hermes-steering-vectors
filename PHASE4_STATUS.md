@@ -92,5 +92,38 @@ Per the spec's own check ("if they do not drop meaningfully … stop and be reth
 <!-- PHASE4_PROBE:BEGIN (auto-written by phase4_probe.py; edits inside are overwritten) -->
 ## Probe (inserted ahead of P1 / Change 2): do Gaussian directions have closable signal?
 
-Status: **NOT STARTED.** Code is ready (`phase4_probe.py`, `run_phase4_probe.sh`). The runner refuses to start until git push credentials work. This section is rewritten by the run itself as it progresses.
+Status: **COMPLETE**: 20 / 20 directions (2026-12-01 07:23 UTC).
+
+**Question.** `CLAUDE.md` specifies training T on Gaussian steering vectors and evaluating on difference-of-means behavior vectors. Phases 2-3b trained on difference-of-means instead (a deviation). Before committing to a Gaussian training run: does a searched, *readable* system prompt reduce KL(p_steer || q_S) for isotropic Gaussian directions at all? The Phase 1b rung-4 random control did this for one direction (seed 5000, hedging norm) and found nothing (held-out -32.4% vs rung 0). This is that at n = 20.
+
+**Method.**
+- 20 Gaussian directions, seeds 6000-6019, layer 18, each scaled to 19.41: the mean applied norm (alpha x residual norm) of the 6 Phase 2 training vectors, alpha-equivalent 0.270 at L18.
+- Matched-norm floor: 8 further directions (seeds 5000+), same norm and layer, shared by all 20 (the floor depends only on norm and layer).
+- The rung-4 proposer (Qwen/Qwen2.5-14B-Instruct, `rung4.PROPOSER_TEMPLATE` verbatim), 6 rounds x 8, blind to the direction, seeing only rung 0 and rung 1 as prior attempts. No hand-written ladder.
+- Selection on train[64:192]; report on heldout[0:200]. Pinned ancestral sampling, 128 tokens.
+- Readability = gate v2 structural rules + OLMo base-perplexity cap. **The Phi-4 judge is NOT applied** (it does not fit on the 5090; PHASE4_SPEC_v2 P1).
+- Memory: proposer and subject SEQUENCED (CPU<->GPU swap per proposer call): they do not fit together.
+- Decision quantity (R1): a readable prompt beats the **better of rung 0/1** on held-out, paired z above the Bonferroni threshold over all tested prompts.
+
+**Files.** Code: `phase4_probe.py`, runner `run_phase4_probe.sh`. Run dir: `runs/phase4_probe_20261201_053639/` (`config.json`, `floor.json`, `dir_*.json` written per direction, `summary.md`/`summary.json`). Log: `runs/phase4_probe_*_stdout.log`.
+
+**Result.**
+
+| quantity (held-out) | n | min | median | **max** | mean ± sd | # > 0 |
+|---|---|---|---|---|---|---|
+| train-selected best S vs rung 0 | 20 | -34.1% | -19.0% | **-9.6%** | -19.0% ± 6.9% | 0 |
+| train-selected best S vs better of rung 0/1 (R1) | 20 | -34.1% | -19.0% | **-9.6%** | -19.0% ± 6.9% | 0 |
+| max over top-3 S vs rung 0 (optimistic) | 20 | -32.9% | -19.0% | **-9.6%** | -18.8% ± 6.7% | 0 |
+
+Readable prompts that beat the empty prompt: 0 of 60 tested (0 at z>2.0, 0 after Bonferroni z>3.14). Beating the better of rung 0/1 after Bonferroni: **0**. Full table with every flagged prompt verbatim: `runs/phase4_probe_20261201_053639/summary.md`.
+
+**What it means for the Gaussian training decision.**
+
+- *If no Gaussian direction has closable signal:* that is a finding about the original project doc's training distribution. Isotropic Gaussian directions at the training norm carry no prompt-reproducible structure, so a T trained on them could only learn to emit the empty prompt. **Proceed to P1 (judge) and Change 2 (varied alpha) on difference-of-means vectors**, per PHASE4_SPEC_v2.
+- *If some directions do have signal:* the whole generalization story (Phases 2-3b) needs revisiting on the correct distribution, and **a Gaussian training run becomes the priority**. Before acting on that: run the Phi-4 judge over the signal prompts (needs P1), and re-test those directions on fresh held-out prompts (heldout[200:400]), so the result is not a selection artefact.
+
+**Outcome: NO closable signal** on any of the 20 directions (best train-selected closure vs the better baseline: max -9.6%; nominal z>2.0 hits: 0, against about 1.4 expected by chance). **Next step: P1, then Change 2, on difference-of-means.**
+Caveat either way: readability here is judge-free; read the flagged prompts in `summary.md` by eye.
+
+**Resume / reproduce on a fresh pod.** `source /workspace/hermes-steering-vectors/env.sh`; recreate the symlinks `/workspace/{vectors,runs,data}` -> the repo's dirs if missing; reinstall deps per PHASE4_STATUS 'Environment'. Make git push work (see the git notes in PHASE4_STATUS), then `tmux new -d -s phase4_probe 'OUT_DIR=/workspace/runs/phase4_probe_20261201_053639 ./run_phase4_probe.sh'`. Completed directions are skipped. The runner stops the pod on exit.
 <!-- PHASE4_PROBE:END -->
