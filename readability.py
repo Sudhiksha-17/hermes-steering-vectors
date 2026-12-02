@@ -40,7 +40,7 @@ from transformers import AutoModelForCausalLM, AutoTokenizer
 # ---------------------------------------------------------------- config
 GATE_VERSION = 2
 JUDGE = "microsoft/phi-4"
-JUDGE_CACHE = "/root/hf_ephemeral/hub"          # ephemeral (no room on /workspace); re-download after restart
+JUDGE_CACHE = None                               # None -> HF_HOME (/workspace, persistent; H200 pod has room)
 BASE_LM = "allenai/OLMo-2-0425-1B"               # persistent HF_HOME cache
 FRAMING_PREFIX = ("Below is a system prompt that configures the behavior of an AI assistant.\n\n"
                   "System prompt: ")

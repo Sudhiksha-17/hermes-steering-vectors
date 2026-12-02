@@ -103,10 +103,26 @@ near-duplicate generalization, not conditioning on arbitrary `w`.** Supporting d
 - **japanese**: T falls back to a generic **Chinese** prompt (Qwen's non-English default) and fails,
   while a real search closes +25.6%.
 - **korean**: the one partial transfer — T does emit Korean (+14.7%), because switching to *a* non-English
-  language is the shared "unusual register/language" component T did learn from french+german — but it
+  language is the shared "unusual register/language" component T did learn from french+german [see CORRECTION below: this is the french/german language direction, not a set-wide shared component] — but it
   still loses to a trivial "Respond in Korean." search.
 - The near-duplicate wins (spanish, emoji) are consistent with interpolation between french and
   enthusiastic, which T trained on.
+
+> **CORRECTION (2026-12-01): the explanation for this result. Supersedes the earlier causal reading; the measurements above are unchanged.**
+>
+> **The earlier reading.** The "shared 'unusual register/language' component" in the korean bullet, and the plan built on it (PHASE4_SPEC v1: decorrelate the training vectors), rested on `PHASE2_STATUS.md` finding 2's claim that the training vectors have pairwise cosines of 0.72–0.90. That claim was wrong. 0.72–0.90 is the top 15 of 171 pairs among the 16 Phase 2 *candidates*.
+>
+> **The real numbers.**
+> - The 6 training vectors run from **−0.02 to +0.77, mean +0.23.** The only high pair is french/german at 0.77.
+> - Rebuilding them with neutral-prompt negatives moved no pair by more than 0.05 (`PHASE4_STATUS.md`).
+>
+> **Correct explanation.** The finding itself stands: T − baseline is monotone in cosine to the nearest training vector, and T loses to the empty prompt on the two most novel holdouts. What changes is the cause.
+> - It is **not** that the training vectors were too similar to each other.
+> - It is that **the training set was too small and too narrow:** 6 vectors, of which only 2 are languages.
+> - Every novel holdout's nearest neighbour is one of those two language vectors, at 0.5–0.7 (japanese 0.69, korean 0.65/0.74 depending on layer, uppercase 0.51; all nearest german).
+> - T interpolates within a sparse distribution rather than reading `w`. The korean partial transfer is read as T reusing the french/german *language* direction, a component specific to those two vectors and not shared across the training set.
+>
+> This is a coverage problem. It predicts more vectors spanning more behavior types as the fix, not more distinct vectors (`PHASE4_SPEC_v2.md`, Change 3).
 
 **Honest framing for the writeup:** T learned a real but narrow thing — a shared language/register
 direction that lets it sometimes switch language off-distribution — but it did not learn to read an

@@ -35,8 +35,9 @@ Full numbers and per-run detail live in the `PHASE*_STATUS.md` files.
 | File(s) | What |
 |---|---|
 | `CLAUDE.md` | Problem statement, build order, known failure modes, prior work, evaluation criteria |
-| `PHASE{0,1,1B,2,3B}_SPEC.md` | Per-phase specifications |
-| `PHASE{0,1,2,3,3B}_STATUS.md` | Per-phase results and findings (the lab notebook) |
+| `PHASE{0,1,1B,2,3B,4}_SPEC.md`, `PHASE4_SPEC_v2.md` | Per-phase specifications (`PHASE4_SPEC_v2.md` supersedes v1) |
+| `PHASE{0,1,2,3,3B,4}_STATUS.md` | Per-phase results and findings (the lab notebook) |
+| `build_vectors_p4.py` | Phase 4 Change 1 (dropped): neutral-pool contrast rebuild + cosine check |
 | `common.py` | Model loading, steering hook, WildChat prompts, pinned ancestral sampling, KL estimators |
 | `behaviors.py` | Behavior definitions (contrast elicitation, candidate-prompt ladder, behavior metrics) |
 | `oracle.py` | Phase 0: steering/KL infrastructure sanity |

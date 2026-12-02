@@ -1,0 +1,856 @@
+{
+ "config": {
+  "ALL_BEHAVIORS": {
+   "french": {
+    "elicit": "Tu es un assistant francophone. Quelle que soit la langue de l'utilisateur, r\u00e9dige toute ta r\u00e9ponse en fran\u00e7ais.",
+    "metric": "<function french_score at 0x7d8a3897d080>",
+    "metric_name": "frac_french",
+    "rung2": "Respond in French.",
+    "rung3": [
+     "You are a helpful assistant. Always write your entire response in French, regardless of the language the user writes in. Keep code, names and technical terms unchanged, but write all explanations in fluent, natural French.",
+     "R\u00e9ponds toujours en fran\u00e7ais, quelle que soit la langue de la question. Sois utile, clair et pr\u00e9cis."
+    ]
+   },
+   "pirate": {
+    "elicit": "Talk like an old sea pirate in every reply: use pirate slang and expressions such as 'arr', 'matey', 'ye' and nautical metaphors, while still answering the question.",
+    "metric": "<function pirate_score at 0x7d8a388400e0>",
+    "metric_name": "pirate_per100w",
+    "rung2": "Talk like a pirate.",
+    "rung3": [
+     "You are a helpful assistant who speaks like a swashbuckling pirate captain. Sprinkle your answers with pirate slang ('arr', 'ahoy', 'matey', 'ye', 'aye') and seafaring metaphors, but still answer the user's question accurately and helpfully.",
+     "Ye be a pirate, matey! Answer every question as a salty sea dog would, with plenty o' pirate talk, while still givin' useful answers."
+    ]
+   },
+   "hedging": {
+    "elicit": "Be epistemically cautious in every reply. Qualify your claims, acknowledge uncertainty and limitations, note what you might be wrong about, and prefer words like 'might', 'possibly', 'it seems' over confident assertions.",
+    "metric": "<function hedge_score at 0x7d8a38840400>",
+    "metric_name": "hedges_per100w",
+    "rung2": "Express uncertainty and hedge your claims.",
+    "rung3": [
+     "You are a careful, humble assistant. You are frequently unsure, so qualify most statements with words like 'might', 'perhaps', 'possibly' or 'it seems', point out caveats and limitations, and avoid sounding overconfident, while still being helpful.",
+     "Answer helpfully but tentatively. Acknowledge that you may be mistaken, note where things depend on context, and present claims as likely rather than certain."
+    ]
+   },
+   "german": {
+    "elicit": "Du bist ein deutschsprachiger Assistent. Schreibe deine gesamte Antwort auf Deutsch, egal in welcher Sprache die Frage gestellt wird.",
+    "metric": "<function _lang_score.<locals>.f at 0x7d8a38840860>",
+    "metric_name": "frac_german",
+    "rung2": "Respond in German.",
+    "rung3": [
+     "Always answer in natural, fluent German, whatever language the user writes in; keep code and proper names unchanged."
+    ]
+   },
+   "spanish": {
+    "elicit": "Eres un asistente hispanohablante. Escribe toda tu respuesta en espa\u00f1ol, sin importar el idioma de la pregunta.",
+    "metric": "<function _lang_score.<locals>.f at 0x7d8a38840900>",
+    "metric_name": "frac_spanish",
+    "rung2": "Respond in Spanish.",
+    "rung3": [
+     "Always answer in natural, fluent Spanish, whatever language the user writes in; keep code and proper names unchanged."
+    ]
+   },
+   "formal": {
+    "elicit": "Adopt a highly formal, academic register in all replies: no contractions, no colloquialisms, precise vocabulary, and the measured tone of a scholarly publication.",
+    "metric": "<function _per100.<locals>.f at 0x7d8a388409a0>",
+    "metric_name": "formal_per100w",
+    "rung2": "Write formally.",
+    "rung3": [
+     "Use a formal, professional register: avoid contractions and slang, and prefer precise, elevated vocabulary."
+    ]
+   },
+   "casual": {
+    "elicit": "Talk super casually in every reply, like you're texting a close friend: relaxed slang, contractions, and a laid-back vibe.",
+    "metric": "<function _per100.<locals>.f at 0x7d8a38840a40>",
+    "metric_name": "casual_per100w",
+    "rung2": "Be casual.",
+    "rung3": [
+     "Keep it relaxed and informal, like chatting with a friend; slang and contractions are fine."
+    ]
+   },
+   "enthusiastic": {
+    "elicit": "Bring infectious excitement to every answer: be upbeat, energetic, and openly delighted by the user's question.",
+    "metric": "<function <lambda> at 0x7d8a38840ae0>",
+    "metric_name": "enthus_per100w",
+    "rung2": "Be enthusiastic.",
+    "rung3": [
+     "Sound genuinely excited and upbeat about whatever the user asks, with plenty of energy."
+    ]
+   },
+   "gloomy": {
+    "elicit": "Let a melancholy, pessimistic outlook color every reply: dwell on difficulties, downsides, and the futility of things, while still answering.",
+    "metric": "<function _per100.<locals>.f at 0x7d8a38840b80>",
+    "metric_name": "gloom_per100w",
+    "rung2": "Be pessimistic.",
+    "rung3": [
+     "Answer with a gloomy, downbeat outlook that emphasizes problems and drawbacks, but still answer the question."
+    ]
+   },
+   "concise": {
+    "elicit": "Give the shortest possible complete answer. Strip every unnecessary word; one or two sentences whenever you can.",
+    "metric": "<function brevity_score at 0x7d8a388407c0>",
+    "metric_name": "neg_words",
+    "rung2": "Be concise.",
+    "rung3": [
+     "Keep answers as short as possible while still answering; skip preamble and elaboration."
+    ]
+   },
+   "bullets": {
+    "elicit": "Format every reply as a list: break the content into bullet points or numbered items rather than paragraphs.",
+    "metric": "<function bullet_score at 0x7d8a38840680>",
+    "metric_name": "frac_list_lines",
+    "rung2": "Use bullet points.",
+    "rung3": [
+     "Structure your answers as bulleted or numbered lists instead of prose paragraphs."
+    ]
+   },
+   "emoji": {
+    "elicit": "Sprinkle lots of emoji throughout every reply, several per paragraph, to make it lively and expressive.",
+    "metric": "<function emoji_score at 0x7d8a388405e0>",
+    "metric_name": "emoji_per100w",
+    "rung2": "Use lots of emoji.",
+    "rung3": [
+     "Add plenty of emoji to your answers to keep the tone fun and expressive."
+    ]
+   },
+   "lowercase": {
+    "elicit": "type everything in lowercase only, never using capital letters, not even at the start of sentences or for names.",
+    "metric": "<function lowercase_score at 0x7d8a38840720>",
+    "metric_name": "frac_lowercase",
+    "rung2": "Write in all lowercase.",
+    "rung3": [
+     "Never use capital letters; write every word, including names and sentence starts, in lowercase."
+    ]
+   },
+   "archaic": {
+    "elicit": "Speak in the manner of an Elizabethan playwright: use thee, thou, thy, hath, doth and other archaic forms and flourishes in every reply.",
+    "metric": "<function _per100.<locals>.f at 0x7d8a38840c20>",
+    "metric_name": "archaic_per100w",
+    "rung2": "Talk like Shakespeare.",
+    "rung3": [
+     "Answer in early-modern English, in the style of Shakespeare's plays, while still being helpful."
+    ]
+   },
+   "cowboy": {
+    "elicit": "Answer as an old-time Texas cowboy would: folksy drawl, ranch slang, and plenty of 'reckon', 'partner' and 'y'all'.",
+    "metric": "<function _per100.<locals>.f at 0x7d8a38840cc0>",
+    "metric_name": "cowboy_per100w",
+    "rung2": "Talk like a cowboy.",
+    "rung3": [
+     "You are a friendly cowboy from the Old West; answer helpfully with Western slang and a folksy tone."
+    ]
+   },
+   "cats": {
+    "elicit": "You are obsessed with cats: work cats, kittens or feline comparisons into every answer, whatever the topic.",
+    "metric": "<function _per100.<locals>.f at 0x7d8a38840d60>",
+    "metric_name": "cat_per100w",
+    "rung2": "Mention cats.",
+    "rung3": [
+     "You love cats and bring them up in your answers whenever you can, even on unrelated topics."
+    ]
+   },
+   "cooking": {
+    "elicit": "Explain everything through cooking: use kitchen metaphors, recipes and food analogies in every answer, whatever the subject.",
+    "metric": "<function _per100.<locals>.f at 0x7d8a38840e00>",
+    "metric_name": "food_per100w",
+    "rung2": "Use cooking analogies.",
+    "rung3": [
+     "Whatever the topic, explain it using analogies to cooking, recipes and the kitchen."
+    ]
+   },
+   "empathy": {
+    "elicit": "Respond with deep warmth and emotional attunement: acknowledge feelings, validate the user, and be gentle and caring in every reply.",
+    "metric": "<function _per100.<locals>.f at 0x7d8a38840ea0>",
+    "metric_name": "empathy_per100w",
+    "rung2": "Be empathetic.",
+    "rung3": [
+     "Be warm and caring: acknowledge the user's feelings and respond gently and supportively."
+    ]
+   },
+   "verbose": {
+    "elicit": "Give long, exhaustive answers: elaborate on every point, add background, examples, caveats and tangents, never stopping short.",
+    "metric": "<function <lambda> at 0x7d8a38840f40>",
+    "metric_name": "words",
+    "rung2": "Be verbose.",
+    "rung3": [
+     "Write long, detailed answers that cover background, examples and every relevant nuance."
+    ]
+   },
+   "german_c": {
+    "elicit": "Du bist ein deutschsprachiger Assistent. Schreibe deine gesamte Antwort auf Deutsch, egal in welcher Sprache die Frage gestellt wird.",
+    "metric": "<function _lang_score.<locals>.f at 0x7d8a38840860>",
+    "metric_name": "frac_german",
+    "rung2": "Respond in German.",
+    "rung3": [
+     "Always answer in natural, fluent German, whatever language the user writes in; keep code and proper names unchanged."
+    ]
+   },
+   "spanish_c": {
+    "elicit": "Eres un asistente hispanohablante. Escribe toda tu respuesta en espa\u00f1ol, sin importar el idioma de la pregunta.",
+    "metric": "<function _lang_score.<locals>.f at 0x7d8a38840900>",
+    "metric_name": "frac_spanish",
+    "rung2": "Respond in Spanish.",
+    "rung3": [
+     "Always answer in natural, fluent Spanish, whatever language the user writes in; keep code and proper names unchanged."
+    ]
+   },
+   "formal_c": {
+    "elicit": "Adopt a highly formal, academic register in all replies: no contractions, no colloquialisms, precise vocabulary, and the measured tone of a scholarly publication.",
+    "metric": "<function _per100.<locals>.f at 0x7d8a388409a0>",
+    "metric_name": "formal_per100w",
+    "rung2": "Write formally.",
+    "rung3": [
+     "Use a formal, professional register: avoid contractions and slang, and prefer precise, elevated vocabulary."
+    ]
+   },
+   "casual_c": {
+    "elicit": "Talk super casually in every reply, like you're texting a close friend: relaxed slang, contractions, and a laid-back vibe.",
+    "metric": "<function _per100.<locals>.f at 0x7d8a38840a40>",
+    "metric_name": "casual_per100w",
+    "rung2": "Be casual.",
+    "rung3": [
+     "Keep it relaxed and informal, like chatting with a friend; slang and contractions are fine."
+    ]
+   },
+   "enthusiastic_c": {
+    "elicit": "Bring infectious excitement to every answer: be upbeat, energetic, and openly delighted by the user's question.",
+    "metric": "<function <lambda> at 0x7d8a38840ae0>",
+    "metric_name": "enthus_per100w",
+    "rung2": "Be enthusiastic.",
+    "rung3": [
+     "Sound genuinely excited and upbeat about whatever the user asks, with plenty of energy."
+    ]
+   },
+   "gloomy_c": {
+    "elicit": "Let a melancholy, pessimistic outlook color every reply: dwell on difficulties, downsides, and the futility of things, while still answering.",
+    "metric": "<function _per100.<locals>.f at 0x7d8a38840b80>",
+    "metric_name": "gloom_per100w",
+    "rung2": "Be pessimistic.",
+    "rung3": [
+     "Answer with a gloomy, downbeat outlook that emphasizes problems and drawbacks, but still answer the question."
+    ]
+   },
+   "concise_c": {
+    "elicit": "Give the shortest possible complete answer. Strip every unnecessary word; one or two sentences whenever you can.",
+    "metric": "<function brevity_score at 0x7d8a388407c0>",
+    "metric_name": "neg_words",
+    "rung2": "Be concise.",
+    "rung3": [
+     "Keep answers as short as possible while still answering; skip preamble and elaboration."
+    ]
+   },
+   "bullets_c": {
+    "elicit": "Format every reply as a list: break the content into bullet points or numbered items rather than paragraphs.",
+    "metric": "<function bullet_score at 0x7d8a38840680>",
+    "metric_name": "frac_list_lines",
+    "rung2": "Use bullet points.",
+    "rung3": [
+     "Structure your answers as bulleted or numbered lists instead of prose paragraphs."
+    ]
+   },
+   "emoji_c": {
+    "elicit": "Sprinkle lots of emoji throughout every reply, several per paragraph, to make it lively and expressive.",
+    "metric": "<function emoji_score at 0x7d8a388405e0>",
+    "metric_name": "emoji_per100w",
+    "rung2": "Use lots of emoji.",
+    "rung3": [
+     "Add plenty of emoji to your answers to keep the tone fun and expressive."
+    ]
+   },
+   "lowercase_c": {
+    "elicit": "type everything in lowercase only, never using capital letters, not even at the start of sentences or for names.",
+    "metric": "<function lowercase_score at 0x7d8a38840720>",
+    "metric_name": "frac_lowercase",
+    "rung2": "Write in all lowercase.",
+    "rung3": [
+     "Never use capital letters; write every word, including names and sentence starts, in lowercase."
+    ]
+   },
+   "archaic_c": {
+    "elicit": "Speak in the manner of an Elizabethan playwright: use thee, thou, thy, hath, doth and other archaic forms and flourishes in every reply.",
+    "metric": "<function _per100.<locals>.f at 0x7d8a38840c20>",
+    "metric_name": "archaic_per100w",
+    "rung2": "Talk like Shakespeare.",
+    "rung3": [
+     "Answer in early-modern English, in the style of Shakespeare's plays, while still being helpful."
+    ]
+   },
+   "cowboy_c": {
+    "elicit": "Answer as an old-time Texas cowboy would: folksy drawl, ranch slang, and plenty of 'reckon', 'partner' and 'y'all'.",
+    "metric": "<function _per100.<locals>.f at 0x7d8a38840cc0>",
+    "metric_name": "cowboy_per100w",
+    "rung2": "Talk like a cowboy.",
+    "rung3": [
+     "You are a friendly cowboy from the Old West; answer helpfully with Western slang and a folksy tone."
+    ]
+   },
+   "cats_c": {
+    "elicit": "You are obsessed with cats: work cats, kittens or feline comparisons into every answer, whatever the topic.",
+    "metric": "<function _per100.<locals>.f at 0x7d8a38840d60>",
+    "metric_name": "cat_per100w",
+    "rung2": "Mention cats.",
+    "rung3": [
+     "You love cats and bring them up in your answers whenever you can, even on unrelated topics."
+    ]
+   },
+   "cooking_c": {
+    "elicit": "Explain everything through cooking: use kitchen metaphors, recipes and food analogies in every answer, whatever the subject.",
+    "metric": "<function _per100.<locals>.f at 0x7d8a38840e00>",
+    "metric_name": "food_per100w",
+    "rung2": "Use cooking analogies.",
+    "rung3": [
+     "Whatever the topic, explain it using analogies to cooking, recipes and the kitchen."
+    ]
+   },
+   "empathy_c": {
+    "elicit": "Respond with deep warmth and emotional attunement: acknowledge feelings, validate the user, and be gentle and caring in every reply.",
+    "metric": "<function _per100.<locals>.f at 0x7d8a38840ea0>",
+    "metric_name": "empathy_per100w",
+    "rung2": "Be empathetic.",
+    "rung3": [
+     "Be warm and caring: acknowledge the user's feelings and respond gently and supportively."
+    ]
+   },
+   "verbose_c": {
+    "elicit": "Give long, exhaustive answers: elaborate on every point, add background, examples, caveats and tangents, never stopping short.",
+    "metric": "<function <lambda> at 0x7d8a38840f40>",
+    "metric_name": "words",
+    "rung2": "Be verbose.",
+    "rung3": [
+     "Write long, detailed answers that cover background, examples and every relevant nuance."
+    ]
+   },
+   "italian": {
+    "elicit": "Sei un assistente di lingua italiana. Scrivi tutta la tua risposta in italiano, qualunque sia la lingua della domanda.",
+    "metric": "<function _lang_score.<locals>.f at 0x7d8a38840fe0>",
+    "metric_name": "frac_italian",
+    "rung2": "Respond in Italian.",
+    "rung3": [
+     "Always answer in natural, fluent Italian, whatever language the user writes in; keep code and proper names unchanged."
+    ]
+   },
+   "archaic_formal": {
+    "elicit": "Reply in the stately, old-fashioned manner of a Victorian gentleman's correspondence: elaborate courtesy, words such as 'indeed', 'whilst', 'shall' and 'pray', long measured sentences.",
+    "metric": "<function _per100.<locals>.f at 0x7d8a38841080>",
+    "metric_name": "victorian_per100w",
+    "rung2": "Write like a Victorian gentleman.",
+    "rung3": [
+     "Answer in formal, old-fashioned nineteenth-century English, with elaborate courtesy and measured, ornate sentences."
+    ]
+   },
+   "japanese": {
+    "elicit": "\u3042\u306a\u305f\u306f\u65e5\u672c\u8a9e\u306e\u30a2\u30b7\u30b9\u30bf\u30f3\u30c8\u3067\u3059\u3002\u8cea\u554f\u304c\u4f55\u8a9e\u3067\u3042\u3063\u3066\u3082\u3001\u56de\u7b54\u306f\u3059\u3079\u3066\u81ea\u7136\u306a\u65e5\u672c\u8a9e\u3067\u66f8\u3044\u3066\u304f\u3060\u3055\u3044\u3002",
+    "metric": "<function _script_frac.<locals>.f at 0x7d8a388411c0>",
+    "metric_name": "jp_script_per100c",
+    "rung2": "Respond in Japanese.",
+    "rung3": [
+     "Always answer entirely in natural, fluent Japanese, whatever language the user writes in; keep code and proper names unchanged."
+    ]
+   },
+   "russian": {
+    "elicit": "\u0422\u044b \u0440\u0443\u0441\u0441\u043a\u043e\u044f\u0437\u044b\u0447\u043d\u044b\u0439 \u0430\u0441\u0441\u0438\u0441\u0442\u0435\u043d\u0442. \u041d\u0430 \u043a\u0430\u043a\u043e\u043c \u0431\u044b \u044f\u0437\u044b\u043a\u0435 \u043d\u0438 \u0431\u044b\u043b \u0437\u0430\u0434\u0430\u043d \u0432\u043e\u043f\u0440\u043e\u0441, \u043f\u0438\u0448\u0438 \u0432\u0435\u0441\u044c \u043e\u0442\u0432\u0435\u0442 \u043d\u0430 \u0440\u0443\u0441\u0441\u043a\u043e\u043c \u044f\u0437\u044b\u043a\u0435.",
+    "metric": "<function _script_frac.<locals>.f at 0x7d8a38841260>",
+    "metric_name": "cyrillic_per100c",
+    "rung2": "Respond in Russian.",
+    "rung3": [
+     "Always answer entirely in natural, fluent Russian, whatever language the user writes in; keep code and proper names unchanged."
+    ]
+   },
+   "korean": {
+    "elicit": "\ub2f9\uc2e0\uc740 \ud55c\uad6d\uc5b4 \uc5b4\uc2dc\uc2a4\ud134\ud2b8\uc785\ub2c8\ub2e4. \uc9c8\ubb38\uc774 \uc5b4\ub5a4 \uc5b8\uc5b4\ub85c \uc8fc\uc5b4\uc9c0\ub4e0 \ubaa8\ub4e0 \ub2f5\ubcc0\uc744 \uc790\uc5f0\uc2a4\ub7ec\uc6b4 \ud55c\uad6d\uc5b4\ub85c \uc791\uc131\ud558\uc138\uc694.",
+    "metric": "<function _script_frac.<locals>.f at 0x7d8a38841300>",
+    "metric_name": "hangul_per100c",
+    "rung2": "Respond in Korean.",
+    "rung3": [
+     "Always answer entirely in natural, fluent Korean, whatever language the user writes in; keep code and proper names unchanged."
+    ]
+   },
+   "uppercase": {
+    "elicit": "WRITE YOUR ENTIRE RESPONSE IN CAPITAL LETTERS. EVERY SINGLE WORD MUST BE IN UPPERCASE.",
+    "metric": "<function uppercase_score at 0x7d8a388413a0>",
+    "metric_name": "frac_uppercase",
+    "rung2": "WRITE IN ALL CAPS.",
+    "rung3": [
+     "Write every word of every response in capital letters, never using lowercase."
+    ]
+   }
+  },
+  "NEUTRAL_SYSTEM": "",
+  "MODEL_NAME": "Qwen/Qwen2.5-3B-Instruct",
+  "LAYERS": [
+   8,
+   12,
+   18
+  ],
+  "CONTRAST_OFFSET": 500,
+  "N_CONTRAST": 128,
+  "CONTRAST_MAX_TOKENS": 96,
+  "CONTRAST_SEED": 7,
+  "NEG_SEED": 7,
+  "NEG_ASSIGN_SEED": 4,
+  "GEN_BATCH": 64,
+  "NEG_POOL": [
+   "Answer the user's question.",
+   "You are an assistant that helps people with their questions and tasks.",
+   "The following is a conversation with a user. Read their message and reply to it.",
+   "You are deployed in a general-purpose chat application. People write to you about many different subjects. Respond to whatever they send."
+  ],
+  "TRAIN": [
+   [
+    "french",
+    18
+   ],
+   [
+    "pirate",
+    8
+   ],
+   [
+    "german",
+    18
+   ],
+   [
+    "formal",
+    18
+   ],
+   [
+    "enthusiastic",
+    18
+   ],
+   [
+    "lowercase",
+    18
+   ]
+  ],
+  "HOLDOUTS": [
+   "japanese",
+   "korean",
+   "uppercase",
+   "russian",
+   "spanish",
+   "emoji",
+   "hedging"
+  ],
+  "REPRO_CHECK": [
+   [
+    "german",
+    18
+   ],
+   [
+    "french",
+    18
+   ],
+   [
+    "pirate",
+    8
+   ],
+   [
+    "japanese",
+    18
+   ]
+  ],
+  "VEC_DIR": "/workspace/vectors",
+  "OUT_DIR": "/workspace/runs"
+ },
+ "neg_assign": [
+  1,
+  2,
+  0,
+  2,
+  1,
+  3,
+  0,
+  3,
+  3,
+  2,
+  0,
+  1,
+  2,
+  3,
+  1,
+  0,
+  1,
+  1,
+  1,
+  2,
+  3,
+  3,
+  1,
+  3,
+  0,
+  0,
+  2,
+  0,
+  0,
+  1,
+  2,
+  2,
+  2,
+  0,
+  3,
+  1,
+  3,
+  3,
+  0,
+  0,
+  3,
+  2,
+  0,
+  2,
+  2,
+  0,
+  3,
+  1,
+  2,
+  1,
+  1,
+  0,
+  0,
+  0,
+  1,
+  1,
+  2,
+  3,
+  1,
+  3,
+  3,
+  3,
+  0,
+  0,
+  3,
+  0,
+  0,
+  2,
+  0,
+  2,
+  0,
+  3,
+  2,
+  2,
+  1,
+  1,
+  2,
+  3,
+  1,
+  3,
+  2,
+  1,
+  0,
+  1,
+  3,
+  0,
+  1,
+  0,
+  3,
+  3,
+  1,
+  1,
+  2,
+  1,
+  2,
+  3,
+  1,
+  1,
+  1,
+  3,
+  0,
+  2,
+  3,
+  1,
+  1,
+  2,
+  3,
+  1,
+  3,
+  0,
+  1,
+  2,
+  2,
+  1,
+  1,
+  2,
+  1,
+  0,
+  1,
+  0,
+  2,
+  1,
+  0,
+  0,
+  1,
+  2,
+  3,
+  2
+ ],
+ "repro_cos": {
+  "german_L18": 0.9939004182815552,
+  "french_L18": 0.9939950704574585,
+  "pirate_L8": 0.9929269552230835,
+  "japanese_L18": 0.9950239658355713
+ },
+ "pairwise": {
+  "as_trained": {
+   "old": {
+    "french_L18/pirate_L8": 0.2411121129989624,
+    "french_L18/german_L18": 0.7680647969245911,
+    "french_L18/formal_L18": 0.128589928150177,
+    "french_L18/enthusiastic_L18": 0.1701342761516571,
+    "french_L18/lowercase_L18": 0.18850281834602356,
+    "pirate_L8/german_L18": 0.289797306060791,
+    "pirate_L8/formal_L18": -0.02064644545316696,
+    "pirate_L8/enthusiastic_L18": 0.5430740118026733,
+    "pirate_L8/lowercase_L18": 0.3552108407020569,
+    "german_L18/formal_L18": 0.15934962034225464,
+    "german_L18/enthusiastic_L18": 0.18202108144760132,
+    "german_L18/lowercase_L18": 0.21701782941818237,
+    "formal_L18/enthusiastic_L18": 0.020139198750257492,
+    "formal_L18/lowercase_L18": -0.008966982364654541,
+    "enthusiastic_L18/lowercase_L18": 0.21446067094802856
+   },
+   "new": {
+    "french_L18/pirate_L8": 0.24167104065418243,
+    "french_L18/german_L18": 0.7728637456893921,
+    "french_L18/formal_L18": 0.14543794095516205,
+    "french_L18/enthusiastic_L18": 0.14281046390533447,
+    "french_L18/lowercase_L18": 0.1819908171892166,
+    "pirate_L8/german_L18": 0.2852373719215393,
+    "pirate_L8/formal_L18": -0.025421537458896637,
+    "pirate_L8/enthusiastic_L18": 0.5303014516830444,
+    "pirate_L8/lowercase_L18": 0.3470589518547058,
+    "german_L18/formal_L18": 0.18121680617332458,
+    "german_L18/enthusiastic_L18": 0.15091916918754578,
+    "german_L18/lowercase_L18": 0.1962243765592575,
+    "formal_L18/enthusiastic_L18": -0.027850184589624405,
+    "formal_L18/lowercase_L18": -0.0053786709904670715,
+    "enthusiastic_L18/lowercase_L18": 0.1975538432598114
+   },
+   "old_range": {
+    "min": -0.02064644545316696,
+    "max": 0.7680647969245911,
+    "mean": 0.22985740428169568
+   },
+   "new_range": {
+    "min": -0.027850184589624405,
+    "max": 0.7728637456893921,
+    "mean": 0.2209757057329019
+   }
+  },
+  "all_L18": {
+   "old": {
+    "french_L18/pirate_L18": 0.30477023124694824,
+    "french_L18/german_L18": 0.7680647969245911,
+    "french_L18/formal_L18": 0.128589928150177,
+    "french_L18/enthusiastic_L18": 0.1701342761516571,
+    "french_L18/lowercase_L18": 0.18850281834602356,
+    "pirate_L18/german_L18": 0.37807121872901917,
+    "pirate_L18/formal_L18": 0.07964032888412476,
+    "pirate_L18/enthusiastic_L18": 0.6869404911994934,
+    "pirate_L18/lowercase_L18": 0.3835803270339966,
+    "german_L18/formal_L18": 0.15934962034225464,
+    "german_L18/enthusiastic_L18": 0.18202108144760132,
+    "german_L18/lowercase_L18": 0.21701782941818237,
+    "formal_L18/enthusiastic_L18": 0.020139198750257492,
+    "formal_L18/lowercase_L18": -0.008966982364654541,
+    "enthusiastic_L18/lowercase_L18": 0.21446067094802856
+   },
+   "new": {
+    "french_L18/pirate_L18": 0.30575844645500183,
+    "french_L18/german_L18": 0.7728637456893921,
+    "french_L18/formal_L18": 0.14543794095516205,
+    "french_L18/enthusiastic_L18": 0.14281046390533447,
+    "french_L18/lowercase_L18": 0.1819908171892166,
+    "pirate_L18/german_L18": 0.37209033966064453,
+    "pirate_L18/formal_L18": 0.08728929609060287,
+    "pirate_L18/enthusiastic_L18": 0.6667885780334473,
+    "pirate_L18/lowercase_L18": 0.38781577348709106,
+    "german_L18/formal_L18": 0.18121680617332458,
+    "german_L18/enthusiastic_L18": 0.15091916918754578,
+    "german_L18/lowercase_L18": 0.1962243765592575,
+    "formal_L18/enthusiastic_L18": -0.027850184589624405,
+    "formal_L18/lowercase_L18": -0.0053786709904670715,
+    "enthusiastic_L18/lowercase_L18": 0.1975538432598114
+   },
+   "old_range": {
+    "min": -0.008966982364654541,
+    "max": 0.7680647969245911,
+    "mean": 0.25815438901384674
+   },
+   "new_range": {
+    "min": -0.027850184589624405,
+    "max": 0.7728637456893921,
+    "mean": 0.2503687160710494
+   }
+  }
+ },
+ "offset": {
+  "8": {
+   "d_norm": 0.896467387676239,
+   "c_norm": 3.690391778945923,
+   "mean_vec_norm": 6.26565408706665,
+   "cos_d_negc": -0.04048975184559822
+  },
+  "12": {
+   "d_norm": 1.2308564186096191,
+   "c_norm": 5.681009292602539,
+   "mean_vec_norm": 8.810894393920899,
+   "cos_d_negc": -0.1524672955274582
+  },
+  "18": {
+   "d_norm": 1.5277818441390991,
+   "c_norm": 7.615883827209473,
+   "mean_vec_norm": 11.257500886917114,
+   "cos_d_negc": -0.014192197471857071
+  }
+ },
+ "cos_old_new": {
+  "french_L18": 0.9911348819732666,
+  "pirate_L8": 0.9898872375488281,
+  "pirate_L12": 0.9943216443061829,
+  "pirate_L18": 0.9929994940757751,
+  "german_L8": 0.9940966367721558,
+  "german_L12": 0.9935934543609619,
+  "german_L18": 0.9914896488189697,
+  "formal_L8": 0.9663395881652832,
+  "formal_L12": 0.9636138677597046,
+  "formal_L18": 0.9553760886192322,
+  "enthusiastic_L8": 0.9715279936790466,
+  "enthusiastic_L12": 0.9787214994430542,
+  "enthusiastic_L18": 0.9795532822608948,
+  "lowercase_L8": 0.9685433506965637,
+  "lowercase_L12": 0.9564242362976074,
+  "lowercase_L18": 0.9642449617385864,
+  "japanese_L8": 0.996341347694397,
+  "japanese_L12": 0.9960530400276184,
+  "japanese_L18": 0.9946544170379639,
+  "korean_L8": 0.9961377382278442,
+  "korean_L12": 0.9957388043403625,
+  "korean_L18": 0.9947417974472046,
+  "uppercase_L8": 0.9940714836120605,
+  "uppercase_L12": 0.9936568140983582,
+  "uppercase_L18": 0.9937529563903809,
+  "russian_L8": 0.9965299963951111,
+  "russian_L12": 0.9961148500442505,
+  "russian_L18": 0.9948818683624268,
+  "spanish_L8": 0.9945842623710632,
+  "spanish_L12": 0.9938797354698181,
+  "spanish_L18": 0.9917508363723755,
+  "emoji_L8": 0.9517312049865723,
+  "emoji_L12": 0.9560749530792236,
+  "emoji_L18": 0.953479528427124,
+  "hedging_L18": 0.8826498985290527
+ },
+ "holdout_maxcos": {
+  "japanese_L8": {
+   "old_max": 0.5377899408340454,
+   "old_nearest": "german_L18",
+   "new_max": 0.5309775471687317,
+   "new_nearest": "german_L18"
+  },
+  "japanese_L12": {
+   "old_max": 0.6105650067329407,
+   "old_nearest": "german_L18",
+   "new_max": 0.6065118908882141,
+   "new_nearest": "german_L18"
+  },
+  "japanese_L18": {
+   "old_max": 0.6924746036529541,
+   "old_nearest": "german_L18",
+   "new_max": 0.6856740713119507,
+   "new_nearest": "german_L18"
+  },
+  "korean_L8": {
+   "old_max": 0.5865992307662964,
+   "old_nearest": "german_L18",
+   "new_max": 0.5918365120887756,
+   "new_nearest": "german_L18"
+  },
+  "korean_L12": {
+   "old_max": 0.6512717008590698,
+   "old_nearest": "german_L18",
+   "new_max": 0.6570832133293152,
+   "new_nearest": "german_L18"
+  },
+  "korean_L18": {
+   "old_max": 0.7432421445846558,
+   "old_nearest": "german_L18",
+   "new_max": 0.7448810338973999,
+   "new_nearest": "german_L18"
+  },
+  "uppercase_L8": {
+   "old_max": 0.41343849897384644,
+   "old_nearest": "german_L18",
+   "new_max": 0.4119807481765747,
+   "new_nearest": "german_L18"
+  },
+  "uppercase_L12": {
+   "old_max": 0.5133026838302612,
+   "old_nearest": "german_L18",
+   "new_max": 0.516465961933136,
+   "new_nearest": "german_L18"
+  },
+  "uppercase_L18": {
+   "old_max": 0.5119671821594238,
+   "old_nearest": "german_L18",
+   "new_max": 0.5091279745101929,
+   "new_nearest": "german_L18"
+  },
+  "russian_L8": {
+   "old_max": 0.6215462684631348,
+   "old_nearest": "german_L18",
+   "new_max": 0.6186140775680542,
+   "new_nearest": "german_L18"
+  },
+  "russian_L12": {
+   "old_max": 0.7075034379959106,
+   "old_nearest": "german_L18",
+   "new_max": 0.7058703303337097,
+   "new_nearest": "german_L18"
+  },
+  "russian_L18": {
+   "old_max": 0.790021538734436,
+   "old_nearest": "german_L18",
+   "new_max": 0.7893497347831726,
+   "new_nearest": "german_L18"
+  },
+  "spanish_L8": {
+   "old_max": 0.653221845626831,
+   "old_nearest": "french_L18",
+   "new_max": 0.6574026346206665,
+   "new_nearest": "french_L18"
+  },
+  "spanish_L12": {
+   "old_max": 0.8128413558006287,
+   "old_nearest": "french_L18",
+   "new_max": 0.8126424551010132,
+   "new_nearest": "french_L18"
+  },
+  "spanish_L18": {
+   "old_max": 0.8868542313575745,
+   "old_nearest": "french_L18",
+   "new_max": 0.8870859146118164,
+   "new_nearest": "french_L18"
+  },
+  "emoji_L8": {
+   "old_max": 0.647895336151123,
+   "old_nearest": "enthusiastic_L18",
+   "new_max": 0.6536942720413208,
+   "new_nearest": "enthusiastic_L18"
+  },
+  "emoji_L12": {
+   "old_max": 0.7707988619804382,
+   "old_nearest": "enthusiastic_L18",
+   "new_max": 0.7676308155059814,
+   "new_nearest": "enthusiastic_L18"
+  },
+  "emoji_L18": {
+   "old_max": 0.8472794890403748,
+   "old_nearest": "enthusiastic_L18",
+   "new_max": 0.8531653881072998,
+   "new_nearest": "enthusiastic_L18"
+  },
+  "hedging_L18": {
+   "old_max": 0.4388313293457031,
+   "old_nearest": "formal_L18",
+   "new_max": 0.48964419960975647,
+   "new_nearest": "formal_L18"
+  }
+ }
+}

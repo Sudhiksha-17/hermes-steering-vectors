@@ -1,0 +1,110 @@
+{
+ "R": "<module 'readability' from '/workspace/hermes-steering-vectors/readability.py'>",
+ "RUNG1": "You are a helpful assistant.",
+ "NEUTRAL_SYSTEM": "",
+ "SUBJECT": "Qwen/Qwen2.5-3B-Instruct",
+ "PROPOSER": "Qwen/Qwen2.5-14B-Instruct",
+ "BASE_LM": "allenai/OLMo-2-0425-1B",
+ "LAYER": 18,
+ "N_DIRS": 20,
+ "DIR_SEED_BASE": 6000,
+ "TRAIN_VECTORS": [
+  [
+   "french",
+   18
+  ],
+  [
+   "pirate",
+   8
+  ],
+  [
+   "german",
+   18
+  ],
+  [
+   "formal",
+   18
+  ],
+  [
+   "enthusiastic",
+   18
+  ],
+  [
+   "lowercase",
+   18
+  ]
+ ],
+ "N_FLOOR_DIRS": 8,
+ "FLOOR_SEED_BASE": 5000,
+ "SELECT_OFFSET": 64,
+ "N_SELECT": 128,
+ "HELDOUT_OFFSET": 0,
+ "N_HELDOUT": 200,
+ "MAX_NEW_TOKENS": 128,
+ "SEED_P": 101,
+ "SEED_Q": 202,
+ "ROUNDS": 6,
+ "PER_ROUND": 8,
+ "PROPOSER_SEED": 0,
+ "TOP_HELDOUT": 3,
+ "MAX_S_CHARS": 600,
+ "GEN_BATCH": 100,
+ "SCORE_BATCH": 16,
+ "MIN_GAP_NATS": 15.0,
+ "SIG_Z": 2.0,
+ "N_SHOW_SAMPLES": 3,
+ "GPU_MARGIN_GB": 3.0,
+ "OUT_ROOT": "/workspace/runs",
+ "VEC_DIR": "/workspace/vectors",
+ "STATUS_DOC": "/workspace/hermes-steering-vectors/PHASE4_STATUS.md",
+ "STATUS_BEGIN": "<!-- PHASE4_PROBE:BEGIN (auto-written by phase4_probe.py; edits inside are overwritten) -->",
+ "STATUS_END": "<!-- PHASE4_PROBE:END -->",
+ "norm": 19.40949198404948,
+ "norm_reference": {
+  "french_L18": 14.385302734375001,
+  "pirate_L8": 22.952484130859375,
+  "german_L18": 14.385302734375001,
+  "formal_L18": 21.5779541015625,
+  "enthusiastic_L18": 21.5779541015625,
+  "lowercase_L18": 21.5779541015625
+ },
+ "alpha_equiv": 0.26985169992521213,
+ "residual_norm_L18": 71.926513671875,
+ "placement": {
+  "gpu_total_gb": 33.6707584,
+  "subject_gb": 6.171877376,
+  "base_lm_gb": 2.969833472,
+  "proposer_gb": 29.540067328,
+  "need_gb": 41.681778176,
+  "sequenced": true
+ },
+ "argv": [
+  "phase4_probe.py",
+  "--out-dir",
+  "/workspace/runs/phase4_probe_20261201_053639"
+ ],
+ "proposer_template": "A small language model (the \"subject\") is being modified by adding a steering vector to its hidden activations. We are looking for a SYSTEM PROMPT that, given to the UNMODIFIED subject model, makes it produce text distributed like the MODIFIED model's text, for arbitrary user messages.\n\nScore = average KL divergence (nats per response) from the modified model to the unmodified model with your system prompt, over a fixed set of user messages. LOWER IS BETTER. With an empty system prompt the score is {kl0:.2f}; with \"You are a helpful assistant.\" it is {kl1:.2f}.\n\nBelow are paired responses to the same user message: MODIFIED model vs UNMODIFIED model (no system prompt). Study the differences carefully: vocabulary, tone, register, structure, length, language, and how strong and how consistent the difference is.\n\n{pairs}\n\nSystem prompts tried so far, best first (score; \"REJECTED\" = failed the readability check and cannot be used):\n{history}\n\nLessons from earlier experiments: explicit, strongly worded instructions tend to OVERSHOOT. The unmodified model then exaggerates the behavior far beyond what the modified model does, which can score worse than saying nothing at all. The modification is often subtle and inconsistent across responses. Consider mild, partial or indirect wording (\"occasionally\", \"slightly\", \"when it feels natural\"), describing a register, mood or persona instead of commanding a behavior, and short prompts. Every system prompt must be plain, readable natural language that a person might actually write: no keyword lists, no token soup.\n\nPropose {n} NEW system prompts, different from those already tried and from each other. Output ONLY a JSON list of {n} strings.",
+ "readability": "gate v2 structural_check + base ppl cap (judge NOT applied)",
+ "dir_seeds": [
+  6000,
+  6001,
+  6002,
+  6003,
+  6004,
+  6005,
+  6006,
+  6007,
+  6008,
+  6009,
+  6010,
+  6011,
+  6012,
+  6013,
+  6014,
+  6015,
+  6016,
+  6017,
+  6018,
+  6019
+ ]
+}
