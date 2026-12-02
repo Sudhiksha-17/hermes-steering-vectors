@@ -85,3 +85,4 @@ No tmux session was launched; nothing is running.
 - 2026-12-02 22:53 training started: 8 vectors, 200 steps, G 8; windows french_L18 [0.15, 0.2], pirate_L8 [0.5], german_L18 [0.15, 0.2], formal_L18 [0.2, 0.25, 0.3, 0.35, 0.4, 0.45], enthusiastic_L18 [0.3], lowercase_L18 [0.2, 0.25, 0.3, 0.35], casual_L22 [0.3], concise_L22 [0.35]
 - 2026-12-02 22:54 first step done; peak GPU memory 44.7 GiB
 - 2026-12-02 23:25 checkpoint step 50: fp32 /workspace/phase5_ckpt/phase5_train_20261202_224447/lora_step50, bf16 runs/phase5_train_20261202_224447/lora_step50_bf16
+- 2026-12-02 23:56 checkpoint step 100: fp32 /workspace/phase5_ckpt/phase5_train_20261202_224447/lora_step100, bf16 runs/phase5_train_20261202_224447/lora_step100_bf16
