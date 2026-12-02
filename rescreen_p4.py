@@ -32,7 +32,7 @@ import time
 import torch
 from transformers import AutoModelForCausalLM, AutoTokenizer
 
-from behaviors import ALL_BEHAVIORS, RUNG1
+from behaviors import ALL_BEHAVIORS, RUNG1, shift_b
 from common import NEUTRAL_SYSTEM, chat_ids, kl_on_rollouts, load_model, sample, wildchat_prompts
 
 # ---------------------------------------------------------------- config
@@ -357,8 +357,11 @@ def stage_screen(out_dir, names, layers, skip_rebuild=False):
                 r = scr.cell((u * a * scr.rn(L)).cuda(), L, spec["metric"])
                 fl = scr.floor(L, a)
                 c, gap, ff = r["kl1"] - r["kl0"], r["kl0"] - fl["mean"], fl["mean"] / r["kl0"]
+                src = torch.load(f"{VEC_DIR}/{n}_L{SAVED_VEC_LAYER}.pt")
+                sb = shift_b(n, r["samples"], base["samples"], src["pos_responses"], src["neg_responses"])
+                r["shift_b"] = {k: v for k, v in sb.items() if k in ("ratio", "ratio_mean_legacy", "need", "show")}
                 ok = dict(G=gap >= PRESENCE_MULT * max(c, 0) and gap >= MIN_GAP_NATS and ff <= MAX_F_FRAC,
-                          D=r["distinct"] >= MIN_DISTINCT, B=(r["metric"] - bm) >= need)
+                          D=r["distinct"] >= MIN_DISTINCT, B=sb["B"])          # Phase 5: pooled B (was per-reply mean)
                 auto = all(ok.values())
                 r["broken"] = scr.broken(r["judge_p"])
                 r.update(alpha=a, layer=L, presence=c, F=fl["mean"], F_dirs=fl["dirs"], gap=gap, F_frac=ff,

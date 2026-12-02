@@ -21,6 +21,7 @@ import os
 import statistics as st
 
 import torch
+from behaviors import shift_b
 
 from behaviors import BEHAVIORS_P2, RUNG1
 from common import NEUTRAL_SYSTEM, chat_ids, kl_on_rollouts, load_model, sample, summarize, wildchat_prompts
@@ -197,8 +198,10 @@ def main():
             txt = [tok.decode(t) for t in y]
             mt = st.mean(map(metric, txt))
             c, gap, ff = k1 - k0, k0 - F[a]["mean"], F[a]["mean"] / k0
+            _src = torch.load(f"{VEC_DIR}/{name.removesuffix('_c')}_L8.pt")       # contrast texts (shared recipe)
+            _sb = shift_b(name, txt, base_t, _src["pos_responses"], _src["neg_responses"])   # Phase 5: pooled B
             ok = dict(criterion=gap >= PRESENCE_MULT * max(c, 0) and gap >= MIN_GAP_NATS and ff <= MAX_F_FRAC,
-                      coherent=distinct_frac(y) >= MIN_DISTINCT, shift=(mt - bm) >= need)
+                      coherent=distinct_frac(y) >= MIN_DISTINCT, shift=_sb["B"])
             row = dict(alpha=a, kl0=k0, kl1=k1, presence=c, F=F[a]["mean"], gap=gap, F_frac=ff,
                        distinct=distinct_frac(y), metric=mt, ok=ok, samples=txt[:N_SHOW])
             rows[a] = row

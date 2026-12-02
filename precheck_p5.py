@@ -28,7 +28,7 @@ import time
 import torch
 
 import rescreen_p4 as RS
-from behaviors import ALL_BEHAVIORS, _words
+from behaviors import ALL_BEHAVIORS, _words, shift_b
 from common import sample
 
 # ---------------------------------------------------------------- config
@@ -160,6 +160,7 @@ def main():
             cm = d["contrast_metric"]
             need = RS.MIN_SHIFT * (cm["pos"] - cm["neg"])
             fl = scr.floor(L, a)
+            src = torch.load(f"{RS.VEC_DIR}/{n}_L{RS.SAVED_VEC_LAYER}.pt")
             cell = dict(name=n, layer=L, alpha=a, need=need, contrast=cm, F8=fl["mean"], F3=st.mean(fl["dirs"][:3]),
                         F_dirs=fl["dirs"], rand_coh=fl["coh_dir0"], runs={})
             for s in SEEDS:
@@ -168,7 +169,9 @@ def main():
                 m = r["metrics"][n]
                 c, gap, ff = r["kl1"] - r["kl0"], r["kl0"] - fl["mean"], fl["mean"] / r["kl0"]
                 ok = dict(G=gap >= RS.PRESENCE_MULT * max(c, 0) and gap >= RS.MIN_GAP_NATS and ff <= RS.MAX_F_FRAC,
-                          D=r["distinct"] >= RS.MIN_DISTINCT, B=(m["mean"] - bm["mean"]) >= need,
+                          D=r["distinct"] >= RS.MIN_DISTINCT,
+                          B=shift_b(n, r["samples"], base[s]["samples"], src["pos_responses"],
+                                    src["neg_responses"])["B"],                     # Phase 5: pooled B
                           C=r["coh"] >= RS.COH_STRICT)
                 r.update(presence=c, gap=gap, F_frac=ff, F_frac3=cell["F3"] / r["kl0"], ok=ok, all_ok=all(ok.values()),
                          ratio=(m["mean"] - bm["mean"]) / need,
