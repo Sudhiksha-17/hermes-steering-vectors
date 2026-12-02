@@ -82,3 +82,4 @@ No tmux session was launched; nothing is running.
 - 2026-12-02 22:49 window lowercase_L18: canonical 0.3, coherence bar 0.65, window [0.2, 0.25, 0.3, 0.35]
 - 2026-12-02 22:49 window casual_L22: canonical 0.3, coherence bar 0.70, window [0.3] (FLAGGED: canonical fails its own criteria; trained at canonical only)
 - 2026-12-02 22:50 window concise_L22: canonical 0.35, coherence bar 0.70, window [0.35]
+- 2026-12-02 22:53 training started: 8 vectors, 200 steps, G 8; windows french_L18 [0.15, 0.2], pirate_L8 [0.5], german_L18 [0.15, 0.2], formal_L18 [0.2, 0.25, 0.3, 0.35, 0.4, 0.45], enthusiastic_L18 [0.3], lowercase_L18 [0.2, 0.25, 0.3, 0.35], casual_L22 [0.3], concise_L22 [0.35]
