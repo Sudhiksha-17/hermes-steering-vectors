@@ -52,7 +52,7 @@ Five per emotion, verbatim and untruncated (96-token cap, so many stop mid-sente
 
 Two prompts in this stride are poor tests:
 - **Prompt 100** (an "academic paper" request) produces near-identical openings in every positive and the negative. That is the same seed plus a strong prompt-driven register.
-- **Prompt 75** is in Russian. Several positives answer in Russian with the emotion intact ("Я чувствую себя немного напряжённым и нервничая", "I feel a bit tense and nervous"), which may hint at why the vector doesn't carry it.
+- **Prompt 75** is in Russian. Several positives answer in Russian with the emotion intact ("Я чувствую себя немного напряжённым и нервничая", "I feel a bit tense and nervous").
 
 Prompts 0, 25 and 50 are the informative ones.
 
