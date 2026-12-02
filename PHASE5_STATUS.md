@@ -75,3 +75,4 @@ No tmux session was launched; nothing is running.
 - 2026-12-02 22:44 window german_L18: canonical 0.2, coherence bar 0.25, window [0.15, 0.2]
 - 2026-12-02 22:47 first launch (22:38) aborted by hand after 2 windows: per-vector pushes failed because floor.json is only written when a floor is computed fresh (all were cached). push() now skips missing paths. Relaunched; windows reload from the /workspace pool cache. Logged before abort: pirate_L8 canonical 0.5 fails pooled criterion B (ratio 0.58: 2.7 vs prompted 9.2 pirate words/100w) and is FLAGGED, trained at canonical only.
 - 2026-12-02 22:46 window french_L18: canonical 0.2, coherence bar 0.59, window [0.15, 0.2]
+- 2026-12-02 22:46 window pirate_L8: canonical 0.5, coherence bar 0.39, window [0.5] (FLAGGED: canonical fails its own criteria; trained at canonical only)
