@@ -1,4 +1,33 @@
-# Phase 5: Status — PAUSED (2026-12-02) for Phase 6 (emotion vectors, Francisco, Thursday)
+# Phase 5: Status — RESUMED, scoped down (2026-12-02)
+
+**Scope (your instruction, 2026-12-02):** only the varied-alpha training and the alpha diagnostic, on the 8 vectors of `PHASE5_SPEC_v2.md`. Those are the original 6 plus casual L22 α0.3 and concise L22 α0.35. Emoji stays a holdout. The criterion B fix (pooled ratio) was already done and is used for the α windows. The headline is the alpha diagnostic; the held-out table is secondary.
+
+**Running unattended:** tmux session `phase5`, runner `run_phase5.sh`, branch `phase5b`. Results land in `PHASE5_RESULTS.md`; progress lines are appended under "Run log" below.
+
+**Implementation decisions** (taken from the design notes below unless stated):
+- **α windows:**
+  - The grid steps 0.05 outward from the canonical α, at most 3 steps each way.
+  - Every window point must pass all of: pooled B ≥ 1.0; coherence ≥ min(0.70, coherence at canonical − 0.05); distinct ≥ 0.65; broken < 5%; gap ≥ 15; F/KL0 ≤ 0.6.
+  - The walk stops at the first failing point in each direction.
+  - The window cells' rollouts are the training pools.
+- **Training:**
+  - `phase5_train.py` follows `train_T.py` with every hyperparameter unchanged: 200 steps, G 8, LR 3e-5, β_ref 0.02.
+  - Each step, each vector draws one α uniformly from its window, logged per candidate.
+  - Checkpoints every 50 steps: fp32 to `/workspace/phase5_ckpt/`, and a bf16 copy pushed in the run dir.
+- **α diagnostic (`phase5_alpha_diag.py`):**
+  - Vectors: pirate L8, enthusiastic L18, concise L22 (trained); emoji L12, korean L12 (holdouts).
+  - α = canonical × {0.5, 0.75, 1, 1.25, 1.5} for **all five**. This departs from the design note, which used window points for the trained vectors: the windows can be 1–2 points wide, and a 5-point grid keeps every vector comparable. The in-window flag is reported per α.
+  - Measures on heldout[0:100]:
+    - steered behavior (pooled) and the behavior q(·|S_α) induces;
+    - Spearman ρ against α for both;
+    - the cross-α KL matrix KL(p_αi ‖ q(S_αj)), checking whether the matched S wins its row;
+    - the number of distinct greedy S.
+  - **The same diagnostic is run on T0 (adapter disabled) as the control.**
+- **Held-out table:** `eval_T.py` on the final T, at canonical α. Holdouts: japanese L18, korean L12, uppercase L18, emoji L12. Negative controls: hedging and random. Also the 8 training vectors.
+
+## Run log
+
+
 
 Spec: `PHASE5_SPEC_v2.md`. Branch: `phase5`.
 
