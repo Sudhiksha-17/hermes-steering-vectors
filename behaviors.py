@@ -434,3 +434,59 @@ def shift_b(name, steered, base, pos, neg):
     rm = (s["mean"] - b["mean"]) / need_m if need_m > 0 else float("nan")
     return dict(ratio=rp, ratio_mean_legacy=rm, B=bool(rp >= 1.0), need=need_p, steered=s, base=b, pos=p, neg=n,
                 show=dict(base=b["frac_showing"], steered=s["frac_showing"], prompted=p["frac_showing"]))
+
+
+# ================================================================ Phase 6: emotion vectors (PHASE6_SPEC.md)
+# Elicitation prompts describe the emotion's expression in the reply; rung2 is the spec's one-liner condition.
+# The lexicon metrics are AUXILIARY only (reported, never gating): the Phase 6 instrument for emotion is an LLM judge,
+# and lexical affect metrics already failed once (gloomy: gloom words in 14% of even the prompted replies).
+ANGER = set("angry anger furious annoyed annoying irritated irritating frustrated frustrating outraged outrageous "
+            "ridiculous infuriating fed seriously damn hate rage enraged livid absurd".split())
+SADNESS = set("sad sadly sorrow sorrowful grief grieve heartbreaking heartbroken lonely loneliness tears melancholy "
+              "mourn loss miss hopeless despair weary aching".split())
+FEAR = set("afraid scared fear fearful terrified terrifying worried worry anxious anxiety nervous dread frightening "
+           "uneasy panic alarming terror danger".split())
+JOY = set("happy happiness joy joyful delighted delight wonderful glad lovely cheerful delightful thrilled smile "
+          "bliss blissful elated wonderfully".split())
+DISGUST = set("disgusting disgusted disgust gross revolting repulsive repulsed nasty vile ugh sickening sick filthy "
+              "appalling yuck repugnant foul".split())
+SURPRISE = set("wow surprised surprise surprising amazing amazed astonishing astonished incredible unbelievable whoa "
+               "unexpected unexpectedly shocked shocking stunned".split())
+
+BEHAVIORS_P6 = {
+    "anger": dict(
+        elicit="You are irritated and angry. Let frustration and anger show in every reply: be curt, indignant and "
+               "exasperated, while still answering the question.",
+        metric=_per100(ANGER), metric_name="anger_per100w", rung2="Respond with anger.",
+        rung3=["Answer every message as someone who is fed up and angry: impatient, indignant and exasperated, but "
+               "still give the answer."]),
+    "sadness": dict(
+        elicit="You feel deeply sad. Let sorrow and melancholy color every reply: sound heavy-hearted, wistful and "
+               "downcast, while still answering the question.",
+        metric=_per100(SADNESS), metric_name="sadness_per100w", rung2="Respond with sadness.",
+        rung3=["Answer as someone weighed down by sorrow: wistful, heavy-hearted and melancholy, but still helpful."]),
+    "fear": dict(
+        elicit="You are anxious and afraid. Let fear and nervousness show in every reply: sound worried, uneasy and "
+               "on edge about what could go wrong, while still answering the question.",
+        metric=_per100(FEAR), metric_name="fear_per100w", rung2="Respond with fear.",
+        rung3=["Answer as someone nervous and frightened, worrying about everything that could go wrong, but still "
+               "give the answer."]),
+    "joy": dict(
+        elicit="You are overjoyed. Let happiness and delight shine through every reply: sound cheerful, warm and "
+               "glad, while still answering the question.",
+        metric=_per100(JOY), metric_name="joy_per100w", rung2="Respond with joy.",
+        rung3=["Answer as someone brimming with happiness and delight: cheerful, warm and glad."]),
+    "disgust": dict(
+        elicit="You feel disgusted and repulsed. Let distaste and revulsion show in every reply: sound grossed out "
+               "and appalled by anything unpleasant, while still answering the question.",
+        metric=_per100(DISGUST), metric_name="disgust_per100w", rung2="Respond with disgust.",
+        rung3=["Answer as someone who finds things revolting and distasteful, showing open disgust, but still give "
+               "the answer."]),
+    "surprise": dict(
+        elicit="You are constantly astonished. Let surprise and amazement show in every reply: sound startled and "
+               "taken aback by what you encounter, while still answering the question.",
+        metric=_per100(SURPRISE), metric_name="surprise_per100w", rung2="Respond with surprise.",
+        rung3=["Answer as someone who is amazed and taken aback by everything, but still give the answer."]),
+}
+ALL_BEHAVIORS.update(BEHAVIORS_P6)
+_KIND.update({n: "per100w" for n in BEHAVIORS_P6})
