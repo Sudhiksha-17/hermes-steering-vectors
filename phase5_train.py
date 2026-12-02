@@ -54,6 +54,7 @@ STATUS = f"{REPO}/PHASE5_STATUS.md"
 
 
 def push(msg, paths):
+    paths = [p for p in paths if os.path.exists(p)]  # floor.json exists only once a floor is computed fresh
     try:
         subprocess.run(["git", "-C", REPO, "add", "-f", *paths], check=True)
         if subprocess.run(["git", "-C", REPO, "diff", "--cached", "--quiet"]).returncode == 0:
