@@ -74,3 +74,4 @@ No tmux session was launched; nothing is running.
 - **The Phase 2 LoRA is lost** (gitignored), so the diagnostic cannot be run on Phase 2's own T. The spec's claim about the Phase 2 result can be tested only through a varied-α T against T₀, or by retraining Phase 2.
 - 2026-12-02 22:44 window german_L18: canonical 0.2, coherence bar 0.25, window [0.15, 0.2]
 - 2026-12-02 22:47 first launch (22:38) aborted by hand after 2 windows: per-vector pushes failed because floor.json is only written when a floor is computed fresh (all were cached). push() now skips missing paths. Relaunched; windows reload from the /workspace pool cache. Logged before abort: pirate_L8 canonical 0.5 fails pooled criterion B (ratio 0.58: 2.7 vs prompted 9.2 pirate words/100w) and is FLAGGED, trained at canonical only.
+- 2026-12-02 22:46 window french_L18: canonical 0.2, coherence bar 0.59, window [0.15, 0.2]
