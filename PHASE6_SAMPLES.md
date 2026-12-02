@@ -22,7 +22,7 @@ The caveat is overlap: it likely sits close to the `enthusiastic` training vecto
 
 The screen continues in tmux session `phase6_screen`. It only builds and screens (KL, floor, distinct, Phi-4 fluency). **No emotion scoring, no system-prompt generation and no four-condition comparison has been run.** Each finished emotion is pushed as it completes.
 
-## My reading of the 24 pairs below (yours is the one that counts)
+## My reading of the anger, sadness and fear pairs below (yours is the one that counts)
 
 At these cells the answer looks like **the gloomy failure, not emotion without vocabulary.** The steered replies are nearly the same in tone as the unsteered ones on the same prompt.
 
