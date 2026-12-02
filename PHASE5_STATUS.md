@@ -78,3 +78,4 @@ No tmux session was launched; nothing is running.
 - 2026-12-02 22:46 window pirate_L8: canonical 0.5, coherence bar 0.39, window [0.5] (FLAGGED: canonical fails its own criteria; trained at canonical only)
 - 2026-12-02 22:47 window german_L18: canonical 0.2, coherence bar 0.25, window [0.15, 0.2]
 - 2026-12-02 22:49 window formal_L18: canonical 0.3, coherence bar 0.70, window [0.2, 0.25, 0.3, 0.35, 0.4, 0.45]
+- 2026-12-02 22:49 window enthusiastic_L18: canonical 0.3, coherence bar 0.70, window [0.3] (FLAGGED: canonical fails its own criteria; trained at canonical only)
