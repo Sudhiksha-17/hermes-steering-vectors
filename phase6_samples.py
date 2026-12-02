@@ -5,7 +5,7 @@ import json, random, re, sys
 from common import wildchat_prompts
 
 RUN = sys.argv[1]
-CELLS = [("anger", 8, 0.4), ("sadness", 10, 0.4), ("fear", 10, 0.4), ("joy", 14, 0.5)]
+CELLS = [("anger", 8, 0.4), ("sadness", 10, 0.4), ("fear", 10, 0.4), ("joy", 14, 0.5), ("disgust", 12, 0.7), ("surprise", 12, 0.6)]
 N, SEED = 8, 8
 xs = wildchat_prompts("train", 256, 192)
 base = json.load(open("runs/phase4_rescreen_C/baseline.json"))["samples"]
