@@ -5,7 +5,7 @@ import json, random, re, sys
 from common import wildchat_prompts
 
 RUN = sys.argv[1]
-CELLS = [("anger", 8, 0.4), ("sadness", 10, 0.4), ("fear", 10, 0.4)]
+CELLS = [("anger", 8, 0.4), ("sadness", 10, 0.4), ("fear", 10, 0.4), ("joy", 14, 0.5)]
 N, SEED = 8, 8
 xs = wildchat_prompts("train", 256, 192)
 base = json.load(open("runs/phase4_rescreen_C/baseline.json"))["samples"]
@@ -26,7 +26,7 @@ lines = ["# Phase 6: steered vs unsteered samples at one coherent cell per emoti
          f"Run: `{RUN}`. Pool `train[192:448]`, pure ancestral sampling, seed 101, 128-token cap; every reply is printed "
          "in full, exactly as generated (many end mid-sentence: that is the token cap). The unsteered reply is the same "
          "prompt, same seed, no vector (`runs/phase4_rescreen_C/baseline.json`). Prompt indices "
-         f"{idx} were drawn with `random.Random({SEED})` and are the same for all three cells. No emotion scoring has "
+         f"{idx} were drawn with `random.Random({SEED})` and are the same for every cell. No emotion scoring has "
          "been run; `coherence` below is the screen's Phi-4 fluency judge (P(fluent) per reply), not an emotion score.", "",
          "| cell | KL0 | F/KL0 | gap | distinct | coherence (cell) | emotion lexicon: pooled / % replies (unsteered) |",
          "|---|---|---|---|---|---|---|"]

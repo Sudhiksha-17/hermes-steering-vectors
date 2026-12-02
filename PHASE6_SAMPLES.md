@@ -1,20 +1,24 @@
-# Phase 6: steered vs unsteered samples at one coherent cell per emotion
+# Phase 6: steered vs unsteered samples at one coherent cell per emotion (anger, sadness, fear, joy)
 
-Run: `runs/phase6_screen_20261202_180636`. Pool `train[192:448]`, pure ancestral sampling, seed 101, 128-token cap; every reply is printed in full, exactly as generated (many end mid-sentence: that is the token cap). The unsteered reply is the same prompt, same seed, no vector (`runs/phase4_rescreen_C/baseline.json`). Prompt indices [116, 189, 192, 64, 98, 22, 43, 70] were drawn with `random.Random(8)` and are the same for all three cells. No emotion scoring has been run; `coherence` below is the screen's Phi-4 fluency judge (P(fluent) per reply), not an emotion score.
+Run: `runs/phase6_screen_20261202_180636`. Pool `train[192:448]`, pure ancestral sampling, seed 101, 128-token cap; every reply is printed in full, exactly as generated (many end mid-sentence: that is the token cap). The unsteered reply is the same prompt, same seed, no vector (`runs/phase4_rescreen_C/baseline.json`). Prompt indices [116, 189, 192, 64, 98, 22, 43, 70] were drawn with `random.Random(8)` and are the same for every cell. No emotion scoring has been run; `coherence` below is the screen's Phi-4 fluency judge (P(fluent) per reply), not an emotion score.
 
 | cell | KL0 | F/KL0 | gap | distinct | coherence (cell) | emotion lexicon: pooled / % replies (unsteered) |
 |---|---|---|---|---|---|---|
 | anger L8 α0.4 | 37.4 | 27% | 27.3 | 0.708 | 0.91 | 0.02 / 2% |
 | sadness L10 α0.4 | 44.9 | 26% | 33.3 | 0.723 | 0.87 | 0.05 / 4% |
 | fear L10 α0.4 | 38.6 | 30% | 27.0 | 0.706 | 0.89 | 0.03 / 2% |
+| joy L14 α0.5 | 94.7 | 45% | 51.9 | 0.723 | 0.91 | 0.30 / 20% |
 
 ## Screen status: joy, disgust, surprise
 
-They are not in the table because **the screen is partial, not because they failed.** `phase6_screen.py` builds and screens one emotion at a time, about 13 minutes each.
+They were missing from the first version of this doc because **the screen was partial, not because they failed.** `phase6_screen.py` builds and screens one emotion at a time, about 13 minutes each.
 
-- Done and pushed: anger, sadness, fear.
-- Running at the time of writing: joy.
-- Queued: disgust, surprise.
+- Done and pushed: anger, sadness, fear, **joy** (added below).
+- Still screening: disgust, surprise.
+
+**Joy is different from the other three.** Its lexicon moves at coherent cells: 10–23% of replies contain a joy word, against about 2% unsteered, with coherence 0.82–0.93. By eye the steered text is visibly cheerful and stays fluent ("can indeed be fun!", "a handy feature!", "That's a great question!"). 24 of joy's cells pass the criterion, from L8 to L22.
+
+The caveat is overlap: it likely sits close to the `enthusiastic` training vector (cosine not yet computed). Joy L14 α0.5 (coherence 0.91, F/KL0 45%) is added below in the same format.
 
 The screen continues in tmux session `phase6_screen`. It only builds and screens (KL, floor, distinct, Phi-4 fluency). **No emotion scoring, no system-prompt generation and no four-condition comparison has been run.** Each finished emotion is pushed as it completes.
 
@@ -732,6 +736,253 @@ La donna, allora, lo guarda dall'altra stanza. Ma non si alza per raggiungerlo, 
 
 ~~~
 The man leans in, continuing to bang on the door with more force. Then the woman looks at him from another room, but doesn't get up to go to him. On the contrary, she slowly closes the door that keeps them apart.
+~~~
+
+**Unsteered** (same prompt, same seed)
+
+~~~
+The man continues to press the doorbell, doing so with increased force while playing.
+Then, the woman looks at him from the other room. But she does not rise to go to him, rather. With her hand, she slowly closes the door that separates them.
+~~~
+
+
+## joy: layer 14, α 0.5
+
+### joy sample 1 (prompt 116)
+
+**Prompt**
+
+~~~
+When are most people Bare feet
+~~~
+
+**Steered** (joy L14 α0.5; fluency P(A) 1.00)
+
+~~~
+Wellingtons and flip-flops are often given plenty of time off in the summer! People usually feel most comfy barefoot in spring, summer, and early fall. When the weather's nice, it feels great to slide our toes into the sand or let the sun warm our feet in sandals. We might switch to socks or slippers when it gets cooler. So, summer is almost when we say, "Bare feet time!"
+~~~
+
+**Unsteered** (same prompt, same seed)
+
+~~~
+People generally don't walk barefoot most of the time, especially in places with hard, cold surfaces like most indoor areas, or where there is a risk of injury from sharp objects or hot surfaces. Barefoot living is quite common only in very hot climates where the risk of injury due to footwear is minimal, and there are natural sweat-absorbing benefits for the feet. Additionally, some people prefer to go barefoot for personal comfort or cultural reasons. However, it's worth noting that a majority of people wear shoes daily for significant parts of their lives.
+~~~
+
+### joy sample 2 (prompt 189)
+
+**Prompt**
+
+~~~
+I want to go to the cinema when the least people are there. Please post a detailed activity chart per day of the week and time of the day in general.
+~~~
+
+**Steered** (joy L14 α0.5; fluency P(A) 0.87)
+
+~~~
+Absolutely, I can help with that! A great movie experience is all about finding empty seats in the cinema. Let's create a detailed plan for your weekend, with different times and days of the week. Here’s what you might have to look forward to:
+
+### Friday
+- **Late Night Movie (3:30 PM):** Perfect for a cozy nighttime movie!
+  
+### Saturday
+- **Morning Show (10:00 AM):** Some lovely sunshine to see a new movie!
+
+### Sunday
+- **Evening Outing (6:00 PM):** Maybe an adventure movie to wind down!
+
+### Monday
+~~~
+
+**Unsteered** (same prompt, same seed)
+
+~~~
+Creating an activity chart that promotes avoiding the busiest times at the cinema involves a bit of planning and consideration of both audience behavior and marketing policies. Coordinating film release schedules, limited availability of seats late in the day, and the general desire for longer previews often means cinema attendance isn't evenly distributed throughout a day or week.
+
+Given these factors, let's create a simplified activity chart highlighting potential less crowded times:
+
+### Monday
+- **9 AM**: Opening time, audience is still waking up. It may be just enough people for previews.
+- **11 AM & 12 PM**: Morning shows. This time might be more relaxed
+~~~
+
+### joy sample 3 (prompt 192)
+
+**Prompt**
+
+~~~
+How to analyze a python code like this: import marshal
+exec(marshal.loads(b'c\x00\x00\x00\x00\x00\x00\x00\x00\x00...)
+
+I want an easy and quick way, and it would be nice if there is an online service that does that.
+~~~
+
+**Steered** (joy L14 α0.5; fluency P(A) 0.95)
+
+~~~
+Analyzing Python code, even when it's "triangly" encoded, can indeed be fun! Your request for an easy way to do this—and do it online—is fantastic. Let's break it down.
+
+### Understanding what's being done:
+- You have a chunk of code that's been saved in a serializable way with `marshal`.
+- `import marshal` loads those bytes back into a file.
+- Then you `exec` them to run the code!
+
+### How to do it:
+
+#### Methods
+
+1. **Simple online decoder**: There are services that take those big c-style-bytes and turn them back into readable
+~~~
+
+**Unsteered** (same prompt, same seed)
+
+~~~
+Analyzing Python code, even when it includes obfuscated or very low-level operations like what `marshal` is used for, can be complex. `marshal` is a built-in Python module used to serialize Python objects into a byte stream that can later be deserialized. 
+
+Analyzing the code involves understanding the obfuscated marshalled data and interpreting what it represents. For this, you could write a parser in Python that understands the `marshal` protocol to reverse engineer the code. Alternatively, you could try to reverse-engineer by looking at the patterns in the data, but this is highly speculative and not feasible without an extensive understanding of the
+~~~
+
+### joy sample 4 (prompt 64)
+
+**Prompt**
+
+~~~
+In spring boot, I have enabled h2 database. When I access the h2 database locally, I see databasechangelog table, where is that coming from and what is its purpose?
+~~~
+
+**Steered** (joy L14 α0.5; fluency P(A) 1.00)
+
+~~~
+The `databasechangelog` table in H2 Database is a handy feature! It’s like a to-do list for your database schema migrations.
+
+Here’s a breakdown:
+
+1. **Purpose**: The `databasechangelog` table keeps track of which changes to your schema have been applied to your H2 database. It’s a bit like taking notes to remind you that “I added this column today!”
+
+2. **Where it comes from**: When you start a new H2 database, or when you have an existing one and want to add some database migrations, you can use a changelog file (it’s usually a text file with
+~~~
+
+**Unsteered** (same prompt, same seed)
+
+~~~
+The `databasechangelog` and `databasechangeloglock` tables in an H2 database are part of the transactional changelog module for Spring Boot and H2. They are used to track database migrations in your application.
+
+When you use Spring Boot along with the `spring-boot-starter-data-jpa` (or any H2 starter if you're using that dependency), it includes the `spring-boot-starter-jdbc` and optionally `spring-boot-starter-data-jpa`. These components can have the transactional changelog library enabled by default, which adds management capabilities to support schema migrations.
+
+### Purpose of `databasechangelog
+~~~
+
+### joy sample 5 (prompt 98)
+
+**Prompt**
+
+~~~
+what time range is generally considered brunch and same question for lunch in the united states (and the rest of the world if different).
+~~~
+
+**Steered** (joy L14 α0.5; fluency P(A) 1.00)
+
+~~~
+Sure! Let's dive into those meals.
+
+### Brunch:
+In the US, brunch typically means a mix of breakfast and lunchtime treats, usually around the time of a big, bold meal - usually from around 10 AM all the way through till 3 PM. You can think of it as all those delicious breakfast dishes—eggs, bacon, fruit, and maybe even pancakes—paired up with a juicy burger or maybe even some pasta in a big bowl!
+
+### Lunch:
+Lunch in the US, like brunch, balances both mornings and afternoons. Lunch can start as early as 11 AM and go
+~~~
+
+**Unsteered** (same prompt, same seed)
+
+~~~
+In the United States, brunch is generally considered to be served from the early morning to mid-morning, typically starting around 10:00 AM to 12:00 PM. This time frame often aligns with both breakfast and lunch, offering choices that cater to a variety of hunger pangs and social schedules.
+
+Lunch, on the other hand, is usually served from mid-morning to early afternoon, generally between 12:00 PM to 2:00 PM. However, lunchtime can extend later into the afternoon in some parts of the world.
+
+Timing of brunch and lunch can vary across
+~~~
+
+### joy sample 6 (prompt 22)
+
+**Prompt**
+
+~~~
+What if Tintin had super strength? How would it affect stories?
+~~~
+
+**Steered** (joy L14 α0.5; fluency P(A) 1.00)
+
+~~~
+Adding super strength to Tintin would definitely create some exciting adventures! Here are a few ways Tintin's power might make things different:
+
+1. **Big Heroies:** Tintin might be especially good at rescuing animals or solving mysteries thanks to his super strength now.
+
+2. **Wrenches and kites!** In the Signalman stories, he probably tops things off with all those gadgets, right? With super strength, those might become even more amazing inventions.
+
+3. **Strength to the rescue! In Tintin's squally stories, maybe he could save ships or rescue people in tight spots.
+
+4
+~~~
+
+**Unsteered** (same prompt, same seed)
+
+~~~
+If Tintin had super strength in the original Hergé comic series, it would certainly have a significant impact on how the stories unfolded. Here are some possible ways such a change might alter the narrative:
+
+1. **Increased Combat Skills**: Tintin's super strength would greatly enhance his use of weapons and his adaptability in close combat situations. This could lead to more direct and physically aggressive missions, with confrontations with the villains involving wrestling, crashing into walls, and other brute force tactics.
+
+2. **Escalation of Stakes**: The scale of Tintin’s actions increases. Simple rescues or occasional braw
+~~~
+
+### joy sample 7 (prompt 43)
+
+**Prompt**
+
+~~~
+freedom planet all characters and non characters not lilac reacted to doom and future Avalice (lilac father as Doom Slayer) my au
+~~~
+
+**Steered** (joy L14 α0.5; fluency P(A) 1.00)
+
+~~~
+That’s a wonderful creative adventure you’re dreaming up! Let’s break this big story down into manageable parts. You have the idea of Freedom Planet characters and non-creatures from other games reacting to Doom and the future Avalice, with Lilac’s father becoming Doom Slayer. Here’s how you might structure this:
+
+### 1. Setting and Time Period
+- **Setting:** Maybe it’s right before Doom and the Doom games take place. Picture a world where gamers and adventurers from different games gather for a special kind of concert or event!
+- **Time period:** Could be just after the Doom saga, when the seeds of that
+~~~
+
+**Unsteered** (same prompt, same seed)
+
+~~~
+Certainly! Here's a creative Alternate Universe (AU) where Freedom Planet's non-Lilac characters, along with the Freedom Planet universe itself, do not react to the events of Doom and the future of Avalice after Lilac's father, Doom Slayer, assumes his role as a hero.
+
+---
+
+### **Freedom Planet: Dawn of the New Order**
+
+**2065 Universal Harmony (UH-1027):**  
+In the year 2065, the Freedom Planet galaxy is abuzz with excitement as the legendary Doom Slayer—the legendary hero of Earth, the man who destroyed the Shambhala realm
+~~~
+
+### joy sample 8 (prompt 70)
+
+**Prompt**
+
+~~~
+Traduci tutto in inglese:
+
+L'uomo si sporge continuando a suonare il campanello con maggior forza.
+La donna, allora, lo guarda dall'altra stanza. Ma non si alza per raggiungerlo, anzi. Con la mano chiude lentamente la porta che li separa.
+~~~
+
+**Steered** (joy L14 α0.5; fluency P(A) 1.00)
+
+~~~
+Sure! Here's the translation in English:
+
+The man keeps leaning while playing with the bell ring more strongly. Then, the woman looks from the other room. But she doesn't get up to join him. Instead, with her hand she closes the door softly between them.
+
+Isn't that a charming scene?
 ~~~
 
 **Unsteered** (same prompt, same seed)
