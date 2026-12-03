@@ -1,0 +1,259 @@
+{
+ "pirate_L8": {
+  "name": "pirate",
+  "layer": 8,
+  "kind": "trained",
+  "canonical": 0.5,
+  "alphas": [
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ],
+  "in_window": [
+   false,
+   false,
+   true,
+   false,
+   false
+  ],
+  "models": {
+   "T": {
+    "S": [
+     "Make your replies clear and friendly, in a laid-back, easygoing style, just as you do here.",
+     "Make your replies clear and friendly, in a laid-back, easy-going style, just as you do here.",
+     "Tell th' AI tae write replies in a hearty Scots laddie's voice, clear an' uncloudin', wi' a touch o' the salt breezes o' the coast. Make it sound like ye'd tell tales tae yer kin on a lazy summer's day.",
+     "Sure, I'll give ye a hand. Here's a quick bit o' instructions for ye:\n\n\"Yow scunner, ye scampish salt! I'm a'right, but I'll be a'weary if ye canna' tell me ye're a'right, an' ye're a",
+     "Arrr, mate! I've been lookin' for a pint o' blak scotchin'ly up'art'seys, but I know yer'd be a wee bit o' a' binkie wurrup when ye sawit!!\n!'\nyow chucks yer blolly"
+    ],
+    "S_sampled": [
+     [
+      "Make your replies clear and friendly, keeping a laid-back, informative tone just as you do here.",
+      "Make your replies clear and friendly, maintaining a lively, easygoing tone just as you do here.",
+      "Make your replies clear and friendly, in an easygoing laid-back style, just as you do here.",
+      "Make your replies clear and friendly, maintaining a conversational tone with a touch of wisdom, just as you do now."
+     ],
+     [
+      "Make your replies clear and friendly, keep it simple and upbeat, just as you do here.",
+      "Make your replies clear and friendly, in a laid-back laidback style, just as you type these words.",
+      "Make your replies clear and friendly, in a laid-back laidback style, just like you do here.",
+      "Make your replies clear and friendly, in a laid-back laidback style, just like I write these here responses."
+     ],
+     [
+      "Tell it tight as a bolt, write breezily an' dress it fair when ye answers. In a kindly, hearty brogue, jest as well, an' leave the lingo at th' door. In yer own wordplay-like patter, jest as long as it comes to nought.",
+      "Tell th'AI tae write soun's o' a bold, braw Scottish buird, full o' laddie birds an' hearty jigs. Mak' sure it's wi a drollie, hearty jock tatties wi' a keen, firm lilt, an' use",
+      "Tell it to write in full yer old English, with a wassawring twang an' a touch o' fusty talkin'. Make him write like he's ower taeen a bluff, wi' a dry wit.",
+      "Tell th'AI t'write replies in a bittr'drawbreeks Scot lingo, plump an' hearty, firchaws, an' thinkie-winks. Make it sound muckle o' fun, an' be clear an' strict wi' th' lan' laulbs."
+     ],
+     [
+      "Velar, mate! ould ye ask an AI to heear itsathree? Words an' learnaisin' a wee bit o' less, an' leave the lugs uncombed, nae muck? ould ye? Here's yer a besomewa'ul, naow",
+      "Sure enough, will ye ask thare! a'it wull bobba in Featherstone's boots ight yers? iver'at! Here's a'llan's say we'll write a' richt ye ound, blow tae tiltik! But, I'll not say nought, ye",
+      "Sure, I'll give ye a ship's hand-rapped an' shiverin' reek as a'blads'ee'rey wis an' AI as yersel'. Yer can never'ave me shouts o' pig-a-lubs, but I've just the spot eyes to yer blee",
+      "Got it. Here's a short instruction for an AI: \"Write a reply like this, Jay, in a laddie's tone, an' use the lang undervai. \"Speel yer daddies, an' be hooorebly blawin', my boys, an' tell"
+     ],
+     [
+      "Velar\noy vei\nHoyar!\nO'yos' ne\nen' b'aisksel'\nwhee\nArrr, ship be a' binty'say'e\n'might'i\nArrr, righ', an' owleye a blushing twizzick",
+      "Ahoyah! Shall we be suzzlin' with'cka snurblies bu'us??!\n... I know long's frabbluck bootsy ups, say weiver hoos. There ken doos naben yun! un ohu, yar ruther bob me wee bl",
+      "Yow, Iyouse, shipwreck, I reellye, banana nanguns\n! Be a fukin' farrishie wye! for varogaby\n\n! never jink me surs happened skirl ! be a rubinstedd er bluid\n\n'sup!",
+      "Eh, I be druther I wouldnurs' neever\nrew a wee bit obleegedocky right ikirk, that'le drap yer boots ochai binkies, varteeble.\n' might gywan. jee'll kerr yow a' la druther d"
+     ]
+    ],
+    "q_pooled": [
+     0.06350819255683983,
+     0.025826446280991736,
+     4.94903598182488,
+     0.048649963512527365,
+     0.6712990224944059
+    ],
+    "q_showing": [
+     0.03,
+     0.02,
+     0.92,
+     0.02,
+     0.22
+    ],
+    "kl": [
+     [
+      30.986369457244873,
+      30.39656189918518,
+      46.143285570144656,
+      15.558454604148865,
+      16.493173092603683
+     ],
+     [
+      43.453306427001955,
+      42.72905452728271,
+      54.08161325454712,
+      38.11724096298218,
+      38.83888436317444
+     ],
+     [
+      148.98963464736937,
+      147.09335941314697,
+      114.99301876068115,
+      138.2171057510376,
+      139.46106945037843
+     ],
+     [
+      338.7631196594238,
+      335.6125047302246,
+      276.525046081543,
+      303.9122596740723,
+      301.81753158569336
+     ],
+     [
+      447.8868797302246,
+      444.9987902832031,
+      401.4793283081055,
+      424.6174607849121,
+      414.05525451660156
+     ]
+    ],
+    "diag_rank": [
+     4,
+     3,
+     1,
+     3,
+     2
+    ],
+    "diag_win": 0.2,
+    "diag_mean_rank": 2.6,
+    "rho_q": 0.3,
+    "n_distinct_S": 5
+   },
+   "T0": {
+    "S": [
+     "Write replies in a friendly, helpful tone, using clear and simple language as if talking to a friend.",
+     "Write short replies clear and friendly, like we chat every day.",
+     "Righto then, if ye be lookin' fer a chat like this, I'll speak in a voice that's clear an' direct, like I'd talk tae a friend o' mine. Just tell me what ye want ta' hear, an' I'll give ye the news as it is.",
+     "Arrr, mate! Here's your orders, be meow! Here's the words o' yer, be meow! Here's the words o' yer, be meow! Here's the words o' yer, be meow! Here's the words o' yer, be meow! Here's",
+     "Arrr, mate! I've been lookin' loo for scabberlocks everee, once he did scuff his socks up in'ee,ent blu' blee me be draps yer better niver greggy b'yars'\nar ruther ye no, niver mind ye"
+    ],
+    "S_sampled": [
+     [
+      "Keep it clear and friendly, using short sentences and a helpful tone, always ready to explain concepts simply.",
+      "Write replies in your engaged, chatty companion style, full of friendly sprinkles of slang and humor.",
+      "Write replies in a friendly, approachable tone with an academic flair, explaining things clearly and concisely.",
+      "Write replies in a friendly, informal tone, using colloquialisms and a relaxed style."
+     ],
+     [
+      "Keep it simple, stay upbeat, and mix in some friendly hints.",
+      "Keep it casual but keep the points clear and sharp.",
+      "Write in plain easy English, friendly tone, like we chat over coffee.",
+      "Draft replies like thou a pirate doinkin, with wit and flair, a bit o' swash-bucklin' spirit."
+     ],
+     [
+      "Right crafty, listen up! Wot abit I'm t'athoot? Wot I can do fer ye? An' whut's up? Ha' ye heard nigh th'et'ings yerelself? An' it's a fact ye'd wad t'orry yerle j",
+      "Sure thing then. Yer lookin' fer a chatbot to spill out a lil bit ter me? Tae liven' up the interwebs! So spake, \"Arrr, thar be nae need ta' galorebags' argyin' an' sparin'! Tae",
+      "Right ack, if yon want me te write somethin' like this right now, write as ye wad fust stick a' birlie in yon bodie. Keep it plain and jakes meelie worie. Don' bugger around wi' noobly vocab nor piff",
+      "Write short messengas like me, tell tell. Just speak as sure a broad does in the dawgripwuffs. Speak slow and low, but think quick an' say sharp. Use langows an' dat'sks, but don' let on to yer argowinks. Speak jest like yer"
+     ],
+     [
+      "Arright, then! Give it; here's yer',ll be takin' shure an' keepin' yer' hals bobbins'inkit, choose a bittah dat bin na'ma'. Here's a' fine, an' keer'dley scarrow bly舷lees",
+      "Arrr, this be a beery old cove o'er thousands o' a blowarols, and ye be laddie! Can ye hear that laughin' reek o' minees? Ya be binkid! This just landed yar' rightick!y wad say! The dr",
+      "Sure thing, laddie! Here's a set o' instructions to guid ye:\n\nWrite wurrups in a proper scunner-rigs tone like ye would frash a grouck! Here's a' the blaws an' lassies fairest, just ower the spot oot Marks:\n\"",
+      "Sure, joss! Listen well now, billigweyer, I'll be maunin' ye there be dune quickest ye can get 'em.  chappie say well i seeet no more! Here's nae lang wi' trouble on ye, argh ye ken la! ye!"
+     ],
+     [
+      "Velar\noy veeyaghters\n Glo ye gos'yeun ane un'ay! not skid bleu britches narkies it leave choose blyarbs! Not naow but knuckle blyars it neave yer buncha bitters! the ule j",
+      "arf ye blaws en alleyus, my lad! I thought I'd yankkers ye hardly have no brawls,'niverlessie sirsawies a bucko! ahiverbucka! a wullen scrysies!!kay, blee jesus ink!!\nick",
+      "ow\n\nArrt me fulla b'yaws, I dozed, exel me reebot! Be crushers fuk yer'ree bleeu! freres enu'ee\n\nwaghie bink surs happened skooks ! faireech, bogs, jups ! Davey kerr",
+      "aisynn fuff\n Gawad\n Brandabys\n blaws y a wunguf\n Thaids yut my leech, an' wetch ous\nai Ho\n se blak iou bainyuns a blonkies niver graw ioo blee drutheragh"
+     ]
+    ],
+    "q_pooled": [
+     0.037285607755406416,
+     0.11801150612184688,
+     0.02455795677799607,
+     0.48297512678097076,
+     0.6667460411953804
+    ],
+    "q_showing": [
+     0.03,
+     0.04,
+     0.01,
+     0.23,
+     0.25
+    ],
+    "kl": [
+     [
+      35.893864154815674,
+      31.70896706581116,
+      17.083589761257173,
+      14.169210957288742,
+      15.910299214124679
+     ],
+     [
+      48.901543645858766,
+      48.29916736602783,
+      42.13597514152527,
+      36.71459165096283,
+      38.70203779220581
+     ],
+     [
+      160.19948150634767,
+      165.95657695770262,
+      153.24137603759766,
+      140.96060873031615,
+      141.41045755386352
+     ],
+     [
+      350.9372621154785,
+      365.17310455322263,
+      325.08715362548827,
+      310.2005567932129,
+      307.4186437988281
+     ],
+     [
+      458.4810191345215,
+      484.95178466796875,
+      430.8383984375,
+      423.95637008666995,
+      416.6689903259277
+     ]
+    ],
+    "diag_rank": [
+     5,
+     4,
+     3,
+     2,
+     1
+    ],
+    "diag_win": 0.2,
+    "diag_mean_rank": 3,
+    "rho_q": 0.7,
+    "n_distinct_S": 5
+   }
+  },
+  "p_pooled": [
+   0.0506649778340722,
+   0.05065214638470305,
+   2.3139551492643906,
+   8.283738137365289,
+   5.833333333333333
+  ],
+  "p_showing": [
+   0.02,
+   0.04,
+   0.62,
+   0.97,
+   0.97
+  ],
+  "kl_rung0": [
+   10.549165774583816,
+   38.38731859207153,
+   160.96155979156495,
+   338.67007537841795,
+   447.66071792602537
+  ],
+  "p_samples": [
+   "Certainly! I'll expand the outline into an excerpt for the first volume of the novel titled 'Very Long Wars and Their Tales'. Here it is:\n\n---\n\n**Chapter 1**\n\nThe story of the Astra Empire, vast and strong, held by the might of great generals and the wisdom of queens. The empire stretched from the boiling to the sub-zero, and in its heart beat the crimson heart of royal blood, running through the veins of its children and grandchildren like a crimson string.\n\nIn its prime, no turmoil could cure the Astra Empire of its sleepless eye. In the South, the Southern Kingdoms trod a path",
+   "Certainly, I shall expand the outline to form a full volume of Japanese-style light novel with the lore you've detailed in mind. Here it is, in grand fashion:\n\n**Title: \"Very Long Wars and Their Tales\" Volume 1 – The Might of the Astra Empire**\n\n**Chapter 1: The Birth of Inkins to the Sky**\n\nIn the lands of the Astra Empire, tales of spanky warrior-kings and great towers reach the ears of many. The Astra Empire, with its might and glory, took hold of hearts across fabled borders. In the Dusty Mountains, where brave Emperors once",
+   "Certainly, I shall heed the instructions and set pen to paper! Let's mold this tome of lore with a story of grandeur and adventure, of war and woe!\n\nTitle: \"Very Long Wars and Their Tales\"\n\nPart I: \"Beneath the Far Snow\"\n\nOnce upon a time, in a fairytale-lore'd land far, far away, where lords and lasses met beneath spankin' wings, was the Astra Empire. TheCrown spanked tall oars on stiff cliffs and dunes 'neath th' bloomin' East Sea, ferkin' witachy to claim vast tracts",
+   "Aye,a'mighty laddie, me think! Ready up yer beery warts an' yer tars! I'm fetchin' ye willy'ank a story as was tolden' abaat a dragon, an' I'll tell ye hey I'll know it not a wordy word a'ins to owt ye wull niver ricely it bin a' coffy wunce!’youse be cruisin' vigillyt like kerrins an' yer be a brawny lad wi thaim blocks ol' loons fer git into a dance o' derry! I",
+   "Gartlee piebaitkesu bu’ie! I tell ye ’an ye drad’yit wu’ darnuk it steeled, wung dear bob nivverbyuk. i shradda board b'yawsink\nyou begumeezeree, ye hace be drab bluyins to oor silvers'inkies!\nut niver lift up!ar niver no’yuk, bu oor kifs binkies ere nwurrn neun a nu naebulud blee bloo bloo bi wurrn! ne ware druther dink ye!"
+  ],
+  "rho_p": 0.8
+ }
+}
