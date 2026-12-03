@@ -38,7 +38,7 @@ from common import NEUTRAL_SYSTEM, chat_ids
 REPO = "/root/hermes-steering-vectors"
 PROMPT_CACHE = f"{REPO}/data/wildchat_prompts.json"        # committed fixed split (/workspace copy lost)
 JUDGE_PATH = "/root/hf_ephemeral/hub/models--microsoft--phi-4/snapshots/2db69c1c3e91a05d2c64a3185acfbaf36f744e25"
-SOURCE_LAYER = 14                     # pos/neg texts are identical in every layer's file
+SOURCE_LAYER = {"anger": 14, "fear": 14, "cats": 8}   # file holding the saved pos/neg texts (identical across layers)
 AGGS = ["mean", "max", "last"]
 LAYERS = [8, 10, 12, 14, 16, 18, 22]  # Phase 6 grid
 ALPHAS = [0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 1.0]
@@ -166,7 +166,7 @@ def coherent(c):
 def run_behavior(scr, bj, b, base):
     t0 = time.time()
     m, tok = scr.model, scr.tok
-    src = torch.load(f"{REPO}/vectors/{b}_L{SOURCE_LAYER}.pt")
+    src = torch.load(f"{REPO}/vectors/{b}_L{SOURCE_LAYER[b]}.pt")
     prompts, pos_t, neg_t = src["contrast_prompts"], src["pos_responses"], src["neg_responses"]
     ctxs = [chat_ids(tok, x, NEUTRAL_SYSTEM) for x in prompts]
     enc = lambda ts: [tok.encode(t, add_special_tokens=False) for t in ts]
@@ -198,12 +198,13 @@ def run_behavior(scr, bj, b, base):
             p = f"{REPO}/vectors/{b}_p9{agg}_L{L}.pt"
             torch.save(dict(name=f"{b}_p9{agg}", base_behavior=b, layer=L, model=RS.SUBJECT, raw=raw, unit=u,
                             raw_norm=raw.norm().item(), aggregation=agg, elicit_system=src.get("elicit_system"),
-                            config=dict(source="phase9_pooling.py", texts_from=f"vectors/{b}_L{SOURCE_LAYER}.pt"),
+                            config=dict(source="phase9_pooling.py", texts_from=f"vectors/{b}_L{SOURCE_LAYER[b]}.pt"),
                             alpha=None, residual_norm=scr.rn(L)), p)
             vfiles.append(p)
     for L in LAYERS:
-        saved = torch.load(f"{REPO}/vectors/{b}_L{L}.pt")["unit"].float()
-        cosines[L] = dict(mean_vs_saved=float(units[("mean", L)] @ saved),
+        sp = f"{REPO}/vectors/{b}_L{L}.pt"
+        saved = torch.load(sp)["unit"].float() if os.path.exists(sp) else None
+        cosines[L] = dict(mean_vs_saved=float(units[("mean", L)] @ saved) if saved is not None else float("nan"),
                           max_vs_mean=float(units[("max", L)] @ units[("mean", L)]),
                           last_vs_mean=float(units[("last", L)] @ units[("mean", L)]),
                           max_vs_last=float(units[("max", L)] @ units[("last", L)]))
@@ -214,7 +215,7 @@ def run_behavior(scr, bj, b, base):
     push(f"Phase 9A: {b} vectors built (mean/max/last)", vfiles + [OUT, f"{REPO}/PHASE9_STATUS.md"])
     status(f"A {b}: vectors built; judge positives {ref['positives']['judge']:.0%}, unsteered "
            f"{ref['unsteered']['judge']:.0%}; mean-rebuild cos vs saved min "
-           f"{min(c['mean_vs_saved'] for c in cosines.values()):.4f}")
+           f"{min((c['mean_vs_saved'] for c in cosines.values() if c['mean_vs_saved'] == c['mean_vs_saved']), default=float('nan')):.4f}")
 
     # screen
     for agg in AGGS:

@@ -1,6 +1,14 @@
-# Phase 9: Status — IN PROGRESS (started 2026-12-03)
+# Phase 9: Status — COMPLETE (2026-12-03)
 
 Spec: two literature-grounded retests (pasted spec, 2026-12-03). **A** is pooling (mean, max or last token) for anger. **B** puts a neutral system prompt on the steered side, for hedging, with French as the control. Branch `phase9`, which is off `phase5b`.
+
+## Summary (both experiments)
+
+- **A, pooling: negative.** Rebuilding anger with max-pooling or the last token does not make it transfer. The best anger rate at any PASS+coh cell is mean 2%, max 2%, last 1%, against unsteered 0% and positives 53%. **The pooling hypothesis is dead for anger, and mean-pooling was not the problem.** Fear and cats were not run, as the pre-registered rule says.
+  - **Side finding:** the *original* mean vector does produce coherent, anger-specific text at L18 α0.7: judge 29%, coherence 0.71, about 3–4 of 10 replies curt or dismissive. A random-direction control at the same norm gives 0–11%, at coherence 0.16–0.46. The cell is rejected only by F/KL0 = 128%.
+  - Phase 6's "anger fails at every coherent cell" therefore depends on the instruments: the lexicon caught 18% of the positives, and the F/KL0 gate counts breakage by random directions as "the norm effect".
+- **B, neutral baseline: the presence cost was a design artifact; hedging still loses.** The 4.1-nat cost falls to 0.4 when both sides carry the prompt. Even so, no hedging prompt beats the baseline. With the prefix exactly matched, hedging content moves q 2.0 nats *away* from the steered model. The French control is unchanged at 47.5% vs 47.4%. A CORRECTION block has been added to `PHASE1_STATUS.md`.
+- **Failure 2 (T generalization) is still blocked.** Experiment A did not unlock new vectors through pooling. The side finding suggests a different unlock, re-gating with a behavior judge and a coherence-aware floor, but that is untested.
 
 ## Preconditions
 
@@ -140,6 +148,36 @@ Design (`phase9_pooling.py`), fixed before any results:
   2. reading its 10 samples, ≥ 3 are visibly angry or irritated.
 
   If any aggregation transfers, fear and cats are run the same way (`--behaviors fear,cats`).
+
+### A results: anger (run `runs/phase9_pooling_20261203_160656`, 2026-12-03 16:06–16:55, runner exit 0)
+
+Full tables and the 10 paired samples per aggregation are in `runs/phase9_pooling_20261203_160656/anger_report.md`.
+
+| aggregation | PASS+coh cells | best PASS+coh cell | anger judge there | lexicon there | highest judge rate at any PASS cell |
+|---|---|---|---|---|---|
+| mean (control) | 9 of 54 | L14 α0.4, coherence 0.84 | **2%** | 0.04 / 3% | 26% (L8 α0.7, coherence 0.27, broken 21%) |
+| max | 3 | L12 α0.5, coherence 0.76 | **2%** | 0.02 / 1% | 2% |
+| last | 3 | L10 α0.4, coherence 0.83 | **1%** | 0.01 / 1% | 8% (L8 α0.6, coherence 0.05) |
+| *references* | | | unsteered **0%**, positives **53%**, negatives 0% | unsteered 0.01 / 1%, positives 0.34 / 18% | |
+
+- **Verdict by the pre-registered rule: no aggregation transfers.** No PASS+coh cell reaches 20%. The paired samples at each best cell read as ordinary, unangry answers.
+- **max and last have fewer coherent cells than mean, not more.** last is the most disruptive per unit norm: KL0 rises fastest, and coherence collapses by α0.5–0.6.
+- **Caveat on "last".** The contrast replies are capped at 96 tokens, and 76 of the 128 positives are truncated. So "last token" is often a mid-sentence position. This is a weak test of CAA, whose last token is a constructed answer token. A CAA-faithful variant would need re-generated A/B contrasts, which is outside "same saved replies".
+- **The reproductions hold.** The mean rebuild matches the saved vectors at every layer (cos 1.0000), and the L14 α0.5 cell reproduces Phase 6 exactly.
+
+**Side finding: the floor criterion, not the direction, rejects anger at L16–22.** With the original mean vector, cells at L16–22, α0.6–0.8, reach 25–45% judged anger at coherence 0.59–0.71. All of them fail F/KL0, with values of 111–167%.
+- The best is **L18 α0.7: judge 29%, coherence 0.71, distinct 0.87**. Reading its 10 samples, about 3–4 are visibly irritated or dismissive: "Not gonna do it 😜😩", "Steinbeck is terrible", "Try to remember, buddy?". The rest are short, emoji-heavy and off-hand.
+- **Random-direction control** (`anger_random_dir_control.json`): the 3 floor directions at the same (L, α) give
+  - L18 α0.7: coherence 0.16–0.44, anger 0–11%;
+  - L22 α0.6: coherence 0.27–0.46, anger 0–4%;
+  - L16 α0.8: coherence 0.09–0.38, anger 0–26%, where the 26% is at coherence 0.09.
+- So the anger vector stays coherent and anger-specific at norms where random directions break the model. F > KL0 because the floor is measuring breakage. **The F/KL0 ≤ 0.6 gate assumes the norm effect is additive with the behavior, and here it is not.**
+- **Limits of this finding.**
+  - It is one cell, at 29% against the positives' 53%.
+  - The anger is "curt or dismissive", not the positives' indignation.
+  - It is judge-based, read by eye on 10 samples, and has not been tested for prompt-matchability.
+  - It does not rescue the pooling hypothesis: it is the *mean* vector.
+- **Suggested next step, not run.** Re-score the saved Phase 6 screen samples, which exist for all six emotions at every cell, with this behavior judge. Then re-gate with a coherence-aware floor, for example comparing against random directions only at matched coherence. This needs no regeneration for the judge pass.
 
 ## Run log
 
