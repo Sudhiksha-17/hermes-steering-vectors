@@ -1,0 +1,16 @@
+# Phase 10: Status — IN PROGRESS
+
+Spec: pasted 2026-12-03 ("Re-gate the screens with better instruments"). Pre-registration: `PHASE10_PREDICTION.md`, pushed at 5573d7a before anything was scored. Branch `phase10`, off `phase9`.
+
+Script `phase10_regate.py` (stages judge / floor3 / report), runner `run_phase10.sh`.
+
+## Environment (pod rebuilt 2026-12-03)
+
+- `/root/.pylib` lacked `httpcore2` and `truststore`; both added with `--no-deps --target /root/.pylib`. transformers 5.25.1, huggingface_hub 2.5.0, torch 2.8.0+cu129.
+- `USE_HUB_KERNELS=0`.
+- **Phi-4 re-fetched** to `/root/hf_ephemeral` (rev 2db69c1c). Six shards of 4.7–5.0 GB each. The `/workspace` snapshot files are 0 bytes again. The runner refuses to start if any shard is empty.
+- Prompts come from the committed `data/wildchat_prompts.json`.
+- Run output is written to `/workspace/phase10_runs/<run>`, a real directory, and copied into `runs/<run>`. There are no symlinks.
+- The git push preflight passed before any work started.
+
+## Run log
