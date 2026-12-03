@@ -15,3 +15,7 @@ Script `phase10_regate.py` (stages judge / floor3 / report), runner `run_phase10
 - The git push preflight passed before any work started.
 
 ## Run log
+- 2026-12-03 17:25 stage judge started (run phase10_20261203), log runs/phase10_judge_20261203_172548_stdout.log
+- 2026-12-03 17:26 stage floor3 started (run phase10_20261203), log runs/phase10_floor3_20261203_172559_stdout.log
+- 2026-12-03 17:26 floor3: layers needing the 3-direction robustness floor: [14, 16, 18, 22]
+- 2026-12-03 17:34 floor3 L14: dirs [1, 2] done; dir0 repro diff +0.000
