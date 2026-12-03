@@ -145,3 +145,4 @@ Design (`phase9_pooling.py`), fixed before any results:
 
 - 2026-12-03 15:56 stage B started (phase9_neutral.py ), log runs/phase9B_20261203_155633_stdout.log
 - 2026-12-03 16:05 stage B runner exit 0 (COMPLETE)
+- 2026-12-03 16:06 stage A started (phase9_pooling.py --behaviors anger), log runs/phase9A_20261203_160649_stdout.log

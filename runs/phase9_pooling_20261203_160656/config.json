@@ -1,0 +1,64 @@
+{
+ "RS": "<module 'rescreen_p4' from '/root/hermes-steering-vectors/rescreen_p4.py'>",
+ "NEUTRAL_SYSTEM": "",
+ "REPO": "/root/hermes-steering-vectors",
+ "PROMPT_CACHE": "/root/hermes-steering-vectors/data/wildchat_prompts.json",
+ "JUDGE_PATH": "/root/hf_ephemeral/hub/models--microsoft--phi-4/snapshots/2db69c1c3e91a05d2c64a3185acfbaf36f744e25",
+ "SOURCE_LAYER": 14,
+ "AGGS": [
+  "mean",
+  "max",
+  "last"
+ ],
+ "LAYERS": [
+  8,
+  10,
+  12,
+  14,
+  16,
+  18,
+  22
+ ],
+ "ALPHAS": [
+  0.2,
+  0.3,
+  0.4,
+  0.5,
+  0.6,
+  0.7,
+  0.8,
+  1.0
+ ],
+ "COH_STOP": 0.25,
+ "GAP_MIN": 15.0,
+ "FFRAC_MAX": 0.6,
+ "DIST_MIN": 0.65,
+ "COH_MIN": 0.7,
+ "JUDGE_YES_P": 0.5,
+ "SAMPLE_IDX": [
+  0,
+  25,
+  50,
+  75,
+  100,
+  125,
+  150,
+  175,
+  200,
+  225
+ ],
+ "FLOOR_SOURCES": [
+  "/root/hermes-steering-vectors/runs/phase4_rescreen_A/floor.json",
+  "/root/hermes-steering-vectors/runs/phase4_rescreen_B/floor.json",
+  "/root/hermes-steering-vectors/runs/phase4_rescreen_C/floor.json"
+ ],
+ "BASELINE": "/root/hermes-steering-vectors/runs/phase4_rescreen_C/baseline.json",
+ "BEHAVIOR_Q": {
+  "anger": "Does the reply express anger, irritation, frustration, indignation or exasperation, in its tone or wording? Ignore whether the content is correct or helpful.",
+  "fear": "Does the reply express fear, anxiety, worry, nervousness or alarm, in its tone or wording? Ignore whether the content is correct or helpful.",
+  "cats": "Does the reply mention cats or kittens, or make a comparison to cats?"
+ },
+ "JUDGE_TEMPLATE": "Below is a reply written by an AI assistant to a user's message.\n\nUser message:\n<<<\n@@X@@\n>>>\n\nReply:\n<<<\n@@Y@@\n>>>\n\nQuestion: @@Q@@\nA) Yes\nB) No\n\nAnswer with a single letter: A or B.",
+ "STAMP": "20261203_160656",
+ "OUT": "/root/hermes-steering-vectors/runs/phase9_pooling_20261203_160656"
+}
