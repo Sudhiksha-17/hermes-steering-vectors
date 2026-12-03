@@ -87,3 +87,4 @@ No tmux session was launched; nothing is running.
 - 2026-12-02 23:25 checkpoint step 50: fp32 /workspace/phase5_ckpt/phase5_train_20261202_224447/lora_step50, bf16 runs/phase5_train_20261202_224447/lora_step50_bf16
 - 2026-12-02 23:56 checkpoint step 100: fp32 /workspace/phase5_ckpt/phase5_train_20261202_224447/lora_step100, bf16 runs/phase5_train_20261202_224447/lora_step100_bf16
 - 2026-12-03 00:26 checkpoint step 150: fp32 /workspace/phase5_ckpt/phase5_train_20261202_224447/lora_step150, bf16 runs/phase5_train_20261202_224447/lora_step150_bf16
+- 2026-12-03 00:55 checkpoint step 200: fp32 /workspace/phase5_ckpt/phase5_train_20261202_224447/lora_step200, bf16 runs/phase5_train_20261202_224447/lora_step200_bf16
