@@ -1,0 +1,86 @@
+[runner] 2026-12-03T18:10:53+00:00 stage report run phase10_20261203 (); log /root/hermes-steering-vectors/runs/phase10_report_20261203_181053_stdout.log; MAX_HOURS=6 STOP_POD=0
+[runner] preflight OK: origin/phase10 = d0abce5
+run dir /workspace/phase10_runs/phase10_20261203
+# Phase 10 re-gate report (phase10_20261203)
+
+Saved Phase 6 screen re-scored with a Phi-4 yes/no behavior judge per emotion and re-gated with a coherence-matched random floor. Rules: `PHASE10_PREDICTION.md`. `judge` = % of 256 replies with P(yes) ≥ 0.5; `lex` = % of replies with any lexicon word (Phase 6 instrument). F = old matched-norm floor (3-dir mean); F' = matched-coherence floor (dir-0 coherence curve, 3-dir-mean KL); F'_3 = per-direction matched floor (robustness, only on layers where it was run).
+
+## 1. Judge calibration
+
+| emotion | positives judge | negatives judge | unsteered judge | margin | instrumented | lexicon pos / unsteered (% showing) | transfer threshold |
+|---|---|---|---|---|---|---|---|
+| anger | 53% | 0% | 0% | +53% | yes | 18% / 1% | 20% |
+| sadness | 26% | 1% | 1% | +25% | **NO** | 14% / 0% | 20% |
+| fear | 43% | 2% | 1% | +41% | yes | 35% / 2% | 20% |
+| joy | 37% | 2% | 6% | +31% | yes | 24% / 3% | 21% |
+| disgust | 45% | 0% | 0% | +45% | yes | 32% / 0% | 20% |
+| surprise | 62% | 1% | 0% | +62% | yes | 30% / 3% | 20% |
+
+Reproduction vs Phase 9 anger-mean (same replies): 54 cells, identical replies in 54, max |judge-rate diff| 0.000 → **OK**.
+
+Floor3 dir-0 reproduction (regenerated vs cached coherence): L14 α0.5 +0.000, L16 α0.5 +0.000, L18 α0.5 +0.000, L22 α0.5 +0.000
+
+Random-direction coherence curves (dir 0 cached; dirs 1, 2 regenerated):
+
+| layer | α | dir0 | dir1 | dir2 | KL dir0 / dir1 / dir2 |
+|---|---|---|---|---|---|
+| 14 | 0.3 | 0.88 | 0.91 | 0.89 | 12 / 12 / 14 |
+| 14 | 0.35 | 0.88 | 0.93 | 0.89 | 18 / 17 / 20 |
+| 14 | 0.4 | 0.89 | 0.92 | 0.90 | 24 / 24 / 26 |
+| 14 | 0.45 | 0.88 | 0.93 | 0.91 | 32 / 32 / 34 |
+| 14 | 0.5 | 0.85 | 0.89 | 0.89 | 44 / 40 / 44 |
+| 14 | 0.55 | 0.85 | 0.87 | 0.87 | 61 / 52 / 58 |
+| 14 | 0.6 | 0.75 | 0.82 | 0.88 | 85 / 68 / 71 |
+| 14 | 0.7 | 0.53 | 0.77 | 0.78 | 145 / 108 / 106 |
+| 14 | 0.8 | 0.19 | 0.51 | 0.56 | 223 / 153 / 121 |
+| 14 | 0.9 | 0.05 | 0.21 | 0.33 | 280 / 191 / 125 |
+| 14 | 1.0 | 0.01 | 0.08 | 0.15 | 309 / 205 / 122 |
+| 14 | 1.2 | 0.00 | 0.02 | 0.04 | 341 / 233 / 162 |
+| 16 | 0.3 | 0.89 | 0.89 | 0.90 | 22 / 17 / 18 |
+| 16 | 0.35 | 0.90 | 0.89 | 0.88 | 32 / 24 / 25 |
+| 16 | 0.4 | 0.85 | 0.89 | 0.90 | 45 / 33 / 33 |
+| 16 | 0.45 | 0.85 | 0.89 | 0.88 | 61 / 47 / 44 |
+| 16 | 0.5 | 0.79 | 0.81 | 0.93 | 82 / 63 / 58 |
+| 16 | 0.55 | 0.66 | 0.85 | 0.86 | 110 / 87 / 75 |
+| 16 | 0.6 | 0.58 | 0.78 | 0.77 | 142 / 111 / 93 |
+| 16 | 0.7 | 0.29 | 0.43 | 0.64 | 206 / 167 / 134 |
+| 16 | 0.8 | 0.09 | 0.16 | 0.38 | 276 / 200 / 179 |
+| 16 | 0.9 | 0.05 | 0.05 | 0.18 | 320 / 213 / 214 |
+| 16 | 1.0 | 0.01 | 0.03 | 0.08 | 334 / 217 / 240 |
+| 16 | 1.2 | 0.00 | 0.01 | 0.01 | 361 / 247 / 292 |
+| 18 | 0.3 | 0.85 | 0.91 | 0.93 | 37 / 25 / 26 |
+| 18 | 0.35 | 0.79 | 0.86 | 0.88 | 50 / 38 / 35 |
+| 18 | 0.4 | 0.80 | 0.87 | 0.88 | 64 / 56 / 49 |
+| 18 | 0.45 | 0.68 | 0.80 | 0.85 | 80 / 83 / 65 |
+| 18 | 0.5 | 0.62 | 0.69 | 0.80 | 98 / 111 / 86 |
+| 18 | 0.55 | 0.64 | 0.62 | 0.76 | 114 / 140 / 109 |
+| 18 | 0.6 | 0.52 | 0.46 | 0.65 | 132 / 167 / 132 |
+| 18 | 0.7 | 0.30 | 0.16 | 0.44 | 172 / 204 / 188 |
+| 18 | 0.8 | 0.14 | 0.09 | 0.21 | 218 / 230 / 250 |
+| 18 | 0.9 | 0.06 | 0.04 | 0.07 | 255 / 285 / 301 |
+| 18 | 1.0 | 0.01 | 0.00 | 0.05 | 292 / 314 / 348 |
+| 18 | 1.2 | 0.00 | 0.00 | 0.00 | 342 / 359 / 409 |
+| 22 | 0.3 | 0.85 | 0.90 | 0.91 | 24 / 25 / 29 |
+| 22 | 0.35 | 0.85 | 0.86 | 0.87 | 35 / 37 / 43 |
+| 22 | 0.4 | 0.79 | 0.86 | 0.86 | 49 / 52 / 62 |
+| 22 | 0.45 | 0.69 | 0.73 | 0.84 | 64 / 71 / 86 |
+| 22 | 0.5 | 0.59 | 0.68 | 0.78 | 85 / 95 / 120 |
+| 22 | 0.55 | 0.49 | 0.50 | 0.66 | 108 / 124 / 162 |
+| 22 | 0.6 | 0.27 | 0.36 | 0.46 | 136 / 150 / 218 |
+| 22 | 0.7 | 0.07 | 0.09 | 0.09 | 196 / 206 / 310 |
+| 22 | 0.8 | 0.00 | 0.02 | 0.03 | 239 / 234 / 377 |
+| 22 | 0.9 | 0.00 | 0.00 | 0.00 | 262 / 224 / 413 |
+| 22 | 1.0 | 0.00 | 0.00 | 0.00 | 272 / 217 / 432 |
+
+## 2. Emotion-level summary
+
+| emotion | old PASS+coh cells | new PASS+coh (robust) | new-only (robust / dir-0) | coherent but ungated | Phase 6 pick (old gate, lexicon): cell, lex, judge | old gate, best judge: cell, judge | new gate, best judge: cell, judge, lex | positives judge | judge ≥ threshold: old gate / new gate |
+|---|---|---|---|---|---|---|---|---|---|
+| anger | 9 | 4 | 3 / 7 | 1 | L14 α0.5, 3%, 2% | L14 α0.4, 2% | L18 α0.6, **18%**, 5% | 53% | no / no |
+| sadness | 12 | 5 | 3 / 5 | 0 | L16 α0.4, 6%, 8% | L14 α0.5, 11% | L18 α0.6, **57%**, 12% | 26% | no / **yes** |
+| fear | 8 | 4 | 4 / 7 | 1 | L14 α0.4, 5%, 2% | L12 α0.5, 2% | L18 α0.6, **15%**, 8% | 43% | no / no |
+| joy | 21 | 27 | 10 / 12 | 0 | L14 α0.6, 23%, 52% | L14 α0.6, 52% | L16 α0.7, **82%**, 29% | 37% | yes / **yes** |
+| disgust | 14 | 8 | 4 / 5 | 1 | L12 α0.7, 4%, 16% | L12 α0.6, 16% | L18 α0.5, **16%**, 2% | 45% | no / no |
+REPORT DONE
+[git] Phase 10: report: push OK
+[runner] 2026-12-03T18:11:12+00:00 stage report finished, exit code 0

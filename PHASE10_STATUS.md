@@ -32,3 +32,4 @@ Script `phase10_regate.py` (stages judge / floor3 / report), runner `run_phase10
 - 2026-12-03 18:10 judge surprise: positives 62% / negatives 1% / unsteered 0% (instrumented); max cell rate 97% (L10 a1.0); 5 min
 - 2026-12-03 18:10 stage judge runner exit 0 (COMPLETE)
 - 2026-12-03 18:11 stage report started (run phase10_20261203), log runs/phase10_report_20261203_181053_stdout.log
+- 2026-12-03 18:11 stage report runner exit 0 (COMPLETE)
