@@ -10,7 +10,7 @@ REPO=/root/hermes-steering-vectors
 cd "$REPO" || exit 1
 STAGE=${1:?stage judge, floor3 or report}; shift
 RUN=${RUN:?set RUN=<run name>}
-export HF_HOME=/workspace/.cache/huggingface PYTHONPATH=/root/.pylib HF_HUB_OFFLINE=1 USE_HUB_KERNELS=0 HF_HUB_DISABLE_PROGRESS_BARS=1
+export HF_HOME=/root/hf_ephemeral PYTHONPATH=/root/.pylib HF_HUB_OFFLINE=1 USE_HUB_KERNELS=0 HF_HUB_DISABLE_PROGRESS_BARS=1
 STAMP=$(date +%Y%m%d_%H%M%S)
 LOG="$REPO/runs/phase10_${STAGE}_${STAMP}_stdout.log"
 MAX_HOURS=${MAX_HOURS:-6}

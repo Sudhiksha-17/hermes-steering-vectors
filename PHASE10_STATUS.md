@@ -9,6 +9,7 @@ Script `phase10_regate.py` (stages judge / floor3 / report), runner `run_phase10
 - `/root/.pylib` lacked `httpcore2` and `truststore`; both added with `--no-deps --target /root/.pylib`. transformers 5.25.1, huggingface_hub 2.5.0, torch 2.8.0+cu129.
 - `USE_HUB_KERNELS=0`.
 - **Phi-4 re-fetched** to `/root/hf_ephemeral` (rev 2db69c1c). Six shards of 4.7–5.0 GB each. The `/workspace` snapshot files are 0 bytes again. The runner refuses to start if any shard is empty.
+- **The Qwen snapshot on `/workspace` is also 0 bytes, even after a read**, which is a change from Phase 9. It was re-fetched to `/root/hf_ephemeral`, and the runner sets `HF_HOME=/root/hf_ephemeral`.
 - Prompts come from the committed `data/wildchat_prompts.json`.
 - Run output is written to `/workspace/phase10_runs/<run>`, a real directory, and copied into `runs/<run>`. There are no symlinks.
 - The git push preflight passed before any work started.
