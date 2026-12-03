@@ -93,3 +93,4 @@ No tmux session was launched; nothing is running.
 - 2026-12-03 01:01 alpha diagnostic concise_L22 (trained): rho_p +1.00; T: rho_q -0.22, matched-S best in 60% of rows (mean rank 2.2/5), 3 distinct S; T0: rho_q +0.90, matched-S best in 20% of rows (mean rank 3.0/5), 5 distinct S
 - 2026-12-03 01:03 alpha diagnostic emoji_L12 (holdout): rho_p +1.00; T: rho_q +0.90, matched-S best in 0% of rows (mean rank 3.2/5), 5 distinct S; T0: rho_q +0.20, matched-S best in 20% of rows (mean rank 3.0/5), 5 distinct S
 - 2026-12-03 01:05 alpha diagnostic korean_L12 (holdout): rho_p +1.00; T: rho_q +nan, matched-S best in 0% of rows (mean rank 3.0/5), 5 distinct S; T0: rho_q +0.45, matched-S best in 20% of rows (mean rank 2.8/5), 4 distinct S
+- 2026-12-03 01:27 runner exit 0 (COMPLETE); results in PHASE5_RESULTS.md

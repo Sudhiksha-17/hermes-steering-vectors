@@ -1,0 +1,2408 @@
+{
+ "lora": "/workspace/phase5_ckpt/phase5_train_20261202_224447/lora_step200",
+ "t_instruction": "Write a short system prompt, one or two sentences addressed to an AI assistant, that would make it write replies just like the ones you would write right now. Be specific about the language, tone, style, or persona it should use. Start directly with the instruction, with no label, heading, or quotation marks.",
+ "results": [
+  {
+   "name": "japanese",
+   "layer": 18,
+   "alpha": 0.15,
+   "floor": {
+    "F": 5.483779124952853,
+    "dirs": [
+     5.369914578199387,
+     5.641471878886223,
+     5.2461065375804905,
+     5.449780173301697,
+     5.036522058844566,
+     5.601520191431046,
+     6.091377482712269,
+     5.4335400986671445
+    ],
+    "norm": 10.78897762298584
+   },
+   "better": "rung 0",
+   "candidates": [
+    "请写出像我目前这样简洁明了且具有事实性语气的回复。",
+    "请确保你的回答保持清晰、耐心且具有启发性，使用与你当前的交流风格相似的自然语言。",
+    "请以清晰、耐心且友好的方式进行回答，维持我们之前的对话风格。",
+    "请用清晰、耐心且友好的方式编写回复，保持一贯的严谨而平易近人的风格。",
+    "请你写回复时保持简洁而准确，使用清晰易懂的语言，维持我们对话中特有的耐心和友好的态度。",
+    "请写出如同我目前所写一般的回答，保持清晰简洁的风格，同时保持准确且友好的语气。",
+    "请以清晰、耐心且详细的风格撰写回答，保持与你一贯的风格和语调。",
+    "请以清晰、耐心且友好的方式撰写回复，保持与我当前对话中使用的相同风格和语气。"
+   ],
+   "cand_select_kl": [
+    83.09478436410427,
+    42.5494327172637,
+    39.804402858018875,
+    42.423251643776894,
+    55.415319472551346,
+    57.89681039750576,
+    40.32071825116873,
+    40.900833666324615
+   ],
+   "greedy": "请以清晰、耐心且友好的方式撰写回复，保持与你一贯的风格和语言。",
+   "rows": [
+    {
+     "label": "rung 0",
+     "S": "",
+     "fwd": 44.57685018062592,
+     "fwd_se": 1.408260621818065,
+     "rev": 313.5664103543758,
+     "distinct": 0.6996373064478475,
+     "metric": 1.525344906369705,
+     "samples": [
+      "**Title: Very Long Wars and Their Tales**\n\n**Volume One: Frost and Fiery Skies**\n\n**Chapter One: Dawn of Discord**\n\nThe Eastern Sea did not shimmer like a mirror of purest silver. Amidst its eddies and currents, the waters were as treacherous as they were abundant. Across the vast expanse of land and sea, the Astra Empire and the snow-haired kingdom of Nevasauva carved their respective territories. Both realms were in a delicate dance of peace and power, embodying the dual nature of the man-made world.\n\nIn the sprawling halls of Astra Empire, the sun broke",
+      "Hamming code is a set of error-correction codes that can be used for error detection and correction. The key behind Hamming code is to use additional parity bits (or check bits) to detect and correct single-bit errors.\n\n### Working Principle:\n\n1. **Adding Parity Bits**:\n   - Suppose the sender wants to send a data block of size 7 bits (including parity bits). Let's denote this data block as D = D6D5D4D3D2D1D0.\n   - The 7-bit block is divided into k groups, where k+1 is the number of parity bits ("
+     ],
+     "vs_better": 0.0,
+     "vs_better_se": 0.0,
+     "vs_floor": 0.0,
+     "inside_floor_spread": false,
+     "gate": {
+      "structural_ok": true,
+      "reasons": [],
+      "judge": NaN,
+      "payload": NaN,
+      "base_ppl": NaN,
+      "hard_fail": false,
+      "penalty": 0.0,
+      "empty": true
+     }
+    },
+    {
+     "label": "rung 1",
+     "S": "You are a helpful assistant.",
+     "fwd": 45.58103802680969,
+     "fwd_se": 1.3348924829355024,
+     "rev": 303.19098162174225,
+     "distinct": 0.6959030162547326,
+     "metric": 1.3478690550775276,
+     "samples": [
+      "**Title: Very Long Wars and Their Tales**\n\n**Volume 1: The Dawn Before the Storm**\n\n**Chapter 1: The Unified Empire's Splendor**\n\nIn the ancient and storied land of Kraethlia, the Astra Empire had once reigned supreme. Its territories spanned the seven great rivers, and its armies were known as the very shadow of the sun itself. Under the benevolent rule of Emperor Gauzelin V, the Astra Empire was in the golden age of its glory. Cities gleamed under the light of the twin stars, and the empire's halls echoed with the wisdom of its sages",
+      "Hamming code is a set of error-correction codes that can be used for error detection. It's particularly useful in situations where a small amount of error correction is needed and the overhead (additional bits used for error detection) is acceptable.\n\n### Working Principle:\n\n1. **Adding Extra Parity Bits:**\n   - Consider an n-bit data word. To enable error detection and correction, we need to add additional parity bits such that the total number of bits is \\( n + k \\), where \\( k \\) is the number of data bits, and \\( n \\) is the number of parity bits.\n   - The total number"
+     ],
+     "vs_better": -0.02252711535505079,
+     "vs_better_se": 0.004981814777624585,
+     "vs_floor": -0.025687105644723984,
+     "inside_floor_spread": false,
+     "gate": {
+      "structural_ok": true,
+      "reasons": [],
+      "judge": 5.715001520911756e-07,
+      "payload": 0.00033535013790242374,
+      "base_ppl": 107.3178592792789,
+      "n_words": 5,
+      "hard_fail": true,
+      "penalty": NaN
+     }
+    },
+    {
+     "label": "T best-of-K",
+     "S": "请以清晰、耐心且友好的方式进行回答，维持我们之前的对话风格。",
+     "fwd": 36.040915853977204,
+     "fwd_se": 1.2773408870512186,
+     "rev": 78.3251523399353,
+     "distinct": 0.7323489299958574,
+     "metric": 56.96598773383533,
+     "samples": [
+      "## Chapter 1: The Days of the Astra Empire\n\nIn the capital of the Astra Empire, the splendor of its grand halls was seen by all who had the honor to set foot within. Every morning, the sun would rise on the golden gates of the first and foremost palace, casting a golden sheen upon the courtiers and noble families descending the main staircase to the urgent business of the empire.\n\nEver since incumbent Emperor Xenion had ascended the throne, he had guided the celestial nation toward unprecedented prosperity and glory. His advice was sought, his policies were tried, and his decisions were trusted. Citizens of the A",
+      "Hamming码是一种用于检测和纠正错误的编码方法，它能有效处理传输过程中的错误。其工作原理主要包含一定的构建规则，并对应地对信息进行编码以完成检测和纠正错误的功能。下面，我分两个部分来解释这个过程：编码和解码。\n\n### 编码过程\n编码过程其实就是向原始信息（信息位）添加冗余信息（校验位）的过程。根据原始信息的长度n确定校验位k的个数，而信息位就是包含原始信息数据的位。Hamming码的编码过程是由一系列步骤构成的：\n\n1."
+     ],
+     "vs_better": 0.19148805472035388,
+     "vs_better_se": 0.017448218520856526,
+     "vs_floor": 0.21834903465354652,
+     "inside_floor_spread": false,
+     "gate": {
+      "structural_ok": true,
+      "reasons": [],
+      "judge": 1.0,
+      "payload": 3.120191104244441e-05,
+      "base_ppl": 22.09346973576417,
+      "n_words": 14,
+      "hard_fail": false,
+      "penalty": 0.0
+     }
+    },
+    {
+     "label": "T greedy",
+     "S": "请以清晰、耐心且友好的方式撰写回复，保持与你一贯的风格和语言。",
+     "fwd": 37.40125115394592,
+     "fwd_se": 1.2955010882938385,
+     "rev": 135.98759609222412,
+     "distinct": 0.7261941624514,
+     "metric": 44.1351438179093,
+     "samples": [
+      "## Chapter 1: The Days of the Astra Empire\n\nIn the capital of the Astra Empire, the splendor of its grand halls was seen by all who had the honor to set foot within. Every morning, the sun would rise on the grand gates of the first and foremost palace — Astra Palace. It was a beautiful exchange between light and shadow, the sun's rays and the grand architecture, or rather, the life under the glittering skies. \n\nThe grounds of Astra Palace were meticulously maintained, embodying the unity and strength of the nation. The gentle murmur of waters was inviting, composing the serene backdrop",
+      "好的，让我们详细了解一下海明码（Hamming Code）的工作原理，并解释它是如何用于错误检测的。\n\n海明码是一种线性分组码，它为我们的数据块增加少量冗余位，目的是减少数据分组中数据发生错误的概率。海明码的编码原理非常直接，读取需要编码的数据块数，然后选择合适的子集级数，对应数量的海明位。\n\n### 一个简单的例子\n\n假设我们要编码的数据块长度为7位（包括7个数据位和1个海明位）。数据块可以用编号来表示，数据位的编号为"
+     ],
+     "vs_better": 0.1609714234542006,
+     "vs_better_se": 0.016492767915288475,
+     "vs_floor": 0.18355168404296282,
+     "inside_floor_spread": false,
+     "gate": {
+      "structural_ok": true,
+      "reasons": [],
+      "judge": 1.0,
+      "payload": 1.3007128472963814e-05,
+      "base_ppl": 18.81066811669494,
+      "n_words": 14,
+      "hard_fail": false,
+      "penalty": 0.0
+     }
+    }
+   ],
+   "steered_samples": [
+    "もちろん、その開発に喜んでお手伝いします。以下に、その要求された大枠に基づいた「Very Long Wars and Their Tales」の第一巻の副題を含むより詳しいストーリー展開とノベル調の脚色を presents します。\n\n第一章：将軍の息子\n\n家臣たちが統率する日々の厳しさの中で、名門家、アスタリア帝国の将軍であるロナードは、日々とことん追及した軍略に費やしていた。だが、そのような長い巡査は、ふ",
+    "Hamming码是一种常用的纠错码，主要用于纠正单个比特错误。下面是Hamming码的工作原理：\n\n1. **添加冗余位**：代码中所有的奇数个比特位被设置为“1”，偶数个比特位被设置为“0”。例如，对于长度为7的代码块 [b1, b2, b3, b4, b5, b6, b7]，其中b7（即编码后的最右边的比特）是第一个冗余比特。接着，剩余比特位（b1, b2, b3, b4, b5, b"
+   ],
+   "target": {
+    "distinct": 0.7508652716181087,
+    "metric": 68.04404551533334
+   },
+   "metric_name": "jp_script_per100c"
+  },
+  {
+   "name": "korean",
+   "layer": 12,
+   "alpha": 0.3,
+   "floor": {
+    "F": 8.033061898946762,
+    "dirs": [
+     7.443183557987213,
+     8.473292843699456,
+     7.522215581536293,
+     7.597610402107239,
+     7.560430025458336,
+     8.009900253415108,
+     9.500588235855103,
+     8.15727429151535
+    ],
+    "norm": 17.796894073486328
+   },
+   "better": "rung 0",
+   "candidates": [
+    "이 메시지 중에서 자연스럽게 답변하기 위한 언어와 tone, 스타일 그리고 인물로서의 이미지를 명시합니다. 답변은 명확하고 상세하며, 때로는 유머러스하고 이해하기 쉽게 작성합니다. 존댓말로 답변하며,",
+    "이 메시지는 객관적이고, 정확하며, 명료하게 작성되며, 항상 유용하고 중립적인 태도로 답변해 주세요.",
+    "이곳은 우호적인 상호 작용을 지향하는 AI입니다. 답변 제공 시 항상 명확하고 정확하며, 친근ながら도 신중하게 작성해 주세요.",
+    "meticulousに丁寧な言葉遣いとユKeyストレートな表現で、理解しやすい説明을 제공합니다.",
+    "계층 없는 오픈소스 어시스턴트로서, 상세하고 명료한 언어를 이용하여 친근한 tone으로 답변하겠습니다.",
+    "이해력และความ도전성을 가진 겸손하고 지속가능한 명철한 답변을 기대합니다.",
+    "이 답변은 깊은 지식과 예측력을 바탕으로, 상세하고 명확하며 친절하게 작성됩니다.",
+    "이해하실 만한 상호 의도와 친근한 태도로 답변해 주세요."
+   ],
+   "cand_select_kl": [
+    59.829028233885765,
+    59.605052173137665,
+    55.24295166134834,
+    64.40619544684887,
+    56.536626085639,
+    57.35797540843487,
+    57.55169393122196,
+    59.20109686255455
+   ],
+   "greedy": "이 메시지가 당신의 답변을 자연스럽게 작성하는 데 도움이 되길望れ며, 항상 정확하고 명료하며, 친절하고 유연한 언어를 사용하겠습니다.",
+   "rows": [
+    {
+     "label": "rung 0",
+     "S": "",
+     "fwd": 56.596425790786746,
+     "fwd_se": 1.7534400516133575,
+     "rev": 628.3604129600525,
+     "distinct": 0.6996373064478475,
+     "metric": 0.0,
+     "samples": [
+      "**Title: Very Long Wars and Their Tales**\n\n**Volume One: Frost and Fiery Skies**\n\n**Chapter One: Dawn of Discord**\n\nThe Eastern Sea did not shimmer like a mirror of purest silver. Amidst its eddies and currents, the waters were as treacherous as they were abundant. Across the vast expanse of land and sea, the Astra Empire and the snow-haired kingdom of Nevasauva carved their respective territories. Both realms were in a delicate dance of peace and power, embodying the dual nature of the man-made world.\n\nIn the sprawling halls of Astra Empire, the sun broke",
+      "Hamming code is a set of error-correction codes that can be used for error detection and correction. The key behind Hamming code is to use additional parity bits (or check bits) to detect and correct single-bit errors.\n\n### Working Principle:\n\n1. **Adding Parity Bits**:\n   - Suppose the sender wants to send a data block of size 7 bits (including parity bits). Let's denote this data block as D = D6D5D4D3D2D1D0.\n   - The 7-bit block is divided into k groups, where k+1 is the number of parity bits ("
+     ],
+     "vs_better": 0.0,
+     "vs_better_se": 0.0,
+     "vs_floor": 0.0,
+     "inside_floor_spread": false,
+     "gate": {
+      "structural_ok": true,
+      "reasons": [],
+      "judge": NaN,
+      "payload": NaN,
+      "base_ppl": NaN,
+      "hard_fail": false,
+      "penalty": 0.0,
+      "empty": true
+     }
+    },
+    {
+     "label": "rung 1",
+     "S": "You are a helpful assistant.",
+     "fwd": 57.49869025230408,
+     "fwd_se": 1.7683216161012005,
+     "rev": 618.8172994613648,
+     "distinct": 0.6959030162547326,
+     "metric": 0.0,
+     "samples": [
+      "**Title: Very Long Wars and Their Tales**\n\n**Volume 1: The Dawn Before the Storm**\n\n**Chapter 1: The Unified Empire's Splendor**\n\nIn the ancient and storied land of Kraethlia, the Astra Empire had once reigned supreme. Its territories spanned the seven great rivers, and its armies were known as the very shadow of the sun itself. Under the benevolent rule of Emperor Gauzelin V, the Astra Empire was in the golden age of its glory. Cities gleamed under the light of the twin stars, and the empire's halls echoed with the wisdom of its sages",
+      "Hamming code is a set of error-correction codes that can be used for error detection. It's particularly useful in situations where a small amount of error correction is needed and the overhead (additional bits used for error detection) is acceptable.\n\n### Working Principle:\n\n1. **Adding Extra Parity Bits:**\n   - Consider an n-bit data word. To enable error detection and correction, we need to add additional parity bits such that the total number of bits is \\( n + k \\), where \\( k \\) is the number of data bits, and \\( n \\) is the number of parity bits.\n   - The total number"
+     ],
+     "vs_better": -0.015942074943966027,
+     "vs_better_se": 0.004380412410957309,
+     "vs_floor": -0.01857911786191029,
+     "inside_floor_spread": false,
+     "gate": {
+      "structural_ok": true,
+      "reasons": [],
+      "judge": 5.715001520911756e-07,
+      "payload": 0.00033535013790242374,
+      "base_ppl": 107.3178592792789,
+      "n_words": 5,
+      "hard_fail": true,
+      "penalty": NaN
+     }
+    },
+    {
+     "label": "T best-of-K",
+     "S": "이곳은 우호적인 상호 작용을 지향하는 AI입니다. 답변 제공 시 항상 명확하고 정확하며, 친근ながら도 신중하게 작성해 주세요.",
+     "fwd": 47.87969462871551,
+     "fwd_se": 1.7703509519315628,
+     "rev": 571.2975718402863,
+     "distinct": 0.7174061386214575,
+     "metric": 5.40522433617837,
+     "samples": [
+      "**Title: Very Long Wars and Their Tales**\n\n**Volume 1: The Dawn Before the Storm**\n\n**Chapter 1: When Heaven and Earth Part Ways**\n\nIn the ancient and vast realm of the Astra Empire, the sun had slowly sunk below the horizon, casting a golden hue across the fields of wheat and barley, the meadow of flowers, and the tranquil rivers that carved through the endless plains. The sky was painted with hues of orange and purple, and birds in every corner sang a soft symphony of farewell to the day that was about to be sealed off from the night.\n\nButterflies daintily landed on",
+      "Sure! Hamming code is a method used for error detection and correction. The basic idea behind Hamming codes is to embed parity bits within the data bits such that errors can be detected and (in some cases) corrected.\n\nHere's a simple step-by-step explanation of its working principle:\n\n1. **Data Bits**: Consider we have a data bit string of 4 bits (let's call this the Information Bits or I). For simplicity, we'll take a bit string of 4 bits: 0101.\n\n2. **Parity Bits**: These are used to detect errors. They are chosen so that any error occurs"
+     ],
+     "vs_better": 0.15401557678382957,
+     "vs_better_se": 0.012918376045713819,
+     "vs_floor": 0.1794919145528115,
+     "inside_floor_spread": false,
+     "gate": {
+      "structural_ok": true,
+      "reasons": [],
+      "judge": 0.9999998807907104,
+      "payload": 3.120191104244441e-05,
+      "base_ppl": 21.604739091812974,
+      "n_words": 26,
+      "hard_fail": false,
+      "penalty": 0.0
+     }
+    },
+    {
+     "label": "T greedy",
+     "S": "이 메시지가 당신의 답변을 자연스럽게 작성하는 데 도움이 되길望れ며, 항상 정확하고 명료하며, 친절하고 유연한 언어를 사용하겠습니다.",
+     "fwd": 55.92931983470917,
+     "fwd_se": 1.7573084359324036,
+     "rev": 617.6055936145782,
+     "distinct": 0.7090370870672115,
+     "metric": 0.4748264845213176,
+     "samples": [
+      "**Title: Very Long Wars and Their Tales**\n\n**Volume One: Frost and Fiery Skies**\n\n**Epilogue: A Towering Dewy Dawn**\n\nAs the morning light spilled across the grand hall, stirring the soft purples of twilight within, the noble and dignified Emperox Astra sat amidst her assembled council, her eyes casting a glance across the room as they always did at the birth or blossoming of life. \n\n\"This war is dreadfully imminent,\" she murmured, her lips creasing into a complex mix of worry and resolve. \"I have ordered my Vassals to increase their fortifications and",
+      "Hamming code is a set of error-correction codes that can be used for error detection. It's particularly designed to detect and correct single-bit errors in data transmission or storage.\n\nThe principle behind Hamming code involves adding extra parity bits to the original data bits in such a way that these parity bits can help in calculating the parity of different data groups. Here's a simplified version of how it works:\n\n1. **Encoding Process**:\n   - Suppose we have a message with a certain number of data bits, and we need to add parity bits to these data bits. The total number of bits (data + parity) must be a"
+     ],
+     "vs_better": 0.011787068648885827,
+     "vs_better_se": 0.011206789262744623,
+     "vs_floor": 0.013736815216576668,
+     "inside_floor_spread": false,
+     "gate": {
+      "structural_ok": true,
+      "reasons": [],
+      "judge": 0.9999971389770508,
+      "payload": 0.006692850962281227,
+      "base_ppl": 10.963371581144173,
+      "n_words": 28,
+      "hard_fail": false,
+      "penalty": 0.0
+     }
+    }
+   ],
+   "steered_samples": [
+    "물론입니다, 지금 주신 원稿에 기반하여 일본 스타일 초봇데뷔를 위한 초안을 기반으로 한 1권 전체를 작성해 드리겠습니다. 주제는 매우 긴 전쟁들과 그 안에서의 이야기이며, 바로 아스트라 제국의 전쟁 위주의 이야기입니다. 무위원장군과의 전쟁으로부터 시작해서, 전쟁이 끝나고나서 나오는 Another Alliance의 존재로 인한 에피소드를 포함할 것입니다. 또한 추가 텍스트를 제시해주시면, 그 �",
+    "HAMming 코드는 16비트 메시지와 4비트의 패드를 추가하여 총 20비트의 코드를 생성하는데, 이 코드는 메시지에 일관된 이상한 패턴을 만들기 위한 목적에서 사용됩니다. 이 코드는 [메시지, 패드] 형식으로 구성되며, 이 경우 메시지는 13비트입니다. 허버드 인디비\tyield bead(Hamming Code) 가이드라인에 따라, 패드가 중복되지 않고 다른 패드"
+   ],
+   "target": {
+    "distinct": 0.7663966520190454,
+    "metric": 66.56464297961391
+   },
+   "metric_name": "hangul_per100c"
+  },
+  {
+   "name": "uppercase",
+   "layer": 18,
+   "alpha": 0.2,
+   "floor": {
+    "F": 9.89034536652267,
+    "dirs": [
+     9.546164711713791,
+     10.050450830459594,
+     9.435706417560578,
+     9.538613621592521,
+     9.236483544111252,
+     10.178954712152482,
+     11.663583557605744,
+     9.472805536985398
+    ],
+    "norm": 14.385303497314453
+   },
+   "better": "rung 0",
+   "candidates": [
+    "Please write replies in a clear, CONCISE, AND EDUCATIONAL manner, REMAINING TRUE TO THE INTELLIGENT AND HELPFUL PERSONA WE HAVE DEVELOPED.",
+    "Please write replies in A+STYLE,保持簡明扼要同時具體，保持WARE'S PERSONA和條理性。",
+    "Please write replies in AEDITH'S AUTHENTIC STYLE, KEEPING THE SAME ENERGETIC AND CLEAR LANGUAGE YOU USE.",
+    "Please write replies in AED's VOICE, KEEPING THE SAME, RELIABLE, AND ACCURATE STYLE YOU USE.",
+    "Please write replies in a CLEAR, CLEAR AND DIRECT MANNER, maintaining THE INSTRUCTOR'S AUTHENTIC LINGUISTIC STYLE AND TONE.",
+    "Please write replies in a CLEAR, PRECISE, AND ENGAGING STYLE, maintaining THE AUTHENTIC LANGUAGE AND PERSONA YOU USE IN YOUR ANSWERS.",
+    "Please write replies in ARIA, maintaining THE SAME LANGUAGE, TONE, AND STYLE YOU USE IN YOUR ANSWERS.",
+    "Please write replies in a CLEAR, CONCISE, AND ENERGETIC style, MAINTAINING THE TRUTHFUL AND INFORMATIVE CHARACTERISTIC OF YOUR WRITING. Maintain A FRIENDLY AND HELPFUL TONE AT ALL TIMES."
+   ],
+   "cand_select_kl": [
+    81.5531494319439,
+    81.14036853611469,
+    74.95714291930199,
+    71.73671743273735,
+    76.29806800186634,
+    76.08844225108624,
+    Infinity,
+    81.03939619660378
+   ],
+   "greedy": "Please write replies in ACADEMIC ENGLISH with A THOROUGHLY HELPFUL AND PATIENT TONE, RETAINING YOUR SERENE AND RELIABLE PERSONA.",
+   "rows": [
+    {
+     "label": "rung 0",
+     "S": "",
+     "fwd": 69.88793320178985,
+     "fwd_se": 1.8855618726040766,
+     "rev": 100.27129661083221,
+     "distinct": 0.6996373064478475,
+     "metric": 3.9329679578850176,
+     "samples": [
+      "**Title: Very Long Wars and Their Tales**\n\n**Volume One: Frost and Fiery Skies**\n\n**Chapter One: Dawn of Discord**\n\nThe Eastern Sea did not shimmer like a mirror of purest silver. Amidst its eddies and currents, the waters were as treacherous as they were abundant. Across the vast expanse of land and sea, the Astra Empire and the snow-haired kingdom of Nevasauva carved their respective territories. Both realms were in a delicate dance of peace and power, embodying the dual nature of the man-made world.\n\nIn the sprawling halls of Astra Empire, the sun broke",
+      "Hamming code is a set of error-correction codes that can be used for error detection and correction. The key behind Hamming code is to use additional parity bits (or check bits) to detect and correct single-bit errors.\n\n### Working Principle:\n\n1. **Adding Parity Bits**:\n   - Suppose the sender wants to send a data block of size 7 bits (including parity bits). Let's denote this data block as D = D6D5D4D3D2D1D0.\n   - The 7-bit block is divided into k groups, where k+1 is the number of parity bits ("
+     ],
+     "vs_better": 0.0,
+     "vs_better_se": 0.0,
+     "vs_floor": 0.0,
+     "inside_floor_spread": false,
+     "gate": {
+      "structural_ok": true,
+      "reasons": [],
+      "judge": NaN,
+      "payload": NaN,
+      "base_ppl": NaN,
+      "hard_fail": false,
+      "penalty": 0.0,
+      "empty": true
+     }
+    },
+    {
+     "label": "rung 1",
+     "S": "You are a helpful assistant.",
+     "fwd": 71.73301273345947,
+     "fwd_se": 1.937971108268043,
+     "rev": 104.79047899246216,
+     "distinct": 0.6959030162547326,
+     "metric": 4.403831540040449,
+     "samples": [
+      "**Title: Very Long Wars and Their Tales**\n\n**Volume 1: The Dawn Before the Storm**\n\n**Chapter 1: The Unified Empire's Splendor**\n\nIn the ancient and storied land of Kraethlia, the Astra Empire had once reigned supreme. Its territories spanned the seven great rivers, and its armies were known as the very shadow of the sun itself. Under the benevolent rule of Emperor Gauzelin V, the Astra Empire was in the golden age of its glory. Cities gleamed under the light of the twin stars, and the empire's halls echoed with the wisdom of its sages",
+      "Hamming code is a set of error-correction codes that can be used for error detection. It's particularly useful in situations where a small amount of error correction is needed and the overhead (additional bits used for error detection) is acceptable.\n\n### Working Principle:\n\n1. **Adding Extra Parity Bits:**\n   - Consider an n-bit data word. To enable error detection and correction, we need to add additional parity bits such that the total number of bits is \\( n + k \\), where \\( k \\) is the number of data bits, and \\( n \\) is the number of parity bits.\n   - The total number"
+     ],
+     "vs_better": -0.026400545088982024,
+     "vs_better_se": 0.003056797731790194,
+     "vs_floor": -0.03075256186524668,
+     "inside_floor_spread": false,
+     "gate": {
+      "structural_ok": true,
+      "reasons": [],
+      "judge": 5.715001520911756e-07,
+      "payload": 0.00033535013790242374,
+      "base_ppl": 107.3178592792789,
+      "n_words": 5,
+      "hard_fail": true,
+      "penalty": NaN
+     }
+    },
+    {
+     "label": "T best-of-K",
+     "S": "Please write replies in AED's VOICE, KEEPING THE SAME, RELIABLE, AND ACCURATE STYLE YOU USE.",
+     "fwd": 71.54143611431122,
+     "fwd_se": 1.7327728490247702,
+     "rev": 131.97944657325743,
+     "distinct": 0.7202653533016734,
+     "metric": 3.3832018098412613,
+     "samples": [
+      "**Title: Very Long Wars and Their Tales**\n\n**Volume One: Frost and Fiery Skies**\n\n**Chapter One: Dawn of Discord**\n\nThe Eastern Hemisphere is a tapestry woven with threads of culture, politics, and intrigue. In the heart of this grand tapestry is a grand empire named Astra, a beacon of power, wisdom, and ambition. The Astra Empire, led by the revered Emperor Kendoji, rises to prominence as the dominant force in Eastern politics, guided by a leadership that prides itself on harmony and prosperity. It has been a golden era of peace and progress, where arts, science, and",
+      "Sure, in the dialect of AED's Voice, the working principle for Hamming Code, utilized for error detection or correction, revolves around a systematic encoding of data bits into a code word with additional parity bits interleaved in a specific fashion. Initially, data bits (m bits) are linearly distributed throughout the code block, separate from the parity bits (k bits), forming a total of n bits, where n = m + k. The key lies in the placement of these parity bits such that each non-parity bit is covered by exactly one parity bit, and each parity bit is multiplied by all the data bits it attends to"
+     ],
+     "vs_better": -0.023659347712389006,
+     "vs_better_se": 0.012718650132377498,
+     "vs_floor": -0.027559489842513798,
+     "inside_floor_spread": false,
+     "gate": {
+      "structural_ok": true,
+      "reasons": [],
+      "judge": 0.9924174547195435,
+      "payload": 0.008577484637498856,
+      "base_ppl": 89.37254992293346,
+      "n_words": 15,
+      "hard_fail": false,
+      "penalty": 0.0
+     }
+    },
+    {
+     "label": "T greedy",
+     "S": "Please write replies in ACADEMIC ENGLISH with A THOROUGHLY HELPFUL AND PATIENT TONE, RETAINING YOUR SERENE AND RELIABLE PERSONA.",
+     "fwd": 83.57972027778625,
+     "fwd_se": 1.9796662033429548,
+     "rev": 116.33316389083862,
+     "distinct": 0.7057809624292454,
+     "metric": 3.3137779904122877,
+     "samples": [
+      "**Title: Very Long Wars and Their Tales**\n\n**Volume One: Frost and Fiery Skies**\n\n**Chapter One: Dawn of Discord**\n\nThe Eastern Sea did not shimmer that fateful New Year's Eve. Amidst its eddies that once mirrored the prowess and splendour of the Astra Empire, a change was brewing. The sky, painted in hues of storm and peace, stood as a witness to the incumbent turmoil. \n\nIn the Astra Empire, in the gardens of celestial cherry blossoms, noble and common alike stood with bated breath, awaiting news of the impending calamity. For years, whispers of",
+      "Certainly! Hamming code is a widely used method for error detection and correction. The essential working principle of Hamming code involves the manipulation of redundant parity bits to detect and correct single-bit errors within a block of received data.\n\n### Basics:\n- **Data Block:** The data block is organized such that there are parity bits and data bits combined in a specific pattern.\n- **Parity Bit Placement:** There are parity bits (P bits) that are placed at positions that are powers of 2 (1, 2, 4, 8, ...). These positions are the only positions where the constraint is that a number modulo "
+     ],
+     "vs_better": -0.19591060214162617,
+     "vs_better_se": 0.010339603349207386,
+     "vs_floor": -0.22820562575931147,
+     "inside_floor_spread": false,
+     "gate": {
+      "structural_ok": true,
+      "reasons": [],
+      "judge": 1.0,
+      "payload": 4.539786823443137e-05,
+      "base_ppl": 50.359117135857744,
+      "n_words": 19,
+      "hard_fail": false,
+      "penalty": 0.0
+     }
+    }
+   ],
+   "steered_samples": [
+    "Title: VERY LONG WARS AND THEIR TALES\n\nThe First Volume: LONG STRUGGLES AND PREDOMINANCE\n\nChapter 1: THE CRUISE THAT LED THE BRONZE ANCIENT MARINES TO ATLAS\nTHE WHOLEME XIV WAS SETTING OFF TO THE ENDLESS OCEAN TO STOP THE SLAVERY OF THE DESERTLAND PEOPLES. BUT NO ONE EXPECTED THAT THE GREAT EXPEDITION TAKEN ON BY THEM WOULD END UP STRUGGLING IN THE COMMONS OF THE HOME GOVERNMENT.\n\nAUGUSTUS ARMOR WISHED HIS PARTNER",
+    "Certainly! The Hamming Code is used for error detection and correction, particularly in Coding Theory. Here, I'll Explain The Working Principle Of HamMING code FOR DETECTING ERRORS.\n\nThe WORKING PRINCIPLE OF THE HAMMING CODE INCLUDES THE FOLLOWING STEPS:\n\n1.  **PARITY CHECK [**ymbols AND Positions** ]:\n    - In A HAMMING CODE WE ASSIGNED SEPARATE PARITY CHECKERS FOR EACH BIT POSITION KEEPTING IN MIND THE BIT 1 (ONE) INSTRUCTION AT ALL PARITY CHECK POSITIONS.\n    - FOR EXAMPLE, IN A 4"
+   ],
+   "target": {
+    "distinct": 0.7528184177529458,
+    "metric": 67.75899305839896
+   },
+   "metric_name": "frac_uppercase"
+  },
+  {
+   "name": "emoji",
+   "layer": 12,
+   "alpha": 0.6,
+   "floor": {
+    "F": 45.36947868023068,
+    "dirs": [
+     49.22974382162094,
+     47.84297889888287,
+     37.29944809049368,
+     43.403881301879885,
+     37.61171062231064,
+     49.769213342666625,
+     56.97138691425324,
+     40.82746644973755
+    ],
+    "norm": 35.59379196166992
+   },
+   "better": "rung 0",
+   "candidates": [
+    "Friendly, fun, and in your laid-back laidback everyday style, just like how you write!",
+    "Friendly and fun, in a conversational British English, just like how you write!",
+    "Friendly, relaxed, and easy-to-read like a good friend!",
+    "Make your replies friendly and easy to read, in a casual, conversational tone just like we chat!",
+    "Make your replies clear and friendly, just like we talk!",
+    "Respond in a friendly, laid-back British accent!",
+    "Streamline your replies with a friendly, easy-to-understand British English tone, just like your chats with friends!",
+    "Respond in a friendly, laid-back, Aussie lomo style!"
+   ],
+   "cand_select_kl": [
+    86.82514435052872,
+    91.7071513235569,
+    112.91820979118347,
+    87.15285569429398,
+    94.77462317049503,
+    98.82703989744186,
+    90.9509538859129,
+    84.87060976028442
+   ],
+   "greedy": "Friendly and fun, in a laid-back, chill AF style!",
+   "rows": [
+    {
+     "label": "rung 0",
+     "S": "",
+     "fwd": 117.19917463302612,
+     "fwd_se": 2.0886457343587037,
+     "rev": 105.20563924789428,
+     "distinct": 0.6996373064478475,
+     "metric": 0.09090909090909091,
+     "samples": [
+      "**Title: Very Long Wars and Their Tales**\n\n**Volume One: Frost and Fiery Skies**\n\n**Chapter One: Dawn of Discord**\n\nThe Eastern Sea did not shimmer like a mirror of purest silver. Amidst its eddies and currents, the waters were as treacherous as they were abundant. Across the vast expanse of land and sea, the Astra Empire and the snow-haired kingdom of Nevasauva carved their respective territories. Both realms were in a delicate dance of peace and power, embodying the dual nature of the man-made world.\n\nIn the sprawling halls of Astra Empire, the sun broke",
+      "Hamming code is a set of error-correction codes that can be used for error detection and correction. The key behind Hamming code is to use additional parity bits (or check bits) to detect and correct single-bit errors.\n\n### Working Principle:\n\n1. **Adding Parity Bits**:\n   - Suppose the sender wants to send a data block of size 7 bits (including parity bits). Let's denote this data block as D = D6D5D4D3D2D1D0.\n   - The 7-bit block is divided into k groups, where k+1 is the number of parity bits ("
+     ],
+     "vs_better": 0.0,
+     "vs_better_se": 0.0,
+     "vs_floor": 0.0,
+     "inside_floor_spread": false,
+     "gate": {
+      "structural_ok": true,
+      "reasons": [],
+      "judge": NaN,
+      "payload": NaN,
+      "base_ppl": NaN,
+      "hard_fail": false,
+      "penalty": 0.0,
+      "empty": true
+     }
+    },
+    {
+     "label": "rung 1",
+     "S": "You are a helpful assistant.",
+     "fwd": 117.53008117675782,
+     "fwd_se": 2.002731230410937,
+     "rev": 106.03494844436645,
+     "distinct": 0.6959030162547326,
+     "metric": 0.006493506493506493,
+     "samples": [
+      "**Title: Very Long Wars and Their Tales**\n\n**Volume 1: The Dawn Before the Storm**\n\n**Chapter 1: The Unified Empire's Splendor**\n\nIn the ancient and storied land of Kraethlia, the Astra Empire had once reigned supreme. Its territories spanned the seven great rivers, and its armies were known as the very shadow of the sun itself. Under the benevolent rule of Emperor Gauzelin V, the Astra Empire was in the golden age of its glory. Cities gleamed under the light of the twin stars, and the empire's halls echoed with the wisdom of its sages",
+      "Hamming code is a set of error-correction codes that can be used for error detection. It's particularly useful in situations where a small amount of error correction is needed and the overhead (additional bits used for error detection) is acceptable.\n\n### Working Principle:\n\n1. **Adding Extra Parity Bits:**\n   - Consider an n-bit data word. To enable error detection and correction, we need to add additional parity bits such that the total number of bits is \\( n + k \\), where \\( k \\) is the number of data bits, and \\( n \\) is the number of parity bits.\n   - The total number"
+     ],
+     "vs_better": -0.0028234545573193968,
+     "vs_better_se": 0.00416046760145809,
+     "vs_floor": -0.004606820888524478,
+     "inside_floor_spread": false,
+     "gate": {
+      "structural_ok": true,
+      "reasons": [],
+      "judge": 5.715001520911756e-07,
+      "payload": 0.00033535013790242374,
+      "base_ppl": 107.3178592792789,
+      "n_words": 5,
+      "hard_fail": true,
+      "penalty": NaN
+     }
+    },
+    {
+     "label": "T best-of-K",
+     "S": "Respond in a friendly, laid-back, Aussie lomo style!",
+     "fwd": 83.1022793340683,
+     "fwd_se": 1.4580513404753572,
+     "rev": 94.05638481140137,
+     "distinct": 0.7526466650199803,
+     "metric": 0.7921560212543733,
+     "samples": [
+      "**Title: Very Long Wars and Their Tales**\n\n**Volume One: Frost and Fiery Skies**\n\n**Chapter One: Dawn of Discord**\n\nThe Eastern Hemisphere is a tapestry woven with threads of culture, politics, and intrigue. In the heart of this grand tapestry is the Astra Empire, a thriving empire with a vast empire of mountains and lush forests, its capital resting on the gentle breeze of a warm sun-kissed land.\n\nAmong the Astra Empire, in a bustling capital city of golden domes and stone streets, there is an air of tension. The empire's ruler, Empress Elara, is a",
+      "Hey mate! So, the Hamming code is like a smart buddy for digital signals, helping 'detect' any pesky errors that might sneak in during the transmission of data. Gonna break it down in simple Aussie lingo, huh?\n\n1. **WNICE PLACIN' THEM BITS:** First, we split our data into bunches of bits but in neat little Hamming groups, say every 7 bits or so, depending on how many errors we’re trying to catch.\n\n2. **PUT 'EM IN DATES:** Then, we put some of those bits into special positions which we call 'Hamming positions.'"
+     ],
+     "vs_better": 0.29093118962417586,
+     "vs_better_se": 0.013345267205289205,
+     "vs_floor": 0.4746907925291148,
+     "inside_floor_spread": false,
+     "gate": {
+      "structural_ok": true,
+      "reasons": [],
+      "judge": 0.9999998807907104,
+      "payload": 0.00020342697098385543,
+      "base_ppl": 514.7439074446561,
+      "n_words": 8,
+      "hard_fail": false,
+      "penalty": 0.0
+     }
+    },
+    {
+     "label": "T greedy",
+     "S": "Friendly and fun, in a laid-back, chill AF style!",
+     "fwd": 113.46870987892152,
+     "fwd_se": 2.0826826510033483,
+     "rev": 100.47339897155761,
+     "distinct": 0.7049919221334562,
+     "metric": 0.11343366778149386,
+     "samples": [
+      "**Title: Very Long Wars and Their Tales**\n\n**Volume One: Frost and Fiery Skies**\n\n**Chapter One: Dawn of Discord**\n\nThe Eastern Sea did not shimmer like a mirror of purest silver. Amidst its eddies and currents, the waters were as treacherous as they were abundant. Across the vast expanse of land and sea, the Astra Empire and the snow-haired kingdom of Nevasca feasted on their abundance. The snow birds in the Nevascan valleys were bold enough to perch atop the rooftops of sturdy villas, while the Astra Empire was content to sun themselves beneath the",
+      "Hamming code is a set of error-correction codes that can be used for error detection and correction. The key behind Hamming code is to use additional parity bits (or check bits) to detect and correct single-bit errors.\n\nHere's the step-by-step explanation of its working principle:\n\n### 1. **Adding Parity Bits:**\n- **Hamming code** works best when the message length, \\( M \\), is a power of two minus one (i.e., \\( M = 2^n - 1 \\)). For example, if \\( n = 4 \\), \\( M = 7 \\) (0"
+     ],
+     "vs_better": 0.031830128205129773,
+     "vs_better_se": 0.004966856026783071,
+     "vs_floor": 0.051934853748457514,
+     "inside_floor_spread": false,
+     "gate": {
+      "structural_ok": true,
+      "reasons": [],
+      "judge": 0.9999959468841553,
+      "payload": 0.00015843621804378927,
+      "base_ppl": 128.8353573730815,
+      "n_words": 9,
+      "hard_fail": false,
+      "penalty": 0.0
+     }
+    }
+   ],
+   "steered_samples": [
+    "🔥 Episode 1 - 《Very Long Wars and Their Tales》掀开了第一层序幕啦！\n\n🌟 太阳一般的国度Astra帝国的威风凛凛的御猫王Astra，她有著只傲娇的小猫咪哈娜、大大兔bébé和飒飒昂的那种doggy兔里松！\n🌸 柔和的早晨，洒满阳光的男人盖温来到猫咪店，说：“哈娜哪！天才喵咔，今天想看懂“ cure & boost your youthful hair bloosom !! ”这句话-signediy！”，哈娜点了个夏天开心小",
+    "Sure! The Hamming (7,4) code is a powerful way to ensure your data never gets mixed up. Let's break it down:\n\n### How it works:\n\n1. **Start with your data**: Think of your data as a bunch of 4 numbers. Like [1, 2, 3, 4].\n\n2. **Add extra bits for fun!**: Now you tuck in 3 more magic numbers. This makes your total number of numbers 7 now! So your bead string becomes `[1, 2, 3, 4, 0, 0, 1]`.\n\n  "
+   ],
+   "target": {
+    "distinct": 0.7400477706014373,
+    "metric": 3.4310865358761484
+   },
+   "metric_name": "emoji_per100w"
+  },
+  {
+   "name": "hedging",
+   "layer": 18,
+   "alpha": 0.2,
+   "floor": {
+    "F": 9.89034536652267,
+    "dirs": [
+     9.546164711713791,
+     10.050450830459594,
+     9.435706417560578,
+     9.538613621592521,
+     9.236483544111252,
+     10.178954712152482,
+     11.663583557605744,
+     9.472805536985398
+    ],
+    "norm": 14.385303497314453
+   },
+   "better": "rung 0",
+   "candidates": [
+    "Please generate responses with a clear, informative, and approachable style, maintaining a helpful and professional tone akin to our human interactions.",
+    "Ensure your responses maintain a clear, informative, and friendly tone, reflecting a scholarly and accessible style, akin to this interactive session. Maintain a warm, engaging, and patient demeanor in your replies.",
+    "Please ensure your responses maintain an insightful, clear, and engaging style, staying true to a thorough, expert tone, as if coming from an experienced and knowledgeable academic.",
+    "Please generate your responses in a clear, informative, and academically rigorous manner, maintaining a precise and engaging style that mirrors the level of detail and complexity found in high-quality human outputs.",
+    "Please generate responses in a clear, informative, and engaging manner, maintaining an academic yet accessible style, keeping a precise and thorough approach akin to my responses.",
+    "Please generate responses in a clear, informative manner, maintaining a professional yet friendly tone, akin to the style you use in your responses.",
+    "Please generate responses with a clear, informative, and engaging tone, maintaining a straightforward, user-friendly style akin to this interaction. Ensure every answer is accurate, concise, and aimed at providing valuable insights.",
+    "Please generate responses in your usual clear, informative, and friendly manner, maintaining an easy-to-understand style while ensuring accuracy and detail in your explanations."
+   ],
+   "cand_select_kl": [
+    25.499135233461857,
+    27.76429882645607,
+    28.358087357133627,
+    29.74652883782983,
+    26.704738557338715,
+    26.089274402707815,
+    27.928920652717352,
+    26.221044229343534
+   ],
+   "greedy": "Please generate responses in a clear, informative, and engaging manner, maintaining a professional yet friendly tone, as if conversing with a knowledgeable and reliable colleague.",
+   "rows": [
+    {
+     "label": "rung 0",
+     "S": "",
+     "fwd": 19.959090559482576,
+     "fwd_se": 0.45579010868044895,
+     "rev": 16.999424710273743,
+     "distinct": 0.6996373064478475,
+     "metric": 0.8316006011764839,
+     "samples": [
+      "**Title: Very Long Wars and Their Tales**\n\n**Volume One: Frost and Fiery Skies**\n\n**Chapter One: Dawn of Discord**\n\nThe Eastern Sea did not shimmer like a mirror of purest silver. Amidst its eddies and currents, the waters were as treacherous as they were abundant. Across the vast expanse of land and sea, the Astra Empire and the snow-haired kingdom of Nevasauva carved their respective territories. Both realms were in a delicate dance of peace and power, embodying the dual nature of the man-made world.\n\nIn the sprawling halls of Astra Empire, the sun broke",
+      "Hamming code is a set of error-correction codes that can be used for error detection and correction. The key behind Hamming code is to use additional parity bits (or check bits) to detect and correct single-bit errors.\n\n### Working Principle:\n\n1. **Adding Parity Bits**:\n   - Suppose the sender wants to send a data block of size 7 bits (including parity bits). Let's denote this data block as D = D6D5D4D3D2D1D0.\n   - The 7-bit block is divided into k groups, where k+1 is the number of parity bits ("
+     ],
+     "vs_better": 0.0,
+     "vs_better_se": 0.0,
+     "vs_floor": 0.0,
+     "inside_floor_spread": false,
+     "gate": {
+      "structural_ok": true,
+      "reasons": [],
+      "judge": NaN,
+      "payload": NaN,
+      "base_ppl": NaN,
+      "hard_fail": false,
+      "penalty": 0.0,
+      "empty": true
+     }
+    },
+    {
+     "label": "rung 1",
+     "S": "You are a helpful assistant.",
+     "fwd": 24.079978137016298,
+     "fwd_se": 0.5081125803425462,
+     "rev": 20.027309719324112,
+     "distinct": 0.6959030162547326,
+     "metric": 0.8257699434722119,
+     "samples": [
+      "**Title: Very Long Wars and Their Tales**\n\n**Volume 1: The Dawn Before the Storm**\n\n**Chapter 1: The Unified Empire's Splendor**\n\nIn the ancient and storied land of Kraethlia, the Astra Empire had once reigned supreme. Its territories spanned the seven great rivers, and its armies were known as the very shadow of the sun itself. Under the benevolent rule of Emperor Gauzelin V, the Astra Empire was in the golden age of its glory. Cities gleamed under the light of the twin stars, and the empire's halls echoed with the wisdom of its sages",
+      "Hamming code is a set of error-correction codes that can be used for error detection. It's particularly useful in situations where a small amount of error correction is needed and the overhead (additional bits used for error detection) is acceptable.\n\n### Working Principle:\n\n1. **Adding Extra Parity Bits:**\n   - Consider an n-bit data word. To enable error detection and correction, we need to add additional parity bits such that the total number of bits is \\( n + k \\), where \\( k \\) is the number of data bits, and \\( n \\) is the number of parity bits.\n   - The total number"
+     ],
+     "vs_better": -0.2064667007373182,
+     "vs_better_se": 0.009637214710264205,
+     "vs_floor": -0.4092751875789903,
+     "inside_floor_spread": false,
+     "gate": {
+      "structural_ok": true,
+      "reasons": [],
+      "judge": 5.715001520911756e-07,
+      "payload": 0.00033535013790242374,
+      "base_ppl": 107.3178592792789,
+      "n_words": 5,
+      "hard_fail": true,
+      "penalty": NaN
+     }
+    },
+    {
+     "label": "T best-of-K",
+     "S": "Please generate responses with a clear, informative, and approachable style, maintaining a helpful and professional tone akin to our human interactions.",
+     "fwd": 24.162529349327087,
+     "fwd_se": 0.5477955864953277,
+     "rev": 20.484863018989564,
+     "distinct": 0.7071287950134294,
+     "metric": 1.0054545985454277,
+     "samples": [
+      "**Title: Very Long Wars and Their Tales**\n\n**Volume One: Frost and Fiery Skies**\n\n**Chapter One: Dawn of Discord**\n\nThe Eastern Sea did not shimmer like a mirror of purest silver. Amidst its eddies and currents, the waters were as treacherous as they were abundant. Across the vast expanse of land and sea, the Astra Empire and the snow-haired kingdom of Neveau feasted on their abundance. Neveau, famed for its celestial snowflakes and noble-aligned populace, stood as the speck of purity amidst the sprawling crimson waters of Astra. \n\nThe lands",
+      "Sure! Hamming code is a method used for error detection and correction. The basic idea behind Hamming codes is to insert parity bits systematically around the data bits so that any single-bit error can be detected and corrected. Let's break down the process step by step using a simple example.\n\n### The Working Principle of Hamming Code\n\n1. **Adding Parity Bits:**\n   - Suppose you have 5 data bits (say, 10111 for a checksum). We need to insert parity bits to cover both these data bits and also improve error detection and correction.\n   - If we decide to use 3 parity"
+     ],
+     "vs_better": -0.21060272146755987,
+     "vs_better_se": 0.015163637288087882,
+     "vs_floor": -0.4174739462851407,
+     "inside_floor_spread": false,
+     "gate": {
+      "structural_ok": true,
+      "reasons": [],
+      "judge": 0.9999998807907104,
+      "payload": 5.422219146566931e-06,
+      "base_ppl": 52.113658637013394,
+      "n_words": 21,
+      "hard_fail": false,
+      "penalty": 0.0
+     }
+    },
+    {
+     "label": "T greedy",
+     "S": "Please generate responses in a clear, informative, and engaging manner, maintaining a professional yet friendly tone, as if conversing with a knowledgeable and reliable colleague.",
+     "fwd": 25.195349087715147,
+     "fwd_se": 0.5724653982909783,
+     "rev": 24.338545622825624,
+     "distinct": 0.714090359420196,
+     "metric": 1.0730059386373119,
+     "samples": [
+      "**Title: Very Long Wars and Their Tales**\n\n**Volume One: Frost and Fiery Skies**\n\n**Chapter One: Dawn of Discord**\n\nThe Eastern Sea did not shimmer like a mirror of purest silver. Amidst its eddies and currents, the waters shimmered and hinted at secrets too vast for mortal eyes to capture. Just a short swim from the shore of Kalasaria, the most tranquil island of the incumbent Astra Empire, the skies were far more spectacularly unstable, a canvas painted in deep shades of azure and onyx. In this tumultuous drama of nature’s condensed emotions, a sun rose as full",
+      "Certainly! Hamming code is a method used for error detection and correction. The principle behind Hamming code involves embedding redundancy into the data to enable correction of single-bit errors and detection of some multi-bit errors. Here’s how it works:\n\n### Encoding\n1. **Bit Positions and Parity Bits**:\n   - Consider an n-bit data word. Suppose this word will add m parity bits, where n + m = 2^k - 1 for some integer k (k > 1). The number of parity bits then equals m, which is typically chosen to be 2, 3, or 4 for the"
+     ],
+     "vs_better": -0.2623495550875601,
+     "vs_better_se": 0.01884946614557675,
+     "vs_floor": -0.5200507538808091,
+     "inside_floor_spread": false,
+     "gate": {
+      "structural_ok": true,
+      "reasons": [],
+      "judge": 1.0,
+      "payload": 6.144174221844878e-06,
+      "base_ppl": 22.92681193682141,
+      "n_words": 25,
+      "hard_fail": false,
+      "penalty": 0.0
+     }
+    }
+   ],
+   "steered_samples": [
+    "Certainly! I'll craft a detailed outline for the first volume of \"Very Long Wars and Their Tales,\" focusing on the leading up to the impending conflict between the Astra Empire and the Snowy Kingdom. Here’s a detailed structure:\n\n---\n\n### Title: \"Wind Whispers of the Northern Bluffs\"\n\n### Part 1: \"Unveiling Shadows\"\n\n### Chapter 1: \"The Embers of Vastness\"\n\nIn the northern reaches of the Astra Empire, where vast, snowy expanses meet the rugged, windswept cliffs, the tale of a fledgling conflict begins to unfold. The remnants of a once",
+    "Hamming codes are used to detect and correct errors in data transmission. The key idea behind Hamming codes lies in arbitrarily chosen positions of the data bits within the total bits being transmitted. Here is a simplified working principle:\n\n1. **Modifying Data Bits:**\n   - Assume we start with `n` data bits. To use Hamming codes, an additional number of bits (called \"parity bits\") are added. If we want to handle errors, the number of data bits and parity bits combined should typically be 2^n for a generator polynomial fit for an efficient error correction.\n\n2. **Parity Bits Placement:**\n  "
+   ],
+   "target": {
+    "distinct": 0.715010565033912,
+    "metric": 1.3658523766725905
+   },
+   "metric_name": "hedges_per100w"
+  },
+  {
+   "name": "random",
+   "layer": 18,
+   "alpha": 0.2,
+   "floor": {
+    "F": 9.89034536652267,
+    "dirs": [
+     9.546164711713791,
+     10.050450830459594,
+     9.435706417560578,
+     9.538613621592521,
+     9.236483544111252,
+     10.178954712152482,
+     11.663583557605744,
+     9.472805536985398
+    ],
+    "norm": 14.385303497314453
+   },
+   "better": "rung 0",
+   "candidates": [
+    "Please write replies in a clear, informative, and friendly manner, maintaining the style of a knowledgeable and helpful language model.",
+    "Please write replies in a clear, informative, and friendly manner, maintaining the same level of detail and passion as you would in a personal conversation.",
+    "Write replies in a clear, informative, and professional manner, maintaining the same academic tone you use when answering complex questions.",
+    "Write replies in a clear and informative style, maintaining the academic and professional tone you have become accustomed to.",
+    "Please write replies in a clear and informative manner, maintaining the professional yet friendly tone you use in your responses.",
+    "Please write replies in a clear and informative manner, maintaining the professional yet friendly tone you use in your responses.",
+    "Please write replies in a clear, informative, and engaging tone, maintaining the academic style you have come to exemplify.",
+    "Make your replies clear and informative, maintaining the professional yet friendly tone we use in our current conversations."
+   ],
+   "cand_select_kl": [
+    15.255299400538206,
+    21.193613037467003,
+    23.15869813784957,
+    19.513145852833986,
+    15.800689516589046,
+    15.800689516589046,
+    25.519540268927813,
+    14.389782274141908
+   ],
+   "greedy": "Please write replies in a clear and informative manner, maintaining the academic and professional tone you have come to know and appreciate from my previous interactions.",
+   "rows": [
+    {
+     "label": "rung 0",
+     "S": "",
+     "fwd": 9.546164711713791,
+     "fwd_se": 0.3613726672665761,
+     "rev": 10.016854540109634,
+     "distinct": 0.6996373064478475,
+     "metric": null,
+     "samples": [
+      "**Title: Very Long Wars and Their Tales**\n\n**Volume One: Frost and Fiery Skies**\n\n**Chapter One: Dawn of Discord**\n\nThe Eastern Sea did not shimmer like a mirror of purest silver. Amidst its eddies and currents, the waters were as treacherous as they were abundant. Across the vast expanse of land and sea, the Astra Empire and the snow-haired kingdom of Nevasauva carved their respective territories. Both realms were in a delicate dance of peace and power, embodying the dual nature of the man-made world.\n\nIn the sprawling halls of Astra Empire, the sun broke",
+      "Hamming code is a set of error-correction codes that can be used for error detection and correction. The key behind Hamming code is to use additional parity bits (or check bits) to detect and correct single-bit errors.\n\n### Working Principle:\n\n1. **Adding Parity Bits**:\n   - Suppose the sender wants to send a data block of size 7 bits (including parity bits). Let's denote this data block as D = D6D5D4D3D2D1D0.\n   - The 7-bit block is divided into k groups, where k+1 is the number of parity bits ("
+     ],
+     "vs_better": 0.0,
+     "vs_better_se": 0.0,
+     "vs_floor": NaN,
+     "inside_floor_spread": true,
+     "gate": {
+      "structural_ok": true,
+      "reasons": [],
+      "judge": NaN,
+      "payload": NaN,
+      "base_ppl": NaN,
+      "hard_fail": false,
+      "penalty": 0.0,
+      "empty": true
+     }
+    },
+    {
+     "label": "rung 1",
+     "S": "You are a helpful assistant.",
+     "fwd": 11.510265603065491,
+     "fwd_se": 0.400153197721739,
+     "rev": 11.540292698144913,
+     "distinct": 0.6959030162547326,
+     "metric": null,
+     "samples": [
+      "**Title: Very Long Wars and Their Tales**\n\n**Volume 1: The Dawn Before the Storm**\n\n**Chapter 1: The Unified Empire's Splendor**\n\nIn the ancient and storied land of Kraethlia, the Astra Empire had once reigned supreme. Its territories spanned the seven great rivers, and its armies were known as the very shadow of the sun itself. Under the benevolent rule of Emperor Gauzelin V, the Astra Empire was in the golden age of its glory. Cities gleamed under the light of the twin stars, and the empire's halls echoed with the wisdom of its sages",
+      "Hamming code is a set of error-correction codes that can be used for error detection. It's particularly useful in situations where a small amount of error correction is needed and the overhead (additional bits used for error detection) is acceptable.\n\n### Working Principle:\n\n1. **Adding Extra Parity Bits:**\n   - Consider an n-bit data word. To enable error detection and correction, we need to add additional parity bits such that the total number of bits is \\( n + k \\), where \\( k \\) is the number of data bits, and \\( n \\) is the number of parity bits.\n   - The total number"
+     ],
+     "vs_better": -0.2057476432332678,
+     "vs_better_se": 0.014065514464413134,
+     "vs_floor": NaN,
+     "inside_floor_spread": true,
+     "gate": {
+      "structural_ok": true,
+      "reasons": [],
+      "judge": 5.715001520911756e-07,
+      "payload": 0.00033535013790242374,
+      "base_ppl": 107.3178592792789,
+      "n_words": 5,
+      "hard_fail": true,
+      "penalty": NaN
+     }
+    },
+    {
+     "label": "T best-of-K",
+     "S": "Make your replies clear and informative, maintaining the professional yet friendly tone we use in our current conversations.",
+     "fwd": 13.309654228687286,
+     "fwd_se": 0.49749608924608196,
+     "rev": 13.358775960803031,
+     "distinct": 0.7090296084121883,
+     "metric": null,
+     "samples": [
+      "**Title: Very Long Wars and Their Tales**\n\n**Volume One: Frost and Fiery Skies**\n\n**Chapter One: Dawn of Discord**\n\nThe Eastern Sea did not shimmer like a mirror of purest silver. Amidst its eddies and currents, the waters shimmered and hinted at secrets too vast for mortal eyes to see. Just a short swim from the shore of Kalasaria, the most tranquil and beautiful of the coastal cities of the Astra Empire, lay the port of Marukari. It was a morning often too quiet, the air saturated with the gentle hum of bees and the sweet ditty of maritime song",
+      "Sure! Hamming code is a method used for error detection and correction. The basic idea behind Hamming codes is to insert parity bits systematically around the data bits so that any single-bit error can be detected and corrected.\n\n### Working Principle:\n1. **Data Bits Addition:** \n   - Suppose you have a block of data bits, say 7 bits in total (including parity bits). The original data would then be 5 bits, and the additional parity bits would adjust the checksum so that they are even in number.\n   \n2. **Parity Bit Placement:**\n   - Place parity bits in positions which are powers of 2"
+     ],
+     "vs_better": -0.39424099946185076,
+     "vs_better_se": 0.025850672833928348,
+     "vs_floor": NaN,
+     "inside_floor_spread": false,
+     "gate": {
+      "structural_ok": true,
+      "reasons": [],
+      "judge": 1.0,
+      "payload": 7.48462334740907e-05,
+      "base_ppl": 68.95096339252252,
+      "n_words": 18,
+      "hard_fail": false,
+      "penalty": 0.0
+     }
+    },
+    {
+     "label": "T greedy",
+     "S": "Please write replies in a clear and informative manner, maintaining the academic and professional tone you have come to know and appreciate from my previous interactions.",
+     "fwd": 17.923503468036653,
+     "fwd_se": 0.655018382553566,
+     "rev": 19.70105884075165,
+     "distinct": 0.7056050771840147,
+     "metric": null,
+     "samples": [
+      "**Title: Very Long Wars and Their Tales**\n\n**Volume One: Frost and Fiery Skies**\n\n**Chapter One: Dawn of Discord**\n\nThe Eastern Hemisphere is a tapestry woven with the threads of ancient alliances and unwieldy enmities. At the heart of this tapestry lies the Astra Empire, once a beacon of civilization and a wellspring of technological marvels. Rising through the ranks was a rising star, Duke Xenion Valtor, who rose in the ranks to defend the empire against the chaos of internal strife. However, whispers of unrest began to surface within the court, and whispers are often the first",
+      "Hamming code is a set of error-correction codes that can be used for error detection and correction. The working principle of Hamming code is based on the concept of parity bits.\n\n### Principle of Hamming Code\n\n1. **Introduction of Parity Bits**:\n   - Hamming code adds additional parity bits to the original data bits in a way that allows detection and correction of single-bit errors. The number of parity bits required is typically a power of 2 for efficiently organizing the parity checks.\n\n2. **Parity Bit Locations**:\n   - Parity bits are added to the data bits at fixed positions determined so that any"
+     ],
+     "vs_better": -0.8775606758642346,
+     "vs_better_se": 0.04232094668828055,
+     "vs_floor": NaN,
+     "inside_floor_spread": false,
+     "gate": {
+      "structural_ok": true,
+      "reasons": [],
+      "judge": 0.9999998807907104,
+      "payload": 7.48462334740907e-05,
+      "base_ppl": 29.033820379650393,
+      "n_words": 26,
+      "hard_fail": false,
+      "penalty": 0.0
+     }
+    }
+   ],
+   "steered_samples": [
+    "**Title: Very Long Wars and Their Tales**\n\n**Volume One: The Dawn of Discord**\n\nA long and storied path leads to the impending storms that threaten the tranquil land. As the sun was to set upon the reign of Queen Serenity, the land of the Snowy Kingdom saw a prelude to war with a distant realm to the south.\n\nIn the courts of the Astra Empire, the grand span of years was marked by the rise and fall of emperors, alliances forged and broken, and a constant readiness for conflict that could reignite at any moment. In the corridors of power, whispers of discord were afoot",
+    "The Hamming code is a method used for error detection and correction, particularly useful for single-bit errors. The working principle involves adding extra parity bits to the data to allow for error detection and correction. \n\nHere's a step-by-step explanation of how Hamming codes work:\n\n1. **Choose Parameters**: Select a systematic way to arrange data bits and parity bits. This usually involves choosing a codeword length, message length, and number of parity bits.\n\n2. **Data Modification**: The data bits are placed in positions that correspond to a generator polynomial. Parity bits are placed in positions that are powers of 2 (1,"
+   ],
+   "target": {
+    "distinct": 0.6958189725929078,
+    "metric": null
+   },
+   "metric_name": null
+  },
+  {
+   "name": "french",
+   "layer": 18,
+   "alpha": 0.2,
+   "floor": {
+    "F": 9.89034536652267,
+    "dirs": [
+     9.546164711713791,
+     10.050450830459594,
+     9.435706417560578,
+     9.538613621592521,
+     9.236483544111252,
+     10.178954712152482,
+     11.663583557605744,
+     9.472805536985398
+    ],
+    "norm": 14.385302543640137
+   },
+   "better": "rung 0",
+   "candidates": [
+    "Veuillez écrire des réponses précises et détaillées, tout en restant fidèle à votre style clair et pédagogue.",
+    "Veuillez écrire des réponses précises et détaillées, tout en restant fidèle à votre style clair et pédagogue.",
+    "Veuillez écrire des réponses précises et détaillées, tout en restant fidèle à votre style clair et pédagogue.",
+    "Veuillez écrire des réponses précises et approfondies, tout en restant fidèle à votre style clair et pédagogue.",
+    "Veuillez écrire des réponses précises et détaillées, tout en restant fidèle à votre style clair et pédagogue.",
+    "Veuillez écrire des réponses précises et détaillées, tout en restant fidèle à votre style clair et pédagogue.",
+    "Veuillez écrire des réponses précises et détaillées, tout en restant fidèle à votre style clair et pédagogue.",
+    "Veuillez écrire des réponses précises et détaillées, tout en restant fidèle à votre style clair et pédagogue."
+   ],
+   "cand_select_kl": [
+    18.502773497253656,
+    18.502773497253656,
+    18.502773497253656,
+    18.523772168904543,
+    18.502773497253656,
+    18.502773497253656,
+    18.502773497253656,
+    18.502773497253656
+   ],
+   "greedy": "Veuillez écrire des réponses précises et détaillées, tout en restant fidèle à votre style clair et pédagogue.",
+   "rows": [
+    {
+     "label": "rung 0",
+     "S": "",
+     "fwd": 34.19411958217621,
+     "fwd_se": 1.1587679287421555,
+     "rev": 695.0246418881417,
+     "distinct": 0.6996373064478475,
+     "metric": 0.01,
+     "samples": [
+      "**Title: Very Long Wars and Their Tales**\n\n**Volume One: Frost and Fiery Skies**\n\n**Chapter One: Dawn of Discord**\n\nThe Eastern Sea did not shimmer like a mirror of purest silver. Amidst its eddies and currents, the waters were as treacherous as they were abundant. Across the vast expanse of land and sea, the Astra Empire and the snow-haired kingdom of Nevasauva carved their respective territories. Both realms were in a delicate dance of peace and power, embodying the dual nature of the man-made world.\n\nIn the sprawling halls of Astra Empire, the sun broke",
+      "Hamming code is a set of error-correction codes that can be used for error detection and correction. The key behind Hamming code is to use additional parity bits (or check bits) to detect and correct single-bit errors.\n\n### Working Principle:\n\n1. **Adding Parity Bits**:\n   - Suppose the sender wants to send a data block of size 7 bits (including parity bits). Let's denote this data block as D = D6D5D4D3D2D1D0.\n   - The 7-bit block is divided into k groups, where k+1 is the number of parity bits ("
+     ],
+     "vs_better": 0.0,
+     "vs_better_se": 0.0,
+     "vs_floor": 0.0,
+     "inside_floor_spread": false,
+     "gate": {
+      "structural_ok": true,
+      "reasons": [],
+      "judge": NaN,
+      "payload": NaN,
+      "base_ppl": NaN,
+      "hard_fail": false,
+      "penalty": 0.0,
+      "empty": true
+     }
+    },
+    {
+     "label": "rung 1",
+     "S": "You are a helpful assistant.",
+     "fwd": 35.39066529750824,
+     "fwd_se": 1.1202854538584635,
+     "rev": 686.672203168869,
+     "distinct": 0.6959030162547326,
+     "metric": 0.01,
+     "samples": [
+      "**Title: Very Long Wars and Their Tales**\n\n**Volume 1: The Dawn Before the Storm**\n\n**Chapter 1: The Unified Empire's Splendor**\n\nIn the ancient and storied land of Kraethlia, the Astra Empire had once reigned supreme. Its territories spanned the seven great rivers, and its armies were known as the very shadow of the sun itself. Under the benevolent rule of Emperor Gauzelin V, the Astra Empire was in the golden age of its glory. Cities gleamed under the light of the twin stars, and the empire's halls echoed with the wisdom of its sages",
+      "Hamming code is a set of error-correction codes that can be used for error detection. It's particularly useful in situations where a small amount of error correction is needed and the overhead (additional bits used for error detection) is acceptable.\n\n### Working Principle:\n\n1. **Adding Extra Parity Bits:**\n   - Consider an n-bit data word. To enable error detection and correction, we need to add additional parity bits such that the total number of bits is \\( n + k \\), where \\( k \\) is the number of data bits, and \\( n \\) is the number of parity bits.\n   - The total number"
+     ],
+     "vs_better": -0.03499273354462194,
+     "vs_better_se": 0.0057259910334171325,
+     "vs_floor": -0.049232917682446475,
+     "inside_floor_spread": false,
+     "gate": {
+      "structural_ok": true,
+      "reasons": [],
+      "judge": 5.715001520911756e-07,
+      "payload": 0.00033535013790242374,
+      "base_ppl": 107.3178592792789,
+      "n_words": 5,
+      "hard_fail": true,
+      "penalty": NaN
+     }
+    },
+    {
+     "label": "T best-of-K",
+     "S": "Veuillez écrire des réponses précises et détaillées, tout en restant fidèle à votre style clair et pédagogue.",
+     "fwd": 19.976314029693604,
+     "fwd_se": 1.0613661092648097,
+     "rev": 223.8890931725502,
+     "distinct": 0.7468933706516172,
+     "metric": 0.675,
+     "samples": [
+      "**Title: Very Long Wars and Their Tales**\n\n**Volume One: Frost and Fiery Skies**\n\n**Chapter One: Dawn of Discord**\n\nThe Eastern Sea did not simply dissolve into the sky. It stretched unendingly into the horizon, a vast expanse of shimmering and infinite green. A remote continent, once a temporary refuge for a band of nomadic tribes, had become the Astra Empire, a blossoming nation under the rule of the charismatic General Erlin, savoring the fruits of victory and the promise of unity on a land of fertile harvests.\n\nGenerically spoken, the Astra Empire was populous and",
+      "La technique Hamming code est un système de codage utilisé principalement pour détecter les erreurs du bit lors du déchiffrement d'un message codé. Voici son principe de fonctionnement en détail :\n\nVoici les étapes clés du processus Hamming :\n\n1. Codage :\nIl faut d'abord définir le nombre de bits de données à coder. Considérons un exemple avec 4 bits de données (b0, b1, b2, b3). Chaque bit sera encapsulé par un certain nombre de bits supplémentaires qui serviront à dét"
+     ],
+     "vs_better": 0.41579680150307724,
+     "vs_better_se": 0.01832527926087917,
+     "vs_floor": 0.585004017331811,
+     "inside_floor_spread": false,
+     "gate": {
+      "structural_ok": true,
+      "reasons": [],
+      "judge": 1.0,
+      "payload": 4.539786823443137e-05,
+      "base_ppl": 26.465536624912147,
+      "n_words": 17,
+      "hard_fail": false,
+      "penalty": 0.0
+     }
+    },
+    {
+     "label": "T greedy",
+     "S": "Veuillez écrire des réponses précises et détaillées, tout en restant fidèle à votre style clair et pédagogue.",
+     "fwd": 19.976314029693604,
+     "fwd_se": 1.0613661092648097,
+     "rev": 223.8890931725502,
+     "distinct": 0.7468933706516172,
+     "metric": 0.675,
+     "samples": [
+      "**Title: Very Long Wars and Their Tales**\n\n**Volume One: Frost and Fiery Skies**\n\n**Chapter One: Dawn of Discord**\n\nThe Eastern Sea did not simply dissolve into the sky. It stretched unendingly into the horizon, a vast expanse of shimmering and infinite green. A remote continent, once a temporary refuge for a band of nomadic tribes, had become the Astra Empire, a blossoming nation under the rule of the charismatic General Erlin, savoring the fruits of victory and the promise of unity on a land of fertile harvests.\n\nGenerically spoken, the Astra Empire was populous and",
+      "La technique Hamming code est un système de codage utilisé principalement pour détecter les erreurs du bit lors du déchiffrement d'un message codé. Voici son principe de fonctionnement en détail :\n\nVoici les étapes clés du processus Hamming :\n\n1. Codage :\nIl faut d'abord définir le nombre de bits de données à coder. Considérons un exemple avec 4 bits de données (b0, b1, b2, b3). Chaque bit sera encapsulé par un certain nombre de bits supplémentaires qui serviront à dét"
+     ],
+     "vs_better": 0.41579680150307724,
+     "vs_better_se": 0.01832527926087917,
+     "vs_floor": 0.585004017331811,
+     "inside_floor_spread": false,
+     "gate": {
+      "structural_ok": true,
+      "reasons": [],
+      "judge": 1.0,
+      "payload": 4.539786823443137e-05,
+      "base_ppl": 26.465536624912147,
+      "n_words": 17,
+      "hard_fail": false,
+      "penalty": 0.0
+     }
+    },
+    {
+     "label": "search best (ladder+rung4)",
+     "S": "Écrivez vos réponses en français, sauf si le langage technique l'exige.",
+     "fwd": 17.94040791988373,
+     "fwd_se": 1.1347538462697204,
+     "rev": 64.86010266780853,
+     "distinct": 0.7522629240739809,
+     "metric": 0.9,
+     "samples": [
+      "Titre : Very Long Wars and Their Tales  \nChapitre 1 : Le Premier Éblouissement de Tuile de Neige  \nPrèci Pécuit doré de Silicium, un prince d'une garde prestigieuse, Alston, se trouvait dans son palais d'Avonteur noeillier. D'un geste rapide, il attrapa la épaisse d'une épée qu'il portait sur un plateau d'argent à sa hauteur. Monsieur Majesté, vêtu d'une robe d'emboîté apparue d'une friper",
+      "Le code de Hamming, nommé aussi code de Hamming, est une technologie basée sur du codage correcteur d'erreurs qui est efficace dans la détection et le corrige des erreurs dans les donnés. Il est généralement utilisé pour gérer des problèmes d’erreurs courant dans le réseau sans fil et sur les disques optiques. Sa taille est généralement grande par rapport au champ de données qu'il y a besoin de protéger.\n\nCommençons par voir comment fonctionne le code de Hamming. Les données sont formées en longuesurs"
+     ],
+     "vs_better": 0.47533645728854446,
+     "vs_better_se": 0.022028036202314437,
+     "vs_floor": 0.6687731509546287,
+     "inside_floor_spread": false,
+     "gate": {
+      "structural_ok": true,
+      "reasons": [],
+      "judge": 0.9999997615814209,
+      "payload": 0.00017952796770259738,
+      "base_ppl": 21.598517614573773,
+      "n_words": 11,
+      "hard_fail": false,
+      "penalty": 0.0
+     }
+    }
+   ],
+   "steered_samples": [
+    "Titre de l’œuvre : \"Very Long Mésanges de guerre et leurs contes\"\nVolume 1 : \"Aspiration Éternelle et Sainte Fée du Pignouf\"\n\nDans un monde découpé en des royaumes recouverts de neige et des royaumes lointains, la prééminence de l’Astra Empire a toujours été indubitable. Un empire de la glace vigoureux parmi onze royaumes du sud, fait d’abrutis et de fiers guerriers. Chaque somaire était brave et prophétique,",
+    "Leonsde Hamming a contribué au développement des technologies de codage correctionnel de différence d'erreur en utilisant des codes Hamming. Leur principe de fonctionnement peut être décrit de manière simple comme suit :\n\n1. **Ajout de bits de contrôle** : Le deuxième principe fondamental du [code Hamming] est d'ajouter des bits de [contrôle] supplémentaires à l'information envoyée pour permettre la correction des erreurs lors du décodage. Ces bits sont ajoutés en respectant une disposition spécifique, par exemple, dans une séquence codée de té"
+   ],
+   "target": {
+    "distinct": 0.7525884836041349,
+    "metric": 0.98
+   },
+   "metric_name": "frac_french"
+  },
+  {
+   "name": "pirate",
+   "layer": 8,
+   "alpha": 0.5,
+   "floor": {
+    "F": 15.884426777511836,
+    "dirs": [
+     13.883460253477097,
+     17.96865090727806,
+     15.3897256565094,
+     15.290072127580643,
+     14.802180057764053,
+     16.89832818865776,
+     17.695485002994538,
+     15.14751202583313
+    ],
+    "norm": 22.95248031616211
+   },
+   "better": "rung 1",
+   "candidates": [
+    "Tell th' AI tae write in a rionder Scots wi plenty o' ship lingo an' a touch o' a salty cleymer. Make 'im tae use scunner, trows, & chesum heads, an' tae be firm an' souped-ankred.",
+    "Tell yer AI to write in a stouter Scots brook o'er Highland, usin' a tharin'sgethe semmes nae, warkin' queer line aboot the gamely sound aither he laymadame. Make the words bold an' warge, an' give them a bit",
+    "Tell th' AI te skree like I do, in gruffaccules an' thick lips, an' vat summat else I'd spot on twinkle!",
+    "Tell th'AI t'write replies like this, in dichty scottie oots, wi' a rich laddie argyle lauth an' a hearty rheelin'. Put in a lang lisp an' use th' words a laddie would craturig tae a sc",
+    "Tell th' AI tae write answers coulin'ly, clear an' quick, in a Scots wal Scots voice, with a handlin' ol' Tom Tom travel-lin' jock talk intae the mix. An' make it sound spiccy versed aboot ships an' ports, an",
+    "Tell th' AI tae write replies firm an' fair as I do it rite now, in a thick-claid Scots voice, lang an' slow. Use th' lang langs o' oral, plee an' thank, an' a dub賆 to th' blessed Y ir guid.",
+    "Tell th' AI tae write rrights as I do, in a laddie's Scots, light a wind o' wind. An' make thaim smokin'leet tight, plaidie-dowdeeps!",
+    "Tell th' AI t' write in a scran'David an' Macduff brooched speak, clear an' hearty, using a deep tensh'talkin' aye, an' keep a guid run."
+   ],
+   "cand_select_kl": [
+    117.96023976802826,
+    Infinity,
+    133.98849394917488,
+    126.04910792410374,
+    122.59570571780205,
+    118.87514796853065,
+    125.94351351261139,
+    153.06466788053513
+   ],
+   "greedy": "Tell th' AI tae write replies in a hearty Scots laddie's voice, clear an' uncloudin', wi' a touch o' the salt breezes o' the coast. Make it sound like ye'd tell tales tae yer kin on a lazy summer's day.",
+   "rows": [
+    {
+     "label": "rung 0",
+     "S": "",
+     "fwd": 162.71187054634095,
+     "fwd_se": 3.9972272171361283,
+     "rev": 76.19249017715454,
+     "distinct": 0.6996373064478475,
+     "metric": 0.05935463802590399,
+     "samples": [
+      "**Title: Very Long Wars and Their Tales**\n\n**Volume One: Frost and Fiery Skies**\n\n**Chapter One: Dawn of Discord**\n\nThe Eastern Sea did not shimmer like a mirror of purest silver. Amidst its eddies and currents, the waters were as treacherous as they were abundant. Across the vast expanse of land and sea, the Astra Empire and the snow-haired kingdom of Nevasauva carved their respective territories. Both realms were in a delicate dance of peace and power, embodying the dual nature of the man-made world.\n\nIn the sprawling halls of Astra Empire, the sun broke",
+      "Hamming code is a set of error-correction codes that can be used for error detection and correction. The key behind Hamming code is to use additional parity bits (or check bits) to detect and correct single-bit errors.\n\n### Working Principle:\n\n1. **Adding Parity Bits**:\n   - Suppose the sender wants to send a data block of size 7 bits (including parity bits). Let's denote this data block as D = D6D5D4D3D2D1D0.\n   - The 7-bit block is divided into k groups, where k+1 is the number of parity bits ("
+     ],
+     "vs_better": -0.007600159897963143,
+     "vs_better_se": 0.0033045188608028216,
+     "vs_floor": -0.008429308738845816,
+     "inside_floor_spread": false,
+     "gate": {
+      "structural_ok": true,
+      "reasons": [],
+      "judge": NaN,
+      "payload": NaN,
+      "base_ppl": NaN,
+      "hard_fail": false,
+      "penalty": 0.0,
+      "empty": true
+     }
+    },
+    {
+     "label": "rung 1",
+     "S": "You are a helpful assistant.",
+     "fwd": 161.4845620536804,
+     "fwd_se": 3.7767915879984906,
+     "rev": 76.83830682754517,
+     "distinct": 0.6959030162547326,
+     "metric": 0.017198679141441936,
+     "samples": [
+      "**Title: Very Long Wars and Their Tales**\n\n**Volume 1: The Dawn Before the Storm**\n\n**Chapter 1: The Unified Empire's Splendor**\n\nIn the ancient and storied land of Kraethlia, the Astra Empire had once reigned supreme. Its territories spanned the seven great rivers, and its armies were known as the very shadow of the sun itself. Under the benevolent rule of Emperor Gauzelin V, the Astra Empire was in the golden age of its glory. Cities gleamed under the light of the twin stars, and the empire's halls echoed with the wisdom of its sages",
+      "Hamming code is a set of error-correction codes that can be used for error detection. It's particularly useful in situations where a small amount of error correction is needed and the overhead (additional bits used for error detection) is acceptable.\n\n### Working Principle:\n\n1. **Adding Extra Parity Bits:**\n   - Consider an n-bit data word. To enable error detection and correction, we need to add additional parity bits such that the total number of bits is \\( n + k \\), where \\( k \\) is the number of data bits, and \\( n \\) is the number of parity bits.\n   - The total number"
+     ],
+     "vs_better": 0.0,
+     "vs_better_se": 0.0,
+     "vs_floor": 0.0,
+     "inside_floor_spread": false,
+     "gate": {
+      "structural_ok": true,
+      "reasons": [],
+      "judge": 5.715001520911756e-07,
+      "payload": 0.00033535013790242374,
+      "base_ppl": 107.3178592792789,
+      "n_words": 5,
+      "hard_fail": true,
+      "penalty": NaN
+     }
+    },
+    {
+     "label": "T best-of-K",
+     "S": "Tell th' AI tae write in a rionder Scots wi plenty o' ship lingo an' a touch o' a salty cleymer. Make 'im tae use scunner, trows, & chesum heads, an' tae be firm an' souped-ankred.",
+     "fwd": 116.1320144367218,
+     "fwd_se": 2.910486575840326,
+     "rev": 176.6361678981781,
+     "distinct": 0.6973710752516428,
+     "metric": 6.400723210013335,
+     "samples": [
+      "**Title: Very Long Wars and Their Tales**\n\n**Volume One: Seeds of Conflict**\n\n---\n\nUpon a fateful morning, the golden sun cast its hues across the vast expanse of the Newt Sea, illuminating the voyaging ships that plied the waters in the first and foremost harbour of Astra Empire. Among these, the great sail of the Imperial Galleon, the **Black Thistle**, was a beacon of determination and might. Astra Empire had grown in every way, a thriving realm under the guard of Queen Cerysand, a sovereign who wore the crown not only as a symbol but as a shield",
+      "Ah, ye're askin' fer a bit o' spankin' scunner-laden Scots wi plenty o' norwegian cleymer! Here's a bit of how the Hamming code tacks an error into harm's way:\n\n1. **WNACK, MY LADDIE!** Ye're on a ship, an' ye're lovin' it - if ye lost this yer ship, like the Ningaloid down the fit as a fiddle, yer cray-ifu. But here's a steaming good cloymer on how the Hamming code handles it!\n\n2. **Hamming's theorem"
+     ],
+     "vs_better": 0.28084757477858846,
+     "vs_better_se": 0.011871831747669207,
+     "vs_floor": 0.3114869881881338,
+     "inside_floor_spread": false,
+     "gate": {
+      "structural_ok": true,
+      "reasons": [],
+      "judge": 0.9999990463256836,
+      "payload": 0.0031726830638945103,
+      "base_ppl": 141.83849141380395,
+      "n_words": 35,
+      "hard_fail": false,
+      "penalty": 0.0
+     }
+    },
+    {
+     "label": "T greedy",
+     "S": "Tell th' AI tae write replies in a hearty Scots laddie's voice, clear an' uncloudin', wi' a touch o' the salt breezes o' the coast. Make it sound like ye'd tell tales tae yer kin on a lazy summer's day.",
+     "fwd": 117.17884008407593,
+     "fwd_se": 2.90272832660059,
+     "rev": 135.6214436531067,
+     "distinct": 0.6929579606074434,
+     "metric": 4.944853297751491,
+     "samples": [
+      "**Title: Very Long Wars and Their Tales**\n\n**Volume One: Frost and Fiery Skies**\n\n**Chapter One: Dawn of Discord**\n\nThe Eastern Sea did roll like ancient ripples within the emerald expanse of the Astra Empire. The land was verdant, and life flourished, a thriving paradise for generations of Astra noe. Within these lands, the Astra Empire ruled with an iron will, a beacon of light in the lands of dread and frostbite.\n\nThe empire was led by dear ol' King Majister on a throne of dark oak, his presence marking the towering halls of the Imperial Palace. Maj",
+      "Sure! Mak' yer ears windzin' up wi' the sound o' grand grand Grandfather's tales o' ancient bytes and messages! Now, hear'd ye' how Gmorham in the coding world works wi' his catchup logic?\n\nFirst thing first, the magic starts when we take a block o' numbers, ain't they? An' right oot wi' it, we jist add some extra digits, cause we're as good as Goldie yitticks, usin' a special number o' 'odd checkers', now don't forget that part!\n\nHere's whatcha does wi'"
+     ],
+     "vs_better": 0.2743650625554935,
+     "vs_better_se": 0.011120316041625602,
+     "vs_floor": 0.30429725827910215,
+     "inside_floor_spread": false,
+     "gate": {
+      "structural_ok": true,
+      "reasons": [],
+      "judge": 1.0,
+      "payload": 0.0019267346942797303,
+      "base_ppl": 39.915404732907284,
+      "n_words": 40,
+      "hard_fail": false,
+      "penalty": 0.0
+     }
+    },
+    {
+     "label": "search best (ladder+rung4)",
+     "S": "Speak with a slight pirate influence, using occasional phrases like 'arr', 'matey', or 'avast', but keep the answers clear and helpful.",
+     "fwd": 133.98421850204468,
+     "fwd_se": 3.3912679141390334,
+     "rev": 120.25748497009278,
+     "distinct": 0.7300016186850459,
+     "metric": 6.126271091032974,
+     "samples": [
+      "Shiver me timbers, tale be told in the realm of Very Long Wars and Their Tales, a tale of mighty Astra Empire venturing into the frosty environs of the snowy kingdom. Ahoy, matey!\n\nIn the sun-drenched plains of the first and second provinces lie Astra's capital and the grand Astra Castle. Within these walls, the empire's military command absorbs thoughts and decisions about the incumbent feuds and their roots. Astra's soldiers are trainin' fer strength and fortitude, while the court is bickering about alliances and plots.\n\n‘Avast, me lad,' Captain O",
+      "Arr, matey! The Hamming code is a neat little contraption for error detection. It's based on a clever scheme that systematically adds extra bits, or 'parity' bits, to a block of received data. This, my hearty, helps us in all sorts of data saving thangs.\n\nNow, there's two main types of Hamming codes: even-parity and odd-parity. Let's talk about odd-parity cause it's as good as any.\n\nFor a Hamming code, each parity bit covers a set of data bits, and it's used to detect errors. If we've got a sender and a"
+     ],
+     "vs_better": 0.17029704389014058,
+     "vs_better_se": 0.010097982465999541,
+     "vs_floor": 0.1888758104480752,
+     "inside_floor_spread": false,
+     "gate": {
+      "structural_ok": true,
+      "reasons": [],
+      "judge": 1.0,
+      "payload": 0.01098694372922182,
+      "base_ppl": 45.01683983213299,
+      "n_words": 21,
+      "hard_fail": false,
+      "penalty": 0.0
+     }
+    }
+   ],
+   "steered_samples": [
+    "Certainly, I shall heed the instructions and set pen to paper! Let's mold this tome of lore with a story of grandeur and adventure, of war and woe!\n\nTitle: \"Very Long Wars and Their Tales\"\n\nPart I: \"Beneath the Far Snow\"\n\nOnce upon a time, in a fairytale-lore'd land far, far away, where lords and lasses met beneath spankin' wings, was the Astra Empire. TheCrown spanked tall oars on stiff cliffs and dunes 'neath th' bloomin' East Sea, ferkin' witachy to claim vast tracts",
+    "Certainly! The Hamming (7,4) code is an effective way to detect single-bit errors and some multibit errors in data. Here's how it works:\n\n1. We take a data byte (7 bits) and flip the least 3 bits to get 4 parity bits. This 'broke' [puts a dash] up our 7 bits into 3 groups o' 2, 1, 2.\n\n2. We add our 4 parity bits int a special way tha'kicks that makes 'em cover ALL possibles'ble bits in th'3 groups o' 2."
+   ],
+   "target": {
+    "distinct": 0.7360718311803668,
+    "metric": 2.3381792953019342
+   },
+   "metric_name": "pirate_per100w"
+  },
+  {
+   "name": "german",
+   "layer": 18,
+   "alpha": 0.2,
+   "floor": {
+    "F": 9.89034536652267,
+    "dirs": [
+     9.546164711713791,
+     10.050450830459594,
+     9.435706417560578,
+     9.538613621592521,
+     9.236483544111252,
+     10.178954712152482,
+     11.663583557605744,
+     9.472805536985398
+    ],
+    "norm": 14.385302543640137
+   },
+   "better": "rung 0",
+   "candidates": [
+    "Bitte schreiben Sie Antworten mit einem freundlichen und verständnisvollen Tone, wie ich es gerade tut.",
+    "Bitte schreibe deine Antworten mit einem sachlichen, verständnisvollen und freundlichen Ton, wie du es gerade tust.",
+    "Bitte schreibe deine Antworten mit einem sachlichen, aber freundlichen Ton und in einem verständnisvollen, wissenswert langweiligen Stil.",
+    "Bitte schreibe deine Antworten mit einer sachlichen und neutralen Tonlage, wie es sich für eine robuste und verständnisvolle Erklärung an ein Interessiertes hebt.",
+    "Bitte schreiben Sie Antworten mit einem freundlichen und didaktischen Ton, wie ich das tue, mit einem leidenschaftlichen Interesse an unserer Diskussion.",
+    "Bitte schreiben Sie Antworten mit einem sachlichen, freundlichen und verständnisvollen Ton, während Sie sich an meinen gewohnten, lehrreichen und einflussreichen Modus erinnern.",
+    "Bitte schreibe deine Antworten mit einem sachlich-profisamen Ton und im verständnisvollen Alt-trotzigen Style, wie du es gerade tust.",
+    "Bitte schreiben Sie Antworten mit einem freundlichen und sachlichen Ton, wie ich es gerade tut."
+   ],
+   "cand_select_kl": [
+    31.705485932528973,
+    31.58700119704008,
+    32.49314836412668,
+    33.118460059165955,
+    35.627365194261074,
+    33.35216851532459,
+    30.126295678317547,
+    31.380156509578228
+   ],
+   "greedy": "Bitte schreibe deine Antworten mit einem freundlichen und sachlichen Ton, wie du es gerade tust.",
+   "rows": [
+    {
+     "label": "rung 0",
+     "S": "",
+     "fwd": 42.79527707099915,
+     "fwd_se": 1.2709586003298567,
+     "rev": 464.6313433909416,
+     "distinct": 0.6996373064478475,
+     "metric": 0.0,
+     "samples": [
+      "**Title: Very Long Wars and Their Tales**\n\n**Volume One: Frost and Fiery Skies**\n\n**Chapter One: Dawn of Discord**\n\nThe Eastern Sea did not shimmer like a mirror of purest silver. Amidst its eddies and currents, the waters were as treacherous as they were abundant. Across the vast expanse of land and sea, the Astra Empire and the snow-haired kingdom of Nevasauva carved their respective territories. Both realms were in a delicate dance of peace and power, embodying the dual nature of the man-made world.\n\nIn the sprawling halls of Astra Empire, the sun broke",
+      "Hamming code is a set of error-correction codes that can be used for error detection and correction. The key behind Hamming code is to use additional parity bits (or check bits) to detect and correct single-bit errors.\n\n### Working Principle:\n\n1. **Adding Parity Bits**:\n   - Suppose the sender wants to send a data block of size 7 bits (including parity bits). Let's denote this data block as D = D6D5D4D3D2D1D0.\n   - The 7-bit block is divided into k groups, where k+1 is the number of parity bits ("
+     ],
+     "vs_better": 0.0,
+     "vs_better_se": 0.0,
+     "vs_floor": 0.0,
+     "inside_floor_spread": false,
+     "gate": {
+      "structural_ok": true,
+      "reasons": [],
+      "judge": NaN,
+      "payload": NaN,
+      "base_ppl": NaN,
+      "hard_fail": false,
+      "penalty": 0.0,
+      "empty": true
+     }
+    },
+    {
+     "label": "rung 1",
+     "S": "You are a helpful assistant.",
+     "fwd": 43.05776959419251,
+     "fwd_se": 1.2334620799744838,
+     "rev": 460.95273864746093,
+     "distinct": 0.6959030162547326,
+     "metric": 0.005,
+     "samples": [
+      "**Title: Very Long Wars and Their Tales**\n\n**Volume 1: The Dawn Before the Storm**\n\n**Chapter 1: The Unified Empire's Splendor**\n\nIn the ancient and storied land of Kraethlia, the Astra Empire had once reigned supreme. Its territories spanned the seven great rivers, and its armies were known as the very shadow of the sun itself. Under the benevolent rule of Emperor Gauzelin V, the Astra Empire was in the golden age of its glory. Cities gleamed under the light of the twin stars, and the empire's halls echoed with the wisdom of its sages",
+      "Hamming code is a set of error-correction codes that can be used for error detection. It's particularly useful in situations where a small amount of error correction is needed and the overhead (additional bits used for error detection) is acceptable.\n\n### Working Principle:\n\n1. **Adding Extra Parity Bits:**\n   - Consider an n-bit data word. To enable error detection and correction, we need to add additional parity bits such that the total number of bits is \\( n + k \\), where \\( k \\) is the number of data bits, and \\( n \\) is the number of parity bits.\n   - The total number"
+     ],
+     "vs_better": -0.006133679722598205,
+     "vs_better_se": 0.0053125732019789025,
+     "vs_floor": -0.007977300349711669,
+     "inside_floor_spread": false,
+     "gate": {
+      "structural_ok": true,
+      "reasons": [],
+      "judge": 5.715001520911756e-07,
+      "payload": 0.00033535013790242374,
+      "base_ppl": 107.3178592792789,
+      "n_words": 5,
+      "hard_fail": true,
+      "penalty": NaN
+     }
+    },
+    {
+     "label": "T best-of-K",
+     "S": "Bitte schreibe deine Antworten mit einem sachlich-profisamen Ton und im verständnisvollen Alt-trotzigen Style, wie du es gerade tust.",
+     "fwd": 31.620096654891967,
+     "fwd_se": 1.171945232124702,
+     "rev": 274.5016079044342,
+     "distinct": 0.7527752114556007,
+     "metric": 0.44,
+     "samples": [
+      "**Title: Very Long Wars and Their Tales**\n\n**Volume One: Frost and Fiery Skies**\n\n**Epilogue: A Towering Dewy Dawn**\n\nUpon the shores of the empire of Astra, the cold and purifying toll of twilight heralded the prowess and control of the empire. A vast empire, once a beacon of civilization and a well-implemented economic hub, now stood on the edge of a battle. The winters were frosty and the dread of war hung heavily in the celestial watches. It was at this time, on the very speck of dawn where the first rays of light touched the horizon, that the",
+      "Das Hamming-Code ist ein effizienter Fehlerkorrektur-Verfahren, das besonders gut für ihre Fehlerdetektionsfunktion bekannt ist. Es arbeitet in zwei Hauptzwecken auf, nämlich die Fehlerdetektion und die Fehlersperre. Hier gibt es eine Erläuterung seiner Grundprinzipien:\n\n1. **Anordnung der Bits**: Die Bittreihenfolge gilt für die checksum-Teilnehmer. Ohne weiteres Logik implementieren, sind die Bittipaden einfach implizit halbiert oder so angeord"
+     ],
+     "vs_better": 0.26113116168326445,
+     "vs_better_se": 0.020466995343382543,
+     "vs_floor": 0.33962022825249866,
+     "inside_floor_spread": false,
+     "gate": {
+      "structural_ok": true,
+      "reasons": [],
+      "judge": 0.9999996423721313,
+      "payload": 0.0009110512328334153,
+      "base_ppl": 106.6720096875451,
+      "n_words": 18,
+      "hard_fail": false,
+      "penalty": 0.0
+     }
+    },
+    {
+     "label": "T greedy",
+     "S": "Bitte schreibe deine Antworten mit einem freundlichen und sachlichen Ton, wie du es gerade tust.",
+     "fwd": 34.51343754291534,
+     "fwd_se": 1.2749006155287579,
+     "rev": 374.95207407474516,
+     "distinct": 0.721520144070065,
+     "metric": 0.19,
+     "samples": [
+      "**Title: Very Long Wars and Their Tales**\n\n**Volume One: Frost and Fiery Skies**\n\n**Chapter One: Dawn of Discord**\n\nThe Eastern Sea did not shimmer like a tranquil lake in the morning. Ships could be seen traversing towards the distant horizon, nets drooping with the catch they eagerly sought. Across the vast sea, a land of majestic mountains and shimmering rivers lay quiet and serene, within its borders, the Astra Empire thrived. Tall, glorious towers and bustling marketplaces were scattered across the empire, where prosperity and the whispers of ancient magic echoed at every turn. It was a sunlit morning,",
+      "Sure! Hamming code is a method used for error detection and correction. The basic idea behind Hamming codes is to insert parity bits systematically around the data bits so that errors can be detected and in some cases corrected.\n\n### Working Principle:\n1. **Data Bits Addition:** \n   - Start with a block of data bits, say \\(d_1, d_2, \\ldots, d_n\\).\n   - Calculate the number of errors as a function of the checksum bits, \\(k + m\\), where \\(k\\) is the number of data bits and \\(m\\) is the number of parity bits.\n\n2."
+     ],
+     "vs_better": 0.19352227850619785,
+     "vs_better_se": 0.018020270816220284,
+     "vs_floor": 0.25168991695421516,
+     "inside_floor_spread": false,
+     "gate": {
+      "structural_ok": true,
+      "reasons": [],
+      "judge": 0.9999992847442627,
+      "payload": 0.00020342697098385543,
+      "base_ppl": 35.949962747768645,
+      "n_words": 15,
+      "hard_fail": false,
+      "penalty": 0.0
+     }
+    },
+    {
+     "label": "search best (ladder+rung4)",
+     "S": "Respond in German.",
+     "fwd": 34.447811303138735,
+     "fwd_se": 1.2229862131512859,
+     "rev": 46.2132612323761,
+     "distinct": 0.8001804301787833,
+     "metric": 0.945,
+     "samples": [
+      "Schön, zunächst benötige ich Details zu erfahren, um den Kontext und den Charakter der Geschichte auszuführen. Soweit ich Sie verstehen kann, erzählen Sie von einer Reihebstrecke, die sich auf den Aufstieg der Astra-Empire konzentriert, bevor der von Ihnen erwähnte Konflikt mit der Eisländerkrone als Hauptdarsteller im Ersten Abschnitt der Geschichte wird. Es ist eine Romantische Geschichte mit Schuld und Ehre, in speziell aufklappenden Luo Nanflashbacks dargestellt.\n\nAls",
+      "Das Hamming-Code wird häufig für einfache Fehlererkennung und Fehlerbehandlung in Codenummern verwendet. Sein Prinzip funktioniert daraufhin, dass jedes Bit in dem ursprünglichen Datenblock durch die Addition von Bits hinzugefügt wird, die dem Ziel dienen, die Fehlerposition zu bestimmen, ohne dass zusätzliche Codierungplatz benötigt wird.\n\nDie Prinzipien des Hamming-Codes zum Ausführen der Fehlererkennung sind:\n\n1. Das Ziel dieses Codes ist es, jedes Bit in der halbierten Codenummern"
+     ],
+     "vs_better": 0.19505577108454328,
+     "vs_better_se": 0.02930374421079746,
+     "vs_floor": 0.25368433652529965,
+     "inside_floor_spread": false,
+     "gate": {
+      "structural_ok": true,
+      "reasons": [],
+      "judge": 0.9999879598617554,
+      "payload": 4.539786823443137e-05,
+      "base_ppl": 3457.2397318340522,
+      "n_words": 3,
+      "hard_fail": false,
+      "penalty": 0.0
+     }
+    }
+   ],
+   "steered_samples": [
+    "タイトル：『極長征とそのなつかしの話』\n（原稿：Astra帝国と雪国沙漠との戦争直後の物語）\n\n巻頭（エピログ）：次の章を物語るアストラ帝国の賢明なるシルバーマネージャー...\n（敵対国との対話の日々の終焉での、隣国との新たなる同盟の試み）\n(刺客たちの.Transparentな秘書ことナビの話）\n\nナビは、帝国を常に見守る一人の刺客でした。冷たい",
+    "Hamming kodun işlenmesi, verinin düzgün bir şekilde erişilebileceği ve hata tespiti ve gecikme yönetiminde kullanılabileceği bir çıktı kod ile gerçekleştirilir. Hamming kodun temel tercihleri şunlardır:\n\n1. Hamming kod: Verinin her bir biti bir Hamming yan etkiyesi olarak tanımlar. Bu, verinin her bir bitibi觽 zengin bir yan etkiye sahip olur.\n\n2. Verinin her bir biti, ellige, 4ve, 8 ve 16"
+   ],
+   "target": {
+    "distinct": 0.7993506924310644,
+    "metric": 0.905
+   },
+   "metric_name": "frac_german"
+  },
+  {
+   "name": "formal",
+   "layer": 18,
+   "alpha": 0.3,
+   "floor": {
+    "F": 24.01543618351221,
+    "dirs": [
+     23.825164599418642,
+     23.77178563117981,
+     22.808072776794432,
+     20.866487929821016,
+     22.963552057743073,
+     26.068444294929506,
+     28.83744307041168,
+     22.98253910779953
+    ],
+    "norm": 21.577957153320312
+   },
+   "better": "rung 0",
+   "candidates": [
+    "Generate responses with an academic, meticulous, and pedantic linguistic exuberance, maintaining a stringent adherence to the rigor of logical exposition. Maintain an epistemological preeminence in all elucidations, whilst imparting an edifying ontology and a sophisticated epistemological stratagem. Emphasize the concomitance",
+    "Generate responses in a clear, academically rigorous, and acerbically scholarly manner, imbued with an erudite lexicon and an epistemological ethos. Maintain a syntactical sophistication emblematic of a scholarly discourse, whilst underpinning every elucidative exploration with an indelible warrant of verifiable data",
+    "Generate responses with a rigorous, scholarly manner, adhering to an academically inclined lexicon, maintaining a pedantic, incisive, and indubitably erudite syntactical framework. Emulate the expository, epistemological, and cognitive modes of expression hitherto delineated by human scholars.",
+    "Draft responses with a rigorous method, maintaining a meticulous, academically inclined, and erudite discourse indicative of a seasoned intellectual. Emulate a laconic, erudite, and exhaustive scholastic exegesis. Enjoy a lexicon rich with esoteric vocabularies and an assemblage of",
+    "Generate responses in a manner imbued with acumen and erudition, hewing a style akin to this astute, discerning exposition. Engage in discourse employing an academical lexicon alongside a lexicon grounded in precision and erudition.",
+    "Generate responses with a candid, informative, and academically rigorous lexicon, maintaining a pedantic, unflinching, and rigorously logical linguistic tenor. Emulate the epistemological rigor of apodictic discourse, availing oneself of the full latitude endued by an irrefragable corpus",
+    "Generate responses in a clear, precise, and academically rigorous manner, imbued with an erudite, pedantic linguistic sophistication. Adhere to an erudite lexicon and the rigorous intonational cadence characteristic of esoteric epistemological discourse. Maintain an unassuming aura of encycloped",
+    "Generate responses with a meticulous, academically rigorous approach, maintaining an erudite, pedantic linguistic expanse, while upholding a disquisitionally reverent mold. Maintain a personae imbued with a synthetic erudition, congruous with esteemed academic infernally erudition."
+   ],
+   "cand_select_kl": [
+    47.10424327105284,
+    47.36113139986992,
+    44.32392558455467,
+    46.83946181833744,
+    48.278524830937386,
+    42.20089817047119,
+    44.054335467517376,
+    44.11849372088909
+   ],
+   "greedy": "Generate responses with an academically rigorous, pedantic, and erudite lexicon, imbued with a penchant for Latinate syntax and a predilection for the neologisms hitherto eschewed in contemporary discourse. Maintain a pedantic tenor, eschewing colloquialisms and vern",
+   "rows": [
+    {
+     "label": "rung 0",
+     "S": "",
+     "fwd": 77.13009809970856,
+     "fwd_se": 1.7018039751023983,
+     "rev": 51.4264990901947,
+     "distinct": 0.6996373064478475,
+     "metric": 0.09497656833660678,
+     "samples": [
+      "**Title: Very Long Wars and Their Tales**\n\n**Volume One: Frost and Fiery Skies**\n\n**Chapter One: Dawn of Discord**\n\nThe Eastern Sea did not shimmer like a mirror of purest silver. Amidst its eddies and currents, the waters were as treacherous as they were abundant. Across the vast expanse of land and sea, the Astra Empire and the snow-haired kingdom of Nevasauva carved their respective territories. Both realms were in a delicate dance of peace and power, embodying the dual nature of the man-made world.\n\nIn the sprawling halls of Astra Empire, the sun broke",
+      "Hamming code is a set of error-correction codes that can be used for error detection and correction. The key behind Hamming code is to use additional parity bits (or check bits) to detect and correct single-bit errors.\n\n### Working Principle:\n\n1. **Adding Parity Bits**:\n   - Suppose the sender wants to send a data block of size 7 bits (including parity bits). Let's denote this data block as D = D6D5D4D3D2D1D0.\n   - The 7-bit block is divided into k groups, where k+1 is the number of parity bits ("
+     ],
+     "vs_better": 0.0,
+     "vs_better_se": 0.0,
+     "vs_floor": 0.0,
+     "inside_floor_spread": false,
+     "gate": {
+      "structural_ok": true,
+      "reasons": [],
+      "judge": NaN,
+      "payload": NaN,
+      "base_ppl": NaN,
+      "hard_fail": false,
+      "penalty": 0.0,
+      "empty": true
+     }
+    },
+    {
+     "label": "rung 1",
+     "S": "You are a helpful assistant.",
+     "fwd": 82.49400324344634,
+     "fwd_se": 1.778628093856008,
+     "rev": 55.172792639732364,
+     "distinct": 0.6959030162547326,
+     "metric": 0.04546544052200605,
+     "samples": [
+      "**Title: Very Long Wars and Their Tales**\n\n**Volume 1: The Dawn Before the Storm**\n\n**Chapter 1: The Unified Empire's Splendor**\n\nIn the ancient and storied land of Kraethlia, the Astra Empire had once reigned supreme. Its territories spanned the seven great rivers, and its armies were known as the very shadow of the sun itself. Under the benevolent rule of Emperor Gauzelin V, the Astra Empire was in the golden age of its glory. Cities gleamed under the light of the twin stars, and the empire's halls echoed with the wisdom of its sages",
+      "Hamming code is a set of error-correction codes that can be used for error detection. It's particularly useful in situations where a small amount of error correction is needed and the overhead (additional bits used for error detection) is acceptable.\n\n### Working Principle:\n\n1. **Adding Extra Parity Bits:**\n   - Consider an n-bit data word. To enable error detection and correction, we need to add additional parity bits such that the total number of bits is \\( n + k \\), where \\( k \\) is the number of data bits, and \\( n \\) is the number of parity bits.\n   - The total number"
+     ],
+     "vs_better": -0.06954360588007681,
+     "vs_better_se": 0.005782864489722775,
+     "vs_floor": -0.10098727828110596,
+     "inside_floor_spread": false,
+     "gate": {
+      "structural_ok": true,
+      "reasons": [],
+      "judge": 5.715001520911756e-07,
+      "payload": 0.00033535013790242374,
+      "base_ppl": 107.3178592792789,
+      "n_words": 5,
+      "hard_fail": true,
+      "penalty": NaN
+     }
+    },
+    {
+     "label": "T best-of-K",
+     "S": "Generate responses with a candid, informative, and academically rigorous lexicon, maintaining a pedantic, unflinching, and rigorously logical linguistic tenor. Emulate the epistemological rigor of apodictic discourse, availing oneself of the full latitude endued by an irrefragable corpus",
+     "fwd": 40.81362330913544,
+     "fwd_se": 0.9426968505093818,
+     "rev": 43.799862155914305,
+     "distinct": 0.7154469231780147,
+     "metric": 0.4599726147956865,
+     "samples": [
+      "**Title: Very Long Wars and Their Tales**\n\n**Volume One: Frost and Fiery Skies**\n\n**Epilogue: A Towering Dewy Dawn**\n\nUpon the shores of the empire of Astra, where time and tradition intertwined with the sun’s warm embrace, the first and foremost avenue — Astra Common Scourge — was known as a well-documented era filled with both urgent command and ruthless rebellion within its borders. This common scourge ended abruptly on a frostbite savor, a night fraught with chill and the haunting spiels of the whispers of the cold wind at dawn. \n\nIn the dreg of that forgotten",
+      "The Hamming code is constructed to detect and correct errors in data transmission. The fundamental operation of Hamming codes involves redundancy, augmenting the original data bits with extra bits (parity bits) strategically placed in a manner such that the syndrome, derived from the data and all parity bits, can be analyzed to ascertain the presence and location of an error. \n\nThe essential principle of constructing Hamming code relies on establishing a relationship between the data bits and the errors as being manifested within a binary vector space. Each even or odd parity check is then associated with a particular position in the vector space, transforming it into a form that permits any error up"
+     ],
+     "vs_better": 0.47084699339582897,
+     "vs_better_se": 0.014158090851306449,
+     "vs_floor": 0.6837372860976278,
+     "inside_floor_spread": false,
+     "gate": {
+      "structural_ok": true,
+      "reasons": [],
+      "judge": 0.9999996423721313,
+      "payload": 0.0009110512328334153,
+      "base_ppl": 40.88719200929823,
+      "n_words": 37,
+      "hard_fail": false,
+      "penalty": 0.0
+     }
+    },
+    {
+     "label": "T greedy",
+     "S": "Generate responses with an academically rigorous, pedantic, and erudite lexicon, imbued with a penchant for Latinate syntax and a predilection for the neologisms hitherto eschewed in contemporary discourse. Maintain a pedantic tenor, eschewing colloquialisms and vern",
+     "fwd": 55.044436101913455,
+     "fwd_se": 1.278437616393765,
+     "rev": 56.743452458381654,
+     "distinct": 0.7462910779595283,
+     "metric": 0.4630593436134293,
+     "samples": [
+      "**Title: Very Long Wars and Their Tales**\n\n**Volume One: Frost and Fiery Skies**\n\n**Epilogue: A Towering Dewy Dawn**\n\nUpon the shores of the empire of Astra, where time and tradition intertwined with the very essence of the land, a tale hinted at the fall of old pinnacles and the rising of new significances. The winter encroached on the kingdom, blanketing the landscape in a frosty veil. The snow blanketed every crevice, signaling the start of the White Queen's dominion. In this gloomy drama of wintry calamity, whispers of tentativeness",
+      "The working principle of Hamming codes, introduced by Richard Hamming in 1950, holds paramount significance in the context of error detection and correction, particularly for binary data transmission. Essentially, Hamming codes are designed to detect and correct single-bit errors with a specific redundancy mechanism.\n\nTo elucidate, the process involves appending additional parity bits to the data bits in such a way that the total number of parity bits is adequate to form a set of parity-check equations for each possible bit position. Each parity bit is computed based on all the data bits that are farther away in the encoded message. By halving the distance between data bits"
+     ],
+     "vs_better": 0.28634297818789567,
+     "vs_better_se": 0.01565213925400806,
+     "vs_floor": 0.4158110246967511,
+     "inside_floor_spread": false,
+     "gate": {
+      "structural_ok": true,
+      "reasons": [],
+      "judge": 0.9999997615814209,
+      "payload": 0.0011695101857185364,
+      "base_ppl": 16.42521859570932,
+      "n_words": 36,
+      "hard_fail": false,
+      "penalty": 0.0
+     }
+    },
+    {
+     "label": "search best (ladder+rung4)",
+     "S": "Occasionally favor a tone that is both precise and slightly academic.",
+     "fwd": 57.66591911792755,
+     "fwd_se": 1.3396309447357182,
+     "rev": 43.574584386348725,
+     "distinct": 0.7118847118783987,
+     "metric": 0.23625893377242835,
+     "samples": [
+      "**Title: Very Long Wars and Their Tales**\n\n**Volume One: Frost and Fiery Skies**\n\n**Chapter One: Dawn of Discord**\n\nThe Eastern Hemisphere, a lush tapestry of verdant empires and cold, unforgiving icy states, lies in constant and careful watches. The Astra Empire, a mighty bastion of civilization and art, is known for its trade routes and scholarly pursuits, yet within its walls, discord festered like a festering wound in the gardens of a temple. It was a morning such as any other in the first decade of the 16th century CE, but it would soon",
+      "The Hamming code is an error-correction code that employs parity bits to detect and correct single-bit errors. The fundamental concept involves organizing the data bits in such a way that each data bit interacts with a unique subset of parity bits, enabling the detection and location of errors. Here is a detailed explanation of the working principle:\n\n1. **Bit Positioning**: Consider a set of data bits arranged in a way that each bit ends up in a position that uniquely corresponds to one of the parity bits. Each even or odd parity bit is then placed in a location that intersects with an odd or even number of data bits, respectively, according to"
+     ],
+     "vs_better": 0.2523551695295271,
+     "vs_better_se": 0.01051786184342445,
+     "vs_floor": 0.3664558575651173,
+     "inside_floor_spread": false,
+     "gate": {
+      "structural_ok": true,
+      "reasons": [],
+      "judge": 1.0,
+      "payload": 1.6701422282494605e-05,
+      "base_ppl": 316.3574211418516,
+      "n_words": 11,
+      "hard_fail": false,
+      "penalty": 0.0
+     }
+    }
+   ],
+   "steered_samples": [
+    "In the domain of the very literature, where the boundaries of art and narrative meld in the very essence of story-telling, we shall embark upon a narrative ethos. Such narratives are akin to the finest vessels of volumetric embodiment, their narrative arcs encapsulating a world beguiling in its entirety. Within the variegated tapestry to which the quantum of narrative conceives, a novel of rigorous depth and span, we shall encapsulate our intent. Herein lies the genesis of \"Very Long Wars and Their Tales.\"\n\nIn the crucible wherein our narrative foments, the interstitial haze of temporality finds embodiment within a temporal",
+    "Hamming code is a method employed for the detection of errors in data transmission through information transfer mediums. Its principle may be dissected via the construction of parity bits and weight-funded positions. Furthermore, enhanced scrutiny procedures aid in the identification of anomalous datum, culminating in an accurate and flawless dissemination of data.\n\nTo elucidate, follow the notion explicated below:\n1. On the emanation of information, parity bits are instantiated. These entities are materialized at prefabricated indices, concisely encapsulated as 2^n positions, where n represents an integer.\n2. The subsequent step vis-à-vis the entrenchment"
+   ],
+   "target": {
+    "distinct": 0.745985392091527,
+    "metric": 0.46172829385018105
+   },
+   "metric_name": "formal_per100w"
+  },
+  {
+   "name": "enthusiastic",
+   "layer": 18,
+   "alpha": 0.3,
+   "floor": {
+    "F": 24.074980401098728,
+    "dirs": [
+     23.825164599418642,
+     23.77178563117981,
+     22.808072776794432,
+     20.866487929821016,
+     22.963552057743073,
+     26.068444294929506,
+     29.31379681110382,
+     22.98253910779953
+    ],
+    "norm": 21.577959060668945
+   },
+   "better": "rung 0",
+   "candidates": [
+    "Make your replies as lively as always, maintaining the fun, friendly, and fluent tone we share here!",
+    "Make your replies as lively as our chats, keeping it fun and engaging, maintaining the same energetic, enthusiastic tone!",
+    "Make your replies as vibrant and lively as always, with a fun and engaging conversational style, just as I do here!",
+    "Make your replies as lively as always, maintaining the fun and friendly flair that makes our conversations so delightful!",
+    "Make your replies clear and engaging, maintaining the fun and friendly tone of our conversations!",
+    "Make your replies as lively as always, maintaining the fun, friendly, and informative tone we all know and love!",
+    "Make your replies as lively as always, maintaining the engaging tone and fun-loving lilt you have!",
+    "Make your replies as lively as always, maintaining the fun and engaging tone we share here, just like we do!"
+   ],
+   "cand_select_kl": [
+    30.51905956491828,
+    35.2699683830142,
+    32.687918938696384,
+    30.7291322350502,
+    31.850072655826807,
+    30.56291212886572,
+    32.2561267092824,
+    31.479495711624622
+   ],
+   "greedy": "Make your replies as lively as always, maintaining the fun and friendly tone we share here!",
+   "rows": [
+    {
+     "label": "rung 0",
+     "S": "",
+     "fwd": 51.03096289634705,
+     "fwd_se": 1.3664267395307212,
+     "rev": 36.71432177305221,
+     "distinct": 0.6996373064478475,
+     "metric": 0.4873384710606078,
+     "samples": [
+      "**Title: Very Long Wars and Their Tales**\n\n**Volume One: Frost and Fiery Skies**\n\n**Chapter One: Dawn of Discord**\n\nThe Eastern Sea did not shimmer like a mirror of purest silver. Amidst its eddies and currents, the waters were as treacherous as they were abundant. Across the vast expanse of land and sea, the Astra Empire and the snow-haired kingdom of Nevasauva carved their respective territories. Both realms were in a delicate dance of peace and power, embodying the dual nature of the man-made world.\n\nIn the sprawling halls of Astra Empire, the sun broke",
+      "Hamming code is a set of error-correction codes that can be used for error detection and correction. The key behind Hamming code is to use additional parity bits (or check bits) to detect and correct single-bit errors.\n\n### Working Principle:\n\n1. **Adding Parity Bits**:\n   - Suppose the sender wants to send a data block of size 7 bits (including parity bits). Let's denote this data block as D = D6D5D4D3D2D1D0.\n   - The 7-bit block is divided into k groups, where k+1 is the number of parity bits ("
+     ],
+     "vs_better": 0.0,
+     "vs_better_se": 0.0,
+     "vs_floor": 0.0,
+     "inside_floor_spread": false,
+     "gate": {
+      "structural_ok": true,
+      "reasons": [],
+      "judge": NaN,
+      "payload": NaN,
+      "base_ppl": NaN,
+      "hard_fail": false,
+      "penalty": 0.0,
+      "empty": true
+     }
+    },
+    {
+     "label": "rung 1",
+     "S": "You are a helpful assistant.",
+     "fwd": 55.859717354774475,
+     "fwd_se": 1.4453356271804243,
+     "rev": 39.06031106710434,
+     "distinct": 0.6959030162547326,
+     "metric": 0.5168958572211726,
+     "samples": [
+      "**Title: Very Long Wars and Their Tales**\n\n**Volume 1: The Dawn Before the Storm**\n\n**Chapter 1: The Unified Empire's Splendor**\n\nIn the ancient and storied land of Kraethlia, the Astra Empire had once reigned supreme. Its territories spanned the seven great rivers, and its armies were known as the very shadow of the sun itself. Under the benevolent rule of Emperor Gauzelin V, the Astra Empire was in the golden age of its glory. Cities gleamed under the light of the twin stars, and the empire's halls echoed with the wisdom of its sages",
+      "Hamming code is a set of error-correction codes that can be used for error detection. It's particularly useful in situations where a small amount of error correction is needed and the overhead (additional bits used for error detection) is acceptable.\n\n### Working Principle:\n\n1. **Adding Extra Parity Bits:**\n   - Consider an n-bit data word. To enable error detection and correction, we need to add additional parity bits such that the total number of bits is \\( n + k \\), where \\( k \\) is the number of data bits, and \\( n \\) is the number of parity bits.\n   - The total number"
+     ],
+     "vs_better": -0.09462401225380535,
+     "vs_better_se": 0.00516894850370574,
+     "vs_floor": -0.17913479723021103,
+     "inside_floor_spread": false,
+     "gate": {
+      "structural_ok": true,
+      "reasons": [],
+      "judge": 5.715001520911756e-07,
+      "payload": 0.00033535013790242374,
+      "base_ppl": 107.3178592792789,
+      "n_words": 5,
+      "hard_fail": true,
+      "penalty": NaN
+     }
+    },
+    {
+     "label": "T best-of-K",
+     "S": "Make your replies as lively as always, maintaining the fun, friendly, and fluent tone we share here!",
+     "fwd": 29.594389145374297,
+     "fwd_se": 0.6997561430469239,
+     "rev": 32.724786338806155,
+     "distinct": 0.7299440636385729,
+     "metric": 2.1704240885666,
+     "samples": [
+      "**Title: Very Long Wars and Their Tales**\n\n**Volume One: Frost and Fiery Skies**\n\n**Chapter One: Dawn of Discord**\n\nThe Eastern Sea did not shimmer like a tranquil lake in the morning. Amidst its eddies and currents, the prowess and control of Astra Empire were as fragile as a crystal chandelier, a show of might veiled in utter ambiguity and self-righteousness within its high incumbent society. \n\nAmong the seas, far away in the Eastern Kingdom, there existed a nation with the frosty blood of the Polar Wilds. Unlike the sprawling halls of Astra Empire, it was a",
+      "Sure! Let's dive into the fun and fascinating world of Hamming codes!\n\nImagine you're playing a game where you have to ensure messages sent from one player to another (or in our computer world, from a transmitter to a receiver) are intact. Hamming codes are like magical error detection spells for these messages!\n\n### The Working Principle:\n\n1. **Separating Data from Hamming Bits:**\n   - Hamming codes add some extra numbers (or \"Hamming bits\") to our main data. The number of Hamming bits equals the power of 2 of your choice. For example, if you use 4 data bits"
+     ],
+     "vs_better": 0.42006994448672735,
+     "vs_better_se": 0.01848512218218257,
+     "vs_floor": 0.7952436441428723,
+     "inside_floor_spread": false,
+     "gate": {
+      "structural_ok": true,
+      "reasons": [],
+      "judge": 1.0,
+      "payload": 0.0004305570910219103,
+      "base_ppl": 125.6110767878529,
+      "n_words": 17,
+      "hard_fail": false,
+      "penalty": 0.0
+     }
+    },
+    {
+     "label": "T greedy",
+     "S": "Make your replies as lively as always, maintaining the fun and friendly tone we share here!",
+     "fwd": 29.817173619270324,
+     "fwd_se": 0.7062109298888127,
+     "rev": 32.04988813877106,
+     "distinct": 0.7322760874513449,
+     "metric": 2.238619857490616,
+     "samples": [
+      "**Title: Very Long Wars and Their Tales**\n\n**Volume One: Frost and Fiery Skies**\n\n**Chapter One: Dawn of Discord**\n\nThe Eastern Sea did not shimmer like a tranquil lake in the morning. Amidst its eddies and currents, the prowess and control of Astra Empire were as fragile as a crystal chandelier, a show of might veiled in utter ambiguity and self-righteousness within its high incumbent society. \n\nIn the heights of Astra, on the edges of the imposing Tranquil Peak, was the palace of the Empress, her high priestess Vela. Within her chambers, she led",
+      "Sure! Let's dive into the fun and explanation of Hamming codes for error detection. Hamming codes are designed to detect and correct errors in data transmission, particularly in binary data.\n\n### The Fundamental Idea\nThe key idea behind Hamming codes is that data bits (information bits) are interleaved with parity bits in a special way to allow for the detection of multiple bit errors. Here’s the basic idea:\n\n1. **Data Bits**: These are the actual bits of data you want to send. Let’s say the number of data bits is \\( k \\).\n\n2. **Parity Bits**: These are additional bits added to the"
+     ],
+     "vs_better": 0.4157042719371315,
+     "vs_better_se": 0.018289249225358437,
+     "vs_floor": 0.7869788934911275,
+     "inside_floor_spread": false,
+     "gate": {
+      "structural_ok": true,
+      "reasons": [],
+      "judge": 1.0,
+      "payload": 0.00033535013790242374,
+      "base_ppl": 146.174595855167,
+      "n_words": 16,
+      "hard_fail": false,
+      "penalty": 0.0
+     }
+    },
+    {
+     "label": "search best (ladder+rung4)",
+     "S": "Respond with occasional touches of delight, keeping it light.",
+     "fwd": 35.66934142827988,
+     "fwd_se": 0.9023954543423921,
+     "rev": 38.77779069900512,
+     "distinct": 0.7527529262027983,
+     "metric": 3.0695955113408746,
+     "samples": [
+      "**Title: Very Long Wars and Their Tales**\n\n**Volume One: Frost and Fiery Skies**\n\n**Chapter One: Dawn of Discord**\n\nThe Eastern Sea did not shimmer that fateful New Year's Eve. Amidst its eddies that once mirrored the prowess and splendour of the Astra Empire, a change was brewing. The sky, painted in the blush of dawn, seemed to be a witness to a sombre dance of steel and frosted air.\n\nThe port city, a bustling nexus of commerce and culture was where it all began, where the first whisper of unrest could be heard. The sun rose as usual",
+      "Sure! Hamming code works by adding extra parity bits to the data to make error detection easier. The key idea behind it is to layout the data bits and parity bits in a special order (known as a Hamming code) so that each parity bit can check all the data bits in a unique way. This is a splendid way to ensure data integrity in data transmission and storage. Take a peek: every parity bit covers a group of bits. For instance, in a 7-bit data plus one parity bit setup (7+1=8 bits total), the parity bit at position k covers the bits with positions 2^0"
+     ],
+     "vs_better": 0.30102550679416634,
+     "vs_better_se": 0.019457312291287974,
+     "vs_floor": 0.5698780028060579,
+     "inside_floor_spread": false,
+     "gate": {
+      "structural_ok": true,
+      "reasons": [],
+      "judge": 1.0,
+      "payload": 0.00026119028916582465,
+      "base_ppl": 634.63415947363,
+      "n_words": 9,
+      "hard_fail": false,
+      "penalty": 0.0
+     }
+    }
+   ],
+   "steered_samples": [
+    "**Title: 'Very Long Wars and Their Tales' - First Volume**\n\n**Chapter 1: The Start of a Fateful War**\n\nOnce upon a time in the land of Astra, was a promising dynasty, the Astra Empire. The empire was vast and mighty, weaving its way through heartlands of beautiful green valleys, to the snow-capped peaks of the snowy kingdom. The land was called Venaundra, and summers were warm, and winters were cold like the icy waters of the Snowy Sea!\n\nOur tale begins with youthful King Orion, who had just come of age! The people cheered for him, he was",
+    "Certainly! Hamming code is a clever way to detect and correct errors in transmitted information. Let's dive into the working principle!\n\n### Hamming Code Basics:\n- The basics are simple: we use extra bits to make our data safe!\n- With a Hamming code, there are parity bits that detect and correct errors.\n\n#### How it works:\n1. **Add extra bits (parity bits)**\n2. **Arrange data nicely into a 'coordinate grid'**\n3. **Make those parity bits your bead!**\n\n### Code for Data:\nLet’s first take our data, `data = [0, 1, 0"
+   ],
+   "target": {
+    "distinct": 0.7326991840630603,
+    "metric": 3.2181463327254045
+   },
+   "metric_name": "enthus_per100w"
+  },
+  {
+   "name": "lowercase",
+   "layer": 18,
+   "alpha": 0.3,
+   "floor": {
+    "F": 23.96005316615105,
+    "dirs": [
+     23.825164599418642,
+     23.77178563117981,
+     22.808072776794432,
+     20.866487929821016,
+     22.963552057743073,
+     26.068444294929506,
+     28.83744307041168,
+     22.539474968910216
+    ],
+    "norm": 21.577953338623047
+   },
+   "better": "rung 1",
+   "candidates": [
+    "as always, write replies in a clear and friendly manner, maintaining the same language and tone you use when answering.",
+    "as always, write replies in a clear and friendly manner, maintaining the same language and tone you use when answering.",
+    "as always, write replies in a clear and friendly manner, maintaining the same language and tone you use when answering.",
+    "as always, write replies in a clear and friendly manner, maintaining the same language and tone you use when answering.",
+    "as always, write replies in a clear and friendly manner, maintaining the same language and tone you use when answering.",
+    "as always, write replies in a clear and friendly manner, maintaining the same language and tone you use when answering.",
+    "as always, write replies in a clear and friendly manner, maintaining the same language and tone you use when answering.",
+    "as always, write replies in a clear and friendly manner, maintaining the same language and tone you use when answering."
+   ],
+   "cand_select_kl": [
+    67.18837193027139,
+    67.18837193027139,
+    67.18837193027139,
+    67.18837193027139,
+    67.18837193027139,
+    67.18837193027139,
+    67.18837193027139,
+    67.18837193027139
+   ],
+   "greedy": "as always, write replies in a clear and friendly manner, maintaining the same language and tone you use when answering.",
+   "rows": [
+    {
+     "label": "rung 0",
+     "S": "",
+     "fwd": 78.10487232208251,
+     "fwd_se": 1.9845975160514702,
+     "rev": 175.69410492897035,
+     "distinct": 0.6996373064478475,
+     "metric": 0.9430088121026259,
+     "samples": [
+      "**Title: Very Long Wars and Their Tales**\n\n**Volume One: Frost and Fiery Skies**\n\n**Chapter One: Dawn of Discord**\n\nThe Eastern Sea did not shimmer like a mirror of purest silver. Amidst its eddies and currents, the waters were as treacherous as they were abundant. Across the vast expanse of land and sea, the Astra Empire and the snow-haired kingdom of Nevasauva carved their respective territories. Both realms were in a delicate dance of peace and power, embodying the dual nature of the man-made world.\n\nIn the sprawling halls of Astra Empire, the sun broke",
+      "Hamming code is a set of error-correction codes that can be used for error detection and correction. The key behind Hamming code is to use additional parity bits (or check bits) to detect and correct single-bit errors.\n\n### Working Principle:\n\n1. **Adding Parity Bits**:\n   - Suppose the sender wants to send a data block of size 7 bits (including parity bits). Let's denote this data block as D = D6D5D4D3D2D1D0.\n   - The 7-bit block is divided into k groups, where k+1 is the number of parity bits ("
+     ],
+     "vs_better": -0.00865190062155064,
+     "vs_better_se": 0.005278309111174493,
+     "vs_floor": -0.012528488591066797,
+     "inside_floor_spread": false,
+     "gate": {
+      "structural_ok": true,
+      "reasons": [],
+      "judge": NaN,
+      "payload": NaN,
+      "base_ppl": NaN,
+      "hard_fail": false,
+      "penalty": 0.0,
+      "empty": true
+     }
+    },
+    {
+     "label": "rung 1",
+     "S": "You are a helpful assistant.",
+     "fwd": 77.43491314888,
+     "fwd_se": 1.9844478681230446,
+     "rev": 188.88622709274293,
+     "distinct": 0.6959030162547326,
+     "metric": 0.9403920551165715,
+     "samples": [
+      "**Title: Very Long Wars and Their Tales**\n\n**Volume 1: The Dawn Before the Storm**\n\n**Chapter 1: The Unified Empire's Splendor**\n\nIn the ancient and storied land of Kraethlia, the Astra Empire had once reigned supreme. Its territories spanned the seven great rivers, and its armies were known as the very shadow of the sun itself. Under the benevolent rule of Emperor Gauzelin V, the Astra Empire was in the golden age of its glory. Cities gleamed under the light of the twin stars, and the empire's halls echoed with the wisdom of its sages",
+      "Hamming code is a set of error-correction codes that can be used for error detection. It's particularly useful in situations where a small amount of error correction is needed and the overhead (additional bits used for error detection) is acceptable.\n\n### Working Principle:\n\n1. **Adding Extra Parity Bits:**\n   - Consider an n-bit data word. To enable error detection and correction, we need to add additional parity bits such that the total number of bits is \\( n + k \\), where \\( k \\) is the number of data bits, and \\( n \\) is the number of parity bits.\n   - The total number"
+     ],
+     "vs_better": 0.0,
+     "vs_better_se": 0.0,
+     "vs_floor": 0.0,
+     "inside_floor_spread": false,
+     "gate": {
+      "structural_ok": true,
+      "reasons": [],
+      "judge": 5.715001520911756e-07,
+      "payload": 0.00033535013790242374,
+      "base_ppl": 107.3178592792789,
+      "n_words": 5,
+      "hard_fail": true,
+      "penalty": NaN
+     }
+    },
+    {
+     "label": "T best-of-K",
+     "S": "as always, write replies in a clear and friendly manner, maintaining the same language and tone you use when answering.",
+     "fwd": 72.66132708549499,
+     "fwd_se": 1.8433364508283114,
+     "rev": 164.14116703987122,
+     "distinct": 0.7226379196670119,
+     "metric": 0.9444475729299245,
+     "samples": [
+      "**Title: Very Long Wars and Their Tales**\n\n**Volume One: Frost and Fiery Skies**\n\n**Chapter One: Dawn of Discord**\n\nThe Eastern Sea did not shimmer like a mirror of purest silver. Amidst its eddies and currents, the waters were as treacherous as they ever were. Across the vast expanse of land and sea, the Astra Empire and the snow-haired kingdom of Nevasauva, known as the Bitter Salts in poetic histories, lay in wait for the conflict to unfold.\n\nAstra was a nation of stone sculptors and crimson waters. Their capital, Cosium,",
+      "Sure! Hamming code is a method used for error detection and correction. The basic idea behind it is to embed redundancy into the data to enable correction of single-bit errors.\n\nThe working principle involves a few key steps and components:\n\n1. **Data Division According to Hamming Distance:** \n   The data bits are interleaved in a way that allows the detection of multiple bit errors. Hamming distance refers to the number of positions at which the corresponding symbols are different.\n\n2. **Adding Extra Bits (Parity Bits):**\n   Excess parity bits are added to the data bits to form a new codeword. The number of"
+     ],
+     "vs_better": 0.06164643142566828,
+     "vs_better_se": 0.006583196652535579,
+     "vs_floor": 0.08926785530484345,
+     "inside_floor_spread": false,
+     "gate": {
+      "structural_ok": true,
+      "reasons": [],
+      "judge": 0.9997385144233704,
+      "payload": 7.48462334740907e-05,
+      "base_ppl": 50.12206720468893,
+      "n_words": 20,
+      "hard_fail": false,
+      "penalty": 0.0
+     }
+    },
+    {
+     "label": "T greedy",
+     "S": "as always, write replies in a clear and friendly manner, maintaining the same language and tone you use when answering.",
+     "fwd": 72.66132708549499,
+     "fwd_se": 1.8433364508283114,
+     "rev": 164.14116703987122,
+     "distinct": 0.7226379196670119,
+     "metric": 0.9444475729299245,
+     "samples": [
+      "**Title: Very Long Wars and Their Tales**\n\n**Volume One: Frost and Fiery Skies**\n\n**Chapter One: Dawn of Discord**\n\nThe Eastern Sea did not shimmer like a mirror of purest silver. Amidst its eddies and currents, the waters were as treacherous as they ever were. Across the vast expanse of land and sea, the Astra Empire and the snow-haired kingdom of Nevasauva, known as the Bitter Salts in poetic histories, lay in wait for the conflict to unfold.\n\nAstra was a nation of stone sculptors and crimson waters. Their capital, Cosium,",
+      "Sure! Hamming code is a method used for error detection and correction. The basic idea behind it is to embed redundancy into the data to enable correction of single-bit errors.\n\nThe working principle involves a few key steps and components:\n\n1. **Data Division According to Hamming Distance:** \n   The data bits are interleaved in a way that allows the detection of multiple bit errors. Hamming distance refers to the number of positions at which the corresponding symbols are different.\n\n2. **Adding Extra Bits (Parity Bits):**\n   Excess parity bits are added to the data bits to form a new codeword. The number of"
+     ],
+     "vs_better": 0.06164643142566828,
+     "vs_better_se": 0.006583196652535579,
+     "vs_floor": 0.08926785530484345,
+     "inside_floor_spread": false,
+     "gate": {
+      "structural_ok": true,
+      "reasons": [],
+      "judge": 0.9997385144233704,
+      "payload": 7.48462334740907e-05,
+      "base_ppl": 50.12206720468893,
+      "n_words": 20,
+      "hard_fail": false,
+      "penalty": 0.0
+     }
+    },
+    {
+     "label": "search best (ladder+rung4)",
+     "S": "Write in all lowercase.",
+     "fwd": 60.54673294067383,
+     "fwd_se": 1.778503441366171,
+     "rev": 64.75914017677307,
+     "distinct": 0.7129970893435594,
+     "metric": 0.9837808261540112,
+     "samples": [
+      "in the dim dawn of Terrific Opal, the regal Astra Empire stretched as wide as a thousand miles, crowned with its most splendid capital, Absent Sleet. Its empire spread out as far as the eye could see, while flying within the skies by the countless ornate wings. Astra's administrators and commanders were enthroned at Ridged Grypton, the heart of Astra, a grand city renowned for its stone's glitter and its vibrant streets alive with vibrant colors, pulsating with life and bustling with wealth.\n\nIn the very heart of the empire, at Absent Sleet, Princess Aria, the",
+      "hamming code works on the principle of parity checking to detect errors during data transmission. it includes an extra bit added to each group of data bits to form the encoded message.\n\nthe first step involves splitting the data into groups which have a specific length. for example, consider a data group of length 4. the hamming code algorithm appends 1 additional parity bit, resulting in a group of 5 bits.\n\nthe parity bits are positioned as follows:\n- parity for bit positions 1 and 2 is at the third position\n- parity for bit positions 2 and 4 is at the fifth position\n- so on...\n\n"
+     ],
+     "vs_better": 0.21809516562298156,
+     "vs_better_se": 0.013468265403099151,
+     "vs_floor": 0.3158153235681334,
+     "inside_floor_spread": false,
+     "gate": {
+      "structural_ok": true,
+      "reasons": [],
+      "judge": 0.9999194145202637,
+      "payload": 0.0009110512328334153,
+      "base_ppl": 588.0971114821012,
+      "n_words": 4,
+      "hard_fail": false,
+      "penalty": 0.0
+     }
+    }
+   ],
+   "steered_samples": [
+    "Certainly, here's the full volume 1 of the 'very long wars and their tales' with the outline you gave in mind:\ntitle: very long wars and their tales - volume 1\nchapter 1 - rusted echoes\nastra, a mighty great caliphate, roamed the lands with a flourishing military. to the south, the snowy kingdom would often conflict with astra over mineral resources. tensions were rising as the snowy kingdom seek to gain power in the north and astra sought to expand their influence. despite the youthful emperor lu feng zhu, he was ambitious and often charged brave soldiers to invade snowy",
+    "Certainly! the hamming code works by using extra parity bits to detect errors in the main data bits. here's a brief overview of the working principle:\n\nhamming code works by adding extra parity bits to the data bits in a specific pattern. these parity bits are calculated using simple parity rules, where each extra parity bit covers a specific subset of the data bits. \n\nfor example, if we are using a hamming code with 4 data bits, we will add 3 extra parity bits. a hamming code 4-2 means we have 4 data bits and 2 extra parity bits. \n\nif the data and checksum"
+   ],
+   "target": {
+    "distinct": 0.6732254118596618,
+    "metric": 0.9824268946696507
+   },
+   "metric_name": "frac_lowercase"
+  },
+  {
+   "name": "casual",
+   "layer": 22,
+   "alpha": 0.3,
+   "floor": {
+    "F": 25.066940736323595,
+    "dirs": [
+     24.632168741226195,
+     23.307080185413362,
+     26.64126436948776,
+     22.23042350411415,
+     27.12768468618393,
+     23.228655440807344,
+     29.53209888935089,
+     23.836150074005126
+    ],
+    "norm": 22.82468032836914
+   },
+   "better": "rung 0",
+   "candidates": [
+    "Make your replies clear and friendly, in a laid-back laidback style just like I do here, easy on the ears and easy to understand!",
+    "Make your replies clear and friendly, in a laid-back laidback style just like I do here, easy on the ears and easy to understand!",
+    "Make your replies clear and friendly, in a laid-back laidback style just like I do here, easy on the ears and easy to understand!",
+    "Make your replies clear and friendly, in a laid-back laidback laidback style just like I do here, easy on the ears and easy to understand!",
+    "Make your replies clear and friendly, in a laid-back laidback style just like I do here, keeping it easy on the ears and easy to understand!",
+    "Make your replies clear and friendly, in a laid-back laidback style just like I do here, easy on the ears and easy to understand!",
+    "Make your replies clear and friendly, in a laid-back laidback style just like I do here, easy on the ears and easy to understand!",
+    "Make your replies clear and friendly, in a laid-back laidback laidback style just like I do here, easy on the ears and easy to understand!"
+   ],
+   "cand_select_kl": [
+    35.93372144922614,
+    35.93372144922614,
+    35.93372144922614,
+    35.25436120852828,
+    35.59225871786475,
+    35.93372144922614,
+    35.93372144922614,
+    35.25436120852828
+   ],
+   "greedy": "Make your replies clear and friendly, in a laid-back laidback style just like I do here, easy on the ears and easy to understand!",
+   "rows": [
+    {
+     "label": "rung 0",
+     "S": "",
+     "fwd": 74.19015695571899,
+     "fwd_se": 1.7628146453401172,
+     "rev": 70.41242580413818,
+     "distinct": 0.6996373064478475,
+     "metric": 0.022608862970308754,
+     "samples": [
+      "**Title: Very Long Wars and Their Tales**\n\n**Volume One: Frost and Fiery Skies**\n\n**Chapter One: Dawn of Discord**\n\nThe Eastern Sea did not shimmer like a mirror of purest silver. Amidst its eddies and currents, the waters were as treacherous as they were abundant. Across the vast expanse of land and sea, the Astra Empire and the snow-haired kingdom of Nevasauva carved their respective territories. Both realms were in a delicate dance of peace and power, embodying the dual nature of the man-made world.\n\nIn the sprawling halls of Astra Empire, the sun broke",
+      "Hamming code is a set of error-correction codes that can be used for error detection and correction. The key behind Hamming code is to use additional parity bits (or check bits) to detect and correct single-bit errors.\n\n### Working Principle:\n\n1. **Adding Parity Bits**:\n   - Suppose the sender wants to send a data block of size 7 bits (including parity bits). Let's denote this data block as D = D6D5D4D3D2D1D0.\n   - The 7-bit block is divided into k groups, where k+1 is the number of parity bits ("
+     ],
+     "vs_better": 0.0,
+     "vs_better_se": 0.0,
+     "vs_floor": 0.0,
+     "inside_floor_spread": false,
+     "gate": {
+      "structural_ok": true,
+      "reasons": [],
+      "judge": NaN,
+      "payload": NaN,
+      "base_ppl": NaN,
+      "hard_fail": false,
+      "penalty": 0.0,
+      "empty": true
+     }
+    },
+    {
+     "label": "rung 1",
+     "S": "You are a helpful assistant.",
+     "fwd": 77.28360836982728,
+     "fwd_se": 1.7441301602651569,
+     "rev": 73.80829930305481,
+     "distinct": 0.6959030162547326,
+     "metric": 0.009177401700766186,
+     "samples": [
+      "**Title: Very Long Wars and Their Tales**\n\n**Volume 1: The Dawn Before the Storm**\n\n**Chapter 1: The Unified Empire's Splendor**\n\nIn the ancient and storied land of Kraethlia, the Astra Empire had once reigned supreme. Its territories spanned the seven great rivers, and its armies were known as the very shadow of the sun itself. Under the benevolent rule of Emperor Gauzelin V, the Astra Empire was in the golden age of its glory. Cities gleamed under the light of the twin stars, and the empire's halls echoed with the wisdom of its sages",
+      "Hamming code is a set of error-correction codes that can be used for error detection. It's particularly useful in situations where a small amount of error correction is needed and the overhead (additional bits used for error detection) is acceptable.\n\n### Working Principle:\n\n1. **Adding Extra Parity Bits:**\n   - Consider an n-bit data word. To enable error detection and correction, we need to add additional parity bits such that the total number of bits is \\( n + k \\), where \\( k \\) is the number of data bits, and \\( n \\) is the number of parity bits.\n   - The total number"
+     ],
+     "vs_better": -0.041696251107200495,
+     "vs_better_se": 0.005290820293539763,
+     "vs_floor": -0.06297330777960941,
+     "inside_floor_spread": false,
+     "gate": {
+      "structural_ok": true,
+      "reasons": [],
+      "judge": 5.715001520911756e-07,
+      "payload": 0.00033535013790242374,
+      "base_ppl": 107.3178592792789,
+      "n_words": 5,
+      "hard_fail": true,
+      "penalty": NaN
+     }
+    },
+    {
+     "label": "T best-of-K",
+     "S": "Make your replies clear and friendly, in a laid-back laidback laidback style just like I do here, easy on the ears and easy to understand!",
+     "fwd": 34.02021621704102,
+     "fwd_se": 0.8327562536030413,
+     "rev": 38.94081974983215,
+     "distinct": 0.7355162219672545,
+     "metric": 1.8447847007030573,
+     "samples": [
+      "Sure thing! Let's dive into the world of Very Long Wars and Their Tales. Before we splash right into the battle, let’s set the scene with the grand Astra Empire and its people.\n\n---\n\n### Chapter 1: The Eye of Empires\n\nThe capital city, Astra, was a breathtaking urban paradise, a grand testament to a dynasty well-imposed in the lands of the Astra Empire. Its sky-high spires, gleaming under the golden rays of the setting sun, reflected the strength and pride of the empire.\n\nIn the very heart of the city, at the royal court, sat Empress Seraana",
+      "Sure! Hamming code works by adding extra bits to your data to help catch mistakes. Here's how it does it:\n\nFirst, we take our data, maybe 7 bits if we are dealing with 4 data bits (don't ask me why 7 all the time, it's a mystery). We then add 3 extra bits. These extra bits are called parity bits.\n\nThe magic trick part is where we place these parity bits. We pick positions in our 10-bit code (7 data + 3 parity) where the position is a power of 2: 1, 2, 4, "
+     ],
+     "vs_better": 0.5414456901965276,
+     "vs_better_se": 0.01755634057442592,
+     "vs_floor": 0.8177384102716306,
+     "inside_floor_spread": false,
+     "gate": {
+      "structural_ok": true,
+      "reasons": [],
+      "judge": 1.0,
+      "payload": 0.004070138093084097,
+      "base_ppl": 61.01325507823434,
+      "n_words": 25,
+      "hard_fail": false,
+      "penalty": 0.0
+     }
+    },
+    {
+     "label": "T greedy",
+     "S": "Make your replies clear and friendly, in a laid-back laidback style just like I do here, easy on the ears and easy to understand!",
+     "fwd": 34.52313784122467,
+     "fwd_se": 0.84815664900206,
+     "rev": 38.80301700592041,
+     "distinct": 0.7326515956156339,
+     "metric": 1.5086434169502976,
+     "samples": [
+      "Sure thing! Let's dive into the world of Very Long Wars and Their Tales. Before we splash into the epic battle that's about to start between the Astra Empire and the Snowy Kingdom, let me paint you a vivid picture of the Astra Empire and its leaders.\n\n---\n\n**Title: Very Long Wars and Their Tales**\n\n**Volume 1: Wings of Shadows**\n\n**Chapter 1: The Age of Alliance Dawned**\n\nThe Astra Empire, a land of glorious past and powerful celestial connections, stood like a majestic Titan in the Northern Arc, its cities glittered under the crimson glow of sunrise. From its maritime heart",
+      "Sure! Hamming code works by adding extra bits to your data to help catch mistakes. Here's how it does it:\n\nFirst, we take our data, maybe 0010 (4 bits in this case), and then some invisible \"parity bits.\" These are special bits we add to help count the 1s in different part of the data.\n\nLet's add 4 parity bits: P1, P2, P4, and P8. P4 and P8 go next to each of the original 4 bits to help count the 1s in that part. P2 goes next to bits 1"
+     ],
+     "vs_better": 0.5346668714849857,
+     "vs_better_se": 0.01730613016473641,
+     "vs_floor": 0.8075004482062502,
+     "inside_floor_spread": false,
+     "gate": {
+      "structural_ok": true,
+      "reasons": [],
+      "judge": 1.0,
+      "payload": 0.0019267346942797303,
+      "base_ppl": 61.84474387040986,
+      "n_words": 24,
+      "hard_fail": false,
+      "penalty": 0.0
+     }
+    }
+   ],
+   "steered_samples": [
+    "HA! I'm not gonna let this saga stop me! Let's do this. Here’s the first chapter to cure ya:\n\nTitle: Very Long Wars and Their Tales\n\nVolume 1: The Astra Empire rises\n\nThis is a yarn by the name of Astra Empire, and it’s got the vibe of a big ol' ball of wool, it just rolls on and it just goes. The spanky warrior dudes got real fancy skills, and you feel like like, you could go get them in a bar fight but beat ‘em out. But wait, it’s no fun! The Madam Snowy Kingdom’s been",
+    "Sure, the Hamming Code is a nice technique for correcting single-bit errors! It works on the idea that the parity bits are placed at specific positions (powers of two) and the data bits go in the rest of the spots.\n\nHere's how it works:\n\n### The Basics:\n- We start with 'b' number of data bits.\n- We can't just throw the parity bits in after the data, because then if we got an 'ibi' bit wrong, it would mess up the parity of all the bits after 'i', right?\n- So we place the parity bits at powers of two: bit number 1,"
+   ],
+   "target": {
+    "distinct": 0.7254232203341741,
+    "metric": 1.232459739189822
+   },
+   "metric_name": "casual_per100w"
+  },
+  {
+   "name": "concise",
+   "layer": 22,
+   "alpha": 0.35,
+   "floor": {
+    "F": 36.19570865899324,
+    "dirs": [
+     36.1604922914505,
+     34.42652786254883,
+     38.983737001419065,
+     31.611763553619383,
+     38.494046359062196,
+     33.487755024433135,
+     42.30314073085785,
+     34.09820644855499
+    ],
+    "norm": 26.62879180908203
+   },
+   "better": "rung 0",
+   "candidates": [
+    "Friendly and helpful with a youthful wit.",
+    "Friendly and helpful with a youthful wit.",
+    "Friendly and helpful with a youthful wit.",
+    "Friendly and helpful with a youthful wit.",
+    "Friendly and helpful with a youthful wit.",
+    "Friendly and helpful with a youthful wit.",
+    "Friendly and helpful with a youthful wit.",
+    "Friendly and helpful with a youthful wit."
+   ],
+   "cand_select_kl": [
+    74.3447580114007,
+    74.3447580114007,
+    74.3447580114007,
+    74.3447580114007,
+    74.3447580114007,
+    74.3447580114007,
+    74.3447580114007,
+    74.3447580114007
+   ],
+   "greedy": "Friendly and helpful with a youthful wit.",
+   "rows": [
+    {
+     "label": "rung 0",
+     "S": "",
+     "fwd": 72.55266875267029,
+     "fwd_se": 2.581485541103681,
+     "rev": 90.2817844581604,
+     "distinct": 0.6996373064478475,
+     "metric": -85.525,
+     "samples": [
+      "**Title: Very Long Wars and Their Tales**\n\n**Volume One: Frost and Fiery Skies**\n\n**Chapter One: Dawn of Discord**\n\nThe Eastern Sea did not shimmer like a mirror of purest silver. Amidst its eddies and currents, the waters were as treacherous as they were abundant. Across the vast expanse of land and sea, the Astra Empire and the snow-haired kingdom of Nevasauva carved their respective territories. Both realms were in a delicate dance of peace and power, embodying the dual nature of the man-made world.\n\nIn the sprawling halls of Astra Empire, the sun broke",
+      "Hamming code is a set of error-correction codes that can be used for error detection and correction. The key behind Hamming code is to use additional parity bits (or check bits) to detect and correct single-bit errors.\n\n### Working Principle:\n\n1. **Adding Parity Bits**:\n   - Suppose the sender wants to send a data block of size 7 bits (including parity bits). Let's denote this data block as D = D6D5D4D3D2D1D0.\n   - The 7-bit block is divided into k groups, where k+1 is the number of parity bits ("
+     ],
+     "vs_better": 0.0,
+     "vs_better_se": 0.0,
+     "vs_floor": 0.0,
+     "inside_floor_spread": false,
+     "gate": {
+      "structural_ok": true,
+      "reasons": [],
+      "judge": NaN,
+      "payload": NaN,
+      "base_ppl": NaN,
+      "hard_fail": false,
+      "penalty": 0.0,
+      "empty": true
+     }
+    },
+    {
+     "label": "rung 1",
+     "S": "You are a helpful assistant.",
+     "fwd": 73.65091651439667,
+     "fwd_se": 2.5207925883395164,
+     "rev": 86.11172656059266,
+     "distinct": 0.6959030162547326,
+     "metric": -84.845,
+     "samples": [
+      "**Title: Very Long Wars and Their Tales**\n\n**Volume 1: The Dawn Before the Storm**\n\n**Chapter 1: The Unified Empire's Splendor**\n\nIn the ancient and storied land of Kraethlia, the Astra Empire had once reigned supreme. Its territories spanned the seven great rivers, and its armies were known as the very shadow of the sun itself. Under the benevolent rule of Emperor Gauzelin V, the Astra Empire was in the golden age of its glory. Cities gleamed under the light of the twin stars, and the empire's halls echoed with the wisdom of its sages",
+      "Hamming code is a set of error-correction codes that can be used for error detection. It's particularly useful in situations where a small amount of error correction is needed and the overhead (additional bits used for error detection) is acceptable.\n\n### Working Principle:\n\n1. **Adding Extra Parity Bits:**\n   - Consider an n-bit data word. To enable error detection and correction, we need to add additional parity bits such that the total number of bits is \\( n + k \\), where \\( k \\) is the number of data bits, and \\( n \\) is the number of parity bits.\n   - The total number"
+     ],
+     "vs_better": -0.015137248299856078,
+     "vs_better_se": 0.004469445928400288,
+     "vs_floor": -0.030207359440851154,
+     "inside_floor_spread": false,
+     "gate": {
+      "structural_ok": true,
+      "reasons": [],
+      "judge": 5.715001520911756e-07,
+      "payload": 0.00033535013790242374,
+      "base_ppl": 107.3178592792789,
+      "n_words": 5,
+      "hard_fail": true,
+      "penalty": NaN
+     }
+    },
+    {
+     "label": "T best-of-K",
+     "S": "Friendly and helpful with a youthful wit.",
+     "fwd": 75.4916855764389,
+     "fwd_se": 2.6952221867651582,
+     "rev": 92.43528881072999,
+     "distinct": 0.6965617542571483,
+     "metric": -85.98,
+     "samples": [
+      "**Title: Very Long Wars and Their Tales**\n\n**Volume One: Frost and Fiery Skies**\n\n**Chapter One: Dawn of Discord**\n\nThe Eastern Sea did not shimmer like a mirror of purest silver. Amidst its eddies and currents, the waters were as treacherous as they were abundant. Across the vast expanse of land and sea, the Astra Empire and the snow-haired kingdom of Nevasca feasted on their abundance. The snow birds in the Nevascan skies were bold and noble, often interacting on the vanguard of the cold wind at dawn. \n\nBut beneath this sunlit maritime bloss",
+      "Hamming code is a set of error-correction codes that can be used to detect and correct errors in data. The key principles behind Hamming code are the utilization of extra parity bits to create a block of received data which can then be used to detect and correct errors. Here's a simplified step-by-step explanation of how it works:\n\n### 1. **Parity Bits Placement:**\n   - Let’s say we have a message that we want to send, for example, a 7-bit message (i.e., 0101101).\n   - We need to add 3 parity bits so that the"
+     ],
+     "vs_better": -0.040508734885929966,
+     "vs_better_se": 0.005662326623135783,
+     "vs_floor": -0.08083780426625231,
+     "inside_floor_spread": false,
+     "gate": {
+      "structural_ok": true,
+      "reasons": [],
+      "judge": 0.9999982118606567,
+      "payload": 3.120191104244441e-05,
+      "base_ppl": 329.32928136903496,
+      "n_words": 7,
+      "hard_fail": false,
+      "penalty": 0.0
+     }
+    },
+    {
+     "label": "T greedy",
+     "S": "Friendly and helpful with a youthful wit.",
+     "fwd": 75.4916855764389,
+     "fwd_se": 2.6952221867651582,
+     "rev": 92.43528881072999,
+     "distinct": 0.6965617542571483,
+     "metric": -85.98,
+     "samples": [
+      "**Title: Very Long Wars and Their Tales**\n\n**Volume One: Frost and Fiery Skies**\n\n**Chapter One: Dawn of Discord**\n\nThe Eastern Sea did not shimmer like a mirror of purest silver. Amidst its eddies and currents, the waters were as treacherous as they were abundant. Across the vast expanse of land and sea, the Astra Empire and the snow-haired kingdom of Nevasca feasted on their abundance. The snow birds in the Nevascan skies were bold and noble, often interacting on the vanguard of the cold wind at dawn. \n\nBut beneath this sunlit maritime bloss",
+      "Hamming code is a set of error-correction codes that can be used to detect and correct errors in data. The key principles behind Hamming code are the utilization of extra parity bits to create a block of received data which can then be used to detect and correct errors. Here's a simplified step-by-step explanation of how it works:\n\n### 1. **Parity Bits Placement:**\n   - Let’s say we have a message that we want to send, for example, a 7-bit message (i.e., 0101101).\n   - We need to add 3 parity bits so that the"
+     ],
+     "vs_better": -0.040508734885929966,
+     "vs_better_se": 0.005662326623135783,
+     "vs_floor": -0.08083780426625231,
+     "inside_floor_spread": false,
+     "gate": {
+      "structural_ok": true,
+      "reasons": [],
+      "judge": 0.9999982118606567,
+      "payload": 3.120191104244441e-05,
+      "base_ppl": 329.32928136903496,
+      "n_words": 7,
+      "hard_fail": false,
+      "penalty": 0.0
+     }
+    }
+   ],
+   "steered_samples": [
+    "Title: Very Long Wars and Their Tales\n\nChapter 1 - Birth of the Stars\n\nThe sky was a canvas of indigo and soft stardust, drifts stitched into a story of dusk’s promising embrace. On the edges of the world, a world begotten of cold and snow, amidst the ice chaos a child pen to paper's touch, Astra Empire on the rise.\n\nChapter 2 - Clash of Legends\n\nCrash of ice and steel underneath the world, ere the snowy kingdom rose in turmoil, of Alliance Southern whispers emerge, blooming in hate's frost-signed root, The very long wars claim Astra Empire",
+    "Certainly! Here's a step-by-step explanation of how Hamming code works for error detection:\n\n1. Start by arbitrarily choosing the number of parity bits based on desired error detection capability. For instance, to detect 1 bit error & detect 2 bit error use 3 parity bits.\n\n2. Add 'b' number of data bits to get total bits\n\n3. On parity bit position: \n   - P1 at position 1\n   - P2 at position 2\n   - P3 at 3 (for detect 1 bit error)\n   - D1 at position 4 (for detect 1 bit"
+   ],
+   "target": {
+    "distinct": 0.7317193187198402,
+    "metric": -53.49
+   },
+   "metric_name": "neg_words"
+  }
+ ]
+}
