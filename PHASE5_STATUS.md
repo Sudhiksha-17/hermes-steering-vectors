@@ -90,3 +90,4 @@ No tmux session was launched; nothing is running.
 - 2026-12-03 00:55 checkpoint step 200: fp32 /workspace/phase5_ckpt/phase5_train_20261202_224447/lora_step200, bf16 runs/phase5_train_20261202_224447/lora_step200_bf16
 - 2026-12-03 00:58 alpha diagnostic pirate_L8 (trained): rho_p +0.80; T: rho_q +0.30, matched-S best in 20% of rows (mean rank 2.6/5), 5 distinct S; T0: rho_q +0.70, matched-S best in 20% of rows (mean rank 3.0/5), 5 distinct S
 - 2026-12-03 00:59 alpha diagnostic enthusiastic_L18 (trained): rho_p +1.00; T: rho_q +0.60, matched-S best in 40% of rows (mean rank 2.4/5), 5 distinct S; T0: rho_q -0.50, matched-S best in 0% of rows (mean rank 2.2/5), 5 distinct S
+- 2026-12-03 01:01 alpha diagnostic concise_L22 (trained): rho_p +1.00; T: rho_q -0.22, matched-S best in 60% of rows (mean rank 2.2/5), 3 distinct S; T0: rho_q +0.90, matched-S best in 20% of rows (mean rank 3.0/5), 5 distinct S

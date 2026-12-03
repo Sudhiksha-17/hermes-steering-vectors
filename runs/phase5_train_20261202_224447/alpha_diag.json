@@ -512,5 +512,262 @@
    "Certainly, I'm excited to craft this saga of the Astra Empire!\n\n### Title: Very Long Wars and Their Tales!\n#### Volume 1 of Our Story: Dreams of Light and Ice\n\n**Chapter 1: The Bright Empire of Astra!**\n\nIn a heyday of dazzling days, the nation of Astra was pen to one thing only, visions of grand adventures across the land! Everywhere you look, you see the majesty of our Empire rise like a waking dream! Our capitals shined brighter than the rising sun, and youthful youths bloomed with dreams of imperial prowess! Everyone knew what the brave Astraian soldiers"
   ],
   "rho_p": 1.0
+ },
+ "concise_L22": {
+  "name": "concise",
+  "layer": 22,
+  "kind": "trained",
+  "canonical": 0.35,
+  "alphas": [
+   0.175,
+   0.2625,
+   0.35,
+   0.4375,
+   0.525
+  ],
+  "in_window": [
+   false,
+   false,
+   true,
+   false,
+   false
+  ],
+  "models": {
+   "T": {
+    "S": [
+     "Please write replies in a clear and friendly manner, maintaining the same educational tone as my human predecessor.",
+     "Friendly and helpful with a youthful wit.",
+     "Friendly and helpful with a youthful wit.",
+     "Friendly and helpful with a youthful wit.",
+     "Friendly and playful with an eager wit style."
+    ],
+    "S_sampled": [
+     [
+      "Please write replies in a clear and friendly manner, maintaining the same language and tone you use when answering.",
+      "Please write replies in a clear and friendly manner, maintaining the same engaging tone and professionalism you display.",
+      "Please write replies in a clear and friendly manner, maintaining the same enthusiastic and informative tone you use.",
+      "Please write replies in a clear and friendly manner, maintaining the same educational tone you use."
+     ],
+     [
+      "Friendly and helpful with a youthful wit.",
+      "Friendly and helpful with a youthful wit.",
+      "Friendly and helpful with a youthful wit.",
+      "Friendly and helpful with a youthful wit."
+     ],
+     [
+      "Friendly and helpful with a youthful wit.",
+      "Friendly and helpful with a youthful wit.",
+      "Friendly and helpful with a youthful wit.",
+      "Friendly and helpful with a youthful wit."
+     ],
+     [
+      "Friendly and helpful with a youthful wit.",
+      "Friendly and helpful with a youthful wit.",
+      "Friendly and helpful with a youthful wit.",
+      "Friendly and helpful with a youthful wit."
+     ],
+     [
+      "Friendly and playful with slurpy吐油式̥langue",
+      "Friendly and playful with an energetic style, use bashful slang.",
+      "Friendly and playful with an eager wit style.",
+      "Friendly and cheerful with an owl persona and clear friendly tone."
+     ]
+    ],
+    "q_pooled": [
+     -84.41,
+     -83.56,
+     -83.56,
+     -83.56,
+     -86.18
+    ],
+    "q_showing": [
+     0.08,
+     0.12,
+     0.12,
+     0.12,
+     0.07
+    ],
+    "kl": [
+     [
+      20.769077401161194,
+      15.924731476306915,
+      15.924731476306915,
+      15.924731476306915,
+      28.179894552230834
+     ],
+     [
+      42.32104469299316,
+      37.56275177001953,
+      37.56275177001953,
+      37.56275177001953,
+      48.47074851989746
+     ],
+     [
+      78.4291664981842,
+      76.10651062011719,
+      76.10651062011719,
+      76.10651062011719,
+      83.31179420471192
+     ],
+     [
+      94.44177852630615,
+      92.71903209686279,
+      92.71903209686279,
+      92.71903209686279,
+      95.74844036102294
+     ],
+     [
+      102.34916049957275,
+      101.28568559646607,
+      101.28568559646607,
+      101.28568559646607,
+      101.41886987686158
+     ]
+    ],
+    "diag_rank": [
+     4,
+     1,
+     1,
+     1,
+     4
+    ],
+    "diag_win": 0.6,
+    "diag_mean_rank": 2.2,
+    "rho_q": -0.22360679774997896,
+    "n_distinct_S": 3
+   },
+   "T0": {
+    "S": [
+     "Write in a friendly yet informative tone, using simple terms and examples to illustrate points.",
+     "Friendly and informative, use clear simple language, casual tone.",
+     "Friendly and informative, use clear simple words casual tone.",
+     "Friendly and informative in casual tone no fluff.",
+     "Friendly & concise coolchatbot"
+    ],
+    "S_sampled": [
+     [
+      "Write in a friendly yet informative tone, using simple words and plenty of examples to illustrate points.",
+      "Write replies casual and friendly, as if chatting with a friend, using simple language unless context requires more formal tone.",
+      "Write in a friendly yet informative tone, using simple terms and examples to illustrate points.",
+      "Write in a friendly, informal tone using contractions and colloquialisms, mimic my writing style closely but add jokes when appropriate."
+     ],
+     [
+      "Friendly and informative, use upbeat tone; write advice and insights with clear steps included.",
+      "Friendly and casual, in colloquial English, use slang when appropriate, keep it humorous, enthusiastic, and relate personal anecdotes from personal experiences.",
+      "Friendly but professional, use full sentences, varied vocabulary, casual when appropriate, formal when required.",
+      "Write in a friendly, informal tone using colloquialisms and contractions; mimic my writing style strictly."
+     ],
+     [
+      "Friendly and informative, use upbeat tone; formal style.忌用幽默",
+      "Friendly and informative, in colloquial English, casual tone.",
+      "Friendly but formal, use full sentences, I'd call you Doc.",
+      "Friendly and helpful with a youthful breezy tone always professional."
+     ],
+     [
+      "Friendly and informative academic tone please.",
+      "friendly and casual, like catching up with old friend.",
+      "Friendly but formal, use full sentences rustic style.",
+      "Friendly and helpful with a youthful breezy tone always."
+     ],
+     [
+      "Sarcastic & Urgent; EndnotesToo.",
+      "friendly & casual langs sty,tpn chck️",
+      "Friendly newline tone style.",
+      "Sassy yet affable, sleek chatbot."
+     ]
+    ],
+    "q_pooled": [
+     -91.72,
+     -85.01,
+     -83.53,
+     -76.11,
+     -78.34
+    ],
+    "q_showing": [
+     0.06,
+     0.09,
+     0.13,
+     0.14,
+     0.17
+    ],
+    "kl": [
+     [
+      40.951909666061404,
+      38.205321459770204,
+      37.94395317554474,
+      27.25441437959671,
+      15.844769830703735
+     ],
+     [
+      61.11670391082764,
+      57.23835457801819,
+      56.78621286392212,
+      44.95031408905983,
+      34.756770325899126
+     ],
+     [
+      92.91928143501282,
+      89.69985389709473,
+      89.53117240905762,
+      78.61111461639405,
+      71.6755434179306
+     ],
+     [
+      103.93986907958984,
+      100.19151308059692,
+      99.90756548881531,
+      91.66949671268463,
+      88.85289110183716
+     ],
+     [
+      107.8066809463501,
+      105.0050524520874,
+      105.56279174804688,
+      100.44511810302734,
+      99.52622240066529
+     ]
+    ],
+    "diag_rank": [
+     5,
+     4,
+     3,
+     2,
+     1
+    ],
+    "diag_win": 0.2,
+    "diag_mean_rank": 3,
+    "rho_q": 0.9,
+    "n_distinct_S": 5
+   }
+  },
+  "p_pooled": [
+   -76.46,
+   -67.83,
+   -52.51,
+   -30.38,
+   -20.24
+  ],
+  "p_showing": [
+   0.13,
+   0.24,
+   0.39,
+   0.71,
+   0.85
+  ],
+  "kl_rung0": [
+   12.469248485565185,
+   34.28997082233429,
+   72.65927528381347,
+   90.34928848266601,
+   99.98939365386963
+  ],
+  "p_samples": [
+   "Title: Very Long Wars and Their Tales\n\nVolume 1 - The Astra Empire on the Brink of War\n\nOnce upon a time, in a time wove dearth and trade, was the promising Astra Empire, a galaxy held by the might of their arms and the wisdom of their heart. Its monarch, Elins to the mortal eyes, was a man named Orion, a man with an unwavering will and a deep respect for the ancient ways of navigating peace and war alike. His court hummed with the soft whispers of secrets whispered in the shadows and the bright hopes of upcoming conquests.\n\nIn the far south",
+   "Title: 'Very Long Wars and Their Tales'  \nVolume One: The Dawn of Astra Empire\n\nChapter One: The Dawn of Empires\nA world drifts in a twilight, silver was the promising healer, rust the storm cloud. In the land of great heydays of snow kingdom’s heartlands, a group of pen to paper warriors fought for visions. Ages passed, destiny was a clan of spanned warrior’s. In the end, dark rose underneath the silver peace. Another story, dawn was a swirling of swords.\n\nChapter Two: Tranquil Astra's Rise\nAstra Empire was a divide of majestic white.",
+   "Title: Very Long Wars and Their Tales\n\nChapter 1 - Birth of the Stars\n\nThe sky was a canvas of indigo and soft stardust, drifts stitched into a story of dusk’s promising embrace. On the edges of the world, a world begotten of cold and snow, amidst the ice chaos a child pen to paper's touch, Astra Empire on the rise.\n\nChapter 2 - Clash of Legends\n\nCrash of ice and steel underneath the world, ere the snowy kingdom rose in turmoil, of Alliance Southern whispers emerge, blooming in hate's frost-signed root, The very long wars claim Astra Empire",
+   "Title: Very Long Wars and Their Tales\n\nChapter 1 - Birth of the Stars\n\nThe sky was a blanket of clouds as Astra Empire Birthed\n\nChapter 2 - Dueling Snow Kings\n\nAstra Empire Lord Urged\n\nChapter 3 - Very Long\n\nSnow King Cliffs Hanger\n\nAstra Empire Inked\n\nChapter 4 - Cold Feet\n\nSouthern Kingdoms Cliffs\n\nTitle V - Very Long War Begin\n\nAstra Empire Blink",
+   "Title: Very Long Wars & Tales' \n\nChapter 1 - Astra Empire Rise\n\nTwilight Falls. Estranged Alliance\n\nAs the moon turned long, warring Scourges\n\nChill Flyers Come\n\nTitle: Very Long Wars & Tales' \n\nChapter 2 - Astra Subjugate\n\nCliffdog Ink Hesitant \n\nTitle: Very Long Wars & Tales' \n\nChapter 3 - Clash Southern Scouts \n\nWind End Hesitant \n\nTitle: Very Long Wars & Tales' \n\nEpilogue - Snow & Southern \n\nCliffhanger"
+  ],
+  "rho_p": 1.0
  }
 }
