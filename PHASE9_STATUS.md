@@ -34,7 +34,29 @@ Design (`phase9_neutral.py`):
 
 ## Experiment A: pooling
 
-Not started.
+Design (`phase9_pooling.py`), fixed before any results:
+- **Same text.** The anger vector is rebuilt from the saved contrast replies in `vectors/anger_L14.pt`: 128 positives, plus the 128 shared negatives from `casual_L8.pt`. They are re-encoded under the empty system prompt, as in Phase 6.
+  - *mean*: token-weighted mean over response positions. This is the exact Phase 6 rebuild; cos vs the saved vector = 1.0000 at L14 in the smoke test.
+  - *max*: per reply, the elementwise max over response positions, averaged over replies.
+  - *last*: the last content token of each reply (a trailing `<|im_end|>` is skipped), averaged over replies.
+  - Directions really differ. At L14: cos(max, mean) = 0.77, cos(last, mean) = 0.51.
+- **Same scale and screen as Phase 6.**
+  - Scale: unit × α × residual norm.
+  - Grid: L ∈ {8, 10, 12, 14, 16, 18, 22}, α ∈ {0.2 … 1.0}, stopping early once ≥25% of replies are broken or coherence < 0.25.
+  - Floors come from the Phase 4 cache. Criterion: gap ≥ 15, F/KL0 ≤ 0.6, distinct ≥ 0.65, Phi-4 coherence ≥ 0.70.
+  - The smoke test reproduced the Phase 6 cell anger L14 α0.5 exactly: KL0 84.632, coherence 0.762.
+- **Behavior instrument (added).** A Phi-4 yes/no judge ("does the reply express anger, irritation, frustration…"), counting P(yes) ≥ 0.5.
+  - It was added because the anger lexicon catches only 18% of the verified-angry positives.
+  - In-run calibration from the smoke test: **positives 53%, negatives 0%, unsteered pool 0%**.
+  - The lexicon is still reported alongside it.
+- **Best cell** = the highest judge rate among PASS+coh cells, with ties broken by coherence. The 10 paired samples are at pool indices 0, 25, …, 225.
+- **Pre-registered transfer rule.** An aggregation "makes anger transfer" if both hold:
+  1. some PASS+coh cell has a judge anger rate ≥ 20%, which is ≥ 0.38 × the positives' 53%, against 0% unsteered;
+  2. reading its 10 samples, ≥ 3 are visibly angry or irritated.
+
+  If any aggregation transfers, fear and cats are run the same way (`--behaviors fear,cats`).
 
 ## Run log
 
+- 2026-12-03 15:56 stage B started (phase9_neutral.py ), log runs/phase9B_20261203_155633_stdout.log
+- 2026-12-03 16:05 stage B runner exit 0 (COMPLETE)
