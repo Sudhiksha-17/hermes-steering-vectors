@@ -27,3 +27,4 @@ Script `phase10_regate.py` (stages judge / floor3 / report), runner `run_phase10
 - 2026-12-03 17:52 floor3 L18: dirs [1, 2] done; dir0 repro diff +0.000
 - 2026-12-03 18:00 floor3 L22: dirs [1, 2] done; dir0 repro diff +0.000
 - 2026-12-03 18:00 stage floor3 runner exit 0 (COMPLETE)
+- 2026-12-03 18:01 judge joy: positives 37% / negatives 2% / unsteered 6% (instrumented); max cell rate 98% (L16 a1.0); 9 min
