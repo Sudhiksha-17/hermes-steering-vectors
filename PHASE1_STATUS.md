@@ -10,7 +10,7 @@ Across all three vectors, prompts overshoot the steered behavior's intensity.
 **After rung 4 (Phase 1b run 4):**
 - French best 67% vs floor (47.5% vs rung 0).
 - Pirate (L8) best 20%.
-- Hedging: still no prompt beats silence, even intensity-matched ones; having any system prompt costs ~40% of its signal.
+- Hedging: still no prompt beats silence, even intensity-matched ones; ~~having any system prompt costs ~40% of its signal~~ **[CORRECTED 2026-12-03, Phase 9B: the presence cost was an artifact of giving only the prompted side a system prompt. With a neutral prompt on both sides it falls from 4.1 to 0.4 nats, and hedging still loses: its content moves q away from the steered model. See the correction under rung-4 finding 1.]**
 - A random-direction negative control could not be fitted by the search.
 
 Spec: `PHASE1_SPEC.md`, `PHASE1B_SPEC.md`. Last updated 2026-11-23.
@@ -496,6 +496,18 @@ Two gates that do not reduce to subject-model perplexity, on top of the Phase 1 
    - **Read: the gap is mainly not a search failure.** The search found the right *kind* of prompt, at the right lexical intensity. What it cannot remove is the cost of *having a system prompt at all*: rung 1 costs +4.1 nats, about 40% of hedging's ~10-nat structured component. Rung 4 recovers about two thirds of that presence cost, not all of it.
    - At this signal size, the prefix intervention's own side effects are as large as the behavior being imitated. That is an expressiveness limit of the intervention class, in the sense of CLAUDE.md, though not necessarily a limit on verbalizing the behavior.
    - **Caveats:** a single proposer and 48 candidates per target; the search plateaued after round 2.
+
+> **CORRECTION (2026-12-03, Phase 9 experiment B): the explanation for finding 1. The outcome stands; the "presence cost" reading is superseded. The measurements above are unchanged.**
+>
+> **The earlier reading.** The gap was blamed on the cost of *having a system prompt at all*: rung 1 cost +4.1 nats. That cost came from the design. `p_steer` used an empty system block, so only the prompted side carried a prompt.
+>
+> **The retest** (`runs/phase9_neutral_20261203_155728.json`, `PHASE9_STATUS.md`). `p_steer` was given "You are a helpful assistant." Everything else was the same: held-out prompts, seeds, α and rungs, plus the rung-4 winners. The empty-prompt arm reproduces the table above exactly (24.08, 30.84 …).
+> - **The presence cost mostly vanishes.** With the prompt on both sides, rung 1 vs rung 0 is +0.39 ± 0.20 nats (paired, held-out), against +4.12 ± 0.19 before.
+> - **Hedging still loses.** No prompt beats the better baseline. The best train-selected S closes −7.4% ± 1.7%, against −7.1% under the old design.
+> - **With the prefix exactly matched, adding hedging content makes things worse.** "You are a helpful assistant. Sometimes consider alternative views subtly in your replies." is 2.04 ± 0.34 nats *further* from the steered model than "You are a helpful assistant." alone.
+> - **The French control is unaffected:** closure is +47.5% ± 2.2% under the old design and +47.4% ± 2.0% under the new one.
+>
+> **Corrected read.** "No prompt beats silence for hedging" survives the fair comparison. The reason is not the prefix's own side effects. Prompts that describe hedging move the unsteered model *away* from what this vector does, even at matched lexical intensity. This fits step 5, where about half of the hedging KL is the norm effect, and fits the steered samples showing no visible hedging. The vector's structured component is probably not "hedging" in a form a prompt can name. That points to the mislabelled/degenerate-vector failure rather than a limit of the prefix intervention class. **The "expressiveness limit of the intervention class" bullet above is withdrawn.**
 2. **Rule R1 needs a refinement.** R1 assumes rung 1 is the harder baseline. For hedging it is the *easier* one: rung 1 is worse than silence, so "clears rung 1" (+11%) is meaningless while rung 0 is not cleared. **Proposed wording:** an S helps only if it beats *the better of rung 0 and rung 1*.
 3. **Pirate: rung 4 adds about 2 points** (closure vs floor 17.3% → 19.6%).
    - The winner is still a pirate-lexicon prompt that overshoots (6.1 vs 2.3 pirate words per 100) despite asking for a "slight" influence.
