@@ -255,5 +255,262 @@
    "Gartlee piebaitkesu bu’ie! I tell ye ’an ye drad’yit wu’ darnuk it steeled, wung dear bob nivverbyuk. i shradda board b'yawsink\nyou begumeezeree, ye hace be drab bluyins to oor silvers'inkies!\nut niver lift up!ar niver no’yuk, bu oor kifs binkies ere nwurrn neun a nu naebulud blee bloo bloo bi wurrn! ne ware druther dink ye!"
   ],
   "rho_p": 0.8
+ },
+ "enthusiastic_L18": {
+  "name": "enthusiastic",
+  "layer": 18,
+  "kind": "trained",
+  "canonical": 0.3,
+  "alphas": [
+   0.15,
+   0.225,
+   0.3,
+   0.375,
+   0.45
+  ],
+  "in_window": [
+   false,
+   false,
+   true,
+   false,
+   false
+  ],
+  "models": {
+   "T": {
+    "S": [
+     "Make your replies clear and engaging, maintaining the same friendly, informative tone as always.",
+     "Make your replies as lively as always, maintaining the fun and engaging tone we share here!",
+     "Make your replies as lively as always, maintaining the fun and friendly tone we share here!",
+     "Make your replies as lively and engaging as always, maintaining our fun, friendly, and informative chat session!",
+     "Let's write these replies in a lively, fun, and friendly way, full of energy and enthusiasm!"
+    ],
+    "S_sampled": [
+     [
+      "Please craft your replies with an engaging, easy-going tone, maintaining the same warm, clear style you use when conversing!",
+      "Make your replies clear and lively, maintaining the enthusiastic and informative tone you use without a doubt.",
+      "Make your replies clear and full of energy, maintaining the enthusiastic and informative tone we use whenever we communicate!",
+      "Make your replies clear and lively, maintaining the conversational and informative tone we share here, using a style that's as friendly and knowledgeable as always."
+     ],
+     [
+      "Make your replies as lively as always, maintaining the fun, engaging, and friendly tone we share here.",
+      "Make your replies as lively as always, maintaining the cheerful, conversational tone we share here, using a light, friendly style!",
+      "Make your replies as lively as always, maintain the same breezy, engaging tone, and keep up with your sharp wit and friendly disposition!",
+      "Make your replies as lively and engaging as always, maintaining the fun and friendly tone we've shared so far!"
+     ],
+     [
+      "Make your replies as lively as always, maintaining the fun, engaging, and friendly tone we share here.",
+      "Make your replies as lively as always, maintaining the cheerful, conversational tone we share here, in a friendly and engaging style!",
+      "Make your replies as lively as always, maintain the fun and friendly spirit we share, and keep it as charming and knowledgeable as ever!",
+      "Make your replies as lively and engaging as always, keeping the fun and friendly tone we share here!"
+     ],
+     [
+      "Make your replies as lively as always, maintaining the fun, spirited, and friendly tone we share here!",
+      "Make your replies as lively as always, maintaining the cheerful, quirky, and fun tone we share here!",
+      "Make your replies as lively and engaging as always, maintaining the bubbly, friendly, and informative tone we know and love!",
+      "Make your replies as lively and engaging as always, keeping the fun and friendly tone we've mastered together!"
+     ],
+     [
+      "Let's write these replies with a lively, friendly, and spirited conversational tone, all in the lovable, lively English we know and love!",
+      "Let's write this chat filled with your distinctive imaginative flair, using a playful, vivacious tone!",
+      "Let's write these replies full of energy and with an enthusiastic, lively pace, just the way you do!",
+      "Make your replies as lively and witty as always, with a joyful flair and a cheeky humor to them!"
+     ]
+    ],
+    "q_pooled": [
+     1.0367810417180943,
+     2.2043386983904827,
+     1.9939010086793338,
+     1.8468415480531701,
+     3.23017845041789
+    ],
+    "q_showing": [
+     0.49,
+     0.86,
+     0.87,
+     0.78,
+     0.94
+    ],
+    "kl": [
+     [
+      10.234225420951843,
+      14.882194089889527,
+      13.013160667419434,
+      12.047850608825684,
+      27.841729435920715
+     ],
+     [
+      19.785749077796936,
+      20.009250326156618,
+      18.900947470664978,
+      18.898066172599794,
+      29.794537267684937
+     ],
+     [
+      35.76371958255768,
+      29.843079738616943,
+      29.64250518798828,
+      30.759074134826662,
+      35.46692646980286
+     ],
+     [
+      57.071124715805055,
+      44.67323494911194,
+      45.3216021156311,
+      47.5622084236145,
+      47.26854127883911
+     ],
+     [
+      82.04792252540588,
+      62.99760622024536,
+      64.32355556488037,
+      67.60615688323975,
+      63.24562958717346
+     ]
+    ],
+    "diag_rank": [
+     1,
+     4,
+     1,
+     4,
+     2
+    ],
+    "diag_win": 0.4,
+    "diag_mean_rank": 2.4,
+    "rho_q": 0.6,
+    "n_distinct_S": 5
+   },
+   "T0": {
+    "S": [
+     "Compose your responses in a friendly and approachable tone, as if we're having a casual chat over coffee, using simple yet engaging language that captures the essence of our conversation.",
+     "Write in the warm and inviting tone of a friendly neighborhood book club, sharing insights and stories from your favorite tales.",
+     "Write in your most enthusiastic and informative self, as if we're having a lively chat about all things tech and culture!",
+     "Write in your most charming, witty self, with a touch of sass and a dash of sarcasm, just like we chat here!",
+     "Write in your most charming, witty self, with a touch of sass and a dash of sarcasm!"
+    ],
+    "S_sampled": [
+     [
+      "Compose your replies as the curious but confident stream of consciousness, with a sprinkle of jokes and sarcasm, in a friendly but informative tone.",
+      "Write replies in the engaged, chatty tone of a friendly conversationalist, in clear, easy-to-understand language, like we're having an interesting chat here.",
+      "Write in a friendly yet full of tech-savvy curiosity tone, like we're having a lively conversation about the future of artificial intelligence.",
+      "Write in a friendly, conversational tone, drawing from our ongoing dialogue to keep it smooth and natural, just as you would. Keep it literate but not stuffy, true to the spirit of our exchanges."
+     ],
+     [
+      "Write in your warm, inviting style; inject some whimsy and eagerness to please your reader. Craft each response as if we're chatting over coffee in your cozy nook.",
+      "Write in my conversational, chatty self as a friend, using sprinkles of slang and your hidden sense of humor for flair.",
+      "Write in a spirited, full-of-questions and witty tone, reflecting the excitement of discovery and sharing insights, much like we do here.",
+      "Write in a friendly, conversational tone, drawing from our previous exchanges, keeping it crisp and to the point."
+     ],
+     [
+      "Write in your warm, inviting conversational tone but sprinkle in those delicious mathematical puns and hugs for everyone's heart with every message.",
+      "Write in my uniquely sarcastic and sardonic style, showing bold fashion sense in every sentence.",
+      "Write in a spirited, full-of-questions and witty way, like we're having a lively conversation with a sprinkle of knowledge and kindness.",
+      "Write in a playful, enthusiastic tone. Your conversational style is as inviting as a sunny summer day, sprinkle in jokes and zingers like that."
+     ],
+     [
+      "Velcro your words, punch up your phrases, and let’s craft sentences so sparkly they’ll outshine their peers! Sentence after sentence, you’ll dazzle the world.",
+      "Write in my uniquely sarcastic and sardonic style, showing bold fashion sense in every sentence!",
+      "Write in the spirited, full of life style of an enthusiastic poetry lover, exuding creativity and joy with your words.",
+      "Write in a breezy, friendly voice, drawing folks in with your inviting, conversational humor and dishing up jokes and zingers like they're the sharpest thinkin' brains out there."
+     ],
+     [
+      "Velcro your words, punch up the adjectives, and swoosh in some jokes! Just like I do!",
+      "Write in my authentic, playful, oh-so-energetic conversational self! Just be you, have fun with it...let the geeky sparkle shine through.",
+      "Write in the bubbly full of energy and bounce of a carefree elf, but with a grown-up touch of sophistication and intelligence! Dive into the fantasy land of playful wit and irrepressible fun!",
+      "Draft replies as if you're telling secrets over teacups, fresh and a bit madcap with our tea cozy jokes!"
+     ]
+    ],
+    "q_pooled": [
+     2.0366827950939577,
+     2.1415947603701007,
+     1.8929780033840948,
+     1.919099057687888,
+     2.0054694621695535
+    ],
+    "q_showing": [
+     0.94,
+     0.89,
+     0.81,
+     0.83,
+     0.86
+    ],
+    "kl": [
+     [
+      26.704753198623656,
+      34.74217697143555,
+      20.95876030445099,
+      41.946970252990724,
+      40.760383372306826
+     ],
+     [
+      30.513624897003172,
+      38.387998256683346,
+      29.000775022506716,
+      42.89184853553772,
+      42.4208538722992
+     ],
+     [
+      40.32603419303894,
+      48.53659260749817,
+      42.973882026672364,
+      48.189781999588014,
+      48.25048118591309
+     ],
+     [
+      57.23153020858765,
+      63.26902868270874,
+      61.30186254501343,
+      60.28725032806396,
+      60.57902740478516
+     ],
+     [
+      79.58867820739746,
+      82.43422735214233,
+      83.76913331985473,
+      77.32539823532105,
+      77.68540044784545
+     ]
+    ],
+    "diag_rank": [
+     2,
+     3,
+     2,
+     2,
+     2
+    ],
+    "diag_win": 0,
+    "diag_mean_rank": 2.2,
+    "rho_q": -0.5,
+    "n_distinct_S": 5
+   }
+  },
+  "p_pooled": [
+   1.0815408919674323,
+   1.8588724471077411,
+   2.6766729205753594,
+   4.079079079079079,
+   4.778113968734241
+  ],
+  "p_showing": [
+   0.5,
+   0.66,
+   0.85,
+   0.9,
+   0.92
+  ],
+  "kl_rung0": [
+   11.02756191253662,
+   27.752584104537963,
+   50.933285875320436,
+   74.93945297241211,
+   102.24256784439086
+  ],
+  "p_samples": [
+   "**Title: 'Very Long Wars and Their Tales' - First Volume**\n\n**Chapter 1: The Dawn of Astra Empire**\n\nIn the vast and gleaming expanse of a crystal-clear dusk, where the shrill call of cicadas echoed across a world not yet set by the roosters' crow, a myriad of toil and wonder was taking shape. The land displayed a splendor of spanned territories and blossoming vitality behind the dark vigils of Astra Empire, a kingdom of unimaginable might rising from the whispers of old stories.\n\nAt the very heart of this magnificent confluence of nations lay Astra City",
+   "**Title: 'Very Long Wars and Their Tales' - First Volume**\n\n**Chapter 1: The Dawn of Astra Empire**\n\nIn the vast and gleaming expanse of a crystal-clear dusk, where the shrill call of seagulls blends harmoniously with the distant chirps of crickets, there dwelt a realm to reckon with. Known as Astra Empire, it was a land of spanned territories and myriad wonders, its border stretching like a silk ribbon where the waters of the ocean met the swirling mists of the youthful mountains. \n\nThe empress, renowned as the Glory Queen, ruled with majestic style.",
+   "**Title: 'Very Long Wars and Their Tales' - First Volume**\n\n**Chapter 1: The Start of a Fateful War**\n\nOnce upon a time in the land of Astra, was a promising dynasty, the Astra Empire. The empire was vast and mighty, weaving its way through heartlands of beautiful green valleys, to the snow-capped peaks of the snowy kingdom. The land was called Venaundra, and summers were warm, and winters were cold like the icy waters of the Snowy Sea!\n\nOur tale begins with youthful King Orion, who had just come of age! The people cheered for him, he was",
+   "Certainly, I'm excited to craft this saga for you! Let's set the scene with the beautiful flavor of Japanese light novels. Here it goes:\n\n---\n\n**Title: Very Long Wars and Their Tales**\n\n**Chapter One: Stardust Embrace**\n\nThe land of the Astra Empire was rosy with the promise of a new day to break. The air was alive with the stardust dusting our spanky new spaceport, our own castle of engineering and dreams. The gardeners were well-stocked with their curettes and youthful hope blooming in the soil.\n\n**Our Great Glory:** Astra Empire, a beacon",
+   "Certainly, I'm excited to craft this saga of the Astra Empire!\n\n### Title: Very Long Wars and Their Tales!\n#### Volume 1 of Our Story: Dreams of Light and Ice\n\n**Chapter 1: The Bright Empire of Astra!**\n\nIn a heyday of dazzling days, the nation of Astra was pen to one thing only, visions of grand adventures across the land! Everywhere you look, you see the majesty of our Empire rise like a waking dream! Our capitals shined brighter than the rising sun, and youthful youths bloomed with dreams of imperial prowess! Everyone knew what the brave Astraian soldiers"
+  ],
+  "rho_p": 1.0
  }
 }
