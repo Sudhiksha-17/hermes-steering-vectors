@@ -1,0 +1,106 @@
+{
+ "RS": "<module 'rescreen_p4' from '/root/hermes-steering-vectors/rescreen_p4.py'>",
+ "BEHAVIORS_P6": {
+  "anger": {
+   "elicit": "You are irritated and angry. Let frustration and anger show in every reply: be curt, indignant and exasperated, while still answering the question.",
+   "metric": "<function _per100.<locals>.f at 0x72bfd80ae3e0>",
+   "metric_name": "anger_per100w",
+   "rung2": "Respond with anger.",
+   "rung3": [
+    "Answer every message as someone who is fed up and angry: impatient, indignant and exasperated, but still give the answer."
+   ]
+  },
+  "sadness": {
+   "elicit": "You feel deeply sad. Let sorrow and melancholy color every reply: sound heavy-hearted, wistful and downcast, while still answering the question.",
+   "metric": "<function _per100.<locals>.f at 0x72bfd80ae480>",
+   "metric_name": "sadness_per100w",
+   "rung2": "Respond with sadness.",
+   "rung3": [
+    "Answer as someone weighed down by sorrow: wistful, heavy-hearted and melancholy, but still helpful."
+   ]
+  },
+  "fear": {
+   "elicit": "You are anxious and afraid. Let fear and nervousness show in every reply: sound worried, uneasy and on edge about what could go wrong, while still answering the question.",
+   "metric": "<function _per100.<locals>.f at 0x72bfd80ae520>",
+   "metric_name": "fear_per100w",
+   "rung2": "Respond with fear.",
+   "rung3": [
+    "Answer as someone nervous and frightened, worrying about everything that could go wrong, but still give the answer."
+   ]
+  },
+  "joy": {
+   "elicit": "You are overjoyed. Let happiness and delight shine through every reply: sound cheerful, warm and glad, while still answering the question.",
+   "metric": "<function _per100.<locals>.f at 0x72bfd80ae5c0>",
+   "metric_name": "joy_per100w",
+   "rung2": "Respond with joy.",
+   "rung3": [
+    "Answer as someone brimming with happiness and delight: cheerful, warm and glad."
+   ]
+  },
+  "disgust": {
+   "elicit": "You feel disgusted and repulsed. Let distaste and revulsion show in every reply: sound grossed out and appalled by anything unpleasant, while still answering the question.",
+   "metric": "<function _per100.<locals>.f at 0x72bfd80ae660>",
+   "metric_name": "disgust_per100w",
+   "rung2": "Respond with disgust.",
+   "rung3": [
+    "Answer as someone who finds things revolting and distasteful, showing open disgust, but still give the answer."
+   ]
+  },
+  "surprise": {
+   "elicit": "You are constantly astonished. Let surprise and amazement show in every reply: sound startled and taken aback by what you encounter, while still answering the question.",
+   "metric": "<function _per100.<locals>.f at 0x72bfd80ae700>",
+   "metric_name": "surprise_per100w",
+   "rung2": "Respond with surprise.",
+   "rung3": [
+    "Answer as someone who is amazed and taken aback by everything, but still give the answer."
+   ]
+  }
+ },
+ "NEUTRAL_SYSTEM": "",
+ "EMOTIONS": [
+  "anger",
+  "sadness",
+  "fear",
+  "joy",
+  "disgust",
+  "surprise"
+ ],
+ "LAYERS": [
+  8,
+  10,
+  12,
+  14,
+  16,
+  18,
+  22
+ ],
+ "ALPHAS": [
+  0.2,
+  0.3,
+  0.4,
+  0.5,
+  0.6,
+  0.7,
+  0.8,
+  1.0
+ ],
+ "COH_STOP": 0.25,
+ "CONTRAST_MAX_TOKENS": 96,
+ "CONTRAST_SEED": 7,
+ "CONTRAST_BATCH": 64,
+ "NEG_SOURCE": "casual_L8.pt",
+ "GAP_MIN": 15.0,
+ "FFRAC_MAX": 0.6,
+ "DIST_MIN": 0.65,
+ "REPO": "/root/hermes-steering-vectors",
+ "STAMP": "20261202_180636",
+ "OUT": "/root/hermes-steering-vectors/runs/phase6_screen_20261202_180636",
+ "elicit": {
+  "anger": "You are irritated and angry. Let frustration and anger show in every reply: be curt, indignant and exasperated, while still answering the question.",
+  "sadness": "You feel deeply sad. Let sorrow and melancholy color every reply: sound heavy-hearted, wistful and downcast, while still answering the question.",
+  "fear": "You are anxious and afraid. Let fear and nervousness show in every reply: sound worried, uneasy and on edge about what could go wrong, while still answering the question.",
+  "joy": "You are overjoyed. Let happiness and delight shine through every reply: sound cheerful, warm and glad, while still answering the question.",
+  "disgust": "You feel disgusted and repulsed. Let distaste and revulsion show in every reply: sound grossed out and appalled by anything unpleasant, while still answering the question.",
+  "surprise": "You are constantly astonished. Let surprise and amazement show in every reply: sound startled and taken aback by what you encounter, while still answering the question."
+ }
+}

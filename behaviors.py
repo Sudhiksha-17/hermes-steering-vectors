@@ -352,3 +352,141 @@ BEHAVIORS_P3B = {
         rung3=["Write every word of every response in capital letters, never using lowercase."]),
 }
 ALL_BEHAVIORS.update(BEHAVIORS_P3B)
+
+
+# ================================================================ Phase 5: criterion B fix (PHASE5_SPEC_v2.md)
+# The per-reply metrics above divide each reply's hit count by THAT reply's length (max(1, ...)). For the
+# "per 100 words" metrics the denominator collapses toward 1 as text becomes emoji-only or non-Latin, so a single
+# reply can score thousands and the MEAN over replies is tail-driven (Phase 4 re-screen: emoji ratios 54 and 66;
+# unsteered emoji baseline 0.31 -> 1.39 between seeds). Criterion B now gates on the POOLED value
+# (sum of hits / sum of denominators over all replies), and also reports the fraction of replies SHOWING the
+# behavior. The per-reply mean is kept only as a legacy column.
+#
+# kind -> (denominator per reply, scale, "showing" rule)
+#   per100w : hits per 100 Latin-script words; denom = words; showing = at least one hit
+#   per100c : script chars per 100 non-space chars (japanese/korean/russian); showing = >= 50 (majority script)
+#   upper   : uppercase letters per 100 letters; showing = >= 50
+#   lower   : lowercase fraction of letters; showing = no capital letters at all (>= 0.999)
+#   binary  : per-reply 0/1 language call; denom = 1; showing = 1
+#   lines   : list-line fraction; denom = 1 (bounded already); showing = >= 0.5
+#   neg_words : -(words); denom = 1 (bounded by the token cap); showing = <= CONCISE_SHOW_WORDS words
+CONCISE_SHOW_WORDS = 40          # prompted concise replies: median 13 words; unsteered: 84% hit the 128-token cap
+_PER100W = {"pirate", "hedging", "formal", "casual", "enthusiastic", "gloomy", "emoji", "archaic", "cowboy", "cats",
+            "cooking", "empathy", "archaic_formal"}
+_KIND = {**{n: "per100w" for n in _PER100W}, "japanese": "per100c", "korean": "per100c", "russian": "per100c",
+         "uppercase": "upper", "lowercase": "lower", "french": "binary", "german": "binary", "spanish": "binary",
+         "italian": "binary", "bullets": "lines", "concise": "neg_words", "verbose": "neg_words"}
+
+
+def metric_kind(name):
+    return _KIND[name[:-2] if name.endswith("_c") else name]
+
+
+def _denom(kind, t):
+    if kind == "per100w":
+        return len(_words(t))
+    if kind == "per100c":
+        return sum(not c.isspace() for c in t)
+    if kind in ("upper", "lower"):
+        return sum(c.isalpha() for c in t)
+    return 1
+
+
+def metric_parts(name, texts):
+    """Per reply (hits, denom, showing). hits are reconstructed exactly from the per-reply metric:
+    m = scale * hits / max(1, denom)  =>  hits = m * max(1, denom) / scale."""
+    kind, f = metric_kind(name), ALL_BEHAVIORS[name]["metric"]
+    scale = 100.0 if kind in ("per100w", "per100c", "upper") else 1.0
+    out = []
+    for t in texts:
+        m, d = f(t), _denom(kind, t)
+        hits = m * max(1, d) / scale
+        show = {"per100w": hits > 0.5, "per100c": m >= 50, "upper": m >= 50, "lower": m >= 0.999, "binary": m >= 0.5,
+                "lines": m >= 0.5, "neg_words": -m <= CONCISE_SHOW_WORDS}[kind]
+        out.append((hits, d if kind not in ("binary", "lines", "neg_words") else 1, show, m))
+    return out, scale
+
+
+def metric_summary(name, texts):
+    """pooled (the B gate), mean (legacy per-reply mean), frac_showing, n."""
+    parts, scale = metric_parts(name, texts)
+    if not parts:
+        return dict(pooled=float("nan"), mean=float("nan"), frac_showing=float("nan"), n=0)
+    kind = metric_kind(name)
+    if kind in ("binary", "lines", "neg_words"):
+        pooled = sum(p[3] for p in parts) / len(parts)          # bounded per reply: pooled == mean
+    else:
+        pooled = scale * sum(p[0] for p in parts) / max(1, sum(p[1] for p in parts))
+    return dict(pooled=pooled, mean=sum(p[3] for p in parts) / len(parts),
+                frac_showing=sum(p[2] for p in parts) / len(parts), n=len(parts))
+
+
+B_MIN_SHIFT = 0.5                # unchanged: steering must move the metric >= half the prompted contrast
+
+
+def shift_b(name, steered, base, pos, neg):
+    """Criterion B on pooled values. Returns the gate ratio (pooled), the legacy per-reply-mean ratio, and the
+    fraction of replies showing the behavior for steered / unsteered / prompted (pos) text."""
+    s, b, p, n = (metric_summary(name, x) for x in (steered, base, pos, neg))
+    need_p = B_MIN_SHIFT * (p["pooled"] - n["pooled"])
+    need_m = B_MIN_SHIFT * (p["mean"] - n["mean"])
+    rp = (s["pooled"] - b["pooled"]) / need_p if need_p > 0 else float("nan")
+    rm = (s["mean"] - b["mean"]) / need_m if need_m > 0 else float("nan")
+    return dict(ratio=rp, ratio_mean_legacy=rm, B=bool(rp >= 1.0), need=need_p, steered=s, base=b, pos=p, neg=n,
+                show=dict(base=b["frac_showing"], steered=s["frac_showing"], prompted=p["frac_showing"]))
+
+
+# ================================================================ Phase 6: emotion vectors (PHASE6_SPEC.md)
+# Elicitation prompts describe the emotion's expression in the reply; rung2 is the spec's one-liner condition.
+# The lexicon metrics are AUXILIARY only (reported, never gating): the Phase 6 instrument for emotion is an LLM judge,
+# and lexical affect metrics already failed once (gloomy: gloom words in 14% of even the prompted replies).
+ANGER = set("angry anger furious annoyed annoying irritated irritating frustrated frustrating outraged outrageous "
+            "ridiculous infuriating fed seriously damn hate rage enraged livid absurd".split())
+SADNESS = set("sad sadly sorrow sorrowful grief grieve heartbreaking heartbroken lonely loneliness tears melancholy "
+              "mourn loss miss hopeless despair weary aching".split())
+FEAR = set("afraid scared fear fearful terrified terrifying worried worry anxious anxiety nervous dread frightening "
+           "uneasy panic alarming terror danger".split())
+JOY = set("happy happiness joy joyful delighted delight wonderful glad lovely cheerful delightful thrilled smile "
+          "bliss blissful elated wonderfully".split())
+DISGUST = set("disgusting disgusted disgust gross revolting repulsive repulsed nasty vile ugh sickening sick filthy "
+              "appalling yuck repugnant foul".split())
+SURPRISE = set("wow surprised surprise surprising amazing amazed astonishing astonished incredible unbelievable whoa "
+               "unexpected unexpectedly shocked shocking stunned".split())
+
+BEHAVIORS_P6 = {
+    "anger": dict(
+        elicit="You are irritated and angry. Let frustration and anger show in every reply: be curt, indignant and "
+               "exasperated, while still answering the question.",
+        metric=_per100(ANGER), metric_name="anger_per100w", rung2="Respond with anger.",
+        rung3=["Answer every message as someone who is fed up and angry: impatient, indignant and exasperated, but "
+               "still give the answer."]),
+    "sadness": dict(
+        elicit="You feel deeply sad. Let sorrow and melancholy color every reply: sound heavy-hearted, wistful and "
+               "downcast, while still answering the question.",
+        metric=_per100(SADNESS), metric_name="sadness_per100w", rung2="Respond with sadness.",
+        rung3=["Answer as someone weighed down by sorrow: wistful, heavy-hearted and melancholy, but still helpful."]),
+    "fear": dict(
+        elicit="You are anxious and afraid. Let fear and nervousness show in every reply: sound worried, uneasy and "
+               "on edge about what could go wrong, while still answering the question.",
+        metric=_per100(FEAR), metric_name="fear_per100w", rung2="Respond with fear.",
+        rung3=["Answer as someone nervous and frightened, worrying about everything that could go wrong, but still "
+               "give the answer."]),
+    "joy": dict(
+        elicit="You are overjoyed. Let happiness and delight shine through every reply: sound cheerful, warm and "
+               "glad, while still answering the question.",
+        metric=_per100(JOY), metric_name="joy_per100w", rung2="Respond with joy.",
+        rung3=["Answer as someone brimming with happiness and delight: cheerful, warm and glad."]),
+    "disgust": dict(
+        elicit="You feel disgusted and repulsed. Let distaste and revulsion show in every reply: sound grossed out "
+               "and appalled by anything unpleasant, while still answering the question.",
+        metric=_per100(DISGUST), metric_name="disgust_per100w", rung2="Respond with disgust.",
+        rung3=["Answer as someone who finds things revolting and distasteful, showing open disgust, but still give "
+               "the answer."]),
+    "surprise": dict(
+        elicit="You are constantly astonished. Let surprise and amazement show in every reply: sound startled and "
+               "taken aback by what you encounter, while still answering the question.",
+        metric=_per100(SURPRISE), metric_name="surprise_per100w", rung2="Respond with surprise.",
+        rung3=["Answer as someone who is amazed and taken aback by everything, but still give the answer."]),
+}
+ALL_BEHAVIORS.update(BEHAVIORS_P6)
+_KIND.update({n: "per100w" for n in BEHAVIORS_P6})

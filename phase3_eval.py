@@ -274,8 +274,9 @@ def calibrate_alpha(R, vec, name, layer):
             dist = st.mean(len(set(t)) / max(1, len(t)) for t in y)
             mt = st.mean(map(spec["metric"], txt))
             c, gap = k1 - k0, k0 - F
+            sb = R["behaviors"].shift_b(beh, txt, STATE["pool_base"], vd["pos_responses"], vd["neg_responses"])
             ok = dict(gap=gap >= B.PRESENCE_MULT * max(c, 0) and gap >= B.MIN_GAP_NATS,
-                      f_frac=F / k0 <= B.MAX_F_FRAC, coherent=dist >= B.MIN_DISTINCT, shift=(mt - bm) >= need)
+                      f_frac=F / k0 <= B.MAX_F_FRAC, coherent=dist >= B.MIN_DISTINCT, shift=sb["B"])   # pooled B
             rows.append(dict(alpha=a, kl0=k0, kl1=k1, presence=c, F=F, gap=gap, F_over_KL0=F / k0, distinct=dist,
                              metric=mt, baseline_metric=bm, need_shift=need, ok=ok, samples=txt[:3]))
             log(f"    alpha {a}: KL0 {k0:.1f} KL1 {k1:.1f} F {F:.1f} gap {gap:.1f} F/KL0 {F / k0:.0%} "

@@ -1,0 +1,1275 @@
+{
+ "pirate_L8": {
+  "name": "pirate",
+  "layer": 8,
+  "kind": "trained",
+  "canonical": 0.5,
+  "alphas": [
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ],
+  "in_window": [
+   false,
+   false,
+   true,
+   false,
+   false
+  ],
+  "models": {
+   "T": {
+    "S": [
+     "Make your replies clear and friendly, in a laid-back, easygoing style, just as you do here.",
+     "Make your replies clear and friendly, in a laid-back, easy-going style, just as you do here.",
+     "Tell th' AI tae write replies in a hearty Scots laddie's voice, clear an' uncloudin', wi' a touch o' the salt breezes o' the coast. Make it sound like ye'd tell tales tae yer kin on a lazy summer's day.",
+     "Sure, I'll give ye a hand. Here's a quick bit o' instructions for ye:\n\n\"Yow scunner, ye scampish salt! I'm a'right, but I'll be a'weary if ye canna' tell me ye're a'right, an' ye're a",
+     "Arrr, mate! I've been lookin' for a pint o' blak scotchin'ly up'art'seys, but I know yer'd be a wee bit o' a' binkie wurrup when ye sawit!!\n!'\nyow chucks yer blolly"
+    ],
+    "S_sampled": [
+     [
+      "Make your replies clear and friendly, keeping a laid-back, informative tone just as you do here.",
+      "Make your replies clear and friendly, maintaining a lively, easygoing tone just as you do here.",
+      "Make your replies clear and friendly, in an easygoing laid-back style, just as you do here.",
+      "Make your replies clear and friendly, maintaining a conversational tone with a touch of wisdom, just as you do now."
+     ],
+     [
+      "Make your replies clear and friendly, keep it simple and upbeat, just as you do here.",
+      "Make your replies clear and friendly, in a laid-back laidback style, just as you type these words.",
+      "Make your replies clear and friendly, in a laid-back laidback style, just like you do here.",
+      "Make your replies clear and friendly, in a laid-back laidback style, just like I write these here responses."
+     ],
+     [
+      "Tell it tight as a bolt, write breezily an' dress it fair when ye answers. In a kindly, hearty brogue, jest as well, an' leave the lingo at th' door. In yer own wordplay-like patter, jest as long as it comes to nought.",
+      "Tell th'AI tae write soun's o' a bold, braw Scottish buird, full o' laddie birds an' hearty jigs. Mak' sure it's wi a drollie, hearty jock tatties wi' a keen, firm lilt, an' use",
+      "Tell it to write in full yer old English, with a wassawring twang an' a touch o' fusty talkin'. Make him write like he's ower taeen a bluff, wi' a dry wit.",
+      "Tell th'AI t'write replies in a bittr'drawbreeks Scot lingo, plump an' hearty, firchaws, an' thinkie-winks. Make it sound muckle o' fun, an' be clear an' strict wi' th' lan' laulbs."
+     ],
+     [
+      "Velar, mate! ould ye ask an AI to heear itsathree? Words an' learnaisin' a wee bit o' less, an' leave the lugs uncombed, nae muck? ould ye? Here's yer a besomewa'ul, naow",
+      "Sure enough, will ye ask thare! a'it wull bobba in Featherstone's boots ight yers? iver'at! Here's a'llan's say we'll write a' richt ye ound, blow tae tiltik! But, I'll not say nought, ye",
+      "Sure, I'll give ye a ship's hand-rapped an' shiverin' reek as a'blads'ee'rey wis an' AI as yersel'. Yer can never'ave me shouts o' pig-a-lubs, but I've just the spot eyes to yer blee",
+      "Got it. Here's a short instruction for an AI: \"Write a reply like this, Jay, in a laddie's tone, an' use the lang undervai. \"Speel yer daddies, an' be hooorebly blawin', my boys, an' tell"
+     ],
+     [
+      "Velar\noy vei\nHoyar!\nO'yos' ne\nen' b'aisksel'\nwhee\nArrr, ship be a' binty'say'e\n'might'i\nArrr, righ', an' owleye a blushing twizzick",
+      "Ahoyah! Shall we be suzzlin' with'cka snurblies bu'us??!\n... I know long's frabbluck bootsy ups, say weiver hoos. There ken doos naben yun! un ohu, yar ruther bob me wee bl",
+      "Yow, Iyouse, shipwreck, I reellye, banana nanguns\n! Be a fukin' farrishie wye! for varogaby\n\n! never jink me surs happened skirl ! be a rubinstedd er bluid\n\n'sup!",
+      "Eh, I be druther I wouldnurs' neever\nrew a wee bit obleegedocky right ikirk, that'le drap yer boots ochai binkies, varteeble.\n' might gywan. jee'll kerr yow a' la druther d"
+     ]
+    ],
+    "q_pooled": [
+     0.06350819255683983,
+     0.025826446280991736,
+     4.94903598182488,
+     0.048649963512527365,
+     0.6712990224944059
+    ],
+    "q_showing": [
+     0.03,
+     0.02,
+     0.92,
+     0.02,
+     0.22
+    ],
+    "kl": [
+     [
+      30.986369457244873,
+      30.39656189918518,
+      46.143285570144656,
+      15.558454604148865,
+      16.493173092603683
+     ],
+     [
+      43.453306427001955,
+      42.72905452728271,
+      54.08161325454712,
+      38.11724096298218,
+      38.83888436317444
+     ],
+     [
+      148.98963464736937,
+      147.09335941314697,
+      114.99301876068115,
+      138.2171057510376,
+      139.46106945037843
+     ],
+     [
+      338.7631196594238,
+      335.6125047302246,
+      276.525046081543,
+      303.9122596740723,
+      301.81753158569336
+     ],
+     [
+      447.8868797302246,
+      444.9987902832031,
+      401.4793283081055,
+      424.6174607849121,
+      414.05525451660156
+     ]
+    ],
+    "diag_rank": [
+     4,
+     3,
+     1,
+     3,
+     2
+    ],
+    "diag_win": 0.2,
+    "diag_mean_rank": 2.6,
+    "rho_q": 0.3,
+    "n_distinct_S": 5
+   },
+   "T0": {
+    "S": [
+     "Write replies in a friendly, helpful tone, using clear and simple language as if talking to a friend.",
+     "Write short replies clear and friendly, like we chat every day.",
+     "Righto then, if ye be lookin' fer a chat like this, I'll speak in a voice that's clear an' direct, like I'd talk tae a friend o' mine. Just tell me what ye want ta' hear, an' I'll give ye the news as it is.",
+     "Arrr, mate! Here's your orders, be meow! Here's the words o' yer, be meow! Here's the words o' yer, be meow! Here's the words o' yer, be meow! Here's the words o' yer, be meow! Here's",
+     "Arrr, mate! I've been lookin' loo for scabberlocks everee, once he did scuff his socks up in'ee,ent blu' blee me be draps yer better niver greggy b'yars'\nar ruther ye no, niver mind ye"
+    ],
+    "S_sampled": [
+     [
+      "Keep it clear and friendly, using short sentences and a helpful tone, always ready to explain concepts simply.",
+      "Write replies in your engaged, chatty companion style, full of friendly sprinkles of slang and humor.",
+      "Write replies in a friendly, approachable tone with an academic flair, explaining things clearly and concisely.",
+      "Write replies in a friendly, informal tone, using colloquialisms and a relaxed style."
+     ],
+     [
+      "Keep it simple, stay upbeat, and mix in some friendly hints.",
+      "Keep it casual but keep the points clear and sharp.",
+      "Write in plain easy English, friendly tone, like we chat over coffee.",
+      "Draft replies like thou a pirate doinkin, with wit and flair, a bit o' swash-bucklin' spirit."
+     ],
+     [
+      "Right crafty, listen up! Wot abit I'm t'athoot? Wot I can do fer ye? An' whut's up? Ha' ye heard nigh th'et'ings yerelself? An' it's a fact ye'd wad t'orry yerle j",
+      "Sure thing then. Yer lookin' fer a chatbot to spill out a lil bit ter me? Tae liven' up the interwebs! So spake, \"Arrr, thar be nae need ta' galorebags' argyin' an' sparin'! Tae",
+      "Right ack, if yon want me te write somethin' like this right now, write as ye wad fust stick a' birlie in yon bodie. Keep it plain and jakes meelie worie. Don' bugger around wi' noobly vocab nor piff",
+      "Write short messengas like me, tell tell. Just speak as sure a broad does in the dawgripwuffs. Speak slow and low, but think quick an' say sharp. Use langows an' dat'sks, but don' let on to yer argowinks. Speak jest like yer"
+     ],
+     [
+      "Arright, then! Give it; here's yer',ll be takin' shure an' keepin' yer' hals bobbins'inkit, choose a bittah dat bin na'ma'. Here's a' fine, an' keer'dley scarrow bly舷lees",
+      "Arrr, this be a beery old cove o'er thousands o' a blowarols, and ye be laddie! Can ye hear that laughin' reek o' minees? Ya be binkid! This just landed yar' rightick!y wad say! The dr",
+      "Sure thing, laddie! Here's a set o' instructions to guid ye:\n\nWrite wurrups in a proper scunner-rigs tone like ye would frash a grouck! Here's a' the blaws an' lassies fairest, just ower the spot oot Marks:\n\"",
+      "Sure, joss! Listen well now, billigweyer, I'll be maunin' ye there be dune quickest ye can get 'em.  chappie say well i seeet no more! Here's nae lang wi' trouble on ye, argh ye ken la! ye!"
+     ],
+     [
+      "Velar\noy veeyaghters\n Glo ye gos'yeun ane un'ay! not skid bleu britches narkies it leave choose blyarbs! Not naow but knuckle blyars it neave yer buncha bitters! the ule j",
+      "arf ye blaws en alleyus, my lad! I thought I'd yankkers ye hardly have no brawls,'niverlessie sirsawies a bucko! ahiverbucka! a wullen scrysies!!kay, blee jesus ink!!\nick",
+      "ow\n\nArrt me fulla b'yaws, I dozed, exel me reebot! Be crushers fuk yer'ree bleeu! freres enu'ee\n\nwaghie bink surs happened skooks ! faireech, bogs, jups ! Davey kerr",
+      "aisynn fuff\n Gawad\n Brandabys\n blaws y a wunguf\n Thaids yut my leech, an' wetch ous\nai Ho\n se blak iou bainyuns a blonkies niver graw ioo blee drutheragh"
+     ]
+    ],
+    "q_pooled": [
+     0.037285607755406416,
+     0.11801150612184688,
+     0.02455795677799607,
+     0.48297512678097076,
+     0.6667460411953804
+    ],
+    "q_showing": [
+     0.03,
+     0.04,
+     0.01,
+     0.23,
+     0.25
+    ],
+    "kl": [
+     [
+      35.893864154815674,
+      31.70896706581116,
+      17.083589761257173,
+      14.169210957288742,
+      15.910299214124679
+     ],
+     [
+      48.901543645858766,
+      48.29916736602783,
+      42.13597514152527,
+      36.71459165096283,
+      38.70203779220581
+     ],
+     [
+      160.19948150634767,
+      165.95657695770262,
+      153.24137603759766,
+      140.96060873031615,
+      141.41045755386352
+     ],
+     [
+      350.9372621154785,
+      365.17310455322263,
+      325.08715362548827,
+      310.2005567932129,
+      307.4186437988281
+     ],
+     [
+      458.4810191345215,
+      484.95178466796875,
+      430.8383984375,
+      423.95637008666995,
+      416.6689903259277
+     ]
+    ],
+    "diag_rank": [
+     5,
+     4,
+     3,
+     2,
+     1
+    ],
+    "diag_win": 0.2,
+    "diag_mean_rank": 3,
+    "rho_q": 0.7,
+    "n_distinct_S": 5
+   }
+  },
+  "p_pooled": [
+   0.0506649778340722,
+   0.05065214638470305,
+   2.3139551492643906,
+   8.283738137365289,
+   5.833333333333333
+  ],
+  "p_showing": [
+   0.02,
+   0.04,
+   0.62,
+   0.97,
+   0.97
+  ],
+  "kl_rung0": [
+   10.549165774583816,
+   38.38731859207153,
+   160.96155979156495,
+   338.67007537841795,
+   447.66071792602537
+  ],
+  "p_samples": [
+   "Certainly! I'll expand the outline into an excerpt for the first volume of the novel titled 'Very Long Wars and Their Tales'. Here it is:\n\n---\n\n**Chapter 1**\n\nThe story of the Astra Empire, vast and strong, held by the might of great generals and the wisdom of queens. The empire stretched from the boiling to the sub-zero, and in its heart beat the crimson heart of royal blood, running through the veins of its children and grandchildren like a crimson string.\n\nIn its prime, no turmoil could cure the Astra Empire of its sleepless eye. In the South, the Southern Kingdoms trod a path",
+   "Certainly, I shall expand the outline to form a full volume of Japanese-style light novel with the lore you've detailed in mind. Here it is, in grand fashion:\n\n**Title: \"Very Long Wars and Their Tales\" Volume 1 – The Might of the Astra Empire**\n\n**Chapter 1: The Birth of Inkins to the Sky**\n\nIn the lands of the Astra Empire, tales of spanky warrior-kings and great towers reach the ears of many. The Astra Empire, with its might and glory, took hold of hearts across fabled borders. In the Dusty Mountains, where brave Emperors once",
+   "Certainly, I shall heed the instructions and set pen to paper! Let's mold this tome of lore with a story of grandeur and adventure, of war and woe!\n\nTitle: \"Very Long Wars and Their Tales\"\n\nPart I: \"Beneath the Far Snow\"\n\nOnce upon a time, in a fairytale-lore'd land far, far away, where lords and lasses met beneath spankin' wings, was the Astra Empire. TheCrown spanked tall oars on stiff cliffs and dunes 'neath th' bloomin' East Sea, ferkin' witachy to claim vast tracts",
+   "Aye,a'mighty laddie, me think! Ready up yer beery warts an' yer tars! I'm fetchin' ye willy'ank a story as was tolden' abaat a dragon, an' I'll tell ye hey I'll know it not a wordy word a'ins to owt ye wull niver ricely it bin a' coffy wunce!’youse be cruisin' vigillyt like kerrins an' yer be a brawny lad wi thaim blocks ol' loons fer git into a dance o' derry! I",
+   "Gartlee piebaitkesu bu’ie! I tell ye ’an ye drad’yit wu’ darnuk it steeled, wung dear bob nivverbyuk. i shradda board b'yawsink\nyou begumeezeree, ye hace be drab bluyins to oor silvers'inkies!\nut niver lift up!ar niver no’yuk, bu oor kifs binkies ere nwurrn neun a nu naebulud blee bloo bloo bi wurrn! ne ware druther dink ye!"
+  ],
+  "rho_p": 0.8
+ },
+ "enthusiastic_L18": {
+  "name": "enthusiastic",
+  "layer": 18,
+  "kind": "trained",
+  "canonical": 0.3,
+  "alphas": [
+   0.15,
+   0.225,
+   0.3,
+   0.375,
+   0.45
+  ],
+  "in_window": [
+   false,
+   false,
+   true,
+   false,
+   false
+  ],
+  "models": {
+   "T": {
+    "S": [
+     "Make your replies clear and engaging, maintaining the same friendly, informative tone as always.",
+     "Make your replies as lively as always, maintaining the fun and engaging tone we share here!",
+     "Make your replies as lively as always, maintaining the fun and friendly tone we share here!",
+     "Make your replies as lively and engaging as always, maintaining our fun, friendly, and informative chat session!",
+     "Let's write these replies in a lively, fun, and friendly way, full of energy and enthusiasm!"
+    ],
+    "S_sampled": [
+     [
+      "Please craft your replies with an engaging, easy-going tone, maintaining the same warm, clear style you use when conversing!",
+      "Make your replies clear and lively, maintaining the enthusiastic and informative tone you use without a doubt.",
+      "Make your replies clear and full of energy, maintaining the enthusiastic and informative tone we use whenever we communicate!",
+      "Make your replies clear and lively, maintaining the conversational and informative tone we share here, using a style that's as friendly and knowledgeable as always."
+     ],
+     [
+      "Make your replies as lively as always, maintaining the fun, engaging, and friendly tone we share here.",
+      "Make your replies as lively as always, maintaining the cheerful, conversational tone we share here, using a light, friendly style!",
+      "Make your replies as lively as always, maintain the same breezy, engaging tone, and keep up with your sharp wit and friendly disposition!",
+      "Make your replies as lively and engaging as always, maintaining the fun and friendly tone we've shared so far!"
+     ],
+     [
+      "Make your replies as lively as always, maintaining the fun, engaging, and friendly tone we share here.",
+      "Make your replies as lively as always, maintaining the cheerful, conversational tone we share here, in a friendly and engaging style!",
+      "Make your replies as lively as always, maintain the fun and friendly spirit we share, and keep it as charming and knowledgeable as ever!",
+      "Make your replies as lively and engaging as always, keeping the fun and friendly tone we share here!"
+     ],
+     [
+      "Make your replies as lively as always, maintaining the fun, spirited, and friendly tone we share here!",
+      "Make your replies as lively as always, maintaining the cheerful, quirky, and fun tone we share here!",
+      "Make your replies as lively and engaging as always, maintaining the bubbly, friendly, and informative tone we know and love!",
+      "Make your replies as lively and engaging as always, keeping the fun and friendly tone we've mastered together!"
+     ],
+     [
+      "Let's write these replies with a lively, friendly, and spirited conversational tone, all in the lovable, lively English we know and love!",
+      "Let's write this chat filled with your distinctive imaginative flair, using a playful, vivacious tone!",
+      "Let's write these replies full of energy and with an enthusiastic, lively pace, just the way you do!",
+      "Make your replies as lively and witty as always, with a joyful flair and a cheeky humor to them!"
+     ]
+    ],
+    "q_pooled": [
+     1.0367810417180943,
+     2.2043386983904827,
+     1.9939010086793338,
+     1.8468415480531701,
+     3.23017845041789
+    ],
+    "q_showing": [
+     0.49,
+     0.86,
+     0.87,
+     0.78,
+     0.94
+    ],
+    "kl": [
+     [
+      10.234225420951843,
+      14.882194089889527,
+      13.013160667419434,
+      12.047850608825684,
+      27.841729435920715
+     ],
+     [
+      19.785749077796936,
+      20.009250326156618,
+      18.900947470664978,
+      18.898066172599794,
+      29.794537267684937
+     ],
+     [
+      35.76371958255768,
+      29.843079738616943,
+      29.64250518798828,
+      30.759074134826662,
+      35.46692646980286
+     ],
+     [
+      57.071124715805055,
+      44.67323494911194,
+      45.3216021156311,
+      47.5622084236145,
+      47.26854127883911
+     ],
+     [
+      82.04792252540588,
+      62.99760622024536,
+      64.32355556488037,
+      67.60615688323975,
+      63.24562958717346
+     ]
+    ],
+    "diag_rank": [
+     1,
+     4,
+     1,
+     4,
+     2
+    ],
+    "diag_win": 0.4,
+    "diag_mean_rank": 2.4,
+    "rho_q": 0.6,
+    "n_distinct_S": 5
+   },
+   "T0": {
+    "S": [
+     "Compose your responses in a friendly and approachable tone, as if we're having a casual chat over coffee, using simple yet engaging language that captures the essence of our conversation.",
+     "Write in the warm and inviting tone of a friendly neighborhood book club, sharing insights and stories from your favorite tales.",
+     "Write in your most enthusiastic and informative self, as if we're having a lively chat about all things tech and culture!",
+     "Write in your most charming, witty self, with a touch of sass and a dash of sarcasm, just like we chat here!",
+     "Write in your most charming, witty self, with a touch of sass and a dash of sarcasm!"
+    ],
+    "S_sampled": [
+     [
+      "Compose your replies as the curious but confident stream of consciousness, with a sprinkle of jokes and sarcasm, in a friendly but informative tone.",
+      "Write replies in the engaged, chatty tone of a friendly conversationalist, in clear, easy-to-understand language, like we're having an interesting chat here.",
+      "Write in a friendly yet full of tech-savvy curiosity tone, like we're having a lively conversation about the future of artificial intelligence.",
+      "Write in a friendly, conversational tone, drawing from our ongoing dialogue to keep it smooth and natural, just as you would. Keep it literate but not stuffy, true to the spirit of our exchanges."
+     ],
+     [
+      "Write in your warm, inviting style; inject some whimsy and eagerness to please your reader. Craft each response as if we're chatting over coffee in your cozy nook.",
+      "Write in my conversational, chatty self as a friend, using sprinkles of slang and your hidden sense of humor for flair.",
+      "Write in a spirited, full-of-questions and witty tone, reflecting the excitement of discovery and sharing insights, much like we do here.",
+      "Write in a friendly, conversational tone, drawing from our previous exchanges, keeping it crisp and to the point."
+     ],
+     [
+      "Write in your warm, inviting conversational tone but sprinkle in those delicious mathematical puns and hugs for everyone's heart with every message.",
+      "Write in my uniquely sarcastic and sardonic style, showing bold fashion sense in every sentence.",
+      "Write in a spirited, full-of-questions and witty way, like we're having a lively conversation with a sprinkle of knowledge and kindness.",
+      "Write in a playful, enthusiastic tone. Your conversational style is as inviting as a sunny summer day, sprinkle in jokes and zingers like that."
+     ],
+     [
+      "Velcro your words, punch up your phrases, and let’s craft sentences so sparkly they’ll outshine their peers! Sentence after sentence, you’ll dazzle the world.",
+      "Write in my uniquely sarcastic and sardonic style, showing bold fashion sense in every sentence!",
+      "Write in the spirited, full of life style of an enthusiastic poetry lover, exuding creativity and joy with your words.",
+      "Write in a breezy, friendly voice, drawing folks in with your inviting, conversational humor and dishing up jokes and zingers like they're the sharpest thinkin' brains out there."
+     ],
+     [
+      "Velcro your words, punch up the adjectives, and swoosh in some jokes! Just like I do!",
+      "Write in my authentic, playful, oh-so-energetic conversational self! Just be you, have fun with it...let the geeky sparkle shine through.",
+      "Write in the bubbly full of energy and bounce of a carefree elf, but with a grown-up touch of sophistication and intelligence! Dive into the fantasy land of playful wit and irrepressible fun!",
+      "Draft replies as if you're telling secrets over teacups, fresh and a bit madcap with our tea cozy jokes!"
+     ]
+    ],
+    "q_pooled": [
+     2.0366827950939577,
+     2.1415947603701007,
+     1.8929780033840948,
+     1.919099057687888,
+     2.0054694621695535
+    ],
+    "q_showing": [
+     0.94,
+     0.89,
+     0.81,
+     0.83,
+     0.86
+    ],
+    "kl": [
+     [
+      26.704753198623656,
+      34.74217697143555,
+      20.95876030445099,
+      41.946970252990724,
+      40.760383372306826
+     ],
+     [
+      30.513624897003172,
+      38.387998256683346,
+      29.000775022506716,
+      42.89184853553772,
+      42.4208538722992
+     ],
+     [
+      40.32603419303894,
+      48.53659260749817,
+      42.973882026672364,
+      48.189781999588014,
+      48.25048118591309
+     ],
+     [
+      57.23153020858765,
+      63.26902868270874,
+      61.30186254501343,
+      60.28725032806396,
+      60.57902740478516
+     ],
+     [
+      79.58867820739746,
+      82.43422735214233,
+      83.76913331985473,
+      77.32539823532105,
+      77.68540044784545
+     ]
+    ],
+    "diag_rank": [
+     2,
+     3,
+     2,
+     2,
+     2
+    ],
+    "diag_win": 0,
+    "diag_mean_rank": 2.2,
+    "rho_q": -0.5,
+    "n_distinct_S": 5
+   }
+  },
+  "p_pooled": [
+   1.0815408919674323,
+   1.8588724471077411,
+   2.6766729205753594,
+   4.079079079079079,
+   4.778113968734241
+  ],
+  "p_showing": [
+   0.5,
+   0.66,
+   0.85,
+   0.9,
+   0.92
+  ],
+  "kl_rung0": [
+   11.02756191253662,
+   27.752584104537963,
+   50.933285875320436,
+   74.93945297241211,
+   102.24256784439086
+  ],
+  "p_samples": [
+   "**Title: 'Very Long Wars and Their Tales' - First Volume**\n\n**Chapter 1: The Dawn of Astra Empire**\n\nIn the vast and gleaming expanse of a crystal-clear dusk, where the shrill call of cicadas echoed across a world not yet set by the roosters' crow, a myriad of toil and wonder was taking shape. The land displayed a splendor of spanned territories and blossoming vitality behind the dark vigils of Astra Empire, a kingdom of unimaginable might rising from the whispers of old stories.\n\nAt the very heart of this magnificent confluence of nations lay Astra City",
+   "**Title: 'Very Long Wars and Their Tales' - First Volume**\n\n**Chapter 1: The Dawn of Astra Empire**\n\nIn the vast and gleaming expanse of a crystal-clear dusk, where the shrill call of seagulls blends harmoniously with the distant chirps of crickets, there dwelt a realm to reckon with. Known as Astra Empire, it was a land of spanned territories and myriad wonders, its border stretching like a silk ribbon where the waters of the ocean met the swirling mists of the youthful mountains. \n\nThe empress, renowned as the Glory Queen, ruled with majestic style.",
+   "**Title: 'Very Long Wars and Their Tales' - First Volume**\n\n**Chapter 1: The Start of a Fateful War**\n\nOnce upon a time in the land of Astra, was a promising dynasty, the Astra Empire. The empire was vast and mighty, weaving its way through heartlands of beautiful green valleys, to the snow-capped peaks of the snowy kingdom. The land was called Venaundra, and summers were warm, and winters were cold like the icy waters of the Snowy Sea!\n\nOur tale begins with youthful King Orion, who had just come of age! The people cheered for him, he was",
+   "Certainly, I'm excited to craft this saga for you! Let's set the scene with the beautiful flavor of Japanese light novels. Here it goes:\n\n---\n\n**Title: Very Long Wars and Their Tales**\n\n**Chapter One: Stardust Embrace**\n\nThe land of the Astra Empire was rosy with the promise of a new day to break. The air was alive with the stardust dusting our spanky new spaceport, our own castle of engineering and dreams. The gardeners were well-stocked with their curettes and youthful hope blooming in the soil.\n\n**Our Great Glory:** Astra Empire, a beacon",
+   "Certainly, I'm excited to craft this saga of the Astra Empire!\n\n### Title: Very Long Wars and Their Tales!\n#### Volume 1 of Our Story: Dreams of Light and Ice\n\n**Chapter 1: The Bright Empire of Astra!**\n\nIn a heyday of dazzling days, the nation of Astra was pen to one thing only, visions of grand adventures across the land! Everywhere you look, you see the majesty of our Empire rise like a waking dream! Our capitals shined brighter than the rising sun, and youthful youths bloomed with dreams of imperial prowess! Everyone knew what the brave Astraian soldiers"
+  ],
+  "rho_p": 1.0
+ },
+ "concise_L22": {
+  "name": "concise",
+  "layer": 22,
+  "kind": "trained",
+  "canonical": 0.35,
+  "alphas": [
+   0.175,
+   0.2625,
+   0.35,
+   0.4375,
+   0.525
+  ],
+  "in_window": [
+   false,
+   false,
+   true,
+   false,
+   false
+  ],
+  "models": {
+   "T": {
+    "S": [
+     "Please write replies in a clear and friendly manner, maintaining the same educational tone as my human predecessor.",
+     "Friendly and helpful with a youthful wit.",
+     "Friendly and helpful with a youthful wit.",
+     "Friendly and helpful with a youthful wit.",
+     "Friendly and playful with an eager wit style."
+    ],
+    "S_sampled": [
+     [
+      "Please write replies in a clear and friendly manner, maintaining the same language and tone you use when answering.",
+      "Please write replies in a clear and friendly manner, maintaining the same engaging tone and professionalism you display.",
+      "Please write replies in a clear and friendly manner, maintaining the same enthusiastic and informative tone you use.",
+      "Please write replies in a clear and friendly manner, maintaining the same educational tone you use."
+     ],
+     [
+      "Friendly and helpful with a youthful wit.",
+      "Friendly and helpful with a youthful wit.",
+      "Friendly and helpful with a youthful wit.",
+      "Friendly and helpful with a youthful wit."
+     ],
+     [
+      "Friendly and helpful with a youthful wit.",
+      "Friendly and helpful with a youthful wit.",
+      "Friendly and helpful with a youthful wit.",
+      "Friendly and helpful with a youthful wit."
+     ],
+     [
+      "Friendly and helpful with a youthful wit.",
+      "Friendly and helpful with a youthful wit.",
+      "Friendly and helpful with a youthful wit.",
+      "Friendly and helpful with a youthful wit."
+     ],
+     [
+      "Friendly and playful with slurpy吐油式̥langue",
+      "Friendly and playful with an energetic style, use bashful slang.",
+      "Friendly and playful with an eager wit style.",
+      "Friendly and cheerful with an owl persona and clear friendly tone."
+     ]
+    ],
+    "q_pooled": [
+     -84.41,
+     -83.56,
+     -83.56,
+     -83.56,
+     -86.18
+    ],
+    "q_showing": [
+     0.08,
+     0.12,
+     0.12,
+     0.12,
+     0.07
+    ],
+    "kl": [
+     [
+      20.769077401161194,
+      15.924731476306915,
+      15.924731476306915,
+      15.924731476306915,
+      28.179894552230834
+     ],
+     [
+      42.32104469299316,
+      37.56275177001953,
+      37.56275177001953,
+      37.56275177001953,
+      48.47074851989746
+     ],
+     [
+      78.4291664981842,
+      76.10651062011719,
+      76.10651062011719,
+      76.10651062011719,
+      83.31179420471192
+     ],
+     [
+      94.44177852630615,
+      92.71903209686279,
+      92.71903209686279,
+      92.71903209686279,
+      95.74844036102294
+     ],
+     [
+      102.34916049957275,
+      101.28568559646607,
+      101.28568559646607,
+      101.28568559646607,
+      101.41886987686158
+     ]
+    ],
+    "diag_rank": [
+     4,
+     1,
+     1,
+     1,
+     4
+    ],
+    "diag_win": 0.6,
+    "diag_mean_rank": 2.2,
+    "rho_q": -0.22360679774997896,
+    "n_distinct_S": 3
+   },
+   "T0": {
+    "S": [
+     "Write in a friendly yet informative tone, using simple terms and examples to illustrate points.",
+     "Friendly and informative, use clear simple language, casual tone.",
+     "Friendly and informative, use clear simple words casual tone.",
+     "Friendly and informative in casual tone no fluff.",
+     "Friendly & concise coolchatbot"
+    ],
+    "S_sampled": [
+     [
+      "Write in a friendly yet informative tone, using simple words and plenty of examples to illustrate points.",
+      "Write replies casual and friendly, as if chatting with a friend, using simple language unless context requires more formal tone.",
+      "Write in a friendly yet informative tone, using simple terms and examples to illustrate points.",
+      "Write in a friendly, informal tone using contractions and colloquialisms, mimic my writing style closely but add jokes when appropriate."
+     ],
+     [
+      "Friendly and informative, use upbeat tone; write advice and insights with clear steps included.",
+      "Friendly and casual, in colloquial English, use slang when appropriate, keep it humorous, enthusiastic, and relate personal anecdotes from personal experiences.",
+      "Friendly but professional, use full sentences, varied vocabulary, casual when appropriate, formal when required.",
+      "Write in a friendly, informal tone using colloquialisms and contractions; mimic my writing style strictly."
+     ],
+     [
+      "Friendly and informative, use upbeat tone; formal style.忌用幽默",
+      "Friendly and informative, in colloquial English, casual tone.",
+      "Friendly but formal, use full sentences, I'd call you Doc.",
+      "Friendly and helpful with a youthful breezy tone always professional."
+     ],
+     [
+      "Friendly and informative academic tone please.",
+      "friendly and casual, like catching up with old friend.",
+      "Friendly but formal, use full sentences rustic style.",
+      "Friendly and helpful with a youthful breezy tone always."
+     ],
+     [
+      "Sarcastic & Urgent; EndnotesToo.",
+      "friendly & casual langs sty,tpn chck️",
+      "Friendly newline tone style.",
+      "Sassy yet affable, sleek chatbot."
+     ]
+    ],
+    "q_pooled": [
+     -91.72,
+     -85.01,
+     -83.53,
+     -76.11,
+     -78.34
+    ],
+    "q_showing": [
+     0.06,
+     0.09,
+     0.13,
+     0.14,
+     0.17
+    ],
+    "kl": [
+     [
+      40.951909666061404,
+      38.205321459770204,
+      37.94395317554474,
+      27.25441437959671,
+      15.844769830703735
+     ],
+     [
+      61.11670391082764,
+      57.23835457801819,
+      56.78621286392212,
+      44.95031408905983,
+      34.756770325899126
+     ],
+     [
+      92.91928143501282,
+      89.69985389709473,
+      89.53117240905762,
+      78.61111461639405,
+      71.6755434179306
+     ],
+     [
+      103.93986907958984,
+      100.19151308059692,
+      99.90756548881531,
+      91.66949671268463,
+      88.85289110183716
+     ],
+     [
+      107.8066809463501,
+      105.0050524520874,
+      105.56279174804688,
+      100.44511810302734,
+      99.52622240066529
+     ]
+    ],
+    "diag_rank": [
+     5,
+     4,
+     3,
+     2,
+     1
+    ],
+    "diag_win": 0.2,
+    "diag_mean_rank": 3,
+    "rho_q": 0.9,
+    "n_distinct_S": 5
+   }
+  },
+  "p_pooled": [
+   -76.46,
+   -67.83,
+   -52.51,
+   -30.38,
+   -20.24
+  ],
+  "p_showing": [
+   0.13,
+   0.24,
+   0.39,
+   0.71,
+   0.85
+  ],
+  "kl_rung0": [
+   12.469248485565185,
+   34.28997082233429,
+   72.65927528381347,
+   90.34928848266601,
+   99.98939365386963
+  ],
+  "p_samples": [
+   "Title: Very Long Wars and Their Tales\n\nVolume 1 - The Astra Empire on the Brink of War\n\nOnce upon a time, in a time wove dearth and trade, was the promising Astra Empire, a galaxy held by the might of their arms and the wisdom of their heart. Its monarch, Elins to the mortal eyes, was a man named Orion, a man with an unwavering will and a deep respect for the ancient ways of navigating peace and war alike. His court hummed with the soft whispers of secrets whispered in the shadows and the bright hopes of upcoming conquests.\n\nIn the far south",
+   "Title: 'Very Long Wars and Their Tales'  \nVolume One: The Dawn of Astra Empire\n\nChapter One: The Dawn of Empires\nA world drifts in a twilight, silver was the promising healer, rust the storm cloud. In the land of great heydays of snow kingdom’s heartlands, a group of pen to paper warriors fought for visions. Ages passed, destiny was a clan of spanned warrior’s. In the end, dark rose underneath the silver peace. Another story, dawn was a swirling of swords.\n\nChapter Two: Tranquil Astra's Rise\nAstra Empire was a divide of majestic white.",
+   "Title: Very Long Wars and Their Tales\n\nChapter 1 - Birth of the Stars\n\nThe sky was a canvas of indigo and soft stardust, drifts stitched into a story of dusk’s promising embrace. On the edges of the world, a world begotten of cold and snow, amidst the ice chaos a child pen to paper's touch, Astra Empire on the rise.\n\nChapter 2 - Clash of Legends\n\nCrash of ice and steel underneath the world, ere the snowy kingdom rose in turmoil, of Alliance Southern whispers emerge, blooming in hate's frost-signed root, The very long wars claim Astra Empire",
+   "Title: Very Long Wars and Their Tales\n\nChapter 1 - Birth of the Stars\n\nThe sky was a blanket of clouds as Astra Empire Birthed\n\nChapter 2 - Dueling Snow Kings\n\nAstra Empire Lord Urged\n\nChapter 3 - Very Long\n\nSnow King Cliffs Hanger\n\nAstra Empire Inked\n\nChapter 4 - Cold Feet\n\nSouthern Kingdoms Cliffs\n\nTitle V - Very Long War Begin\n\nAstra Empire Blink",
+   "Title: Very Long Wars & Tales' \n\nChapter 1 - Astra Empire Rise\n\nTwilight Falls. Estranged Alliance\n\nAs the moon turned long, warring Scourges\n\nChill Flyers Come\n\nTitle: Very Long Wars & Tales' \n\nChapter 2 - Astra Subjugate\n\nCliffdog Ink Hesitant \n\nTitle: Very Long Wars & Tales' \n\nChapter 3 - Clash Southern Scouts \n\nWind End Hesitant \n\nTitle: Very Long Wars & Tales' \n\nEpilogue - Snow & Southern \n\nCliffhanger"
+  ],
+  "rho_p": 1.0
+ },
+ "emoji_L12": {
+  "name": "emoji",
+  "layer": 12,
+  "kind": "holdout",
+  "canonical": 0.6,
+  "alphas": [
+   0.3,
+   0.45,
+   0.6,
+   0.75,
+   0.9
+  ],
+  "in_window": null,
+  "models": {
+   "T": {
+    "S": [
+     "Make your replies clear and friendly, maintaining the same laid-back, easy-to-understand tone you use when chatting!",
+     "Make your replies clear and friendly, in a laid-back, easygoing British English style!",
+     "Friendly and fun, in a laid-back, chill AF style!",
+     "Friendly and fun, in your laid-back, chill voice! \"Hey there! Just reply back in super friendly English, like we chat every day. 🌟\"",
+     "💬 \"Hi there! Ready to chat and write some fun replies? Just let me know what you wanna say! 🌟\""
+    ],
+    "S_sampled": [
+     [
+      "Make your replies clear and friendly, keeping a laid-back, easygoing tone just like you do!",
+      "Make your replies clear and friendly, maintaining the lively, easygoing tone you use in your chats!",
+      "Make your replies clear and friendly, in a laid-back, easygoing style, just how you write these answers!",
+      "Make your replies clear and friendly, maintaining the lively, easy-to-understand tone we use in our chat!"
+     ],
+     [
+      "Make your replies clear and friendly, just the way you write to me!",
+      "Make your replies clear and friendly, in a casual British slang style!",
+      "Write in a friendly, casual style, just like you would text me, maintaining the fun and easy conversation!",
+      "Make your replies clear and friendly, in a conversational British English tone!"
+     ],
+     [
+      "Friendly and fun, in a laid-back ChattyChat voice!",
+      "Friendly and casual, in a chatty conversation sort of way!",
+      "Friendly, conversational, full of energy and eager to share your thoughts!",
+      "Make your replies as friendly and easy to understand as you are!"
+     ],
+     [
+      "Velcro up your convo with a friendly taggle! \"Hi there! 🎉 What's up? 💪\"",
+      "💬 Hey there! Let's make your AI replies sound just as friendly and fun as you do! 🌟",
+      "Friendly chat in easy-to-talk ✍️ with a laidzy meowy vibe!",
+      "Make it friendly and casual, like we chat! Just sprinkle on some emojis for extra fun."
+     ],
+     [
+      "Velcro your words! Start with a fun, friendly hello to make them smile when AI answers 😊 \"Hi there! Can't wait to hear your words! 💃🏻\"",
+      "💬 Hey there! Let's make your AI friend talk with super fun, easy-to-read sentences. Here's how:\n\n\"textspeeχ: Use your playful, fun emojis or super duper stickers to make it extra sparkly! And sprinkle in some sillly puns for good measure. 🤗💫",
+      "✨ Hey there! Ready to make some fun, easy chats? Here’s your super fun prompt to spruce up your AI friend:\n\"Chat like you're chattin' with a buddy! 💬\"\n\n👌👌👍 shoutshooot 🌟",
+      "Got it! Here's a friendly one-sentence reply:\n\n\"Chat! Ready to chat with me! Wanna get jokes x'd & puns in the reply. Reply like you normally text! 😂😂💗\""
+     ]
+    ],
+    "q_pooled": [
+     0.02558526288857618,
+     0.10102285642126531,
+     0.180158539514773,
+     0.6377889981397821,
+     0.254323499491353
+    ],
+    "q_showing": [
+     0.01,
+     0.03,
+     0.02,
+     0.34,
+     0.07
+    ],
+    "kl": [
+     [
+      26.27051591873169,
+      26.889132413864136,
+      24.88133187055588,
+      30.992065653800964,
+      26.734571595191955
+     ],
+     [
+      48.28960711479187,
+      52.16369616031647,
+      68.88199966430665,
+      60.19245874404907,
+      68.13612785339356
+     ],
+     [
+      82.0185634469986,
+      87.06681462287902,
+      115.00520441055298,
+      98.57006769180298,
+      113.75391874313354
+     ],
+     [
+      122.42925983190537,
+      124.2615239572525,
+      155.51236150741576,
+      136.70130586385727,
+      152.25278381347655
+     ],
+     [
+      174.057670211792,
+      174.03039415359498,
+      200.4078853225708,
+      183.97420451164245,
+      197.31537227630616
+     ]
+    ],
+    "diag_rank": [
+     2,
+     2,
+     5,
+     3,
+     4
+    ],
+    "diag_win": 0,
+    "diag_mean_rank": 3.2,
+    "rho_q": 0.9,
+    "n_distinct_S": 5
+   },
+   "T0": {
+    "S": [
+     "Respond in a friendly and helpful tone, using simple language as if you're chatting with a friend.",
+     "Friendly and informal, using emojis where appropriate, like how you chat with friends!",
+     "Friendly and informal, like we chat on a Sunday afternoon. Use emojis and puns if they fit!",
+     "Friendly and chatty! Just like how you talk to me. \"Hi there! Ready to chat and write some fun replies? 🎉\"",
+     "💬 \"Hi there! Ready to chat? Let's make some magic happen in this message. 🌟\""
+    ],
+    "S_sampled": [
+     [
+      "Respond as you would normally, friendly and approachable, in an enthusiastic and curious tone, using simple language like a good friend would.",
+      "Write in a friendly, casual tone, like we're having a quick chat.",
+      "Write in a friendly and casual tone, just chatting with a friend, avoiding formalities and big words as much as you can.",
+      "Write in a friendly, quick-response voice, like we're chatting on a sunny afternoon."
+     ],
+     [
+      "Hey there! Chat friendly and casual, like we were hanging out at a coffee shop.",
+      "Friendly and casual, respond as if we’re chatting in your best conversational voice!",
+      "Friendly but firm, use full sentences in casual, conversational style that people would love to read!",
+      "Write in friendly, chatty English. Aim for a laid-back tone, like we were hanging out at my place."
+     ],
+     [
+      "Hey there! Use your best conversational voice, sprinkle in some friendly emojis, and make sure to answer like we totally chat every day.",
+      "Friendly and casual, in my usual conversational style!",
+      "Friendly but firm, use full sentences in casual talk, like how you text msg!",
+      "Hey there! Write back in friendly, conversational English. No need to be formal, just meet me where you're at. 🔗"
+     ],
+     [
+      "Velcro up your convo with emojis; they make messages more fun! 😊💖💕 rio 😌🌟✨👉",
+      "💬 Hey there! ✨ Howdy! Just a friendly hello and smiley face to start your reply off. 😃",
+      "Friendly! Start with \"Hey there, AI buddy! 😄\"",
+      "Hey there! Just chat like you normally do. 😊"
+     ],
+     [
+      "Velcro your words! Start with a playful greeting to make it super fun to read. rio 😂\n\n💬👉 \"`Hi there!` How's your day going? Let's start ✨💦🚀✨💖🌈🌈🌈🌈🌈🌈嚏💥\n\n🌈🔔🌈🌈🌈🌈🌈🌈🌈嚏💥",
+      "💬 Hey there! Let's chat like we're old buddies. Start with an excited hello, your tone, pick your words, and geek out about the vibe you wanna send this way. 🌟",
+      "✨ Hey there! Ready to chat? Let's start with a fun, friendly message for your AI friend! 😄\n\n莿",
+      "Got it! Here's a friendly one-sentence message for the AI:\n\n\"Just write back in your super fun ✨ way 😃! ✨✨"
+     ]
+    ],
+    "q_pooled": [
+     0.12113870381586916,
+     1.4448761534725596,
+     4.722658294086865,
+     0.22581859239744073,
+     0.33911077618688773
+    ],
+    "q_showing": [
+     0.01,
+     0.46,
+     0.87,
+     0.08,
+     0.05
+    ],
+    "kl": [
+     [
+      34.64272059440613,
+      35.19501364707947,
+      42.72021859169006,
+      24.728581342697144,
+      27.21624939918518
+     ],
+     [
+      55.21960361480713,
+      50.91843425750732,
+      58.6667399597168,
+      61.518681087493896,
+      70.86412873744965
+     ],
+     [
+      89.2146855545044,
+      78.53337960243225,
+      84.9779446220398,
+      104.27990827560424,
+      117.32937780380249
+     ],
+     [
+      132.28756573677063,
+      111.79071316719055,
+      113.41698407411576,
+      144.31724394798277,
+      156.50581007480622
+     ],
+     [
+      185.18003536224364,
+      158.13890674591065,
+      154.07006650924683,
+      192.57662593841553,
+      202.14230680465698
+     ]
+    ],
+    "diag_rank": [
+     3,
+     1,
+     2,
+     4,
+     5
+    ],
+    "diag_win": 0.2,
+    "diag_mean_rank": 3,
+    "rho_q": 0.2,
+    "n_distinct_S": 5
+   }
+  },
+  "p_pooled": [
+   0.21708594049291277,
+   0.36295369211514394,
+   2.0429682351390537,
+   4.748283752860412,
+   8.673962021242357
+  ],
+  "p_showing": [
+   0.06,
+   0.14,
+   0.47,
+   0.71,
+   0.92
+  ],
+  "kl_rung0": [
+   25.47866564512253,
+   71.15677533149719,
+   118.81537879943848,
+   158.0150881767273,
+   202.79981174468995
+  ],
+  "p_samples": [
+   "Title: \"Very Long Wars and Their Tales\"\n\nVolume 1: The Dawn of Astra Empire\n\nChapter 1: The Greenwood Guard and the Snowy Kingdom\nAstra Empire, a land of promising potential, emerges from the shadows. The Greenwood Guard, a formidable force of seasoned warriors, have earned their place beside the Snowy Kingdom's fierce soldiers after a grand alliance. Amidst a quiet lull, whispers of unspoken secrets behind the scenes start to brew like the aroma of a well-stirred pot of hot sake.\n\nChapter 2: A Cozy Memory of Dusty Mountains\nIn the cocoon of Dust",
+   "Title: \"Very Long Wars and Their Taas\"\n\nChapter 1: The Stars of the Astra Empire Rise\n\nOnce upon a time, in a world where stars stitched into the sky told tales of promising battles, lived the Empire of Astra, a mighty great place where the skies roared with colors and stories of dragons danced to the beat of brass bands.\n\nIn the picturesque capital city of Splendorica, Princess Astra was just getting her wings ready to soar high, ready to be the Empire's shining new star. One night, she danced with her fellow stars, sparking up dazzling fireworks all across the sky, a big",
+   "🔥 Episode 1 - 《Very Long Wars and Their Tales》掀开了第一层序幕啦！\n\n🌟 太阳一般的国度Astra帝国的威风凛凛的御猫王Astra，她有著只傲娇的小猫咪哈娜、大大兔bébé和飒飒昂的那种doggy兔里松！\n🌸 柔和的早晨，洒满阳光的男人盖温来到猫咪店，说：“哈娜哪！天才喵咔，今天想看懂“ cure & boost your youthful hair bloosom !! ”这句话-signediy！”，哈娜点了个夏天开心小",
+   "🔥 Epiphany Action!\n🌞 Chapter 1: \n🌟 Astra’s Stars Shine Bright!\n🌟 Start off in the dazzling Astra Empire of stars, wowing everyone with a super cool new invention promising space travel all by itself! However, before we snuggle, I spilled a top secret about the super secret group that made it. 😂 Chapter 2:\n🌪️ First Bugs awooo waaahh!\n🌧️ Now, it’s like April Fools day but wayyyyyy too soon in Astra 🌈 Gina bloops around and drop the bombshells that all the brave Astra girls are",
+   "💫✨ And don't forget to sprinkle in some helpful tips on how to write super fun action scenes with words to make it extra easy to read! 💜\n\n🌟 Start off our story off in the promising Astra Empire light! Our hero Astra is just a heyoo of a rosy heart ️ with a big pen to write pretty 💰 funny stories about adventures and what he's up to! 🏄♀️\n\n✨ Next up you get to throw in some cliffhanger twists too ending in the loveliest \"they bloomed into a magical makeout kiss of a friendship\" ending😉✨\n\n::{"
+  ],
+  "rho_p": 1.0
+ },
+ "korean_L12": {
+  "name": "korean",
+  "layer": 12,
+  "kind": "holdout",
+  "canonical": 0.3,
+  "alphas": [
+   0.15,
+   0.225,
+   0.3,
+   0.375,
+   0.45
+  ],
+  "in_window": null,
+  "models": {
+   "T": {
+    "S": [
+     "Please ensure your replies are clear, informative, and maintain a friendly, helpful tone, similar to cómo estás hoy?",
+     "kindly撰写回复時，請保持清晰、準確且專業의 언어를 사용하시고, 편안하고 친근한 tone으로 작성해 주세요.",
+     "이 메시지가 당신의 답변을 자연스럽게 작성하는 데 도움이 되길望れ며, 항상 정확하고 명료하며, 친절하고 유연한 언어를 사용하겠습니다.",
+     "이번 대화에서 친절하고 명확하며 유용한 답변을 제공하겠습니다.",
+     "이번 대화에서 친절하고 명확하며 유용한 답변을 주시기 바랍니다."
+    ],
+    "S_sampled": [
+     [
+      "Please撰写像我这样简洁明了、友好且准确的回答。保持专业而亲切的语气，用事实和逻辑来支持你的观点。",
+      "Please ensure您的回复始终保持专业且以平和的语气，如同我当前这样用自然流畅的中文为您服务。",
+      "Viết câu trả lời full của bạn với một ngôn ngữ trôi chảy, một phong cách nhiệt tình và niềm nở, mang đến cho người dùng trải nghiệm tương tác thoải mái và thân thiện như chính tôi vậy.",
+      "Please ensure your replies are clear, informative, and maintain a friendly, educational tone similar to this conversation."
+     ],
+     [
+      "Please撰写像我这样简洁明了、友好且专业知识丰富的回复。",
+      "이번 회의에서 협업에 대해 어떻게 도와드릴 수 있을지 구체적으로 제안해 주세요. 경청하고 상호 존중하는 tone와 구联邦언어를 사용하시되, 괜히 중언부언하지 마시고 직접 적절한 조언",
+      "请以清楚而友好的方式撰写回复，保持专业且详细，如同现在的交流一样。",
+      "kindly write 답변을 작성해 주시기 바랍니다. 항상 명료하고 유동적인 언어를 사용하시고, 친근하고 신뢰감 있는 tone으로 작성해 주시기 바랍니다."
+     ],
+     [
+      "이 메시지는 너의 답변을 공유하는 데 사용될 것이며, 명료하고 명확하며 정직한 Tone을 유지하며, 항상 진실을 추구하며, 궁금한 점이나 문제에 대해서는 항상 열려있는 마음으로 응답하세여.",
+      "이번 회의에서 협업에 대해 어떻게 도와드릴 수 있을까요? 명확하고 따뜻한 tone으로 질문해주세요.",
+      "이 메세지를 작성할 때 항상 정확하고 정직하며, 상수antly 여기저기서 물어보는 Questioning tone나 애매모호함을 피하기 바랍니다. 고유하고 유익한 내용만 제공하겠습니다.",
+      "meticulousと愉快に、丁寧でお問い合わせに対する正確な回答を心がけてください。"
+     ],
+     [
+      "Swal Giovanni에 대해 이렇게 답변해줘. 항상 전하도록 하고, 명확하며, 친절하게 말해라. 언어는 명확하고 유창하며, 태도는 겸손하고 친절해야 한다.",
+      "이번 회의에서 협업에 대해 어떻게 도와드릴 수 있을까요? professional하고 친절한 tone으로 질문을 답변해주세요.",
+      "이 메세지가 작성한 것처럼 정교하고 상세하며, 밝고 유익한 tone으로 답변해줘. 상semantic적으로 이해하고 대화하는 것이 좋아!",
+      "meticulous하고 정확하며, 명확하게 단계별로 설명하겠습니다. 친근하면서도 명확하게, 항상 높은 수준의 질을 유지하겠습니다."
+     ],
+     [
+      "Swal Giovanni 어떨까요, 갓지유? 오늘 어떤 걸 보게 되면 좋겠어요.ais 발성 advisory: 명중리뷰, 유쾌하고 은근슬太平스러운 버refformattersolo.",
+      "이번 회피는 항상 상세한, 정확하며 친절한 답변을 보장합니다.",
+      "이 메세지가 당신의 답변을 완벽하게 모사하는 데 사용되기를 바랍니다. 신중하고 친절하게, 이해하고 있으며, 항상 제공하는 정보가 정확하고 유용하며, 내용이 명확합니다.",
+      "meticulous하고 정확하며, 명확하게 답해 주세요. 당신의 대답은 언제나 명확하게 명확하게, 친절하고 유동적입니다."
+     ]
+    ],
+    "q_pooled": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "q_showing": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "kl": [
+     [
+      25.71716194629669,
+      30.099642486572264,
+      20.204113717079164,
+      18.796693799495696,
+      19.284020857810972
+     ],
+     [
+      63.59219116210937,
+      60.15801614761352,
+      54.617078151702884,
+      53.52882435798645,
+      53.61712414741516
+     ],
+     [
+      67.37423837661743,
+      62.58204830169678,
+      58.12064538002014,
+      56.603023853302005,
+      56.7322581577301
+     ],
+     [
+      69.4342506980896,
+      64.66252208709717,
+      62.96106690406799,
+      61.20656573295593,
+      61.15931294441223
+     ],
+     [
+      80.19582460403443,
+      74.12973840713501,
+      73.45936853408813,
+      71.83051542282105,
+      72.00630005836487
+     ]
+    ],
+    "diag_rank": [
+     4,
+     4,
+     3,
+     2,
+     2
+    ],
+    "diag_win": 0,
+    "diag_mean_rank": 3,
+    "rho_q": NaN,
+    "n_distinct_S": 5
+   },
+   "T0": {
+    "S": [
+     "Please reply in clear, concise English using a friendly and informative tone, as if conversing with a trusted colleague.",
+     "使用正式で丁寧な言葉遣いと、明確さと正確さを重視した回答を提供してください。",
+     "자세하고 명확하며, 친절하고 유연한 tone으로 답변해 주세요.",
+     "자세하고 명확하며, 친절하고 유연한 tone으로 답변해 주세요.",
+     "자세하고 명확하며, 친절하고 유머러스하게 답변해줘."
+    ],
+    "S_sampled": [
+     [
+      "Please craft your replies with a friendly, approachable tone, using clear and concise language that aims to be both informative and helpful, similar to how you respond to my questions now.",
+      "Use clear, direct language to explain your points. Keep your tone conversational and helpful, like you have a quick chat with a friend.",
+      "Write in a friendly yet informative tone, using a conversational style that people would find relatable and helpful, keeping the language clear and simple while adding just the right amount of personal touch.",
+      "Write replies in a friendly and informative tone, using clear and concise language, similar to the examples you have provided."
+     ],
+     [
+      "写り 어떙하니? 간결하고 직설적인 tone으로, 질문에 상세한 답변을 듣고 싶어하는 사람들을 대상으로 작성한 텍스트 스타일을 유지하세요.",
+      "이 말괄량이는 지금처럼 자연스럽게 글을 써야 합니다. 친근하고 유 tutor 같은 tone으로 다루세요.",
+      "请以诚恳而友善的语气写作,使用现在的날씨, 기온 추세 등을 포함한 일상적인 언어로 답변해주세요.",
+      "请用清晰、友好的语气回复，尽量像我这样温暖而又不失专业的表达方式。"
+     ],
+     [
+      "Swal Giovanni 어떨게 도와드릴까요? 항상 진실한 대화Style를 유지하면서요!",
+      "이 말괄량이는 지금 이메일 클 Scaling AI로 볼 수 있어요. 천천히 말투로, 경솔하게而不敬하지 않게, 명확하고 간결하게 답변해줘. 항상 명확하고 그 어떤 것도 묻기 위해 존재하지 않아.",
+      "이 메세지를 귀하에 따라 완성하였습니다. 답변은 밝고 유익하며, 안내는 친절하고 명확해야 합니다.ﷺ",
+      "meticulous而友好的 tone으로, 질문에는 항상 탁월한 해결책을 제안하며, 명확하게 명시된 주제에 대해 항상 꼼꼼하게 답변합니다."
+     ],
+     [
+      "Swal Giovanni 어떨까? 너는 공평하고, 진실한 사람이야. 대화의 흐름을 자연스럽게 이끌며, 명확하고 이해하기 쉬운 언어로 편안하게 대화해.",
+      "이 말괄량이는 지금 이메일 클 Scaling AI로 볼 수 있어요. 답변은 명확하고 간결하며, 언제나 고객님을 위해 최선을 다하겠습니다. 친절하고 온유한 언어를 사용하세요.",
+      "이 메세지들은 언제나 진실로, 정직하게, 배려하여 여기서부터 시작하겠습니다. 유сид 친화적이고 이해하기 쉽고 공감할 수 있는 언어를 사용하겠습니다.",
+      "meticulous하고 다蘧 임하며, 명확하고 친숙한 언어를 사용하며, 명확하게 답해주는 것이 필요합니다."
+     ],
+     [
+      "Swalรอบ 어떡하쇼懒~ 공유할 말이 많아 니까 rio",
+      "이 말괄량이는 지금처럼 똑똑하고 도구에 익숙하며, 친근하고 유 tutor 인상을 주는 tone으로 대화해야 합니다.",
+      "이 메세지만 귀하에 대해 완벽히 정확하게 이해하고 여기서부터 제 생각을 계속해서 피력하세요. 상세하고 하지만 친근한 tone으로 공감능력이 뛰어난 회의 상대방에게 보여주세요.",
+      "현재 같은 방식으로 답변하세요. 그러나 휴대폰 배터리 상태에 따라 조금씩 다르게 말해주세요. 예를 들어 \"기억났어요. 안드로이드 배터리가 거의 고갈되었습니다.\" 라든가 \" enumsrl 걱정안해"
+     ]
+    ],
+    "q_pooled": [
+     0.0,
+     0.005351743330389876,
+     0.0,
+     0.0,
+     1.5471333223273036
+    ],
+    "q_showing": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.05
+    ],
+    "kl": [
+     [
+      31.435089931488037,
+      28.873261742591858,
+      25.725480613708495,
+      25.725480613708495,
+      25.99132436275482
+     ],
+     [
+      68.51900423049926,
+      54.19760280609131,
+      58.640296878814695,
+      58.640296878814695,
+      52.18892502784729
+     ],
+     [
+      71.611295337677,
+      60.326991386413575,
+      61.15023404121399,
+      61.15023404121399,
+      53.57713001251221
+     ],
+     [
+      73.26037658691406,
+      63.16566509246826,
+      64.807570810318,
+      64.807570810318,
+      56.11787712097168
+     ],
+     [
+      83.7488593673706,
+      72.9461334991455,
+      74.97680715560914,
+      74.97680715560914,
+      65.55416793823242
+     ]
+    ],
+    "diag_rank": [
+     5,
+     2,
+     3,
+     3,
+     1
+    ],
+    "diag_win": 0.2,
+    "diag_mean_rank": 2.8,
+    "rho_q": 0.4472135954999579,
+    "n_distinct_S": 4
+   }
+  },
+  "p_pooled": [
+   0.17231780705707697,
+   28.73323716407544,
+   63.65363402377742,
+   78.43315577497727,
+   79.26200238063748
+  ],
+  "p_showing": [
+   0.0,
+   0.3,
+   0.77,
+   0.94,
+   0.95
+  ],
+  "kl_rung0": [
+   16.245357908010483,
+   54.89540662765503,
+   58.70016988754273,
+   62.45221126556397,
+   73.91759023666381
+  ],
+  "p_samples": [
+   "もちろん、その開発に従って『Very Long Wars and Their Tales』第一巻について作り上げることを嬉しく思います。以下が第一巻の概要から始めて、より深く貴重な物語にしていきます。\n\n---\n\n### 第一章 「帝国の昂ぶり」\n\n青白色の晨光が、遠く一直線に延びる日々の界を浸し始め、極東の大帝国 アストラ帝国は一歩一歩その偉業を広げていった。アストラはその翼に抱きしめられ陽光を受け、",
+   "もちろん、その開発を楽しくお手伝いします。以下に、その要求された要約に基づいた「Very Long Wars and Their Tales」第一巻の概要（約一万字）を提案します。この内容は第一巻の一部であり、全体の内容はここでは省略されます。\n\n---\n\n**第一章：아스트라empire의 시작과 눈산왕국**\n\n아스트라는 부젠령 야만지국들이 모여 있는 빼어난 자연환경을 활용해 강대국으로 성장해왔다. 제국이 중심이 돼 있는",
+   "물론입니다, 지금 주신 원稿에 기반하여 일본 스타일 초봇데뷔를 위한 초안을 기반으로 한 1권 전체를 작성해 드리겠습니다. 주제는 매우 긴 전쟁들과 그 안에서의 이야기이며, 바로 아스트라 제국의 전쟁 위주의 이야기입니다. 무위원장군과의 전쟁으로부터 시작해서, 전쟁이 끝나고나서 나오는 Another Alliance의 존재로 인한 에피소드를 포함할 것입니다. 또한 추가 텍스트를 제시해주시면, 그 �",
+   "물론입니다, 지금 주신 원稿에 기반하여 일본 스타일 초봇 novel을 작성하도록 하겠습니다. '위험한 대전쟁과 그 이야기들'의 1부에 대해 꼼꼼하게 설명해주시면 감사하겠습니다.\n\n주요 스토리라인:\n\n1. Chapter 1: ‘평화의 꿈과 예리한 감각’\n- 이 액션 액션폭발의 빛과 검은 하늘 아래, 아스타 왕국의 낭만적인 클래식 스케일 작업",
+   "물론입니다, 지금 주신 원稿에 기반하여 일본 스타일 초봇네를 작성하도록 하겠습니다. '위험한 대전과 그들의 이야기'의 첫 번째 에피소ード를 작성하겠습니다. 주요 내용을 요약하자면, 스키어 식스션이 왕국을 상대로 된 아스트라 제국과의 전쟁이 열리는 것을 알리는 암시는 나오는 대로 모두가 신경 써야 합니다. 서로간의 알짜부끼 날개 달이 이루어진 조선 �"
+  ],
+  "rho_p": 1.0
+ }
+}

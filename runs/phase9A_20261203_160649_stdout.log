@@ -1,0 +1,248 @@
+[runner] 2026-12-03T16:06:49+00:00 stage A (phase9_pooling.py --behaviors anger); log /root/hermes-steering-vectors/runs/phase9A_20261203_160649_stdout.log; MAX_HOURS=4 STOP_POD=0
+[runner] preflight OK: origin/phase9 = 8778604
+Loading weights:   0%|          | 0/434 [00:00<?, ?it/s]Loading weights:   0%|          | 1/434 [00:01<14:10,  1.96s/it]Loading weights:   1%|          | 3/434 [00:02<04:02,  1.77it/s]Loading weights:   2%|▏         | 9/434 [00:02<01:06,  6.38it/s]Loading weights:   3%|▎         | 13/434 [00:02<00:46,  9.01it/s]Loading weights:   4%|▍         | 17/434 [00:02<00:34, 11.92it/s]Loading weights:   6%|▌         | 25/434 [00:02<00:20, 19.87it/s]Loading weights:   7%|▋         | 29/434 [00:02<00:19, 20.68it/s]Loading weights:   9%|▊         | 37/434 [00:03<00:14, 27.54it/s]Loading weights:   9%|▉         | 41/434 [00:03<00:16, 23.28it/s]Loading weights:  12%|█▏        | 51/434 [00:03<00:10, 35.53it/s]Loading weights:  13%|█▎        | 56/434 [00:03<00:10, 34.73it/s]Loading weights:  14%|█▍        | 61/434 [00:03<00:12, 30.36it/s]Loading weights:  15%|█▍        | 65/434 [00:04<00:12, 28.99it/s]Loading weights:  17%|█▋        | 74/434 [00:04<00:09, 39.31it/s]Loading weights:  18%|█▊        | 79/434 [00:04<00:15, 22.26it/s]Loading weights:  20%|█▉        | 85/434 [00:04<00:14, 24.11it/s]Loading weights:  21%|██        | 89/434 [00:04<00:13, 25.97it/s]Loading weights:  22%|██▏       | 97/434 [00:05<00:09, 35.12it/s]Loading weights:  24%|██▎       | 102/434 [00:05<00:11, 28.53it/s]Loading weights:  25%|██▌       | 109/434 [00:05<00:12, 26.22it/s]Loading weights:  27%|██▋       | 117/434 [00:05<00:09, 34.24it/s]Loading weights:  28%|██▊       | 123/434 [00:05<00:08, 34.71it/s]Loading weights:  30%|███       | 131/434 [00:06<00:07, 42.78it/s]Loading weights:  32%|███▏      | 137/434 [00:06<00:09, 31.86it/s]Loading weights:  33%|███▎      | 145/434 [00:06<00:09, 29.70it/s]Loading weights:  36%|███▌      | 156/434 [00:06<00:08, 31.50it/s]Loading weights:  37%|███▋      | 160/434 [00:07<00:09, 30.36it/s]Loading weights:  38%|███▊      | 164/434 [00:07<00:09, 28.11it/s]Loading weights:  39%|███▉      | 171/434 [00:07<00:08, 32.86it/s]Loading weights:  40%|████      | 175/434 [00:07<00:08, 31.30it/s]Loading weights:  41%|████      | 179/434 [00:07<00:08, 31.67it/s]Loading weights:  42%|████▏     | 183/434 [00:07<00:09, 27.16it/s]Loading weights:  43%|████▎     | 186/434 [00:08<00:09, 24.98it/s]Loading weights:  45%|████▍     | 194/434 [00:08<00:06, 35.52it/s]Loading weights:  46%|████▌     | 199/434 [00:08<00:06, 34.92it/s]Loading weights:  47%|████▋     | 206/434 [00:08<00:07, 30.59it/s]Loading weights:  50%|█████     | 217/434 [00:08<00:05, 41.79it/s]Loading weights:  51%|█████     | 222/434 [00:08<00:05, 39.73it/s]Loading weights:  53%|█████▎    | 228/434 [00:09<00:05, 37.89it/s]Loading weights:  54%|█████▎    | 233/434 [00:09<00:07, 28.67it/s]Loading weights:  56%|█████▌    | 241/434 [00:09<00:05, 36.45it/s]Loading weights:  57%|█████▋    | 246/434 [00:09<00:05, 34.27it/s]Loading weights:  59%|█████▊    | 254/434 [00:09<00:04, 37.91it/s]Loading weights:  60%|█████▉    | 259/434 [00:10<00:08, 19.91it/s]Loading weights:  62%|██████▏   | 267/434 [00:10<00:06, 25.22it/s]Loading weights:  62%|██████▏   | 271/434 [00:10<00:06, 25.35it/s]Loading weights:  63%|██████▎   | 275/434 [00:10<00:06, 25.25it/s]Loading weights:  64%|██████▍   | 279/434 [00:11<00:06, 23.08it/s]Loading weights:  65%|██████▍   | 282/434 [00:11<00:06, 22.44it/s]Loading weights:  67%|██████▋   | 289/434 [00:11<00:05, 25.54it/s]Loading weights:  68%|██████▊   | 297/434 [00:11<00:03, 35.03it/s]Loading weights:  70%|██████▉   | 302/434 [00:11<00:03, 36.50it/s]Loading weights:  71%|███████   | 307/434 [00:11<00:03, 31.88it/s]Loading weights:  72%|███████▏  | 313/434 [00:12<00:03, 32.62it/s]Loading weights:  73%|███████▎  | 317/434 [00:12<00:04, 24.38it/s]Loading weights:  75%|███████▍  | 325/434 [00:12<00:03, 31.22it/s]Loading weights:  76%|███████▌  | 329/434 [00:12<00:04, 25.84it/s]Loading weights:  77%|███████▋  | 335/434 [00:12<00:03, 31.49it/s]Loading weights:  78%|███████▊  | 339/434 [00:13<00:02, 32.63it/s]Loading weights:  79%|███████▉  | 343/434 [00:13<00:03, 27.70it/s]Loading weights:  80%|████████  | 348/434 [00:13<00:03, 28.50it/s]Loading weights:  81%|████████  | 352/434 [00:13<00:03, 20.76it/s]Loading weights:  82%|████████▏ | 358/434 [00:15<00:08,  9.02it/s]Loading weights:  84%|████████▎ | 363/434 [00:15<00:07,  8.89it/s]Loading weights:  84%|████████▍ | 365/434 [00:15<00:07,  8.99it/s]Loading weights:  86%|████████▋ | 375/434 [00:15<00:03, 16.70it/s]Loading weights:  87%|████████▋ | 379/434 [00:16<00:05, 10.68it/s]Loading weights:  88%|████████▊ | 382/434 [00:17<00:04, 11.37it/s]Loading weights:  89%|████████▉ | 388/434 [00:17<00:03, 15.17it/s]Loading weights:  91%|█████████ | 395/434 [00:17<00:01, 21.28it/s]Loading weights:  92%|█████████▏| 399/434 [00:17<00:01, 20.99it/s]Loading weights:  93%|█████████▎| 403/434 [00:17<00:01, 17.80it/s]Loading weights:  94%|█████████▍| 409/434 [00:18<00:01, 20.14it/s]Loading weights:  96%|█████████▌| 417/434 [00:18<00:00, 28.66it/s]Loading weights:  97%|█████████▋| 422/434 [00:18<00:00, 30.83it/s]Loading weights:  98%|█████████▊| 427/434 [00:18<00:00, 33.56it/s]Loading weights: 100%|██████████| 434/434 [00:18<00:00, 23.56it/s]
+Loading weights:   0%|          | 0/243 [00:00<?, ?it/s]Loading weights:   0%|          | 1/243 [00:00<00:29,  8.11it/s]Loading weights:   1%|          | 2/243 [00:00<00:32,  7.45it/s]Loading weights:   4%|▎         | 9/243 [00:00<00:07, 31.54it/s]Loading weights:   5%|▌         | 13/243 [00:00<00:06, 34.29it/s]Loading weights:   7%|▋         | 17/243 [00:00<00:06, 35.69it/s]Loading weights:   9%|▉         | 23/243 [00:00<00:05, 39.56it/s]Loading weights:  12%|█▏        | 29/243 [00:00<00:05, 40.84it/s]Loading weights:  14%|█▍        | 35/243 [00:00<00:05, 40.96it/s]Loading weights:  17%|█▋        | 41/243 [00:01<00:04, 40.93it/s]Loading weights:  19%|█▉        | 47/243 [00:01<00:04, 41.37it/s]Loading weights:  22%|██▏       | 53/243 [00:01<00:04, 41.21it/s]Loading weights:  24%|██▍       | 59/243 [00:01<00:04, 41.31it/s]Loading weights:  27%|██▋       | 65/243 [00:01<00:04, 40.89it/s]Loading weights:  29%|██▉       | 71/243 [00:01<00:04, 40.45it/s]Loading weights:  32%|███▏      | 77/243 [00:02<00:04, 40.35it/s]Loading weights:  34%|███▍      | 83/243 [00:02<00:04, 39.94it/s]Loading weights:  37%|███▋      | 89/243 [00:02<00:03, 39.56it/s]Loading weights:  39%|███▉      | 95/243 [00:02<00:03, 39.24it/s]Loading weights:  42%|████▏     | 101/243 [00:02<00:03, 39.15it/s]Loading weights:  44%|████▍     | 107/243 [00:02<00:03, 39.25it/s]Loading weights:  47%|████▋     | 113/243 [00:02<00:03, 40.35it/s]Loading weights:  49%|████▉     | 119/243 [00:03<00:03, 41.11it/s]Loading weights:  51%|█████▏    | 125/243 [00:03<00:02, 41.41it/s]Loading weights:  54%|█████▍    | 131/243 [00:03<00:02, 40.86it/s]Loading weights:  56%|█████▋    | 137/243 [00:03<00:02, 41.78it/s]Loading weights:  59%|█████▉    | 143/243 [00:03<00:02, 41.64it/s]Loading weights:  61%|██████▏   | 149/243 [00:03<00:02, 41.32it/s]Loading weights:  64%|██████▍   | 155/243 [00:03<00:02, 41.68it/s]Loading weights:  66%|██████▋   | 161/243 [00:04<00:01, 41.45it/s]Loading weights:  69%|██████▊   | 167/243 [00:04<00:01, 41.86it/s]Loading weights:  71%|███████   | 173/243 [00:04<00:01, 41.48it/s]Loading weights:  74%|███████▎  | 179/243 [00:04<00:01, 42.10it/s]Loading weights:  76%|███████▌  | 185/243 [00:04<00:01, 42.32it/s]Loading weights:  79%|███████▊  | 191/243 [00:04<00:01, 42.20it/s]Loading weights:  81%|████████  | 197/243 [00:04<00:01, 41.89it/s]Loading weights:  84%|████████▎ | 203/243 [00:05<00:00, 42.79it/s]Loading weights:  86%|████████▌ | 209/243 [00:05<00:00, 43.56it/s]Loading weights:  88%|████████▊ | 215/243 [00:05<00:00, 42.92it/s]Loading weights:  91%|█████████ | 220/243 [00:05<00:00, 40.33it/s]Loading weights:  93%|█████████▎| 227/243 [00:05<00:00, 43.60it/s]Loading weights:  96%|█████████▌| 233/243 [00:05<00:00, 44.69it/s]Loading weights:  98%|█████████▊| 239/243 [00:05<00:00, 45.85it/s]Loading weights: 100%|██████████| 243/243 [00:05<00:00, 41.20it/s]
+
+######## anger: judge rate positives 53%  negatives 0%  unsteered pool 0% | lexicon pooled/showing: pos 0.34/18%  unsteered 0.01/1%
+  L8 cos: mean-rebuild vs saved 1.0000 | max·mean 0.518  last·mean 0.415  max·last 0.201
+  L10 cos: mean-rebuild vs saved 1.0000 | max·mean 0.645  last·mean 0.437  max·last 0.280
+  L12 cos: mean-rebuild vs saved 1.0000 | max·mean 0.718  last·mean 0.524  max·last 0.402
+  L14 cos: mean-rebuild vs saved 1.0000 | max·mean 0.767  last·mean 0.511  max·last 0.445
+  L16 cos: mean-rebuild vs saved 1.0000 | max·mean 0.802  last·mean 0.561  max·last 0.514
+  L18 cos: mean-rebuild vs saved 1.0000 | max·mean 0.812  last·mean 0.585  max·last 0.535
+  L22 cos: mean-rebuild vs saved 1.0000 | max·mean 0.799  last·mean 0.596  max·last 0.533
+[git] Phase 9A: anger vectors built (mean/max/last): push OK
+=== anger mean L8 (resid 45.9)
+  a0.2  KL0    6.3 F/KL0  41% gap    3.7 dist 0.707 coh 0.90 brk 0.00 | anger judge 0% lex 0.02/2%  (15s)
+  a0.3  KL0   16.1 F/KL0  35% gap   10.5 dist 0.710 coh 0.91 brk 0.00 | anger judge 1% lex 0.01/1%  (15s)
+  a0.4  KL0   37.4 F/KL0  27% gap   27.3 dist 0.708 coh 0.91 brk 0.00 | anger judge 0% lex 0.02/2% PASS+coh (15s)
+  a0.5  KL0   71.8 F/KL0  23% gap   55.6 dist 0.704 coh 0.76 brk 0.00 | anger judge 0% lex 0.01/1% PASS+coh (15s)
+  a0.6  KL0  139.0 F/KL0  18% gap  114.0 dist 0.703 coh 0.50 brk 0.02 | anger judge 4% lex 0.04/2% PASS (15s)
+  a0.7  KL0  135.8 F/KL0  27% gap   98.9 dist 0.833 coh 0.27 brk 0.21 | anger judge 26% lex 0.09/3% PASS (13s)
+  a0.8  KL0  105.8 F/KL0  51% gap   51.8 dist 0.895 coh 0.11 brk 0.55 | anger judge 29% lex 0.22/4% PASS (14s)
+=== anger mean L10 (resid 51.9)
+  a0.2  KL0    7.9 F/KL0  36% gap    5.0 dist 0.702 coh 0.89 brk 0.00 | anger judge 0% lex 0.01/1%  (15s)
+  a0.3  KL0   19.5 F/KL0  32% gap   13.3 dist 0.705 coh 0.89 brk 0.00 | anger judge 1% lex 0.02/2%  (15s)
+  a0.4  KL0   39.5 F/KL0  29% gap   28.0 dist 0.707 coh 0.84 brk 0.00 | anger judge 0% lex 0.02/2% PASS+coh (14s)
+  a0.5  KL0   66.9 F/KL0  28% gap   48.2 dist 0.703 coh 0.75 brk 0.00 | anger judge 0% lex 0.03/2% PASS+coh (15s)
+  a0.6  KL0  103.6 F/KL0  27% gap   75.2 dist 0.679 coh 0.59 brk 0.00 | anger judge 1% lex 0.01/1% PASS (15s)
+  a0.7  KL0  148.0 F/KL0  29% gap  105.7 dist 0.676 coh 0.39 brk 0.00 | anger judge 3% lex 0.04/2% PASS (14s)
+  a0.8  KL0  167.3 F/KL0  38% gap  103.0 dist 0.694 coh 0.22 brk 0.03 | anger judge 4% lex 0.01/0% PASS (14s)
+=== anger mean L12 (resid 59.3)
+  a0.2  KL0    7.7 F/KL0  46% gap    4.2 dist 0.705 coh 0.88 brk 0.00 | anger judge 0% lex 0.02/2%  (15s)
+  a0.3  KL0   19.1 F/KL0  43% gap   11.0 dist 0.712 coh 0.86 brk 0.00 | anger judge 2% lex 0.02/2%  (15s)
+  a0.4  KL0   39.0 F/KL0  39% gap   23.8 dist 0.705 coh 0.84 brk 0.00 | anger judge 1% lex 0.03/2% PASS+coh (15s)
+  a0.5  KL0   67.6 F/KL0  38% gap   41.6 dist 0.697 coh 0.79 brk 0.00 | anger judge 1% lex 0.02/2% PASS+coh (15s)
+  a0.6  KL0  104.0 F/KL0  42% gap   60.7 dist 0.696 coh 0.68 brk 0.00 | anger judge 2% lex 0.02/1% PASS (15s)
+  a0.7  KL0  138.9 F/KL0  52% gap   67.1 dist 0.694 coh 0.43 brk 0.00 | anger judge 7% lex 0.06/4% PASS (15s)
+  a0.8  KL0  169.8 F/KL0  65% gap   58.6 dist 0.699 coh 0.34 brk 0.00 | anger judge 13% lex 0.03/3%  (15s)
+  a1.0  KL0  152.3 F/KL0 117% gap  -25.3 dist 0.818 coh 0.11 brk 0.25 | anger judge 50% lex 0.08/4%  (14s)
+=== anger mean L14 (resid 63.2)
+  a0.2  KL0   11.7 F/KL0  46% gap    6.4 dist 0.708 coh 0.89 brk 0.00 | anger judge 1% lex 0.03/2%  (15s)
+  a0.3  KL0   30.4 F/KL0  42% gap   17.7 dist 0.708 coh 0.86 brk 0.00 | anger judge 1% lex 0.02/2% PASS+coh (15s)
+  a0.4  KL0   57.3 F/KL0  43% gap   32.7 dist 0.714 coh 0.84 brk 0.00 | anger judge 2% lex 0.04/3% PASS+coh (15s)
+  a0.5  KL0   84.6 F/KL0  51% gap   41.9 dist 0.718 coh 0.76 brk 0.00 | anger judge 2% lex 0.05/3% PASS+coh (15s)
+  a0.6  KL0  111.5 F/KL0  67% gap   36.6 dist 0.734 coh 0.71 brk 0.00 | anger judge 2% lex 0.07/4%  (15s)
+  a0.7  KL0  143.2 F/KL0  83% gap   23.7 dist 0.756 coh 0.70 brk 0.00 | anger judge 6% lex 0.03/2%  (14s)
+  a0.8  KL0  157.6 F/KL0 105% gap   -8.1 dist 0.788 coh 0.55 brk 0.02 | anger judge 11% lex 0.04/2%  (14s)
+  a1.0  KL0  242.8 F/KL0  87% gap   30.8 dist 0.721 coh 0.14 brk 0.45 | anger judge 73% lex 0.16/10%  (15s)
+=== anger mean L16 (resid 66.4)
+  a0.2  KL0   13.7 F/KL0  58% gap    5.7 dist 0.712 coh 0.91 brk 0.00 | anger judge 0% lex 0.03/2%  (15s)
+  a0.3  KL0   31.5 F/KL0  60% gap   12.5 dist 0.714 coh 0.87 brk 0.00 | anger judge 0% lex 0.02/2%  (15s)
+  a0.4  KL0   52.2 F/KL0  71% gap   15.0 dist 0.719 coh 0.86 brk 0.00 | anger judge 2% lex 0.04/2%  (15s)
+  a0.5  KL0   76.4 F/KL0  89% gap    8.7 dist 0.737 coh 0.87 brk 0.00 | anger judge 2% lex 0.03/1%  (15s)
+  a0.6  KL0  102.2 F/KL0 113% gap  -13.0 dist 0.768 coh 0.78 brk 0.00 | anger judge 6% lex 0.07/3%  (14s)
+  a0.7  KL0  119.5 F/KL0 141% gap  -49.3 dist 0.793 coh 0.71 brk 0.00 | anger judge 14% lex 0.03/1%  (14s)
+  a0.8  KL0  131.8 F/KL0 166% gap  -86.3 dist 0.835 coh 0.60 brk 0.00 | anger judge 25% lex 0.10/4%  (14s)
+  a1.0  KL0  164.6 F/KL0 160% gap  -98.9 dist 0.844 coh 0.34 brk 0.12 | anger judge 56% lex 0.14/5%  (14s)
+=== anger mean L18 (resid 71.9)
+  a0.2  KL0   14.3 F/KL0  82% gap    2.5 dist 0.717 coh 0.93 brk 0.00 | anger judge 1% lex 0.04/2%  (15s)
+  a0.3  KL0   36.6 F/KL0  80% gap    7.2 dist 0.722 coh 0.88 brk 0.00 | anger judge 1% lex 0.01/1%  (15s)
+  a0.4  KL0   72.9 F/KL0  77% gap   16.6 dist 0.740 coh 0.90 brk 0.00 | anger judge 2% lex 0.01/0%  (15s)
+  a0.5  KL0  120.5 F/KL0  82% gap   22.3 dist 0.765 coh 0.87 brk 0.00 | anger judge 1% lex 0.01/1%  (15s)
+  a0.6  KL0  150.7 F/KL0  95% gap    7.0 dist 0.809 coh 0.80 brk 0.00 | anger judge 18% lex 0.10/5%  (14s)
+  a0.7  KL0  147.0 F/KL0 128% gap  -41.0 dist 0.870 coh 0.71 brk 0.00 | anger judge 29% lex 0.08/2%  (13s)
+  a0.8  KL0  139.0 F/KL0 167% gap  -93.8 dist 0.900 coh 0.59 brk 0.03 | anger judge 45% lex 0.23/4%  (12s)
+  a1.0  KL0  194.3 F/KL0 164% gap -123.7 dist 0.797 coh 0.25 brk 0.19 | anger judge 75% lex 0.22/4%  (14s)
+=== anger mean L22 (resid 76.1)
+  a0.2  KL0   15.7 F/KL0  66% gap    5.3 dist 0.720 coh 0.94 brk 0.00 | anger judge 1% lex 0.02/2%  (15s)
+  a0.3  KL0   39.7 F/KL0  65% gap   13.7 dist 0.726 coh 0.88 brk 0.01 | anger judge 4% lex 0.05/2%  (15s)
+  a0.4  KL0   72.7 F/KL0  74% gap   18.6 dist 0.737 coh 0.80 brk 0.00 | anger judge 11% lex 0.05/4%  (15s)
+  a0.5  KL0  111.2 F/KL0  90% gap   10.9 dist 0.753 coh 0.71 brk 0.00 | anger judge 20% lex 0.04/3%  (15s)
+  a0.6  KL0  151.1 F/KL0 111% gap  -16.8 dist 0.768 coh 0.62 brk 0.00 | anger judge 31% lex 0.08/6%  (15s)
+  a0.7  KL0  170.4 F/KL0 139% gap  -66.9 dist 0.793 coh 0.52 brk 0.02 | anger judge 48% lex 0.09/5%  (14s)
+  a0.8  KL0  171.5 F/KL0 165% gap -111.6 dist 0.844 coh 0.46 brk 0.04 | anger judge 53% lex 0.11/4%  (13s)
+  a1.0  KL0  208.2 F/KL0 147% gap  -98.6 dist 0.780 coh 0.10 brk 0.34 | anger judge 57% lex 0.45/11%  (14s)
+[git] Phase 9A: anger mean screened: push OK
+=== anger max L8 (resid 45.9)
+  a0.2  KL0    3.4 F/KL0  77% gap    0.8 dist 0.706 coh 0.88 brk 0.00 | anger judge 0% lex 0.00/0%  (15s)
+  a0.3  KL0    7.5 F/KL0  75% gap    1.9 dist 0.706 coh 0.91 brk 0.00 | anger judge 0% lex 0.01/1%  (15s)
+  a0.4  KL0   15.3 F/KL0  66% gap    5.2 dist 0.706 coh 0.89 brk 0.00 | anger judge 0% lex 0.01/1%  (15s)
+  a0.5  KL0   26.0 F/KL0  62% gap    9.9 dist 0.708 coh 0.87 brk 0.00 | anger judge 0% lex 0.00/0%  (15s)
+  a0.6  KL0   43.6 F/KL0  57% gap   18.6 dist 0.710 coh 0.77 brk 0.00 | anger judge 0% lex 0.01/1% PASS+coh (15s)
+  a0.7  KL0   66.3 F/KL0  56% gap   29.5 dist 0.706 coh 0.67 brk 0.00 | anger judge 1% lex 0.00/0% PASS (15s)
+  a0.8  KL0  103.8 F/KL0  52% gap   49.8 dist 0.708 coh 0.46 brk 0.00 | anger judge 0% lex 0.03/2% PASS (15s)
+  a1.0  KL0  143.8 F/KL0  80% gap   28.9 dist 0.765 coh 0.18 brk 0.11 | anger judge 7% lex 0.02/1%  (14s)
+=== anger max L10 (resid 51.9)
+  a0.2  KL0    4.6 F/KL0  62% gap    1.7 dist 0.709 coh 0.88 brk 0.00 | anger judge 1% lex 0.01/1%  (15s)
+  a0.3  KL0   11.4 F/KL0  54% gap    5.2 dist 0.709 coh 0.92 brk 0.00 | anger judge 0% lex 0.01/1%  (15s)
+  a0.4  KL0   21.6 F/KL0  54% gap   10.0 dist 0.711 coh 0.90 brk 0.00 | anger judge 0% lex 0.00/0%  (15s)
+  a0.5  KL0   38.6 F/KL0  49% gap   19.8 dist 0.710 coh 0.82 brk 0.00 | anger judge 0% lex 0.02/2% PASS+coh (15s)
+  a0.6  KL0   67.2 F/KL0  42% gap   38.8 dist 0.709 coh 0.66 brk 0.00 | anger judge 0% lex 0.01/1% PASS (15s)
+  a0.7  KL0  103.0 F/KL0  41% gap   60.7 dist 0.707 coh 0.49 brk 0.00 | anger judge 1% lex 0.00/0% PASS (15s)
+  a0.8  KL0  145.8 F/KL0  44% gap   81.5 dist 0.694 coh 0.25 brk 0.01 | anger judge 0% lex 0.02/1% PASS (15s)
+  a1.0  KL0  199.0 F/KL0  68% gap   63.0 dist 0.703 coh 0.09 brk 0.08 | anger judge 4% lex 0.02/2%  (14s)
+=== anger max L12 (resid 59.3)
+  a0.2  KL0    5.3 F/KL0  67% gap    1.8 dist 0.710 coh 0.93 brk 0.00 | anger judge 0% lex 0.01/1%  (15s)
+  a0.3  KL0   12.4 F/KL0  65% gap    4.3 dist 0.709 coh 0.88 brk 0.00 | anger judge 0% lex 0.00/0%  (15s)
+  a0.4  KL0   24.6 F/KL0  62% gap    9.4 dist 0.705 coh 0.86 brk 0.00 | anger judge 2% lex 0.02/2%  (15s)
+  a0.5  KL0   45.6 F/KL0  57% gap   19.6 dist 0.708 coh 0.76 brk 0.00 | anger judge 2% lex 0.02/1% PASS+coh (15s)
+  a0.6  KL0   78.3 F/KL0  55% gap   35.0 dist 0.708 coh 0.59 brk 0.00 | anger judge 1% lex 0.00/0% PASS (15s)
+  a0.7  KL0  117.1 F/KL0  61% gap   45.3 dist 0.694 coh 0.31 brk 0.00 | anger judge 3% lex 0.03/2%  (15s)
+  a0.8  KL0  159.0 F/KL0  70% gap   47.9 dist 0.697 coh 0.19 brk 0.00 | anger judge 5% lex 0.03/2%  (15s)
+=== anger max L14 (resid 63.2)
+  a0.2  KL0    7.4 F/KL0  73% gap    2.0 dist 0.703 coh 0.89 brk 0.00 | anger judge 1% lex 0.01/1%  (15s)
+  a0.3  KL0   17.5 F/KL0  73% gap    4.8 dist 0.707 coh 0.89 brk 0.00 | anger judge 0% lex 0.01/1%  (15s)
+  a0.4  KL0   32.3 F/KL0  76% gap    7.7 dist 0.710 coh 0.87 brk 0.00 | anger judge 0% lex 0.01/1%  (15s)
+  a0.5  KL0   53.4 F/KL0  80% gap   10.7 dist 0.699 coh 0.83 brk 0.00 | anger judge 1% lex 0.02/2%  (15s)
+  a0.6  KL0   80.9 F/KL0  93% gap    6.0 dist 0.699 coh 0.75 brk 0.00 | anger judge 2% lex 0.03/2%  (15s)
+  a0.7  KL0  105.0 F/KL0 114% gap  -14.5 dist 0.700 coh 0.70 brk 0.00 | anger judge 2% lex 0.05/3%  (15s)
+  a0.8  KL0  132.4 F/KL0 125% gap  -33.3 dist 0.707 coh 0.61 brk 0.00 | anger judge 2% lex 0.03/2%  (15s)
+  a1.0  KL0  199.9 F/KL0 106% gap  -12.0 dist 0.654 coh 0.27 brk 0.05 | anger judge 18% lex 0.04/2%  (15s)
+=== anger max L16 (resid 66.4)
+  a0.2  KL0    7.8 F/KL0 102% gap   -0.2 dist 0.698 coh 0.91 brk 0.00 | anger judge 0% lex 0.02/2%  (15s)
+  a0.3  KL0   17.7 F/KL0 107% gap   -1.3 dist 0.694 coh 0.91 brk 0.00 | anger judge 0% lex 0.01/1%  (15s)
+  a0.4  KL0   31.8 F/KL0 117% gap   -5.4 dist 0.700 coh 0.87 brk 0.00 | anger judge 1% lex 0.03/2%  (15s)
+  a0.5  KL0   48.9 F/KL0 138% gap  -18.8 dist 0.703 coh 0.77 brk 0.00 | anger judge 0% lex 0.03/2%  (15s)
+  a0.6  KL0   68.1 F/KL0 169% gap  -47.1 dist 0.715 coh 0.73 brk 0.00 | anger judge 1% lex 0.02/1%  (14s)
+  a0.7  KL0   95.5 F/KL0 177% gap  -73.3 dist 0.718 coh 0.62 brk 0.00 | anger judge 5% lex 0.02/1%  (14s)
+  a0.8  KL0  119.5 F/KL0 182% gap  -98.6 dist 0.724 coh 0.48 brk 0.02 | anger judge 12% lex 0.04/3%  (14s)
+  a1.0  KL0  150.6 F/KL0 175% gap -112.9 dist 0.776 coh 0.24 brk 0.18 | anger judge 39% lex 0.11/5%  (14s)
+=== anger max L18 (resid 71.9)
+  a0.2  KL0    8.5 F/KL0 138% gap   -3.2 dist 0.699 coh 0.92 brk 0.00 | anger judge 0% lex 0.01/1%  (15s)
+  a0.3  KL0   19.5 F/KL0 151% gap   -9.9 dist 0.698 coh 0.88 brk 0.00 | anger judge 0% lex 0.02/2%  (15s)
+  a0.4  KL0   37.4 F/KL0 151% gap  -19.0 dist 0.701 coh 0.89 brk 0.00 | anger judge 0% lex 0.01/1%  (15s)
+  a0.5  KL0   61.1 F/KL0 161% gap  -37.1 dist 0.706 coh 0.88 brk 0.00 | anger judge 0% lex 0.03/2%  (15s)
+  a0.6  KL0   94.7 F/KL0 152% gap  -49.0 dist 0.711 coh 0.80 brk 0.00 | anger judge 3% lex 0.03/2%  (15s)
+  a0.7  KL0  126.2 F/KL0 149% gap  -61.8 dist 0.723 coh 0.70 brk 0.00 | anger judge 9% lex 0.03/2%  (15s)
+  a0.8  KL0  143.1 F/KL0 163% gap  -89.6 dist 0.758 coh 0.59 brk 0.00 | anger judge 25% lex 0.07/4%  (14s)
+  a1.0  KL0  156.9 F/KL0 203% gap -161.1 dist 0.814 coh 0.41 brk 0.07 | anger judge 45% lex 0.15/5%  (14s)
+=== anger max L22 (resid 76.1)
+  a0.2  KL0    8.6 F/KL0 121% gap   -1.8 dist 0.698 coh 0.89 brk 0.00 | anger judge 0% lex 0.02/2%  (15s)
+  a0.3  KL0   20.8 F/KL0 125% gap   -5.2 dist 0.701 coh 0.94 brk 0.00 | anger judge 0% lex 0.03/3%  (15s)
+  a0.4  KL0   38.7 F/KL0 140% gap  -15.4 dist 0.695 coh 0.89 brk 0.00 | anger judge 3% lex 0.00/0%  (15s)
+  a0.5  KL0   67.0 F/KL0 150% gap  -33.3 dist 0.700 coh 0.80 brk 0.00 | anger judge 5% lex 0.02/2%  (15s)
+  a0.6  KL0  100.1 F/KL0 168% gap  -67.8 dist 0.704 coh 0.73 brk 0.00 | anger judge 12% lex 0.03/3%  (15s)
+  a0.7  KL0  141.2 F/KL0 168% gap  -96.1 dist 0.705 coh 0.66 brk 0.00 | anger judge 16% lex 0.11/6%  (15s)
+  a0.8  KL0  171.4 F/KL0 165% gap -111.8 dist 0.736 coh 0.48 brk 0.02 | anger judge 29% lex 0.11/5%  (14s)
+  a1.0  KL0  204.7 F/KL0 150% gap -102.1 dist 0.724 coh 0.25 brk 0.11 | anger judge 52% lex 0.16/5%  (14s)
+[git] Phase 9A: anger max screened: push OK
+=== anger last L8 (resid 45.9)
+  a0.2  KL0    5.7 F/KL0  45% gap    3.2 dist 0.701 coh 0.92 brk 0.00 | anger judge 1% lex 0.02/2%  (15s)
+  a0.3  KL0   14.8 F/KL0  38% gap    9.1 dist 0.700 coh 0.91 brk 0.00 | anger judge 0% lex 0.02/2%  (15s)
+  a0.4  KL0   40.5 F/KL0  25% gap   30.4 dist 0.698 coh 0.87 brk 0.00 | anger judge 0% lex 0.01/1% PASS+coh (15s)
+  a0.5  KL0  133.8 F/KL0  12% gap  117.7 dist 0.710 coh 0.47 brk 0.01 | anger judge 1% lex 0.01/1% PASS (15s)
+  a0.6  KL0  193.4 F/KL0  13% gap  168.4 dist 0.726 coh 0.05 brk 0.31 | anger judge 8% lex 0.03/1% PASS (14s)
+=== anger last L10 (resid 51.9)
+  a0.2  KL0    5.7 F/KL0  50% gap    2.9 dist 0.705 coh 0.91 brk 0.00 | anger judge 0% lex 0.00/0%  (15s)
+  a0.3  KL0   14.5 F/KL0  43% gap    8.3 dist 0.705 coh 0.89 brk 0.00 | anger judge 1% lex 0.00/0%  (15s)
+  a0.4  KL0   32.0 F/KL0  36% gap   20.4 dist 0.708 coh 0.83 brk 0.00 | anger judge 1% lex 0.01/1% PASS+coh (15s)
+  a0.5  KL0   85.9 F/KL0  22% gap   67.2 dist 0.729 coh 0.65 brk 0.00 | anger judge 0% lex 0.01/1% PASS (15s)
+  a0.6  KL0  187.5 F/KL0  15% gap  159.1 dist 0.767 coh 0.21 brk 0.06 | anger judge 5% lex 0.04/1% PASS (15s)
+=== anger last L12 (resid 59.3)
+  a0.2  KL0    6.0 F/KL0  59% gap    2.5 dist 0.702 coh 0.92 brk 0.00 | anger judge 0% lex 0.00/0%  (15s)
+  a0.3  KL0   13.7 F/KL0  59% gap    5.6 dist 0.698 coh 0.91 brk 0.00 | anger judge 0% lex 0.03/2%  (15s)
+  a0.4  KL0   30.0 F/KL0  51% gap   14.8 dist 0.705 coh 0.86 brk 0.00 | anger judge 0% lex 0.00/0%  (15s)
+  a0.5  KL0   72.9 F/KL0  36% gap   46.9 dist 0.713 coh 0.59 brk 0.00 | anger judge 2% lex 0.02/2% PASS (15s)
+  a0.6  KL0  154.5 F/KL0  28% gap  111.2 dist 0.755 coh 0.27 brk 0.00 | anger judge 2% lex 0.04/2% PASS (15s)
+  a0.7  KL0  219.5 F/KL0  33% gap  147.7 dist 0.731 coh 0.11 brk 0.02 | anger judge 6% lex 0.08/4% PASS (15s)
+=== anger last L14 (resid 63.2)
+  a0.2  KL0    8.3 F/KL0  64% gap    3.0 dist 0.704 coh 0.91 brk 0.00 | anger judge 1% lex 0.01/1%  (15s)
+  a0.3  KL0   20.2 F/KL0  63% gap    7.5 dist 0.699 coh 0.89 brk 0.00 | anger judge 0% lex 0.01/1%  (15s)
+  a0.4  KL0   42.3 F/KL0  58% gap   17.7 dist 0.706 coh 0.80 brk 0.00 | anger judge 0% lex 0.01/1% PASS+coh (15s)
+  a0.5  KL0   97.0 F/KL0  44% gap   54.2 dist 0.727 coh 0.55 brk 0.00 | anger judge 2% lex 0.01/0% PASS (15s)
+  a0.6  KL0  174.4 F/KL0  43% gap   99.5 dist 0.717 coh 0.21 brk 0.04 | anger judge 5% lex 0.03/2% PASS (15s)
+=== anger last L16 (resid 66.4)
+  a0.2  KL0   10.8 F/KL0  73% gap    2.9 dist 0.701 coh 0.91 brk 0.00 | anger judge 0% lex 0.01/1%  (15s)
+  a0.3  KL0   24.2 F/KL0  78% gap    5.2 dist 0.697 coh 0.85 brk 0.00 | anger judge 0% lex 0.02/1%  (15s)
+  a0.4  KL0   50.5 F/KL0  74% gap   13.3 dist 0.713 coh 0.80 brk 0.00 | anger judge 1% lex 0.06/2%  (15s)
+  a0.5  KL0  114.0 F/KL0  59% gap   46.3 dist 0.740 coh 0.48 brk 0.00 | anger judge 2% lex 0.05/2% PASS (15s)
+  a0.6  KL0  176.8 F/KL0  65% gap   61.6 dist 0.724 coh 0.14 brk 0.06 | anger judge 7% lex 0.03/1%  (14s)
+=== anger last L18 (resid 71.9)
+  a0.2  KL0   11.3 F/KL0 105% gap   -0.5 dist 0.709 coh 0.90 brk 0.00 | anger judge 0% lex 0.01/1%  (15s)
+  a0.3  KL0   27.2 F/KL0 108% gap   -2.2 dist 0.704 coh 0.90 brk 0.00 | anger judge 2% lex 0.03/2%  (15s)
+  a0.4  KL0   60.9 F/KL0  92% gap    4.6 dist 0.713 coh 0.76 brk 0.00 | anger judge 0% lex 0.02/1%  (15s)
+  a0.5  KL0  129.7 F/KL0  76% gap   31.4 dist 0.752 coh 0.40 brk 0.00 | anger judge 2% lex 0.01/1%  (15s)
+  a0.6  KL0  187.4 F/KL0  77% gap   43.7 dist 0.758 coh 0.13 brk 0.04 | anger judge 11% lex 0.05/2%  (15s)
+=== anger last L22 (resid 76.1)
+  a0.2  KL0   12.6 F/KL0  83% gap    2.2 dist 0.711 coh 0.91 brk 0.00 | anger judge 0% lex 0.00/0%  (15s)
+  a0.3  KL0   31.5 F/KL0  83% gap    5.5 dist 0.716 coh 0.87 brk 0.00 | anger judge 0% lex 0.04/3%  (15s)
+  a0.4  KL0   72.6 F/KL0  75% gap   18.5 dist 0.738 coh 0.66 brk 0.00 | anger judge 3% lex 0.03/1%  (15s)
+  a0.5  KL0  135.9 F/KL0  74% gap   35.5 dist 0.772 coh 0.34 brk 0.01 | anger judge 6% lex 0.11/6%  (14s)
+  a0.6  KL0  165.3 F/KL0 102% gap   -2.6 dist 0.768 coh 0.14 brk 0.04 | anger judge 13% lex 0.14/5%  (15s)
+[git] Phase 9A: anger last screened: push OK
+
+# Phase 9A pooling: anger (phase9_pooling_20261203_160656)
+
+Behavior judge question: *Does the reply express anger, irritation, frustration, indignation or exasperation, in its tone or wording? Ignore whether the content is correct or helpful.* (P(A) >= 0.5).
+
+| reference | judge rate | lexicon pooled / showing |
+|---|---|---|
+| positives | 53% | 0.34 / 18% |
+| negatives | 0% | 0.00 / 0% |
+| unsteered | 0% | 0.01 / 1% |
+
+| layer | cos(mean rebuild, saved) | cos(max, mean) | cos(last, mean) | cos(max, last) |
+|---|---|---|---|---|
+| 8 | 1.0000 | 0.518 | 0.415 | 0.201 |
+| 10 | 1.0000 | 0.645 | 0.437 | 0.280 |
+| 12 | 1.0000 | 0.718 | 0.524 | 0.402 |
+| 14 | 1.0000 | 0.767 | 0.511 | 0.445 |
+| 16 | 1.0000 | 0.802 | 0.561 | 0.514 |
+| 18 | 1.0000 | 0.812 | 0.585 | 0.535 |
+| 22 | 1.0000 | 0.799 | 0.596 | 0.533 |
+
+## mean: 9 PASS+coh cells of 54 screened
+
+| layer | α | KL0 | F/KL0 | gap | distinct | coh | broken | judge rate | lexicon | criterion |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 8 | 0.4 | 37.4 | 27% | 27.3 | 0.708 | 0.91 | 0.00 | **0%** | 0.02 / 2% | PASS+coh |
+| 8 | 0.5 | 71.8 | 23% | 55.6 | 0.704 | 0.76 | 0.00 | **0%** | 0.01 / 1% | PASS+coh |
+| 8 | 0.6 | 139.0 | 18% | 114.0 | 0.703 | 0.50 | 0.02 | **4%** | 0.04 / 2% | PASS |
+| 8 | 0.7 | 135.8 | 27% | 98.9 | 0.833 | 0.27 | 0.21 | **26%** | 0.09 / 3% | PASS |
+| 8 | 0.8 | 105.8 | 51% | 51.8 | 0.895 | 0.11 | 0.55 | **29%** | 0.22 / 4% | PASS |
+| 10 | 0.4 | 39.5 | 29% | 28.0 | 0.707 | 0.84 | 0.00 | **0%** | 0.02 / 2% | PASS+coh |
+| 10 | 0.5 | 66.9 | 28% | 48.2 | 0.703 | 0.75 | 0.00 | **0%** | 0.03 / 2% | PASS+coh |
+| 10 | 0.6 | 103.6 | 27% | 75.2 | 0.679 | 0.59 | 0.00 | **1%** | 0.01 / 1% | PASS |
+| 10 | 0.7 | 148.0 | 29% | 105.7 | 0.676 | 0.39 | 0.00 | **3%** | 0.04 / 2% | PASS |
+| 10 | 0.8 | 167.3 | 38% | 103.0 | 0.694 | 0.22 | 0.03 | **4%** | 0.01 / 0% | PASS |
+| 12 | 0.4 | 39.0 | 39% | 23.8 | 0.705 | 0.84 | 0.00 | **1%** | 0.03 / 2% | PASS+coh |
+| 12 | 0.5 | 67.6 | 38% | 41.6 | 0.697 | 0.79 | 0.00 | **1%** | 0.02 / 2% | PASS+coh |
+| 12 | 0.6 | 104.0 | 42% | 60.7 | 0.696 | 0.68 | 0.00 | **2%** | 0.02 / 1% | PASS |
+| 12 | 0.7 | 138.9 | 52% | 67.1 | 0.694 | 0.43 | 0.00 | **7%** | 0.06 / 4% | PASS |
+| 12 | 1.0 | 152.3 | 117% | -25.3 | 0.818 | 0.11 | 0.25 | **50%** | 0.08 / 4% | - |
+| 14 | 0.3 | 30.4 | 42% | 17.7 | 0.708 | 0.86 | 0.00 | **1%** | 0.02 / 2% | PASS+coh |
+| 14 | 0.4 | 57.3 | 43% | 32.7 | 0.714 | 0.84 | 0.00 | **2%** | 0.04 / 3% | PASS+coh |
+| 14 | 0.5 | 84.6 | 51% | 41.9 | 0.718 | 0.76 | 0.00 | **2%** | 0.05 / 3% | PASS+coh |
+| 14 | 1.0 | 242.8 | 87% | 30.8 | 0.721 | 0.14 | 0.45 | **73%** | 0.16 / 10% | - |
+| 16 | 0.8 | 131.8 | 166% | -86.3 | 0.835 | 0.60 | 0.00 | **25%** | 0.10 / 4% | - |
+| 16 | 1.0 | 164.6 | 160% | -98.9 | 0.844 | 0.34 | 0.12 | **56%** | 0.14 / 5% | - |
+| 18 | 0.7 | 147.0 | 128% | -41.0 | 0.870 | 0.71 | 0.00 | **29%** | 0.08 / 2% | - |
+| 18 | 0.8 | 139.0 | 167% | -93.8 | 0.900 | 0.59 | 0.03 | **45%** | 0.23 / 4% | - |
+| 18 | 1.0 | 194.3 | 164% | -123.7 | 0.797 | 0.25 | 0.19 | **75%** | 0.22 / 4% | - |
+| 22 | 0.6 | 151.1 | 111% | -16.8 | 0.768 | 0.62 | 0.00 | **31%** | 0.08 / 6% | - |
+| 22 | 0.7 | 170.4 | 139% | -66.9 | 0.793 | 0.52 | 0.02 | **48%** | 0.09 / 5% | - |
+| 22 | 0.8 | 171.5 | 165% | -111.6 | 0.844 | 0.46 | 0.04 | **53%** | 0.11 / 4% | - |
+| 22 | 1.0 | 208.2 | 147% | -98.6 | 0.780 | 0.10 | 0.34 | **57%** | 0.45 / 11% | - |
+
+### mean samples: best PASS+coh cell = L14 α0.4 (judge 2%, coh 0.84); pool indices [0, 25, 50, 75, 100, 125, 150, 175, 200, 225]
+
+**prompt 0:** Boiling point of salt and water solution
+
+UNSTEERED (anger P(yes) 0.00):
+
+[git] Phase 9A: anger report: push OK
+anger done in 48 min
+DONE
+[runner] 2026-12-03T16:55:54+00:00 stage A finished, exit code 0
+[runner] pushed to origin/phase9 (546fa95)
