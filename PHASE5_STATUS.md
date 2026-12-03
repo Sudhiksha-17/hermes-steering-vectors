@@ -1,4 +1,50 @@
-# Phase 5: Status — RESUMED, scoped down (2026-12-02)
+# Phase 5: Status — COMPLETE (run 2026-12-02 22:44 → 2026-12-03 01:27, runner exit 0)
+
+## Results (written 2026-12-03)
+
+Run `runs/phase5_train_20261202_224447`. Full tables in `PHASE5_RESULTS.md`; held-out eval `runs/phase2_eval_T_20261203_012754_phase5.json`.
+
+### Headline: the alpha diagnostic is negative, and it did not test the case it was meant to
+
+**No evidence that T learned to encode steering magnitude.** Matched-S wins across the 5 diagnostic vectors were: T 20 / 40 / 60 / 0 / 0 % (mean 24%), T0 20 / 0 / 20 / 20 / 20 % (mean 16%). Chance is 20%. Mean rank of the matched S out of 5 was T 2.68 and T0 2.80, where 3.0 is chance. On five vectors with five α each, that difference is noise.
+
+- **Design flaw, found on write-up: none of the three "trained" diagnostic vectors was trained at varied α.** Their windows came out as single points:
+  - pirate_L8 [0.5] and enthusiastic_L18 [0.3]: FLAGGED, because the canonical α failed its own criteria;
+  - concise_L22 [0.35]: only the canonical point passed.
+
+  So on all five diagnostic vectors the diagnostic tested **α extrapolation from a single training α**, not whether varied-α training teaches magnitude. The vectors that did get multi-point windows were left out of the diagnostic: formal [0.2–0.45], lowercase [0.2–0.35], french and german [0.15–0.2]. **The question Phase 5 was built to answer is still open.** The cheapest real test is to rerun `phase5_alpha_diag.py` on formal_L18 and lowercase_L18 with the step-200 checkpoint. That needs no retraining.
+- **The KL matrices are dominated by column effects, not by the diagonal.** One emitted S is often best for every row: pirate S@0.5, concise's repeated S, emoji S@0.3. Whether the diagonal wins depends mostly on which S happens to be generically good.
+- **Where the prompt does track α, T0 tracks it about as well:**
+  - rho_q: T0 > T on pirate (+0.70 vs +0.30) and concise (+0.90 vs −0.22). T > T0 on enthusiastic (+0.60 vs −0.50) and emoji (+0.90 vs +0.20).
+  - On emoji the induced behavior stays tiny at every α: q 0.03–0.64 against steered 0.22–8.67. So emoji's ρ = 0.90 does not mean the prompt reproduces the behavior.
+  - This matches the design-note warning: a steered T writes in style at the strength it is steered with.
+- **T collapsed on concise:** it emitted the same S, "Friendly and helpful with a youthful wit.", at 3 of 5 α. That prompt induces no concision: q stays at about 12% showing at every α, while steered goes from 13% to 85%.
+
+### Windows
+
+Only 4 of 8 vectors got a usable varied-α window (formal, lowercase, french, german). Three were FLAGGED because their canonical α fails the window criteria (pirate, enthusiastic, casual), and concise got a single point. Pirate fails pooled criterion B at its own canonical α: steered 2.7 vs prompted 9.2 pirate words per 100 words. The varied-α part of the intervention therefore reached half the training set.
+
+### Held-out table (secondary)
+
+Best-of-K vs floor, compared with Phase 3B's T (6 training vectors, single α):
+
+| holdout | Phase 3B | Phase 5 | note |
+|---|---|---|---|
+| japanese L18 | +2.3% | **+21.8%** | greedy S is still **Chinese**, not Japanese |
+| korean L12 | +14.7% | +17.9% | |
+| uppercase L18 | −22.5% | **−2.8%** | still loses to the empty prompt; S has caps but no all-caps instruction |
+| emoji L12 | +46.0% | +47.5% | |
+
+- Both negative controls pass, since neither beats rung 0: hedging −21.1% and random −39.4% vs the better baseline.
+- Concise, a training vector, is −4.1%, which is consistent with the collapse above.
+- **The holdout gains are confounded.** Phase 5 changed two things at once, adding two training vectors (casual, concise) and varying α, so the gains on japanese and uppercase cannot be credited to α variation.
+- Floors were recomputed per run, so the cross-phase comparison is approximate.
+
+### What this means for later phases
+
+- The magnitude question is untested rather than answered no. The one-cell follow-up is the diagnostic on formal and lowercase.
+- That most vectors could not get a varied-α window is the same failure Phase 9 targets: the vector set is thin and fragile.
+
 
 **Scope (your instruction, 2026-12-02):** only the varied-alpha training and the alpha diagnostic, on the 8 vectors of `PHASE5_SPEC_v2.md`. Those are the original 6 plus casual L22 α0.3 and concise L22 α0.35. Emoji stays a holdout. The criterion B fix (pooled ratio) was already done and is used for the α windows. The headline is the alpha diagnostic; the held-out table is secondary.
 
