@@ -149,3 +149,4 @@ Design (`phase9_pooling.py`), fixed before any results:
 - 2026-12-03 16:08 A anger: vectors built; judge positives 53%, unsteered 0%; mean-rebuild cos vs saved min 1.0000
 - 2026-12-03 16:25 A anger mean: 9 PASS+coh cells; best L14 a0.4 judge 2% (unsteered 0%, positives 53%)
 - 2026-12-03 16:43 A anger max: 3 PASS+coh cells; best L12 a0.5 judge 2% (unsteered 0%, positives 53%)
+- 2026-12-03 16:55 A anger last: 3 PASS+coh cells; best L10 a0.4 judge 1% (unsteered 0%, positives 53%)
