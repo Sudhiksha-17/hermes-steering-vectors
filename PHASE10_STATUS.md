@@ -19,3 +19,5 @@ Script `phase10_regate.py` (stages judge / floor3 / report), runner `run_phase10
 - 2026-12-03 17:26 stage floor3 started (run phase10_20261203), log runs/phase10_floor3_20261203_172559_stdout.log
 - 2026-12-03 17:26 floor3: layers needing the 3-direction robustness floor: [14, 16, 18, 22]
 - 2026-12-03 17:34 floor3 L14: dirs [1, 2] done; dir0 repro diff +0.000
+- 2026-12-03 17:35 judge anger: reproduction vs Phase 9 max |diff| 0.000 over 54 cells (OK)
+- 2026-12-03 17:35 judge anger: positives 53% / negatives 0% / unsteered 0% (instrumented); max cell rate 75% (L18 a1.0); 9 min
