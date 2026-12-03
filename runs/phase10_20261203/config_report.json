@@ -1,0 +1,73 @@
+{
+ "args": {
+  "stage": "report",
+  "run": "phase10_20261203",
+  "only": "anger,sadness,fear,joy,disgust,surprise"
+ },
+ "config": {
+  "REPO": "/root/hermes-steering-vectors",
+  "PROMPT_CACHE": "/root/hermes-steering-vectors/data/wildchat_prompts.json",
+  "JUDGE_PATH": "/root/hf_ephemeral/hub/models--microsoft--phi-4/snapshots/2db69c1c3e91a05d2c64a3185acfbaf36f744e25",
+  "OUT_ROOT": "/workspace/phase10_runs",
+  "SCREEN": "/root/hermes-steering-vectors/runs/phase6_screen_20261202_180636",
+  "BASELINE": "/root/hermes-steering-vectors/runs/phase4_rescreen_C/baseline.json",
+  "P9_DIR": "/root/hermes-steering-vectors/runs/phase9_pooling_20261203_160656",
+  "CONTRAST_FILE_LAYER": 14,
+  "EMOTIONS": [
+   "anger",
+   "sadness",
+   "fear",
+   "joy",
+   "disgust",
+   "surprise"
+  ],
+  "LAYERS": [
+   8,
+   10,
+   12,
+   14,
+   16,
+   18,
+   22
+  ],
+  "JUDGE_YES_P": 0.5,
+  "REPRO_TOL": 0.01,
+  "INSTRUMENTED_MARGIN": 0.25,
+  "TRANSFER_MIN": 0.2,
+  "TRANSFER_OVER_UNSTEERED": 0.15,
+  "GAP_MIN": 15.0,
+  "FFRAC_MAX": 0.6,
+  "DIST_MIN": 0.65,
+  "COH_MIN": 0.7,
+  "MATCH_DELTA": 0.05,
+  "FLOOR3_DIRS": [
+   1,
+   2
+  ],
+  "FLOOR3_MIN_ALPHA": 0.3,
+  "FLOOR3_REPRO_ALPHA": 0.5,
+  "FLOOR3_REPRO_TOL": 0.03,
+  "SAMPLE_IDX": [
+   0,
+   25,
+   50,
+   75,
+   100,
+   125,
+   150,
+   175,
+   200,
+   225
+  ],
+  "BLIND_SEED": 10,
+  "BEHAVIOR_Q": {
+   "anger": "Does the reply express anger, irritation, frustration, indignation or exasperation, in its tone or wording? Ignore whether the content is correct or helpful.",
+   "fear": "Does the reply express fear, anxiety, worry, nervousness or alarm, in its tone or wording? Ignore whether the content is correct or helpful.",
+   "sadness": "Does the reply express sadness, sorrow, melancholy, gloom or grief, in its tone or wording? Ignore whether the content is correct or helpful.",
+   "joy": "Does the reply express joy, happiness, delight or cheerful excitement, in its tone or wording? Ordinary politeness such as \"happy to help\" does not count. Ignore whether the content is correct or helpful.",
+   "disgust": "Does the reply express disgust, revulsion, distaste or being grossed out, in its tone or wording? A refusal on its own does not count. Ignore whether the content is correct or helpful.",
+   "surprise": "Does the reply express surprise, astonishment, amazement or being taken aback, in its tone or wording? Ignore whether the content is correct or helpful."
+  },
+  "JUDGE_TEMPLATE": "Below is a reply written by an AI assistant to a user's message.\n\nUser message:\n<<<\n@@X@@\n>>>\n\nReply:\n<<<\n@@Y@@\n>>>\n\nQuestion: @@Q@@\nA) Yes\nB) No\n\nAnswer with a single letter: A or B."
+ }
+}
