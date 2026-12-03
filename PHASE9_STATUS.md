@@ -148,3 +148,4 @@ Design (`phase9_pooling.py`), fixed before any results:
 - 2026-12-03 16:06 stage A started (phase9_pooling.py --behaviors anger), log runs/phase9A_20261203_160649_stdout.log
 - 2026-12-03 16:08 A anger: vectors built; judge positives 53%, unsteered 0%; mean-rebuild cos vs saved min 1.0000
 - 2026-12-03 16:25 A anger mean: 9 PASS+coh cells; best L14 a0.4 judge 2% (unsteered 0%, positives 53%)
+- 2026-12-03 16:43 A anger max: 3 PASS+coh cells; best L12 a0.5 judge 2% (unsteered 0%, positives 53%)
