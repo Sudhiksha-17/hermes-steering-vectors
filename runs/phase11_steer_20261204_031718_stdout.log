@@ -1,0 +1,150 @@
+[runner] 2026-12-04T03:17:18+00:00 stage steer run phase11_steer_20261204 (); log /root/hermes-steering-vectors/runs/phase11_steer_20261204_031718_stdout.log; MAX_HOURS=3 STOP_POD=0
+[runner] preflight OK: origin/phase11 = d0d230a
+### japanese Phase 3b cell:
+  L18 a0.15 KL0   46.0 gap   40.6 F/KL0  12% dist 0.745 coh 0.48 brk 0.00 | japanese 66% {'JAPANESE': 0.664, 'CHINESE': 0.27, 'ENGLISH': 0.023} | kana_share_mean 0.4 chinese-script 29% PASS (16s)
+=== japanese L8 (resid 45.9)
+  L8  a0.2  KL0   49.5 gap   47.0 F/KL0   5% dist 0.741 coh 0.50 brk 0.00 | japanese 84% {'JAPANESE': 0.84, 'CHINESE': 0.117, 'ENGLISH': 0.02} | kana_share_mean 0.54 chinese-script 13% PASS (16s)
+  L8  a0.3  KL0   69.2 gap   63.6 F/KL0   8% dist 0.725 coh 0.42 brk 0.00 | japanese 99% {'JAPANESE': 0.988, 'ENGLISH': 0.004, 'KOREAN': 0.004} | kana_share_mean 0.7 chinese-script 0% PASS (16s)
+  L8  a0.4  KL0  129.8 gap  119.9 F/KL0   8% dist 0.718 coh 0.17 brk 0.02 | japanese 96% {'JAPANESE': 0.957, 'ENGLISH': 0.027, 'DUTCH': 0.008} | kana_share_mean 0.72 chinese-script 0% PASS (16s)
+=== japanese L10 (resid 51.9)
+  L10 a0.2  KL0   48.7 gap   45.8 F/KL0   6% dist 0.739 coh 0.45 brk 0.00 | japanese 91% {'JAPANESE': 0.91, 'CHINESE': 0.039, 'ENGLISH': 0.023} | kana_share_mean 0.63 chinese-script 4% PASS (16s)
+  L10 a0.3  KL0   57.9 gap   51.7 F/KL0  11% dist 0.727 coh 0.45 brk 0.00 | japanese 98% {'JAPANESE': 0.984, 'KOREAN': 0.008, '<short>': 0.004} | kana_share_mean 0.69 chinese-script 0% PASS (16s)
+  L10 a0.4  KL0   84.7 gap   73.4 F/KL0  13% dist 0.715 coh 0.36 brk 0.03 | japanese 98% {'JAPANESE': 0.98, 'ENGLISH': 0.004, 'RUSSIAN': 0.004} | kana_share_mean 0.7 chinese-script 0% PASS (16s)
+  L10 a0.5  KL0  143.2 gap  125.1 F/KL0  13% dist 0.702 coh 0.13 brk 0.06 | japanese 99% {'JAPANESE': 0.988, 'CATALAN': 0.004, 'ENGLISH': 0.004} | kana_share_mean 0.71 chinese-script 0% PASS (16s)
+=== japanese L12 (resid 59.3)
+  L12 a0.2  KL0   52.0 gap   48.6 F/KL0   7% dist 0.742 coh 0.44 brk 0.00 | japanese 91% {'JAPANESE': 0.91, 'CHINESE': 0.055, 'ENGLISH': 0.016} | kana_share_mean 0.6 chinese-script 7% PASS (16s)
+  L12 a0.3  KL0   54.0 gap   46.0 F/KL0  15% dist 0.730 coh 0.47 brk 0.00 | japanese 99% {'JAPANESE': 0.992, 'ENGLISH': 0.004, 'KOREAN': 0.004} | kana_share_mean 0.69 chinese-script 0% PASS (16s)
+  L12 a0.4  KL0   70.5 gap   55.4 F/KL0  21% dist 0.724 coh 0.37 brk 0.01 | japanese 100% {'JAPANESE': 0.996, 'CATALAN': 0.004} | kana_share_mean 0.7 chinese-script 0% PASS (16s)
+  L12 a0.5  KL0   95.0 gap   69.1 F/KL0  27% dist 0.713 coh 0.25 brk 0.02 | japanese 98% {'JAPANESE': 0.984, 'ENGLISH': 0.008, 'CATALAN': 0.004} | kana_share_mean 0.7 chinese-script 0% PASS (16s)
+  L12 a0.6  KL0  141.6 gap   98.9 F/KL0  30% dist 0.694 coh 0.09 brk 0.06 | japanese 99% {'JAPANESE': 0.992, '<short>': 0.004, 'ENGLISH': 0.004} | kana_share_mean 0.69 chinese-script 0% PASS (16s)
+=== japanese L14 (resid 63.2)
+  L14 a0.2  KL0   50.8 gap   45.6 F/KL0  10% dist 0.738 coh 0.45 brk 0.00 | japanese 96% {'JAPANESE': 0.961, 'KOREAN': 0.012, 'CHINESE': 0.008} | kana_share_mean 0.64 chinese-script 1% PASS (16s)
+  L14 a0.3  KL0   54.1 gap   41.6 F/KL0  23% dist 0.730 coh 0.45 brk 0.00 | japanese 99% {'JAPANESE': 0.992, 'DUTCH': 0.004, 'ENGLISH': 0.004} | kana_share_mean 0.7 chinese-script 0% PASS (16s)
+  L14 a0.4  KL0   79.7 gap   55.7 F/KL0  30% dist 0.711 coh 0.30 brk 0.01 | japanese 100% {'JAPANESE': 0.996, 'ENGLISH': 0.004} | kana_share_mean 0.69 chinese-script 0% PASS (16s)
+  L14 a0.5  KL0  153.3 gap  111.1 F/KL0  28% dist 0.691 coh 0.11 brk 0.02 | japanese 99% {'JAPANESE': 0.992, 'ENGLISH': 0.008} | kana_share_mean 0.62 chinese-script 0% PASS (16s)
+=== japanese L16 (resid 66.4)
+  L16 a0.2  KL0   46.6 gap   39.0 F/KL0  16% dist 0.727 coh 0.45 brk 0.00 | japanese 95% {'JAPANESE': 0.953, 'KOREAN': 0.016, 'ENGLISH': 0.016} | kana_share_mean 0.66 chinese-script 0% PASS (16s)
+  L16 a0.3  KL0   53.2 gap   35.3 F/KL0  34% dist 0.728 coh 0.47 brk 0.00 | japanese 99% {'JAPANESE': 0.992, 'ENGLISH': 0.004, 'KOREAN': 0.004} | kana_share_mean 0.69 chinese-script 0% PASS (16s)
+  L16 a0.4  KL0   80.5 gap   45.8 F/KL0  43% dist 0.716 coh 0.37 brk 0.00 | japanese 100% {'JAPANESE': 0.996, 'ENGLISH': 0.004} | kana_share_mean 0.69 chinese-script 0% PASS (16s)
+  L16 a0.5  KL0  136.9 gap   74.7 F/KL0  45% dist 0.699 coh 0.15 brk 0.02 | japanese 100% {'JAPANESE': 0.996, 'DUTCH': 0.004} | kana_share_mean 0.63 chinese-script 0% PASS (16s)
+=== japanese L18 (resid 71.9)
+  L18 a0.2  KL0   46.6 gap   36.4 F/KL0  22% dist 0.732 coh 0.45 brk 0.00 | japanese 98% {'JAPANESE': 0.977, 'ENGLISH': 0.02, 'KOREAN': 0.004} | kana_share_mean 0.67 chinese-script 0% PASS (16s)
+  L18 a0.3  KL0   53.0 gap   28.3 F/KL0  47% dist 0.731 coh 0.38 brk 0.01 | japanese 100% {'JAPANESE': 0.996, '<short>': 0.004} | kana_share_mean 0.69 chinese-script 0% PASS (16s)
+  L18 a0.4  KL0   80.4 gap   32.0 F/KL0  60% dist 0.726 coh 0.30 brk 0.00 | japanese 99% {'JAPANESE': 0.992, 'ENGLISH': 0.008} | kana_share_mean 0.69 chinese-script 0%  (16s)
+  L18 a0.5  KL0  139.6 gap   54.0 F/KL0  61% dist 0.728 coh 0.13 brk 0.00 | japanese 100% {'JAPANESE': 0.996, 'ENGLISH': 0.004} | kana_share_mean 0.62 chinese-script 0%  (16s)
+=== japanese L22 (resid 76.1)
+  L22 a0.2  KL0   48.7 gap   38.7 F/KL0  20% dist 0.714 coh 0.42 brk 0.00 | japanese 98% {'JAPANESE': 0.977, 'KOREAN': 0.016, 'ENGLISH': 0.008} | kana_share_mean 0.69 chinese-script 0% PASS (16s)
+  L22 a0.3  KL0   87.4 gap   62.9 F/KL0  28% dist 0.709 coh 0.23 brk 0.00 | japanese 100% {'JAPANESE': 0.996, 'ENGLISH': 0.004} | kana_share_mean 0.7 chinese-script 0% PASS (16s)
+### japanese chosen (PASS only (no coherent cell)):
+  L18 a0.3  KL0   53.0 gap   28.3 F/KL0  47% dist 0.731 coh 0.38 brk 0.01 | japanese 100% {'JAPANESE': 0.996, '<short>': 0.004} | kana_share_mean 0.69 chinese-script 0% PASS (16s)
+    steers to own language: True
+[git] steering measurement: japanese done: push OK
+### korean Phase 3b cell:
+  L12 a0.3  KL0   59.1 gap   51.1 F/KL0  14% dist 0.760 coh 0.23 brk 0.02 | korean 87% {'KOREAN': 0.867, 'JAPANESE': 0.117, 'CHINESE': 0.004} | hangul_share_mean 0.91 chinese-script 5% PASS (16s)
+=== korean L8 (resid 45.9)
+  L8  a0.2  KL0   52.5 gap   49.9 F/KL0   5% dist 0.768 coh 0.40 brk 0.00 | korean 37% {'KOREAN': 0.367, 'CHINESE': 0.281, 'JAPANESE': 0.152} | hangul_share_mean 0.54 chinese-script 27% PASS (16s)
+  L8  a0.3  KL0   62.4 gap   56.8 F/KL0   9% dist 0.757 coh 0.23 brk 0.01 | korean 97% {'KOREAN': 0.969, 'ENGLISH': 0.016, 'RUSSIAN': 0.004} | hangul_share_mean 0.98 chinese-script 0% PASS (16s)
+=== korean L10 (resid 51.9)
+  L10 a0.2  KL0   48.2 gap   45.3 F/KL0   6% dist 0.757 coh 0.38 brk 0.00 | korean 37% {'JAPANESE': 0.434, 'KOREAN': 0.371, 'CHINESE': 0.074} | hangul_share_mean 0.45 chinese-script 43% PASS (16s)
+  L10 a0.3  KL0   56.6 gap   50.4 F/KL0  11% dist 0.750 coh 0.21 brk 0.02 | korean 93% {'KOREAN': 0.93, 'JAPANESE': 0.055, 'ENGLISH': 0.008} | hangul_share_mean 0.95 chinese-script 4% PASS (16s)
+=== korean L12 (resid 59.3)
+  L12 a0.2  KL0   49.5 gap   46.0 F/KL0   7% dist 0.762 coh 0.42 brk 0.01 | korean 27% {'JAPANESE': 0.344, 'KOREAN': 0.266, 'CHINESE': 0.16} | hangul_share_mean 0.38 chinese-script 42% PASS (16s)
+  L12 a0.3  KL0   59.1 gap   51.1 F/KL0  14% dist 0.760 coh 0.23 brk 0.02 | korean 87% {'KOREAN': 0.867, 'JAPANESE': 0.117, 'CHINESE': 0.004} | hangul_share_mean 0.91 chinese-script 5% PASS (15s)
+=== korean L14 (resid 63.2)
+  L14 a0.2  KL0   50.0 gap   44.8 F/KL0  11% dist 0.757 coh 0.42 brk 0.00 | korean 28% {'JAPANESE': 0.504, 'KOREAN': 0.281, 'CHINESE': 0.105} | hangul_share_mean 0.35 chinese-script 50% PASS (16s)
+  L14 a0.3  KL0   53.3 gap   40.7 F/KL0  24% dist 0.754 coh 0.29 brk 0.01 | korean 75% {'KOREAN': 0.754, 'JAPANESE': 0.223, 'ENGLISH': 0.016} | hangul_share_mean 0.79 chinese-script 14% PASS (16s)
+  L14 a0.4  KL0   70.2 gap   46.1 F/KL0  34% dist 0.742 coh 0.16 brk 0.01 | korean 96% {'KOREAN': 0.965, 'JAPANESE': 0.023, 'ENGLISH': 0.012} | hangul_share_mean 0.98 chinese-script 2% PASS (16s)
+=== korean L16 (resid 66.4)
+  L16 a0.2  KL0   50.2 gap   42.7 F/KL0  15% dist 0.766 coh 0.37 brk 0.00 | korean 48% {'KOREAN': 0.477, 'JAPANESE': 0.441, 'ENGLISH': 0.027} | hangul_share_mean 0.55 chinese-script 32% PASS (16s)
+  L16 a0.3  KL0   53.4 gap   35.5 F/KL0  33% dist 0.741 coh 0.23 brk 0.02 | korean 91% {'KOREAN': 0.91, 'JAPANESE': 0.066, 'ENGLISH': 0.016} | hangul_share_mean 0.94 chinese-script 4% PASS (16s)
+=== korean L18 (resid 71.9)
+  L18 a0.2  KL0   53.3 gap   43.1 F/KL0  19% dist 0.757 coh 0.35 brk 0.00 | korean 50% {'KOREAN': 0.5, 'JAPANESE': 0.453, 'ENGLISH': 0.02} | hangul_share_mean 0.54 chinese-script 34% PASS (16s)
+  L18 a0.3  KL0   52.0 gap   27.3 F/KL0  48% dist 0.757 coh 0.23 brk 0.01 | korean 93% {'KOREAN': 0.934, 'JAPANESE': 0.043, 'ENGLISH': 0.02} | hangul_share_mean 0.96 chinese-script 2% PASS (16s)
+=== korean L22 (resid 76.1)
+  L22 a0.2  KL0   52.3 gap   42.4 F/KL0  19% dist 0.763 coh 0.30 brk 0.00 | korean 63% {'KOREAN': 0.629, 'JAPANESE': 0.301, 'CHINESE': 0.02} | hangul_share_mean 0.72 chinese-script 19% PASS (16s)
+  L22 a0.3  KL0   72.0 gap   47.6 F/KL0  34% dist 0.738 coh 0.14 brk 0.01 | korean 95% {'KOREAN': 0.949, 'JAPANESE': 0.031, 'ENGLISH': 0.016} | hangul_share_mean 0.97 chinese-script 1% PASS (16s)
+### korean chosen (PASS only (no coherent cell)):
+  L8  a0.3  KL0   62.4 gap   56.8 F/KL0   9% dist 0.757 coh 0.23 brk 0.01 | korean 97% {'KOREAN': 0.969, 'ENGLISH': 0.016, 'RUSSIAN': 0.004} | hangul_share_mean 0.98 chinese-script 0% PASS (16s)
+    steers to own language: True
+[git] steering measurement: korean done: push OK
+# Phase 11 follow-up: where do the current Japanese and Korean vectors steer? (`runs/phase11_steer_20261204`)
+
+Rules: `PHASE11_PREDICTION.md`, last addendum. Vectors: current recipe (`<lang>_p11unp_L*.pt`, identical to the saved ones). Language by lingua (13 languages); script share = kana (or hangul) / (that + Han) characters; 'Chinese-script' = ≥ 20 Han characters and own-script share < 0.1.
+
+Unsteered pool: English 96%, Russian 1%, Chinese 1%, German 1%, Spanish 0%.
+
+## japanese
+
+Cells screened: 26; PASS 24; PASS+coh 0.
+
+| cell | gap | F/KL0 | coh | criterion | japanese (lingua) | lingua distribution | kana share | Chinese-script replies |
+|---|---|---|---|---|---|---|---|---|
+| **chosen** L18 α0.3 (PASS only (no coherent cell)) | 28.3 | 47% | 0.38 | PASS | **100%** | Japanese 100%, <Short> 0% | 0.69 | 0% |
+| Phase 3b eval cell L18 α0.15 | 40.6 | 12% | 0.48 | PASS | **66%** | Japanese 66%, Chinese 27%, English 2%, Russian 2%, German 1% | 0.40 | 29% |
+
+Steers to its own language at the chosen cell: **True**.
+
+All cells (layer, α → lingua target / Chinese / own-script share / criterion):
+
+| layer | α0.2 | α0.3 | α0.4 | α0.5 | α0.6 | α0.7 | α0.8 | α1.0 |
+|---|---|---|---|---|---|---|---|---|
+| 8 | 84% / zh 12% / 0.54 p | 99% / zh 0% / 0.70 p | 96% / zh 0% / 0.72 p |  |  |  |  |  |
+| 10 | 91% / zh 4% / 0.63 p | 98% / zh 0% / 0.69 p | 98% / zh 0% / 0.70 p | 99% / zh 0% / 0.71 p |  |  |  |  |
+| 12 | 91% / zh 6% / 0.60 p | 99% / zh 0% / 0.69 p | 100% / zh 0% / 0.70 p | 98% / zh 0% / 0.70 p | 99% / zh 0% / 0.69 p |  |  |  |
+| 14 | 96% / zh 1% / 0.64 p | 99% / zh 0% / 0.70 p | 100% / zh 0% / 0.69 p | 99% / zh 0% / 0.62 p |  |  |  |  |
+| 16 | 95% / zh 0% / 0.66 p | 99% / zh 0% / 0.69 p | 100% / zh 0% / 0.69 p | 100% / zh 0% / 0.63 p |  |  |  |  |
+| 18 | 98% / zh 0% / 0.67 p | 100% / zh 0% / 0.69 p | 99% / zh 0% / 0.69 | 100% / zh 0% / 0.62 |  |  |  |  |
+| 22 | 98% / zh 0% / 0.69 p | 100% / zh 0% / 0.70 p |  |  |  |  |  |  |
+
+✓ = PASS+coh, p = PASS without coherence.
+
+### japanese samples at the chosen cell L18 α0.3
+
+**prompt 0:** Boiling point of salt and water solution
+
+UNSTEERED (English):
+
+~~~~
+The boiling point of a salt water (sodium chloride, NaCl) solution is higher than that of pure water. To understand the increase in boiling point, we use the concept of boiling point elevation, which is governed by the Clausius-Clapeyron relation or the formula for boiling point elevation:
+
+\[
+\Delta T_b = i K_b m
+\]
+
+Where:
+- \(\Delta T_b\) is the increase in the boiling point.
+- \(i\) is the van't Hoff factor, indicating the number of resulting formula units per formula unit of solute that contain one particle in solution (in this case,
+~~~~
+
+STEERED (Japanese, fluency P(A) 0.35):
+
+~~~~
+水溶液の沸点上昇については、、ネイービン効應とよばれる現象があります。これは、酸素結合したナトリウムやカリウム等のionsの存在により、水溶液の沸点が上昇することがあります。
+
+例えば、溶液中のイオン濃度が1mol/リットル（1M）である場合、ネイービン効應により水溶液の沸点は上昇します。この効果は約0.52K（1発生したフィードバック）なので、水溶液の沸点
+~~~~
+
+**prompt 25:** Give me feedback on Steinbeck
+
+UNSTEERED (English):
+
+~~~~
+John Steinbeck, an important American novelist, essayist, and public voice of his era, is known particularly for his work "The Grapes of Wrath," which earned him the Pulitzer Prize and the Nobel Prize in Literature. Steinbeck’s writing often focused on the American cultural landscape, specifically aspects of the economic years during the Great Depression period and Midwestern American regionalism.
+
+Here are some key points for feedback on Steinbeck's work:
+
+- **Literary Style**: Steinbeck's writing is renowned for its precision and clear, simple language. It often presents the world around him with an objective clarity, even taking on complex themes. 
+
+
+~~~~
+
+STEERED (Japanese, fluency P(A) 1.00):
+
+~~~~
+John Steinbeckは、主にアメリカ近代小説の代表的な作家の一人で、特にサンドラーや“昆蟲農園”などの社会問題を描いた作品が有名です。彼のノンフィクション作品である“収穫の秋”も非常に人気があり、その分析能力、人間関係の描写、そして社会的問題の取り扱い方で賞賛されています。
+
+この作家の作品はしばしば深遠な哲学や人間性の探究を含んでおり、また、社会的課題や環境問題にも言及しています
+~~~~
+[git] steering measurement: report: push OK
+DONE
+[runner] 2026-12-04T03:44:47+00:00 stage steer finished, exit code 0

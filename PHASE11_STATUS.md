@@ -108,3 +108,5 @@ paired 0.748, unpaired 0.737.
 - **Francisco's per-direction T can go ahead on the current vectors.** The
   spec said to wait so it could train on the better construction if there was
   one, and there isn't.
+- 2026-12-04 03:17 stage steer started (run phase11_steer_20261204), log runs/phase11_steer_20261204_031718_stdout.log
+- 2026-12-04 03:44 stage steer runner exit 0 (COMPLETE)
