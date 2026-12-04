@@ -179,3 +179,34 @@ other than the target. This applies to all six languages, so partial drifts
 into Chinese (or any other language) are dropped like partial reverts to
 English. Korean is reported as **below the translator gate (88.4%, 14B)**
 wherever its results appear. Nothing else changes.
+
+### 2026-12-04, follow-up after the STOP: steering measurement for Japanese and Korean (before running it)
+
+The user asked for the spec's step-5 measurement on its own: which language
+do the language vectors actually steer to? It runs on the **current-recipe
+vectors** (`vectors/<lang>_p11unp_L*.pt`, identical to the saved ones and
+within ~2° of the paired ones), for **Japanese and Korean**, in
+`runs/phase11_steer_*`, with `phase11_steer.py`.
+
+Rules, unchanged from above: pool, seed, 128 tokens, alpha grid 0.2–1.0
+raised per layer until ≥ 25% broken or coherence < 0.25; criterion gap ≥ 15,
+F/KL0 ≤ 0.6, distinct ≥ 0.65, coherence ≥ 0.70, floor from 8 directions;
+chosen cell = PASS+coh with the highest target fraction (ties by coherence);
+"steers to its own language" = target is the plurality **and** ≥ 0.5. The
+full lingua distribution is reported for every cell.
+
+Added for this measurement:
+- the exact cells used in Phase 3b's evaluation (Japanese L18 α0.15,
+  Korean L12 α0.3), reported as-is whatever the criterion says;
+- a script metric per reply, alongside lingua: **kana share** = kana / (kana +
+  Han) characters, and **hangul share** = hangul / (hangul + Han). Japanese
+  prose is roughly 30–60% kana; Chinese has none. A reply counts as
+  "Chinese-script" if it has ≥ 20 Han characters and a kana share (for
+  Japanese) or hangul share (for Korean) below 0.1;
+- 10 steered-vs-unsteered samples per language at the chosen cell (pool
+  indices 0, 25, …, 225).
+
+My guess (decides nothing): Japanese steers mostly to Japanese at moderate
+alpha, with Chinese growing as alpha rises, so the chosen cell is
+Japanese-plurality but the Phase 3b cell (α0.15, low) is weak. I'm unsure;
+this is the measurement the spec said the phase turns on.
