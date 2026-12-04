@@ -1,0 +1,52 @@
+[runner] 2026-12-04T02:46:34+00:00 stage build run phase11_paired_20261204 (); log /root/hermes-steering-vectors/runs/phase11_build_20261204_024634_stdout.log; MAX_HOURS=3 STOP_POD=0
+[runner] preflight OK: origin/phase11 = 88eb99a
+[phase11] stage build run /root/hermes-steering-vectors/runs/phase11_paired_20261204
+originals: 256, detected {'ENGLISH': 0.973, 'CHINESE': 0.008, 'RUSSIAN': 0.008, 'GERMAN': 0.004, 'PORTUGUESE': 0.004, 'ITALIAN': 0.004}, finished 9%
+[korean] below the translator gate (88.4%); kept: user decision 2026-12-04: keep despite 88.4% with the 14B (PHASE11_PREDICTION addendum 2)
+[french] faithful (P>=0.5) 84%
+[german] faithful (P>=0.5) 70%
+[spanish] faithful (P>=0.5) 55%
+[japanese] faithful (P>=0.5) 65%
+[korean] faithful (P>=0.5) 57%
+[italian] faithful (P>=0.5) 79%
+[french] filter: {'english': 249, 'finished_and_target': 247, 'residue_ok': 225, 'kept': 225, 'median_char_ratio': 1.1501014198782962, 'faithful_rate_kept': 0.8666666666666667, 'faithful_rate_all_english': 0.8594377510040161}
+[german] filter: {'english': 249, 'finished_and_target': 247, 'residue_ok': 231, 'kept': 231, 'median_char_ratio': 1.1461716937354989, 'faithful_rate_kept': 0.7186147186147186, 'faithful_rate_all_english': 0.7108433734939759}
+[spanish] filter: {'english': 249, 'finished_and_target': 228, 'residue_ok': 103, 'kept': 92, 'median_char_ratio': 1.0780538438005332, 'faithful_rate_kept': 0.6413043478260869, 'faithful_rate_all_english': 0.5582329317269076}
+[japanese] filter: {'english': 249, 'finished_and_target': 245, 'residue_ok': 221, 'kept': 216, 'median_char_ratio': 0.4782608695652174, 'faithful_rate_kept': 0.6851851851851852, 'faithful_rate_all_english': 0.6666666666666666}
+[korean] filter: {'english': 249, 'finished_and_target': 219, 'residue_ok': 199, 'kept': 196, 'median_char_ratio': 0.5225409836065574, 'faithful_rate_kept': 0.6326530612244898, 'faithful_rate_all_english': 0.5863453815261044}
+[italian] filter: {'english': 249, 'finished_and_target': 244, 'residue_ok': 183, 'kept': 182, 'median_char_ratio': 1.0921412363996543, 'faithful_rate_kept': 0.8351648351648352, 'faithful_rate_all_english': 0.7991967871485943}
+kept per language: {'french': 225, 'german': 231, 'spanish': 92, 'japanese': 216, 'korean': 196, 'italian': 182}; intersection 63 -> per-language sets (intersection < 128)
+[french] paired vectors built on 225 pairs; split-half cos {8: 0.997, 10: 0.998, 12: 0.998, 14: 0.998, 16: 0.998, 18: 0.998, 22: 0.998}
+[git] french paired vectors built: push OK
+[german] paired vectors built on 231 pairs; split-half cos {8: 0.998, 10: 0.998, 12: 0.998, 14: 0.998, 16: 0.998, 18: 0.998, 22: 0.998}
+[git] german paired vectors built: push OK
+[spanish] paired vectors built on 92 pairs; split-half cos {8: 0.993, 10: 0.994, 12: 0.994, 14: 0.994, 16: 0.994, 18: 0.994, 22: 0.994}
+[git] spanish paired vectors built: push OK
+[japanese] paired vectors built on 216 pairs; split-half cos {8: 0.997, 10: 0.997, 12: 0.998, 14: 0.998, 16: 0.998, 18: 0.997, 22: 0.998}
+[git] japanese paired vectors built: push OK
+[korean] paired vectors built on 196 pairs; split-half cos {8: 0.998, 10: 0.998, 12: 0.998, 14: 0.998, 16: 0.998, 18: 0.998, 22: 0.998}
+[git] korean paired vectors built: push OK
+[italian] paired vectors built on 182 pairs; split-half cos {8: 0.997, 10: 0.998, 12: 0.998, 14: 0.998, 16: 0.998, 18: 0.998, 22: 0.998}
+[git] italian paired vectors built: push OK
+unpaired rebuild vs saved: {'french_L18': 1.0, 'german_L8': 1.0, 'german_L12': 1.0, 'german_L18': 1.0, 'spanish_L8': 1.0, 'spanish_L12': 1.0, 'spanish_L18': 1.0, 'japanese_L8': 1.0, 'japanese_L12': 1.0, 'japanese_L18': 1.0, 'korean_L8': 1.0, 'korean_L12': 1.0, 'korean_L18': 1.0, 'italian_L18': 1.0}  (all OK)
+
+==== step 2 gate: cos(paired, unpaired) per layer
+  french    L8:0.992 L10:0.992 L12:0.990 L14:0.989 L16:0.988 L18:0.985 L22:0.986  median 0.989  (trimmed median 0.985)
+  german    L8:0.992 L10:0.992 L12:0.989 L14:0.988 L16:0.985 L18:0.980 L22:0.981  median 0.988  (trimmed median 0.982)
+  spanish   L8:0.990 L10:0.989 L12:0.988 L14:0.987 L16:0.985 L18:0.983 L22:0.984  median 0.987  (trimmed median 0.982)
+  japanese  L8:0.991 L10:0.990 L12:0.989 L14:0.989 L16:0.988 L18:0.986 L22:0.986  median 0.989  (trimmed median 0.985)
+  korean    L8:0.992 L10:0.992 L12:0.991 L14:0.990 L16:0.989 L18:0.987 L22:0.988  median 0.990  (trimmed median 0.985)
+  italian   L8:0.992 L10:0.992 L12:0.988 L14:0.986 L16:0.983 L18:0.978 L22:0.977  median 0.986  (trimmed median 0.980)
+  GATE: STOP (construction changed nothing)
+==== step 3: mean pairwise cosine among the languages
+  L8  paired 0.598   unpaired 0.576   diff +0.022
+  L10 paired 0.684   unpaired 0.662   diff +0.022
+  L12 paired 0.691   unpaired 0.668   diff +0.024
+  L14 paired 0.716   unpaired 0.697   diff +0.019
+  L16 paired 0.726   unpaired 0.706   diff +0.020
+  L18 paired 0.748   unpaired 0.737   diff +0.011
+  L22 paired 0.749   unpaired 0.739   diff +0.010
+  PREDICTION (paired less similar by >= 0.05 at >= 5 layers): REFUTED (lower by margin at 0, not lower at 7 of 7)
+[git] build complete: gate + cosine structure: push OK
+DONE
+[runner] 2026-12-04T02:52:43+00:00 stage build finished, exit code 0
