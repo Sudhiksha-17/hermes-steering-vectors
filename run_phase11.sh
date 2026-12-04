@@ -8,7 +8,7 @@
 set -uo pipefail
 REPO="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 cd "$REPO" || exit 1
-STAGE=${1:?stage build, screen or report}; shift
+STAGE=${1:?stage build, screen, report or steer}; shift
 RUN=${RUN:?set RUN=<run name>}
 source /workspace/env.sh
 export HF_HUB_DISABLE_PROGRESS_BARS=1 TOKENIZERS_PARALLELISM=false
@@ -16,7 +16,7 @@ STAMP=$(date +%Y%m%d_%H%M%S)
 LOG="$REPO/runs/phase11_${STAGE}_${STAMP}_stdout.log"
 MAX_HOURS=${MAX_HOURS:-6}
 STOP_POD=${STOP_POD:-0}
-case "$STAGE" in build|screen|report) ;; *) echo "unknown stage $STAGE"; exit 2 ;; esac
+case "$STAGE" in build|screen|report|steer) ;; *) echo "unknown stage $STAGE"; exit 2 ;; esac
 mkdir -p "$REPO/runs"
 exec > >(tee -a "$LOG") 2>&1
 echo "[runner] $(date -Is) stage $STAGE run $RUN ($*); log $LOG; MAX_HOURS=$MAX_HOURS STOP_POD=$STOP_POD"
@@ -86,5 +86,9 @@ trap 'echo "[runner] SIGHUP"; exit 129' HUP
 trap 'echo "[runner] SIGINT"; exit 130' INT
 trap 'echo "[runner] SIGTERM"; exit 143' TERM
 
-timeout --signal=TERM --kill-after=120 $((MAX_HOURS * 3600)) python -u phase11_paired.py --stage "$STAGE" --run "$RUN" "$@" || exit $?
+if [ "$STAGE" = steer ]; then
+  timeout --signal=TERM --kill-after=120 $((MAX_HOURS * 3600)) python -u phase11_steer.py --run "$RUN" "$@" || exit $?
+else
+  timeout --signal=TERM --kill-after=120 $((MAX_HOURS * 3600)) python -u phase11_paired.py --stage "$STAGE" --run "$RUN" "$@" || exit $?
+fi
 exit 0
