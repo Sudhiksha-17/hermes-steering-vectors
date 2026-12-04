@@ -95,7 +95,7 @@ step "env file -> ${ENV_FILE}"
 mkdir -p "$HF_HOME_DIR"
 cat > "$ENV_FILE" <<EOF
 # written by bootstrap.sh -- re-run it rather than editing by hand
-export PATH=${NODE_DIR}/bin:${NPM_PREFIX}/bin:\$PATH
+export PATH=${NODE_DIR}/bin:${NPM_PREFIX}/bin:${PYLIB}/bin:\$PATH   # PYLIB/bin: hf, accelerate CLIs
 export CLAUDE_CONFIG_DIR=/root/.claude
 export HF_HOME=${HF_HOME_DIR}
 export PYTHONPATH=${PYLIB}
@@ -138,7 +138,7 @@ if [[ ! -d "$REPO_DIR/.git" ]]; then
 fi
 cd "$REPO_DIR" || die "cannot cd to $REPO_DIR"
 git fetch origin --prune || die "fetch failed"
-if [[ -n "$(git status --porcelain)" ]]; then
+if [[ -n "$(git status --porcelain --untracked-files=no)" ]]; then
   warn "repo has uncommitted changes: left checkout as-is on $(git branch --show-current)"
 elif git show-ref --verify --quiet "refs/heads/$BRANCH"; then
   git checkout "$BRANCH" || die "checkout $BRANCH failed"
@@ -226,24 +226,39 @@ else
   fail "pylib import failed: $(tail -1 <<<"$imp_err")"
 fi
 
-# zero-byte HF snapshot files
+# zero-byte HF snapshot files.
+# Checked with os.stat from Python, not find: find here is bfs, which trusts the file type
+# readdir reports, and this volume has reported intact symlinks as regular files (a bfs run
+# counted 0 symlinks in a snapshot dir that ls showed as 21 good links).
+# Seen causes of real zero-byte entries: snapshot symlink creation failed and left an empty
+# regular file while blobs/ holds the data. Fix = rebuild snapshots/ only, never blobs/.
 hub="$HF_HOME_DIR/hub"
 if [[ -d "$hub" ]]; then
-  mapfile -t zero < <(find -L "$hub" -path '*/snapshots/*' -type f -size 0 2>/dev/null)
-  mapfile -t broken < <(find "$hub" -path '*/snapshots/*' -xtype l 2>/dev/null)
-  if [[ ${#zero[@]} -eq 0 && ${#broken[@]} -eq 0 ]]; then
+  hf_report="$(python3 -I - "$hub" <<'PY'
+import glob, os, sys
+hub = sys.argv[1]
+for mdir in sorted(glob.glob(os.path.join(hub, "models--*"))):
+    bad = []
+    for snap in glob.glob(os.path.join(mdir, "snapshots", "*")):
+        for root, _, files in os.walk(snap):
+            for f in files:
+                p = os.path.join(root, f)
+                try:
+                    if os.stat(p).st_size == 0: bad.append(p)   # follows the link to its blob
+                except OSError:
+                    bad.append(p)                              # broken link
+    if bad:
+        repo = os.path.basename(mdir)[len("models--"):].replace("--", "/", 1)
+        print(f"{repo}\t{len(bad)}\t{mdir}")
+PY
+)"
+  if [[ -z "$hf_report" ]]; then
     ok "HF snapshots: no zero-byte or broken files under $hub"
   else
-    # Two causes seen on this volume: (a) snapshot symlink creation failed and left an
-    # empty regular file while blobs/ holds the real data; (b) transient: right after
-    # mount, intact symlinks have stat'ed as empty regular files, then healed. So
-    # re-run before deleting anything, and only snapshots/ (never blobs/) needs rebuilding.
-    for m in $(printf '%s\n' "${zero[@]}" "${broken[@]}" | grep -o 'models--[^/]*' | sort -u); do
-      nz="$(printf '%s\n' "${zero[@]}" "${broken[@]}" | grep -c "/$m/")"
-      blobs="$(du -sh "$hub/$m/blobs" 2>/dev/null | cut -f1)"
-      repo_id="${m#models--}"; repo_id="${repo_id/--//}"
-      fail "HF $repo_id: $nz zero-byte/broken snapshot files (blobs/ holds ${blobs:-0}). If it persists on re-run: rm -rf $hub/$m/snapshots && hf download $repo_id  (relinks from blobs/, no re-download)"
-    done
+    while IFS=$'\t' read -r repo_id nz mdir; do
+      blobs="$(du -sh "$mdir/blobs" 2>/dev/null | cut -f1)"
+      fail "HF $repo_id: $nz zero-byte/broken snapshot files (blobs/ holds ${blobs:-0}). Re-run to confirm, then: rm -rf $mdir/snapshots && hf download $repo_id  (relinks from blobs/ in seconds, no re-download)"
+    done <<<"$hf_report"
   fi
 else
   warn "no HF hub cache at $hub yet (models will download on first use)"
