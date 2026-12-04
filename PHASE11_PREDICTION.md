@@ -160,3 +160,22 @@ but no longer filters. Conditions 1–3, the 90% translator gate (on condition 3
 detector alone), the 14B fallback, the common-set rule and every rule after the
 build are unchanged. The smoke run's cosines were computed on 3 pairs and do not
 inform any of this.
+
+### 2026-12-04, after translation, before any vector or cosine: Korean below the gate, residue check widened
+
+The real build's translator gate result: Qwen-3B passed only Spanish (92%).
+French, German, Japanese and Italian passed with the 14B fallback (98–99%).
+**Korean failed even with the 14B: 88.4%**, with 8.4% detected as Chinese.
+Inspection of the 21 Chinese-labelled Korean translations: about 12 are wholly
+or mostly Chinese (some answer or refuse the original prompt in Chinese instead
+of translating it), about 6 switch into Chinese partway through (sometimes with
+Chinese commentary about the translation), and about 3 are Korean with Han
+characters that lingua mislabels.
+
+Decision (the user's, at the pre-registered stop): **keep Korean**, and replace
+check 4a's "English residue ≤ 20%" with **"non-target residue ≤ 20%"**: at
+most 20% of the characters lingua assigns to a language may be in any language
+other than the target. This applies to all six languages, so partial drifts
+into Chinese (or any other language) are dropped like partial reverts to
+English. Korean is reported as **below the translator gate (88.4%, 14B)**
+wherever its results appear. Nothing else changes.

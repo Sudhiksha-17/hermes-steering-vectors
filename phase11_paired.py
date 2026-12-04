@@ -53,7 +53,8 @@ ANSWER_MAX_TOKENS, ANSWER_SEED, GEN_BATCH = 96, 7, 64   # as the current recipe'
 TRANSLATE_MAX_TOKENS, TRANSLATE_BATCH = 384, 64
 TRANSLATOR_MIN_TARGET_FRAC = 0.90
 FAITHFUL_P = 0.5                                   # reported only (2026-12-04 addendum)
-ENG_RESIDUE_MAX = 0.20                             # filter 4a
+RESIDUE_MAX = 0.20                                 # filter 4a: non-target residue (2026-12-04 addendum 2)
+GATE_ACCEPTED_BELOW = {"korean": "user decision 2026-12-04: keep despite 88.4% with the 14B (PHASE11_PREDICTION addendum 2)"}
 LEN_RATIO_BAND = 1.4                               # filter 4b
 MIN_COMMON_PAIRS = 128
 SPLIT_HALF_SEED = 0
@@ -149,10 +150,11 @@ class Detector:
     def labels(self, texts):
         return [self.label(t) for t in texts]
 
-    def english_residue(self, t):
+    def residue(self, t, target):
+        """Fraction of language-assigned characters NOT in `target` (lingua detect_multiple_languages_of)."""
         rs = self.d.detect_multiple_languages_of(t)
         n = sum(r.end_index - r.start_index for r in rs)
-        return sum(r.end_index - r.start_index for r in rs if r.language == Language.ENGLISH) / n if n else 1.0
+        return sum(r.end_index - r.start_index for r in rs if r.language != target) / n if n else 1.0
 
     @staticmethod
     def dist(labels):
@@ -328,7 +330,10 @@ def stage_build(run, args):
         del bm, bt
         torch.cuda.empty_cache()
         model, tok = load_model(SUBJECT)
-    still = [n for n in langs if tfrac(n) < TRANSLATOR_MIN_TARGET_FRAC]
+    still = [n for n in langs if tfrac(n) < TRANSLATOR_MIN_TARGET_FRAC and n not in GATE_ACCEPTED_BELOW]
+    for n in langs:
+        if tfrac(n) < TRANSLATOR_MIN_TARGET_FRAC and n in GATE_ACCEPTED_BELOW:
+            P(f"[{n}] below the translator gate ({tfrac(n):.1%}); kept: {GATE_ACCEPTED_BELOW[n]}")
     if still and not args.accept_translations:
         P(f"TRANSLATOR GATE STILL FAILING for {still} after the 14B fallback. Stopping for a decision.")
         run.jdump(dict(translator_gate_failed=still), "translator_gate.json")
@@ -346,8 +351,8 @@ def stage_build(run, args):
         del fj
         torch.cuda.empty_cache()
 
-    # 4. pair filter + common set. Conditions (PHASE11_PREDICTION + 2026-12-04 addendum): 1 original English,
-    # 2 translation finished, 3 translation detected as target, 4a English residue <= ENG_RESIDUE_MAX,
+    # 4. pair filter + common set. Conditions (PHASE11_PREDICTION + 2026-12-04 addenda): 1 original English,
+    # 2 translation finished, 3 translation detected as target, 4a non-target residue <= RESIDUE_MAX,
     # 4b char-length ratio within x LEN_RATIO_BAND of the language median over pairs passing 1-3.
     # Phi-4 faithfulness is reported only.
     kept, filt = {}, {}
@@ -355,13 +360,13 @@ def stage_build(run, args):
         f = f"translation_{name}.json"
         d = run.jload(f)
         L = LANGS[name][1].name
-        if "english_residue" not in d:
-            d["english_residue"] = [det.english_residue(t) for t in d["texts"]]
+        if "residue" not in d:
+            d["residue"] = [det.residue(t, LANGS[name][1]) for t in d["texts"]]
             d["char_ratio"] = [len(t) / max(1, len(s)) for t, s in zip(d["texts"], orig["texts"])]
             run.jdump(d, f)
         c123 = [i for i in eng if d["finished"][i] and d["detected"][i] == L]
         med = st.median(d["char_ratio"][i] for i in c123) if c123 else float("nan")
-        c4a = [i for i in c123 if d["english_residue"][i] <= ENG_RESIDUE_MAX]
+        c4a = [i for i in c123 if d["residue"][i] <= RESIDUE_MAX]
         kept[name] = [i for i in c4a if med / LEN_RATIO_BAND <= d["char_ratio"][i] <= med * LEN_RATIO_BAND]
         filt[name] = dict(english=len(eng), finished_and_target=len(c123), residue_ok=len(c4a), kept=len(kept[name]),
                           median_char_ratio=med,
@@ -602,7 +607,7 @@ def stage_report(run, args):
          "## 1. Translations (translator: Qwen2.5-3B-Instruct, greedy)", "",
          f"English originals: {len(orig['texts'])} (train[{PAIR_OFFSET}:{PAIR_OFFSET + len(orig['texts'])}], seed "
          f"{ANSWER_SEED}, {ANSWER_MAX_TOKENS} tokens); detected as: {fmt_dist(orig['detected_dist'])}.", "",
-         "| language | translator | target by detector (of English originals) | finished + target | English residue OK | "
+         "| language | translator | target by detector (of English originals) | finished + target | non-target residue OK | "
          "length OK = kept | Phi-4 faithful (all / kept; reported only) | detector distribution |",
          "|---|---|---|---|---|---|---|---|"]
     eng = [i for i, l in enumerate(orig["detected"]) if l == "ENGLISH"]
@@ -610,6 +615,7 @@ def stage_report(run, args):
         d = run.jload(f"translation_{n}.json")
         fl_ = cmp_["filter"][n]
         R.append(f"| {n} | {d['translator'].split('/')[-1]}" + (f" (Qwen-3B was {d['qwen3b_target_frac']:.0%})" if 'qwen3b_target_frac' in d else "")
+                 + (" **[below gate, kept by decision]**" if n in GATE_ACCEPTED_BELOW and d['target_frac'] < TRANSLATOR_MIN_TARGET_FRAC else "")
                  + f" | **{d['target_frac']:.1%}** | {fl_['finished_and_target']} | {fl_['residue_ok']} | {fl_['kept']} | "
                  f"{fl_['faithful_rate_all_english']:.0%} / {fl_['faithful_rate_kept']:.0%} | "
                  f"{fmt_dist(d['detected_dist_on_english_originals'])} |")
