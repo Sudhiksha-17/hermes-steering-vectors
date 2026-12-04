@@ -129,4 +129,34 @@ in-between, language by language, without forcing it into a reading.
 
 ## Addenda
 
-(none yet)
+### 2026-12-04, before the real build: pair filter condition 4 replaced
+
+A smoke run (24 originals, French and Japanese, `--smoke`, not pushed as a
+result) showed that the **Phi-4 faithfulness judge cannot be used as a filter**:
+
+- It passed only 38% (French) and 29% (Japanese) of translations, so the
+  six-language intersection would collapse far below 128 pairs.
+- It is wrong in both directions. It gave P(yes) = 0.00 to recognisably faithful
+  translations (French #1, #16, #20: same structure and content, a few lexical
+  errors), and P(yes) = 1.00 to French #3, which **silently dropped the whole
+  first paragraph**. That is exactly the content mismatch the filter exists to
+  catch.
+
+The failures actually seen in Qwen-3B's translations were (a) copying the input
+back unchanged, (b) translating the opening and then reverting to English, and
+(c) dropping a passage. Condition 4 is replaced by two mechanical checks aimed
+at those, with thresholds set from the smoke inspection and not tuned further:
+
+4a. **English residue ≤ 20%:** of the characters lingua assigns to a language
+    (`detect_multiple_languages_of`), at most 20% are English. Catches (a)
+    and (b).
+4b. **Length ratio within ×1.4 of the language median:** `chars(translation) /
+    chars(original)` lies in [median/1.4, median×1.4], where the median is over
+    that language's pairs that pass conditions 1–3. Catches (c), and runaway
+    additions.
+
+The Phi-4 faithfulness P(yes) is still computed and **reported** per language,
+but no longer filters. Conditions 1–3, the 90% translator gate (on condition 3,
+detector alone), the 14B fallback, the common-set rule and every rule after the
+build are unchanged. The smoke run's cosines were computed on 3 pairs and do not
+inform any of this.
