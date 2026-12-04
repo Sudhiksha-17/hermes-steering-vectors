@@ -1,0 +1,66 @@
+{
+ "config": {
+  "M": "<module 'phase11_paired' from '/root/hermes-steering-vectors/phase11_paired.py'>",
+  "RS": "<module 'rescreen_p4' from '/root/hermes-steering-vectors/rescreen_p4.py'>",
+  "VEC_DIR": "/root/hermes-steering-vectors/vectors",
+  "LANGS": [
+   "japanese",
+   "korean"
+  ],
+  "VEC_TAG": "p11unp",
+  "LAYERS": [
+   8,
+   10,
+   12,
+   14,
+   16,
+   18,
+   22
+  ],
+  "ALPHAS": [
+   0.2,
+   0.3,
+   0.4,
+   0.5,
+   0.6,
+   0.7,
+   0.8,
+   1.0
+  ],
+  "PHASE3B_CELLS": {
+   "japanese": [
+    18,
+    0.15
+   ],
+   "korean": [
+    12,
+    0.3
+   ]
+  },
+  "SCRIPT_MIN_HAN": 20,
+  "SCRIPT_OWN_MAX": 0.1,
+  "OWN_SCRIPT": {
+   "japanese": [
+    "kana",
+    "[぀-ゟ゠-ヿ]"
+   ],
+   "korean": [
+    "hangul",
+    "[가-힣ᄀ-ᇿ]"
+   ]
+  },
+  "HAN": "[一-鿿]",
+  "SAMPLE_IDX": [
+   0,
+   25,
+   50,
+   75,
+   100,
+   125,
+   150,
+   175,
+   200,
+   225
+  ]
+ }
+}
