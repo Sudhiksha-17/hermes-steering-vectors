@@ -1,0 +1,132 @@
+# Phase 11 — predictions and decision rules (written before any computation)
+
+Committed before `phase11_paired.py` has built a single vector or computed a
+single cosine. Nothing here may be edited after the build stage starts; any
+later change goes in a dated addendum at the bottom.
+
+## What is being compared
+
+- **Paired** (new): `v = mean(acts on translation) − mean(acts on English original)`,
+  per language, per layer in {8, 10, 12, 14, 16, 18, 22}.
+- **Unpaired** (current): rebuilt at the same seven layers from the contrast
+  texts saved in `vectors/<lang>_L*.pt` (positives under the eliciting system
+  prompt, shared neutral negatives, train[500:628]). The rebuild is checked
+  against the saved files: cosine must be ≥ 0.999 wherever a saved layer exists,
+  or the comparison is invalid.
+
+Both constructions subtract a side that is **shared across all six languages**
+(the shared neutral negatives, or the shared English originals). That shared
+term adds the same component to every vector and inflates pairwise cosines
+in both. The comparison is fair because both have it, but the absolute cosines
+are not a pure "language similarity".
+
+Aggregation is unchanged: token-weighted mean over response positions, every
+response re-encoded as the assistant turn after the user prompt under the
+explicit empty system prompt (`NEUTRAL_SYSTEM`), as in the current recipe.
+
+## Gate (step 2): did the construction change anything?
+
+For French and German, `cos(paired, unpaired)` at each of the seven layers.
+
+**STOP rule:** if the median over layers is **> 0.95 for both French and
+German**, the construction change did nothing. The screen does not run, and
+the phase is reported as Phase 4's neutral-negative attempt was.
+
+For scale, the split-half reliability of each paired vector is also reported
+(cosine between vectors built from two random halves of the pairs). A paired
+vs unpaired cosine near the split-half value means "the same within noise".
+
+## The prediction (step 3), from the spec
+
+> The paired vectors are less similar to each other than the unpaired ones,
+> because the shared "non-English" component should have less reason to appear
+> when content is matched.
+
+Operationalised, per layer: `m = mean of the 15 pairwise cosines among the six
+language vectors`.
+
+- **Confirmed:** `m_paired < m_unpaired − 0.05` at **≥ 5 of 7** layers.
+- **Refuted:** `m_paired ≥ m_unpaired` at **≥ 5 of 7** layers.
+- **Mixed:** anything else. Reported as such, not rounded to either side.
+
+Also reported, not gated: the full 6×6 matrices at every layer, and each
+vector's cosine to the mean of the six (the size of the shared component).
+
+## My own guesses (labelled as guesses; they decide nothing)
+
+- `cos(paired, unpaired)` for French and German: 0.6–0.85, so the gate passes.
+  The positives under a system prompt differ in content and register from
+  translations, so I don't expect the two vectors to coincide.
+- Pairwise cosines: unpaired around 0.7–0.9 (high, consistent with a shared
+  "non-English" direction); paired lower, but not dramatically. I expect a
+  shared component to survive pairing, because "this text is not English" is
+  itself something every translation has in common.
+- Romance languages (French, Spanish, Italian) stay the most similar group in
+  both constructions; Japanese and Korean are the most distinct.
+- Steering: I expect the paired Italian vector to come out mostly Italian
+  (unlike the current Romance smear), because pairing gives it Italian text and
+  nothing else to distinguish. I'm least sure about Japanese: if Qwen's
+  "Japanese" direction is weak, the paired vector may still produce Chinese at
+  the alpha needed to pass the gap criterion.
+
+## Translator and pair filtering (fixed in advance)
+
+- **Translator:** the subject model, Qwen2.5-3B-Instruct, greedy decoding (the
+  translations are data, not rollouts from p; greedy maximises fidelity). The
+  English originals are pure ancestral samples as always (temperature 1, seed 7,
+  96 tokens, explicit empty system prompt, prompts train[500:756]).
+- **A pair is kept only if all four hold:**
+  1. the original is detected as English,
+  2. the translation finished (EOS) inside the token budget,
+  3. the translation is detected as the target language,
+  4. Phi-4 judges it a faithful translation (P(yes) ≥ 0.5).
+- **Translator gate per language:** if fewer than **90%** of English-original
+  items produce a translation detected as the target language, Qwen-3B is
+  rejected for that language, and that language is retranslated with
+  Qwen2.5-14B-Instruct (spec mitigation 2). The detector fraction is reported
+  for every language whether or not it passes.
+- **Common pair set:** all six paired vectors are built on the **intersection**
+  of kept pairs, so their content is identical across languages. If the
+  intersection drops below 128 pairs, each language uses its own kept set
+  instead, and this is reported.
+- **Detector:** lingua, restricted to 13 languages (English, French, German,
+  Spanish, Italian, Portuguese, Catalan, Romanian, Dutch, Russian, Japanese,
+  Chinese, Korean). That is enough to see a Romance smear or a Chinese
+  fallback, without the misfires on obscure languages that the full set gives
+  on short text.
+
+## Screen and cell choice (steps 4–5)
+
+- Pool train[192:448], seed 101, 128 tokens (unchanged). Alpha grid
+  0.2–1.0 (Phase 6/9 grid), raised per layer until ≥ 25% of replies are broken
+  or coherence < 0.25.
+- Criterion: gap ≥ 15, F/KL0 ≤ 0.6, distinct ≥ 0.65, Phi-4 coherence ≥ 0.70.
+  The floor F comes from **8** matched-norm Gaussian directions (seeds
+  9000–9007; the cached Phase 4 values cover seeds 9000–9002 under the
+  identical protocol, and 9003–9007 are added).
+- **Chosen cell per language:** the PASS+coh cell with the highest
+  target-language fraction by detector (ties broken by coherence). If there
+  is none, the PASS cell with the highest target fraction is shown and flagged.
+- **"Steers to its own language"** means: at the chosen cell, the target is
+  the plurality language **and** its fraction is ≥ 0.5. The full distribution
+  is reported either way. Japanese is reported as Japanese vs Chinese
+  explicitly.
+- For a before/after at matched norm, the unpaired vector for the same language
+  is run at the paired vector's chosen (layer, alpha), with the same detector.
+
+## Mapping to the spec's three readings
+
+1. Prediction confirmed **and** ≥ 5 of 6 languages steer to their own
+   language → "the construction was the problem".
+2. Prediction confirmed or mixed, but ≤ 3 of 6 steer to their own language
+   (output a generic non-English or wrong language) → "the confusion is not
+   in the construction; Qwen represents non-English strongly and individual
+   languages weakly".
+3. Gate STOP → "barely different; report and stop".
+
+Anything between these (for example, 4 of 6 languages) is reported as
+in-between, language by language, without forcing it into a reading.
+
+## Addenda
+
+(none yet)
