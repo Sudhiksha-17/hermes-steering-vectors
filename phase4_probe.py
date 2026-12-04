@@ -63,9 +63,8 @@ MIN_GAP_NATS = 15.0                             # closure vs floor reported only
 SIG_Z = 2.0                                     # "significant" = paired improvement > SIG_Z standard errors
 N_SHOW_SAMPLES = 3
 GPU_MARGIN_GB = 3.0                             # headroom required to co-locate proposer + subject
-OUT_ROOT = "/workspace/runs"
-VEC_DIR = "/workspace/vectors"
-STATUS_DOC = "/workspace/hermes-steering-vectors/PHASE4_STATUS.md"
+from common import OUT_DIR as OUT_ROOT, REPO_DIR, VEC_DIR  # repo-relative, resolved in common.py
+STATUS_DOC = f"{REPO_DIR}/PHASE4_STATUS.md"
 STATUS_BEGIN = "<!-- PHASE4_PROBE:BEGIN (auto-written by phase4_probe.py; edits inside are overwritten) -->"
 STATUS_END = "<!-- PHASE4_PROBE:END -->"
 
@@ -400,7 +399,7 @@ def write_status(md):
 def status_section(outdir, cfg, state, exit_code=None):
     """state: RUNNING | COMPLETE | INCOMPLETE. Reads whatever per-direction JSONs exist."""
     now = f"{datetime.datetime.now():%Y-%m-%d %H:%M} UTC"
-    rel = os.path.relpath(os.path.realpath(outdir), "/workspace/hermes-steering-vectors")
+    rel = os.path.relpath(os.path.realpath(outdir), REPO_DIR)
     n_total = cfg.get("N_DIRS", N_DIRS) if cfg else N_DIRS
     summary, md = summarize_all(outdir, cfg) if cfg else (dict(n=0), "")
     n = summary.get("n", 0)
@@ -476,10 +475,10 @@ def status_section(outdir, cfg, state, exit_code=None):
         P("Caveat either way: readability here is judge-free; read the flagged prompts in `summary.md` by eye.\n")
     else:
         P("**Outcome: pending** (run not complete).\n")
-    P("**Resume / reproduce on a fresh pod.** `source /workspace/hermes-steering-vectors/env.sh`; recreate the symlinks "
-      "`/workspace/{vectors,runs,data}` -> the repo's dirs if missing; reinstall deps per PHASE4_STATUS 'Environment'. "
+    P("**Resume / reproduce on a fresh pod.** `bash bootstrap.sh <branch> <token>` (installs deps, writes and sources "
+      "/workspace/env.sh). "
       "Make git push work (see the git notes in PHASE4_STATUS), then "
-      f"`tmux new -d -s phase4_probe 'OUT_DIR=/workspace/{rel} ./run_phase4_probe.sh'`. Completed directions are skipped. "
+      f"`tmux new -d -s phase4_probe 'OUT_DIR={rel} ./run_phase4_probe.sh'` from the repo root. Completed directions are skipped. "
       "The runner stops the pod on exit.")
     return "\n".join(L)
 

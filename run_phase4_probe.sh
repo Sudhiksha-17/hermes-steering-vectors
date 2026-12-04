@@ -13,11 +13,11 @@
 #     3. runpodctl stop pod
 # Env: DRY_RUN=1 (no stop, no commit/push; preflight push skipped), OUT_DIR=<dir> (resume), PROBE_ARGS, MAX_HOURS.
 set -uo pipefail
-REPO=/workspace/hermes-steering-vectors
+REPO="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 cd "$REPO" || exit 1
-source "$REPO/env.sh"
+source /workspace/env.sh
 STAMP=$(date +%Y%m%d_%H%M%S)
-OUT=${OUT_DIR:-/workspace/runs/phase4_probe_${STAMP}}
+OUT=${OUT_DIR:-$REPO/runs/phase4_probe_${STAMP}}
 LOG="$REPO/runs/phase4_probe_${STAMP}${DRY_RUN:+_dryrun}_stdout.log"
 AUTHOR=(-c "user.name=Sudhiksha Kandavel Rajan" -c "user.email=sudhikshakandavel@gmail.com")
 exec > >(tee -a "$LOG") 2>&1
@@ -85,8 +85,8 @@ on_exit() {
   else
     cat <<EOF
 [runner] ############################################################################
-[runner] ###  GIT PUSH FAILED. Results are committed LOCALLY on the /workspace volume.
-[runner] ###  On the next pod:  cd $REPO && git push origin $BRANCH
+[runner] ###  GIT PUSH FAILED. Results are committed LOCALLY in $REPO (EPHEMERAL disk:
+[runner] ###  lost when this pod stops). Push now:  cd $REPO && git push origin $BRANCH
 [runner] ############################################################################
 EOF
     echo "push failed $(date -Is); branch $BRANCH; local HEAD $(git rev-parse HEAD); run $OUT; log $LOG" > /workspace/PHASE4_PUSH_FAILED.txt

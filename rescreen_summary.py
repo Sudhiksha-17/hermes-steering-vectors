@@ -13,11 +13,12 @@ import rescreen_p4 as RS
 import torch
 from behaviors import shift_b
 
-RUN_DIRS = sys.argv[1:] or ["/workspace/runs/phase4_rescreen_A", "/workspace/runs/phase4_rescreen_B",
-                            "/workspace/runs/phase4_rescreen_C"]
+from common import OUT_DIR, VEC_DIR  # repo-relative, resolved in common.py
+RUN_DIRS = sys.argv[1:] or [f"{OUT_DIR}/phase4_rescreen_A", f"{OUT_DIR}/phase4_rescreen_B",
+                            f"{OUT_DIR}/phase4_rescreen_C"]
 N_READ = 20
-OUT_MD = "/workspace/runs/phase4_rescreen_summary_pooled.md"   # Phase 5: pooled B; the old file is kept
-OUT_READ = "/workspace/runs/phase4_rescreen_read_pooled.json"
+OUT_MD = f"{OUT_DIR}/phase4_rescreen_summary_pooled.md"   # Phase 5: pooled B; the old file is kept
+OUT_READ = f"{OUT_DIR}/phase4_rescreen_read_pooled.json"
 
 
 def main():

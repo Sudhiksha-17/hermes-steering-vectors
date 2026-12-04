@@ -39,8 +39,8 @@ ALPHA_SWEEP = [0.05, 0.1, 0.15, 0.2, 0.3, 0.4, 0.6, 0.8]  # x median residual no
 CALIBRATED_ALPHA = {"french": 0.2, "pirate": 0.6, "hedging": 0.2}  # chosen from run phase1_calib_20261120_234651
 GEN_BATCH, SCORE_BATCH = 64, 16
 N_SHOW = 2
-VEC_DIR, OUT_DIR = "/workspace/vectors", "/workspace/runs"
-GAUSS_PATH = "/workspace/vectors/gauss_seed0_d2048.pt"
+from common import OUT_DIR, VEC_DIR  # repo-relative, resolved in common.py
+GAUSS_PATH = f"{VEC_DIR}/gauss_seed0_d2048.pt"
 
 
 def distinct_frac(comps):

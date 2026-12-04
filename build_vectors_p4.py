@@ -51,7 +51,7 @@ NEG_POOL = [
 TRAIN = [("french", 18), ("pirate", 8), ("german", 18), ("formal", 18), ("enthusiastic", 18), ("lowercase", 18)]
 HOLDOUTS = ["japanese", "korean", "uppercase", "russian", "spanish", "emoji", "hedging"]
 REPRO_CHECK = [("german", 18), ("french", 18), ("pirate", 8), ("japanese", 18)]
-VEC_DIR, OUT_DIR = "/workspace/vectors", "/workspace/runs"
+from common import OUT_DIR, VEC_DIR  # repo-relative, resolved in common.py
 
 
 def cosm(units):

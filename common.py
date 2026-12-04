@@ -25,7 +25,12 @@ from transformers import AutoModelForCausalLM, AutoTokenizer, GenerationConfig
 # ---------------------------------------------------------------- config (data)
 WILDCHAT_REPO = "allenai/WildChat-1M"
 WILDCHAT_SHARD = "data/train-00000-of-00014.parquet"
-PROMPT_CACHE = "/workspace/data/wildchat_prompts.json"
+# ---------------------------------------------------------------- config (paths)
+# Everything resolves from this file's own location, so the repo works wherever it is cloned.
+REPO_DIR = os.path.dirname(os.path.abspath(__file__))
+VEC_DIR = os.path.join(REPO_DIR, "vectors")
+OUT_DIR = os.path.join(REPO_DIR, "runs")
+PROMPT_CACHE = os.path.join(REPO_DIR, "data", "wildchat_prompts.json")
 PROMPT_MIN_CHARS = 20
 PROMPT_MAX_CHARS = 600
 PROMPT_POOL_SEED = 0

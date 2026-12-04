@@ -42,8 +42,7 @@ N_SHOW = 3                      # samples printed per condition
 KL_GATE = (2.0, 20.0)            # sequence-level nats over MAX_NEW_TOKENS=128 tokens
 ZERO_KL_TOL = 1e-3
 LOGPROB_MATCH_TOL = 0.05        # mean |logp_generate - logp_score| per token (bf16 noise)
-OUT_DIR = "/workspace/runs"
-VEC_DIR = "/workspace/vectors"
+from common import OUT_DIR, VEC_DIR  # repo-relative, resolved in common.py
 
 
 def residual_norm(model, ctxs, layer):

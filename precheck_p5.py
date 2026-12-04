@@ -48,9 +48,10 @@ FLOOR_DIRS_P5 = 8
 N_SHOW_P5, SHOW_SEED_P5 = 5, 5     # prompt indices for the verbatim samples (same in every cell)
 SELECT_RULE = ("among candidates passing G (8-dir F), D, B and judge coh >= COH_STRICT on BOTH seeds: lowest "
                "8-dir F/KL0 (mean of seeds), ties -> higher min coherence; then read the samples by hand")
-OUT = f"/workspace/runs/phase5_precheck_{datetime.datetime.now():%Y%m%d_%H%M%S}"
-REPO = "/root/hermes-steering-vectors"
-OUT_REPO = f"{REPO}/runs/{os.path.basename(OUT)}"   # git cannot add through the /workspace/runs symlink
+from common import OUT_DIR, REPO_DIR  # repo-relative, resolved in common.py
+OUT = f"{OUT_DIR}/phase5_precheck_{datetime.datetime.now():%Y%m%d_%H%M%S}"
+REPO = REPO_DIR
+OUT_REPO = OUT   # was a separate path when OUT went through the /workspace/runs symlink
 RS.FLOOR_DIRS = FLOOR_DIRS_P5
 
 

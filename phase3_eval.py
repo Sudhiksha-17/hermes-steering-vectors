@@ -8,7 +8,7 @@ Stops the pod when finished, including on crash.
 
 Run detached:
     source /workspace/env.sh
-    cd /workspace
+    cd /root/hermes-steering-vectors   # the repo root
     nohup python phase3_eval.py > /dev/null 2>&1 &
 
 Results are written incrementally to runs/phase3_<stamp>/ so a crash at
@@ -41,7 +41,7 @@ from pathlib import Path
 
 # ── CONFIG ────────────────────────────────────────────────────────────────────
 
-WORKSPACE   = Path("/workspace")
+WORKSPACE   = Path(__file__).resolve().parent   # repo root (same rule as common.REPO_DIR)
 RUNS        = WORKSPACE / "runs"
 LORA_CKPT   = RUNS / "phase2_train_20261123_023935_main6" / "lora_step200"
 

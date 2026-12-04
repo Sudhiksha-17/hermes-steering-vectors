@@ -46,7 +46,7 @@ MIN_DISTINCT = 0.65                         # baseline 0.70
 MIN_SHIFT = 0.5                             # metric moved >= 50% of the contrast (pos - neg) difference
 GEN_BATCH, SCORE_BATCH = 64, 16
 N_SHOW = 3
-VEC_DIR, OUT_DIR = "/workspace/vectors", "/workspace/runs"
+from common import OUT_DIR, VEC_DIR  # repo-relative, resolved in common.py
 
 
 def distinct_frac(comps):

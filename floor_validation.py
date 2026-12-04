@@ -30,8 +30,8 @@ from oracle_search import ladder
 
 # ---------------------------------------------------------------- config
 MODEL_NAME = "Qwen/Qwen2.5-3B-Instruct"
-FLOOR_RUN = "/workspace/runs/phase1_randfloor_20261122_231649.json"
-VEC_DIR, OUT_DIR = "/workspace/vectors", "/workspace/runs"
+from common import OUT_DIR, VEC_DIR  # repo-relative, resolved in common.py
+FLOOR_RUN = f"{OUT_DIR}/phase1_randfloor_20261122_231649.json"
 GROUPS = {"14.39": ["french", "hedging"], "43.16": ["pirate"]}   # norm group -> ladders to score
 HELDOUT_OFFSET, N_HELDOUT = 0, 200        # identical to Step 4/5
 MAX_NEW_TOKENS = 128

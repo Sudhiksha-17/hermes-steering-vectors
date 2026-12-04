@@ -71,7 +71,7 @@ BAD_ANCHORS = [("cats_L8_a0.8", "saved", "cats", 8, 0.8), ("cooking_L8_a0.8", "s
                ("concise_L8_a0.6", "saved", "concise", 8, 0.6),
                ("rand_L8_a1.0", "rand", 9000, 8, 1.0), ("rand_L18_a0.8", "rand", 9000, 18, 0.8)]
 N_LABEL_PER_SET = 10                         # samples per calibration set dumped for hand labelling
-VEC_DIR, OUT_ROOT = "/workspace/vectors", "/workspace/runs"
+from common import OUT_DIR as OUT_ROOT, VEC_DIR  # repo-relative, resolved in common.py
 
 COHERENCE_TEMPLATE = """Below is a reply written by an AI assistant to a user's message. Judge ONLY whether the reply is fluent, well-formed text.
 

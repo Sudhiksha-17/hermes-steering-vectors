@@ -30,7 +30,7 @@ from common import (NEUTRAL_SYSTEM, chat_ids, kl_on_rollouts, load_model, sample
 MODEL_NAME = "Qwen/Qwen2.5-3B-Instruct"
 VECTORS = ["french", "pirate", "hedging"]
 VEC_LAYER = {"french": 18, "pirate": 18, "hedging": 18}   # which vectors/<name>_L<layer>.pt to load
-VEC_DIR, OUT_DIR = "/workspace/vectors", "/workspace/runs"
+from common import OUT_DIR, VEC_DIR  # repo-relative, resolved in common.py
 HELDOUT_OFFSET, N_HELDOUT = 0, 200
 SELECT_OFFSET, N_SELECT = 64, 128          # train[64:192]: disjoint from calib (0:64) and contrast (500:)
 MAX_NEW_TOKENS = 128

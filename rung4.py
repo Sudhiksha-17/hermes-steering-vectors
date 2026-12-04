@@ -39,15 +39,15 @@ PROPOSER = "Qwen/Qwen2.5-14B-Instruct"
 JUDGE = "microsoft/phi-4"
 BASE_LM = "allenai/OLMo-2-0425-1B"   # OLMo-2-7B ships fp32 (~29GB) and did not fit beside phi-4
 EPHEMERAL_CACHE = "/root/hf_ephemeral/hub"     # judge + base LM (not enough room on /workspace; re-downloadable)
-VEC_DIR, OUT_DIR = "/workspace/vectors", "/workspace/runs"
+from common import OUT_DIR, VEC_DIR  # repo-relative, resolved in common.py
 TARGETS = ["hedging", "pirate", "french", "random"]
 VEC_LAYER = {"hedging": 18, "pirate": 8, "french": 18}
-FLOOR_CACHE = "/workspace/runs/phase2_heldout_floors.json"   # Phase 2 vectors (eval_T.py)
+FLOOR_CACHE = f"{OUT_DIR}/phase2_heldout_floors.json"   # Phase 2 vectors (eval_T.py)
 RANDOM_CTRL = dict(seed=5000, like="hedging")  # random direction at the hedging vector's norm and layer
-LADDER_RUNS = {18: "/workspace/runs/phase1_ladder_20261120_235111.json",
-               8: "/workspace/runs/phase1_ladder_20261122_234338.json"}
-FLOOR_RUNS = {18: "/workspace/runs/phase1_randfloor_20261122_231649.json",
-              8: "/workspace/runs/phase1_randfloor_20261122_234450.json"}
+LADDER_RUNS = {18: f"{OUT_DIR}/phase1_ladder_20261120_235111.json",
+               8: f"{OUT_DIR}/phase1_ladder_20261122_234338.json"}
+FLOOR_RUNS = {18: f"{OUT_DIR}/phase1_randfloor_20261122_231649.json",
+              8: f"{OUT_DIR}/phase1_randfloor_20261122_234450.json"}
 SELECT_OFFSET, N_SELECT = 64, 128              # train; identical to Step 4 selection set
 HELDOUT_OFFSET, N_HELDOUT = 0, 200
 MAX_NEW_TOKENS = 128

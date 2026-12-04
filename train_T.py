@@ -36,7 +36,7 @@ from common import (NEUTRAL_SYSTEM, chat_ids, completion_logprobs, eos_ids, kl_o
 
 # ---------------------------------------------------------------- config
 SUBJECT = "Qwen/Qwen2.5-3B-Instruct"
-VEC_DIR, OUT_DIR = "/workspace/vectors", "/workspace/runs"
+from common import OUT_DIR, VEC_DIR  # repo-relative, resolved in common.py
 TRAIN_VECTORS = [("french", 18), ("pirate", 8), ("german", 18), ("formal", 18), ("enthusiastic", 18),
                  ("lowercase", 18)]   # 6 passing the criterion on the 256-prompt pool (PHASE2_STATUS.md); gloomy and
                                       # empathy dropped (passed only on 64 calibration prompts)

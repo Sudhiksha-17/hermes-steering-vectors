@@ -34,8 +34,8 @@ from oracle_search import distinct_frac, ladder
 MODEL_NAME = "Qwen/Qwen2.5-3B-Instruct"
 VECTORS = ["french", "pirate", "hedging"]
 VEC_LAYER = {"french": 18, "pirate": 18, "hedging": 18}   # which vectors/<name>_L<layer>.pt to load
-VEC_DIR, OUT_DIR = "/workspace/vectors", "/workspace/runs"
-LADDER_RUN = "/workspace/runs/phase1_ladder_20261120_235111.json"   # for reproduction cross-check
+from common import OUT_DIR, VEC_DIR  # repo-relative, resolved in common.py
+LADDER_RUN = f"{OUT_DIR}/phase1_ladder_20261120_235111.json"   # for reproduction cross-check
 HELDOUT_OFFSET, N_HELDOUT = 0, 200        # identical to oracle_search.py
 MAX_NEW_TOKENS = 128
 SEED_P = 101                               # identical to oracle_search.py (steered rollouts)

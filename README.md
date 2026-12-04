@@ -53,7 +53,8 @@ Full numbers and per-run detail live in the `PHASE*_STATUS.md` files.
 ## Reproducing
 
 ```bash
-source env.sh                 # sets HF_HOME, PYTHONPATH (deps in /workspace/.pylib), etc.
+bash bootstrap.sh <branch> [token]   # installs deps, writes /workspace/env.sh
+source /workspace/env.sh             # sets HF_HOME, PYTHONPATH (deps in /root/.pylib), etc.
 # deps: transformers, accelerate, peft, torch, lingua-language-detector, pyarrow
 python oracle.py              # Phase 0 sanity
 python build_vectors.py       # build + calibrate Phase 1 vectors

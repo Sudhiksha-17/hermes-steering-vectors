@@ -32,11 +32,11 @@ from common import NEUTRAL_SYSTEM, chat_ids, completion_logprobs, eos_ids, load_
 
 # ---------------------------------------------------------------- config
 MODEL_NAME = "Qwen/Qwen2.5-3B-Instruct"
-VEC_PATH = "/workspace/vectors/french_L18.pt"
-RAND_ROLLOUTS_GLOB = "/workspace/runs/phase1b_randrollouts_*.pt"   # latest file from run 1
+from common import OUT_DIR, VEC_DIR  # repo-relative, resolved in common.py
+VEC_PATH = f"{VEC_DIR}/french_L18.pt"
+RAND_ROLLOUTS_GLOB = f"{OUT_DIR}/phase1b_randrollouts_*.pt"   # latest file from run 1
 RAND_GROUP = "14.39"
-FLOOR_RUN = "/workspace/runs/phase1_randfloor_20261122_231649.json"
-OUT_DIR = "/workspace/runs"
+FLOOR_RUN = f"{OUT_DIR}/phase1_randfloor_20261122_231649.json"
 HELDOUT_OFFSET, N_HELDOUT = 0, 200
 MAX_NEW_TOKENS = 128
 SEED_P = 101

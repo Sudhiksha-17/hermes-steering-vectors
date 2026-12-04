@@ -14,9 +14,10 @@ import torch
 import readability as R
 from common import load_model
 
-REF_RUN = "/workspace/runs/phase2_gate_20261123_033816.json"   # gate v2 final validation (PHASE2_STATUS)
+from common import OUT_DIR, VEC_DIR  # repo-relative, resolved in common.py
+REF_RUN = f"{OUT_DIR}/phase2_gate_20261123_033816.json"   # gate v2 final validation (PHASE2_STATUS)
 SUBJECT = "Qwen/Qwen2.5-3B-Instruct"
-OUT = f"/workspace/runs/phase4_judge_confirm_{datetime.datetime.now():%Y%m%d_%H%M%S}.json"
+OUT = f"{OUT_DIR}/phase4_judge_confirm_{datetime.datetime.now():%Y%m%d_%H%M%S}.json"
 TOL_JUDGE = 0.02        # |dP(A)| above this is reported as drift
 
 

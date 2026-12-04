@@ -2,7 +2,6 @@
 6 trained vectors FIRST (screen on cosine before calibrating), at layers 8/12/18.
 """
 import sys, os
-sys.path.insert(0, "/workspace")
 os.environ.setdefault("HF_HOME", "/workspace/.cache/huggingface")
 import statistics as st
 import torch

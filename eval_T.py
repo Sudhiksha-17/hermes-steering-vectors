@@ -27,11 +27,11 @@ from train_T import S_MAX_TOKENS, T_INSTRUCTION, t_context
 
 # ---------------------------------------------------------------- config
 SUBJECT = "Qwen/Qwen2.5-3B-Instruct"
-VEC_DIR, OUT_DIR = "/workspace/vectors", "/workspace/runs"
-FLOOR_CACHE = "/workspace/runs/phase2_heldout_floors.json"
+from common import OUT_DIR, VEC_DIR  # repo-relative, resolved in common.py
+FLOOR_CACHE = f"{OUT_DIR}/phase2_heldout_floors.json"
 N_FLOOR_DIRS, FLOOR_SEED_BASE = 8, 5000                 # same seeds as Step 5
 RANDOM_CTRL = dict(name="random", seed=5000, like=("hedging", 18))
-RUNG4_RUNS = ["/workspace/runs/phase1b_rung4_20261123_001216.json", "/workspace/runs/phase1b_rung4_20261123_023404.json"]
+RUNG4_RUNS = [f"{OUT_DIR}/phase1b_rung4_20261123_001216.json", f"{OUT_DIR}/phase1b_rung4_20261123_023404.json"]
 SELECT_OFFSET, N_SELECT = 64, 128
 HELDOUT_OFFSET, N_HELDOUT = 0, 200
 MAX_NEW_TOKENS = 128

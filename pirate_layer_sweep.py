@@ -39,7 +39,7 @@ N_RAND = 3
 RAND_SEED_BASE = 7000
 GEN_BATCH, SCORE_BATCH = 64, 16
 N_SHOW = 3
-VEC_DIR, OUT_DIR = "/workspace/vectors", "/workspace/runs"
+from common import OUT_DIR, VEC_DIR  # repo-relative, resolved in common.py
 
 
 def distinct_frac(comps):

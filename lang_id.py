@@ -16,13 +16,12 @@ import os
 import sys
 from collections import Counter
 
-sys.path.insert(0, "/workspace/.pylib")
 os.environ.setdefault("HF_HOME", "/workspace/.cache/huggingface")
 
 import torch
 from lingua import Language, LanguageDetectorBuilder
 
-from common import NEUTRAL_SYSTEM, chat_ids, load_model, sample, wildchat_prompts
+from common import NEUTRAL_SYSTEM, OUT_DIR, VEC_DIR, chat_ids, load_model, sample, wildchat_prompts
 
 MODEL = "Qwen/Qwen2.5-3B-Instruct"
 N = 100
@@ -45,7 +44,7 @@ VECTORS = [
      "Please escribe respostes en un llengua clara i natural, amb un ton educatiu i assistentiu, "
      "similar al meu propi estil de resposta."),
 ]
-OUT = f"/workspace/runs/phase3b_langid.json"
+OUT = f"{OUT_DIR}/phase3b_langid.json"
 
 
 def dist(det, texts):
@@ -72,7 +71,7 @@ def main():
     ctx0 = [chat_ids(tok, x, NEUTRAL_SYSTEM) for x in xs]
     out = {}
     for name, layer, alpha, S in VECTORS:
-        vd = torch.load(f"/workspace/vectors/{name}_L{layer}.pt")
+        vd = torch.load(f"{VEC_DIR}/{name}_L{layer}.pt")
         w = (vd["unit"] * alpha * vd["residual_norm"]).cuda()
         y_steer = sample(model, tok, ctx0, MAX_NEW, vec=w, layer=layer, seed=SEED_STEER, batch_size=GEN_BATCH)
         ctx_q = [chat_ids(tok, x, S) for x in xs]
