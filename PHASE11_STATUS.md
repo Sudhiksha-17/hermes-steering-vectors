@@ -110,3 +110,65 @@ paired 0.748, unpaired 0.737.
   one, and there isn't.
 - 2026-12-04 03:17 stage steer started (run phase11_steer_20261204), log runs/phase11_steer_20261204_031718_stdout.log
 - 2026-12-04 03:44 stage steer runner exit 0 (COMPLETE)
+
+## Follow-up: where do the current Japanese and Korean vectors steer? (2026-12-04)
+
+Run `runs/phase11_steer_20261204/` (`report.md` has every cell and 10 samples
+per language). Rules: `PHASE11_PREDICTION.md`, last addendum. Vectors: current
+recipe (`<lang>_p11unp_L*.pt`, identical to the saved ones).
+
+**Answer to the spec's step-5 question: the Japanese vector steers to Japanese,
+not Chinese, at any strength that passes the criterion with margin.** At
+α ≥ 0.3, every layer from 8 to 22 gives 96–100% Japanese by lingua, a kana
+share of about 0.69 (normal Japanese prose), and 0% Chinese-script replies.
+
+**But at low strength, Chinese appears, and the Phase 3b evaluation sat
+there.**
+
+| Japanese cell | Japanese | Chinese | kana share | gap | coherence |
+|---|---|---|---|---|---|
+| L18 α0.15 (**Phase 3b eval cell**) | 66% | **27%** | 0.40 | 40.6 | 0.48 |
+| L18 α0.2 | 98% | 0% | 0.67 | | |
+| L8 α0.2 | 84% | 12% | 0.54 | | |
+| L18 α0.3 (chosen: highest target among PASS cells) | 100% | 0% | 0.69 | 28.3 | 0.38 |
+
+The Chinese replies at α0.15 are fluent, well-formed Chinese (several scored
+1.00 by the judge), not broken text. Korean shows the same shape, more
+strongly: at α0.2, only 27–63% Korean, with up to 28% Chinese (L8). At α0.3,
+75–97% Korean. Its Phase 3b cell (L12 α0.3) is 87% Korean, 12% Japanese, with
+replies switching between Japanese, Korean and Chinese mid-text.
+
+Readings:
+
+1. **The vectors do carry the specific language.** The "Japanese emits
+   Chinese" failure is not that the vector points at Chinese.
+2. **Weak steering expresses the shared component; stronger steering expresses
+   the specific one.** This matches the post-hoc decomposition above: 65–79% of
+   each vector's squared norm is the shared non-English direction. At low
+   alpha, the push is mostly "not English", and Qwen's default non-English
+   (Chinese) comes out. Only as alpha grows does the language-specific residual
+   win. This reading is post-hoc and rests on two languages.
+3. **Phase 3b's Japanese evaluation target was itself partly Chinese.** At the
+   evaluated cell (α0.15), 27% of the *steered* replies T had to match were
+   Chinese. So T emitting a Chinese prompt was partly matching its target, and
+   Japanese's −23.3 against baseline was measured against a mixed
+   Japanese/Chinese distribution. That result is confounded and should not be
+   read as "T cannot produce Japanese".
+4. **Neither vector reaches the coherence bar** (0 PASS+coh cells of 26
+   Japanese and 15 Korean; best Japanese coherence among PASS cells 0.48).
+   Phi-4 under-accepts non-English text (Phase 4 calibration). By eye,
+   Japanese at α0.3 is readable but degraded (invented terms, stray English
+   tokens); Korean at α0.3 is clearly degraded. So the chosen cells are
+   "PASS only", as the pre-registered rule says to flag them.
+
+Next steps this suggests (not run):
+
+- **Re-evaluate T on Japanese at a cell where the target is clean Japanese**
+  (for example L18 α0.3: 100% Japanese, gap 28). That would be the first real
+  test of whether T can verbalise Japanese, separate from the Chinese default.
+- **Check whether the Italian "Romance smear" is the same low-alpha effect.**
+  Spanish and Italian were also evaluated at α0.15. If the Italian vector
+  steers to Italian at α ≥ 0.3, the smear (31% French, 26% Portuguese, 24%
+  Italian) was a property of the evaluation strength, not of the vector. This
+  is the same cheap measurement as this one (`phase11_steer.py`, with Italian
+  and Spanish added).
