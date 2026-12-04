@@ -1,0 +1,2 @@
+- 2026-12-04 02:35 stage build started (run phase11_paired_20261204), log runs/phase11_build_20261204_023514_stdout.log
+- 2026-12-04 02:44 stage build runner exit 3 (INCOMPLETE)
