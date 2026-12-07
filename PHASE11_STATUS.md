@@ -300,3 +300,17 @@ are reliably different by a few degrees beyond noise.
 Caveat on all of these cosines: a few massive-activation coordinates (about 1/3 of the squared norm) and the
 shared non-English component are stable and push every cosine, split-half included, toward 1. The ceiling
 comparison is between quantities inflated in the same way, but a top-k-trimmed split-half has not been computed.
+
+**Trimmed recomputation and length check (2026-12-07, `phase11_verify_trim.py`; `verify.md` part 2).** With
+each vector's top-k |coordinates| removed (k = 5, the earlier check's value, 31–33% of the squared norm; also
+k = 20 and k = 100, 51% and 81%), the observed cos(paired, unpaired) is **still below the trimmed noise ceiling
+in 42 of 42 cells at every k, under both trimming rules** (per-cosine `cos_trim`, and a fixed mask per cell).
+The gap widens with k: median ceiling − observed is 0.008 at k = 0, 0.011 at 5, 0.015 at 20, 0.027 at 100. The
+share of 1 − cos that noise explains stays at 32–36%. The systematic difference is not an artifact of the
+massive-activation dims; trimming makes it larger. **Length:** English originals sit at the 96-token cap
+(median 96; 86–90% at the cap), and translations have a median of 132–149 tokens (per-pair ratio 1.40–1.56).
+Japanese has the *lowest* ratio, and Korean the highest. The unpaired positives and negatives are both 96, so
+only the paired construction has a length asymmetry. Across the 6 languages, the gap does not track the ratio
+consistently (Pearson −0.81 to +0.51, changing sign with depth; Spearman −0.49 to +0.37; n = 6). Within each
+language, a low-ratio vs high-ratio split of the kept pairs moves the cosine to the unpaired vector by at most
+0.007, in opposite directions across languages. No evidence that length drives the gap or its growth with depth.
