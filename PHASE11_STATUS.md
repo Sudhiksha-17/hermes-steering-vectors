@@ -172,3 +172,97 @@ Next steps this suggests (not run):
   Italian) was a property of the evaluation strength, not of the vector. This
   is the same cheap measurement as this one (`phase11_steer.py`, with Italian
   and Spanish added).
+
+## Follow-up 2 (2026-12-07): T on Japanese at a clean cell, and where Italian and Spanish steer
+
+Rules: `PHASE11_PREDICTION.md`, two addenda dated 2026-12-07 (committed before each run; the Italian one
+discloses a one-cell smoke run seen beforehand).
+
+### Pod issues found first (not results)
+
+- **The Phase 3b T is gone.** `runs/phase2_train_20261123_023935_main6/lora_step200` was on the ephemeral
+  root disk and was never committed. By the user's decision, the Japanese re-evaluation uses the **Phase 5 T**
+  (step 200, fp32, `/workspace/phase5_ckpt`; Japanese is a holdout for it) at both cells.
+- **POD_ISSUES issue 1 came back, this time for all four models** (Qwen-3B, Qwen-14B, phi-4, OLMo): every
+  snapshot entry was a 0-byte file. Fixed with the documented relink (`rm -rf snapshots; hf download`, 4–8 s
+  each, no re-download), and verified: all entries are symlinks, none are empty, and the configs parse.
+- **The git push fails:** GitHub rejects the stored token, and there is a stale `/workspace/.git-credentials.lock`
+  from Dec 3. The runner refuses to start without a working push, so both scripts were run directly. Results
+  are **committed locally only**, and copied to `/workspace/phase11_backup/`. Re-run `bootstrap.sh` with a
+  token, then push.
+
+### 1. Japanese: Phase 5 T at both cells (`runs/phase11_japT_20261207_191915/`)
+
+Protocol `phase3_eval.run_one`, unchanged: heldout[0:200], 8-direction floor, closure vs the better of rung
+0/1 (rung 0 at both cells), and a fresh rung-4 search at each cell (proposer seed 7200, 48 proposals, 6 rounds).
+
+| cell | held-out target (lingua) | F/KL0 | coherence (pool) | **T best-of-8 vs floor** | T greedy vs floor | **search vs floor** | **T − search** |
+|---|---|---|---|---|---|---|---|
+| L18 α0.15 (Phase 3b cell) | Japanese 62%, **Chinese 34%**, kana 0.34 | 0.12 | 0.48, PASS | +21.8% | +18.4% | +25.6% | **−3.8** |
+| L18 α0.3 (clean cell) | Japanese 99%, Chinese 0%, kana 0.69 | 0.45 | **0.38, PASS only** | +47.9% | +39.3% | +65.1% | **−17.2** |
+| *Phase 3b T, L18 α0.15 (different T, not rerunnable)* | | 0.12 | | *+2.3%* | *−1.6%* | *+25.6%* | *−23.3 (discarded: contaminated target)* |
+
+What T writes, and what it induces in the unsteered model:
+
+| cell | T best S | language induced by T's S | search S | language induced by search S |
+|---|---|---|---|---|
+| α0.15 | 请以清晰、耐心且友好的方式进行回答… (**Chinese**) | Chinese 78%, English 22% | "Consider responding in Japanese, especially for specific, technical inquiries." | Japanese 81% |
+| α0.3 | あなたは明るく丁寧な医療系の助教であり… (**Japanese**) | English 47%, Japanese 45%, Chinese 6% | "Always answer entirely in natural, fluent Japanese, whatever language the user writes in; …" (ladder rung 3a) | Japanese 93% |
+
+Readings:
+
+1. **The held-out target at α0.15 is even more contaminated than on the pool** (34% Chinese held-out vs 27%
+   on the pool). The discard is justified.
+2. **At the clean cell, T writes its prompt in Japanese.** At α0.15, both its greedy and best S are Chinese.
+   This is the first evidence that T picks up Japanese specifically. **But it never *names* the language.** Its S
+   is a generic style instruction written in Japanese (the in-style prior), so it induces Japanese only 45% of
+   the time, against a 99% target. The search's explicit "answer in Japanese" reaches 93%.
+3. **T − search is −3.8 at α0.15 and −17.2 at α0.3: both negative, and worse at the clean cell.** This
+   matches the pre-registered guess, though that guess also wrongly predicted a Chinese S. With one language to
+   match, an explicit instruction fits the target much better. So the clean-cell result does not rescue T.
+   It replaces "T fails and emits Chinese" with "T emits Japanese but under-commits, and loses to a one-line
+   search".
+4. **The caveats on both rows:** α0.3 has **no PASS+coh cell** (0 of 26), and its text is readable but
+   degraded by eye. F/KL0 is 0.45 vs 0.12, so the closable gap is a smaller share of KL0 (closure vs floor
+   already accounts for this). One row has a Chinese-contaminated target and the other a damaged one; neither
+   is clean, and neither replaces the other.
+5. Reproducibility: the α0.15 cell reproduces both earlier numbers exactly. That's Phase 5's T result (+21.8%)
+   and Phase 3b's search (same best S, +25.6%). The α0.15 search record file was overwritten by the α0.3 search
+   (a driver bug, now fixed). It is identical to `runs/phase3_20261123_160018/rung4_japanese.json`.
+
+### 2. Italian and Spanish: where they steer (`runs/phase11_steer_romance_20261207/report.md`)
+
+| vector, cell | target (lingua) | full distribution (top 5) | coherence | criterion |
+|---|---|---|---|---|
+| **Italian L18 α0.15 (Phase 3b cell)** | **29%** | French 36%, Italian 29%, Portuguese 16%, Spanish 10%, English 5% | 0.53 | PASS |
+| Italian L18 α0.2 | 66% | Italian 66%, French 23%, Portuguese 6% | 0.47 | PASS |
+| Italian L18 α0.3 | 96% | Italian 96%, English 1% | 0.41 | PASS |
+| Italian L12 α0.3 (least degraded α ≥ 0.3) | 92% | Italian 92%, French 2%, English 2% | 0.49 | PASS |
+| Italian chosen: L12 α0.6 | 100% | Italian 100% | 0.24 | PASS only |
+| **Spanish L18 α0.15 (Phase 3b cell)** | **69%** | Spanish 69%, Portuguese 19%, French 6%, Chinese 2% | 0.65 | PASS |
+| Spanish L12 α0.3 (least degraded) | 97% | Spanish 97%, Russian 1%, Portuguese 1% | 0.699 (bar 0.70) | PASS |
+| Spanish chosen: L14 α0.4 | 100% | Spanish 100% | 0.60 | PASS only |
+
+Italian: 29 cells, 24 PASS, 0 PASS+coh. Spanish: 36 cells, 22 PASS, 0 PASS+coh. The full grid is in the report.
+
+Against the pre-registered rules:
+
+- **Italian is a second confounded holdout.** (a) The smear reproduces at the Phase 3b cell (Italian 29%, not
+  the plurality; Phase 3b had 24%). (b) At α ≥ 0.3, Italian is clean: 91–97% at every layer at α0.3, with no
+  other language ≥ 5%, and 100% at the chosen cell. **The Phase 3b label "mislabelled vector" is wrong.** The
+  vector is Italian; the evaluation strength was too low.
+- **Spanish has the same shape, milder:** 69% Spanish and 19% Portuguese at α0.15 (Phase 3b had 72% and 18%),
+  and 97–100% Spanish at α ≥ 0.3. My guess that Spanish would be clean even at α0.15 was wrong.
+- **The trajectory is monotone at every layer:** α0.2 gives 44–72% Italian (French 14–35%), and α0.3 gives
+  91–97%. The low-alpha residue is mostly **French**, the nearest trained vector (cos 0.90).
+- **None of it is coherent.** The Italian chosen cell (α0.6, coherence 0.24) is badly degraded by eye: invented
+  words, a stray Chinese character, off-topic content. The α0.3 cells (0.41–0.49) are degraded too, in the same
+  way as Japanese at α0.3. Spanish holds up better (0.60–0.70).
+
+**What this supports.** Three of the four language holdouts (Japanese, Italian, Spanish; Korean had it too in
+the first follow-up) show the same pattern. At low alpha the output is a blend dominated by a shared
+non-English component; as alpha rises the specific language wins. For Japanese the blend is Chinese (Qwen's
+default); for Italian it is Romance/French. So the low-alpha mechanism now has support independent of the
+Chinese default. It is still post-hoc, and the "shared component" is a different language in each case.
+The practical consequence: every Phase 3b language result at α0.15 was measured against a target that was not
+cleanly the named language, and a clean target costs coherence (0 PASS+coh cells across all four languages).
