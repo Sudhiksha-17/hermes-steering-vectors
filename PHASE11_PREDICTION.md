@@ -249,3 +249,39 @@ French, the nearest trained vector at cos 0.90), not the Chinese default. Both r
 
 My guess (decides nothing): Spanish is ≥ 90% Spanish at every PASS cell, including α0.15 (Phase 3b already
 had it at 72%, with 18% Portuguese).
+
+### 2026-12-07, before running it: Japanese T re-evaluation at a clean-Japanese cell
+
+The user asked to re-evaluate T on Japanese at L18 α0.3 (100% Japanese, 0% Chinese-script on the pool), because
+Phase 3b's −23.3 (T − rung-4 baseline, vs floor) was measured at L18 α0.15, where the target was 66% Japanese
+and 27% fluent Chinese. That number is **discarded, not reversed**: it was measured against a contaminated target.
+
+**Which T.** The Phase 3b T (Phase 2 `main6/lora_step200`) no longer exists. It was on the ephemeral root disk
+and was never committed. By the user's decision, the evaluation uses the **Phase 5 T** (step 200, fp32,
+`/workspace/phase5_ckpt/...`; 8 training vectors, varied α; Japanese is a holdout for it too), at **both** cells,
+so the side-by-side has one T and one protocol. Phase 3b's numbers (a different T) are quoted next to it, not
+compared as a before/after. Phase 5's own α0.15 number (+21.8% best-of-K vs floor, greedy S Chinese, no search
+baseline) is the expected reproduction for the α0.15 cell.
+
+**Protocol** (`phase11_japanese_T.py` → `phase3_eval.run_one`, unchanged): heldout[0:200]; 8-direction
+matched-norm floor (seeds 5000–5007; the α0.15 floor is cached from Phase 3b, the α0.3 floor is new); R4 skip
+if F/KL0 > 0.6; T best-of-8 (selected on train[64:192]) and greedy; closure against the better of rung 0/1 and
+against the floor; **fresh rung-4 search at each cell** (14B proposer, 6 rounds × 8, proposer seed 7200 at both
+cells, as Phase 3b's Japanese search; structurally-valid best on train, never judge-filtered). Headline per
+cell: T best-of-K vs floor, search best vs floor, T − search (points).
+
+Also reported, not gating: lingua distribution and kana share of the held-out steered target and of what each S
+induces (seeds 101 / 202), and the language of each emitted S. "T verbalises Japanese" = T's greedy or best S
+is detected as Japanese by lingua.
+
+**Flags to carry wherever the α0.3 number appears:**
+- α0.3 has **no PASS+coh cell** (0 of 26 Japanese cells pass coherence ≥ 0.70; the chosen cell is "PASS only",
+  coherence 0.38). By eye the text is readable but degraded (invented terms, stray English tokens). The two
+  cells trade a Chinese-contaminated target (α0.15) for a damaged one (α0.3). Both are reported side by side,
+  and neither replaces the other.
+- F/KL0 is larger at α0.3, so more of the KL is the cost of adding any vector of that norm, which no prompt can
+  close. Closure vs floor accounts for this, but the closable gap is a smaller share of KL0.
+
+My guess (decides nothing): the search closes more at α0.3 than at α0.15 (the target is one language, so "Respond
+in Japanese." fits it). T's S stays Chinese at both cells, so T − search gets worse at α0.3. If T emits a
+Japanese S at α0.3, that would be the first evidence that T can name Japanese.
