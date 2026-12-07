@@ -1,4 +1,4 @@
-# Phase 12 — pre-registration (DRAFT, written 2026-12-07, before any Phase 12 run)
+# Phase 12 — pre-registration (written 2026-12-07, before any Phase 12 run; D1–D3 confirmed by the user 2026-12-07)
 
 Spec: the Phase 12 spec ("The untried steering variables"), as given by the user on 2026-12-07. Nothing here may be
 edited after the first run starts; later changes go in dated addenda at the bottom.
@@ -12,9 +12,9 @@ English 96%, coherence 0.94.
 
 **What I had not seen:** any other cell of the French sweep, and anything from any arm.
 
-## 0. Decisions for the user to confirm before this is pushed
+## 0. Decisions (confirmed by the user, 2026-12-07, as written)
 
-These change what an arm tests. Each has a default below that the rest of this document assumes.
+These change what an arm tests. The user confirmed every default below unchanged before the first run.
 
 - **D1. The hook steers the prompt too.** `common.steering` adds `v` at every position of every forward pass:
   system block, user message and chat template during prefill, then every generated token. So "every position
