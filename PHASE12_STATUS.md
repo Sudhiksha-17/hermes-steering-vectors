@@ -1,0 +1,2 @@
+- 2026-12-07 22:48 stage baseline started (run phase12_baseline_20261207), log runs/phase12_baseline_20261207_224812_stdout.log
+- 2026-12-07 23:49 stage baseline runner exit 0 (COMPLETE)

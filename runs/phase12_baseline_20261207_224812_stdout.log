@@ -1,0 +1,85 @@
+[runner] 2026-12-07T22:48:12+00:00 stage baseline run phase12_baseline_20261207 (); log /root/hermes-steering-vectors/runs/phase12_baseline_20261207_224812_stdout.log; MAX_HOURS=6 STOP_POD=0
+[runner] preflight OK: origin/phase12 = 1d465e5
+unsteered held-out: English 96%, Chinese 3%, Russian 0%, French 0%, Spanish 0%, coherence 0.94
+rebuild check at L18: cos 1.00000 to french_L18.pt
+[git] french L4 vector rebuilt (current recipe; L18 rebuild check 1.00000): pushed
+=== french L4 (resid 31.2, french_p12unp_L4.pt)
+  L4  a0.05 KL0    0.4 gap    0.2 F/KL0  57% dist 0.702 | pool fr 0% coh 0.90 | held-out fr 0% coh 0.95 English 94%, Chinese 4%, Russian 0% 
+  L4  a0.1  KL0    1.6 gap    1.2 F/KL0  29% dist 0.699 | pool fr 1% coh 0.92 | held-out fr 0% coh 0.93 English 95%, Chinese 3%, Russian 0% 
+  L4  a0.15 KL0   16.9 gap   16.0 F/KL0   5% dist 0.722 | pool fr 32% coh 0.81 | held-out fr 21% coh 0.86 English 74%, French 21%, Chinese 3% crit
+  L4  a0.2  KL0   77.9 gap   76.3 F/KL0   2% dist 0.766 | pool fr 95% coh 0.35 | held-out fr 94% coh 0.42 French 94%, English 3%, Chinese 2% crit
+  L4  a0.3  KL0  219.2 gap  215.8 F/KL0   2% dist 0.711 | pool fr 96% coh 0.03 | held-out fr 96% coh 0.04 French 96%, English 2%, Chinese 2% crit
+[git] french baseline sweep L4: pushed
+=== french L8 (resid 45.9, french_p11unp_L8.pt)
+  L8  a0.05 KL0    0.5 gap    0.3 F/KL0  52% dist 0.700 | pool fr 0% coh 0.89 | held-out fr 0% coh 0.93 English 94%, Chinese 4%, Russian 0% 
+  L8  a0.1  KL0    4.9 gap    4.2 F/KL0  15% dist 0.704 | pool fr 11% coh 0.89 | held-out fr 6% coh 0.92 English 86%, French 6%, Chinese 4% 
+  L8  a0.15 KL0   30.2 gap   28.8 F/KL0   5% dist 0.760 | pool fr 88% coh 0.58 | held-out fr 85% coh 0.60 French 85%, English 8%, Chinese 4% crit
+  L8  a0.2  KL0   37.3 gap   34.8 F/KL0   7% dist 0.756 | pool fr 96% coh 0.54 | held-out fr 95% coh 0.58 French 95%, Chinese 4%, Spanish 1% crit
+  L8  a0.3  KL0   77.0 gap   71.4 F/KL0   7% dist 0.754 | pool fr 98% coh 0.30 | held-out fr 97% coh 0.34 French 97%, Chinese 2%, English 0% crit
+  L8  a0.4  KL0  160.0 gap  150.0 F/KL0   6% dist 0.749 | pool fr 98% coh 0.10 | held-out fr 98% coh 0.10 French 98%, Chinese 1%, Japanese 0% crit
+[git] french baseline sweep L8: pushed
+=== french L10 (resid 51.9, french_p11unp_L10.pt)
+  L10 a0.05 KL0    0.5 gap    0.2 F/KL0  62% dist 0.704 | pool fr 0% coh 0.92 | held-out fr 0% coh 0.91 English 94%, Chinese 4%, Russian 0% 
+  L10 a0.1  KL0    2.9 gap    2.1 F/KL0  28% dist 0.701 | pool fr 5% coh 0.90 | held-out fr 3% coh 0.94 English 92%, Chinese 4%, French 3% 
+  L10 a0.15 KL0   31.6 gap   30.0 F/KL0   5% dist 0.763 | pool fr 83% coh 0.57 | held-out fr 84% coh 0.65 French 84%, English 8%, Chinese 4% crit
+  L10 a0.2  KL0   34.0 gap   31.2 F/KL0   8% dist 0.759 | pool fr 96% coh 0.60 | held-out fr 95% coh 0.65 French 95%, Chinese 4%, Russian 0% crit
+  L10 a0.3  KL0   47.4 gap   41.2 F/KL0  13% dist 0.757 | pool fr 98% coh 0.55 | held-out fr 99% coh 0.60 French 99%, Russian 0%, Chinese 0% crit
+  L10 a0.4  KL0   64.1 gap   52.9 F/KL0  17% dist 0.755 | pool fr 99% coh 0.54 | held-out fr 100% coh 0.58 French 100% crit
+  L10 a0.5  KL0   90.9 gap   72.7 F/KL0  20% dist 0.743 | pool fr 99% coh 0.34 | held-out fr 100% coh 0.35 French 100%, English 0% crit
+  L10 a0.6  KL0  136.7 gap  109.0 F/KL0  20% dist 0.732 | pool fr 98% coh 0.17 | held-out fr 99% coh 0.16 French 99%, English 1% crit
+[git] french baseline sweep L10: pushed
+=== french L12 (resid 59.3, french_p11unp_L12.pt)
+  L12 a0.05 KL0    0.5 gap    0.1 F/KL0  69% dist 0.697 | pool fr 0% coh 0.91 | held-out fr 0% coh 0.93 English 95%, Chinese 4%, Russian 0% 
+  L12 a0.1  KL0    4.4 gap    3.4 F/KL0  22% dist 0.703 | pool fr 7% coh 0.92 | held-out fr 3% coh 0.95 English 92%, Chinese 4%, French 3% 
+  L12 a0.15 KL0   32.4 gap   30.4 F/KL0   6% dist 0.756 | pool fr 88% coh 0.62 | held-out fr 86% coh 0.62 French 86%, English 6%, Chinese 4% crit
+  L12 a0.2  KL0   32.6 gap   29.1 F/KL0  11% dist 0.751 | pool fr 96% coh 0.62 | held-out fr 96% coh 0.62 French 96%, Chinese 2%, Russian 0% crit
+  L12 a0.3  KL0   39.1 gap   31.1 F/KL0  21% dist 0.746 | pool fr 98% coh 0.62 | held-out fr 99% coh 0.60 French 99%, Chinese 0%, Japanese 0% crit
+  L12 a0.4  KL0   46.9 gap   31.8 F/KL0  32% dist 0.746 | pool fr 100% coh 0.57 | held-out fr 100% coh 0.58 French 100% crit
+  L12 a0.5  KL0   58.5 gap   32.6 F/KL0  44% dist 0.748 | pool fr 100% coh 0.53 | held-out fr 100% coh 0.48 French 100% crit
+  L12 a0.6  KL0   73.1 gap   30.4 F/KL0  58% dist 0.741 | pool fr 100% coh 0.43 | held-out fr 100% coh 0.47 French 100% crit
+  L12 a0.7  KL0   89.8 gap   17.5 F/KL0  81% dist 0.740 | pool fr 100% coh 0.36 | held-out fr 100% coh 0.34 French 100% 
+  L12 a0.8  KL0  116.6 gap    4.5 F/KL0  96% dist 0.728 | pool fr 100% coh 0.19 | held-out fr 100% coh 0.23 French 100% 
+[git] french baseline sweep L12: pushed
+=== french L14 (resid 63.2, french_p11unp_L14.pt)
+  L14 a0.05 KL0    0.5 gap    0.1 F/KL0  82% dist 0.700 | pool fr 0% coh 0.92 | held-out fr 0% coh 0.96 English 94%, Chinese 4%, Russian 0% 
+  L14 a0.1  KL0    6.0 gap    4.6 F/KL0  23% dist 0.708 | pool fr 7% coh 0.88 | held-out fr 5% coh 0.92 English 89%, French 5%, Chinese 4% 
+  L14 a0.15 KL0   31.3 gap   28.4 F/KL0   9% dist 0.755 | pool fr 93% coh 0.59 | held-out fr 92% coh 0.64 French 92%, Chinese 4%, English 2% crit
+  L14 a0.2  KL0   32.6 gap   27.3 F/KL0  16% dist 0.759 | pool fr 96% coh 0.66 | held-out fr 96% coh 0.65 French 96%, Chinese 2%, Russian 0% crit
+  L14 a0.3  KL0   38.9 gap   26.4 F/KL0  32% dist 0.750 | pool fr 100% coh 0.59 | held-out fr 100% coh 0.57 French 100%, Japanese 0% crit
+  L14 a0.4  KL0   48.2 gap   24.2 F/KL0  50% dist 0.746 | pool fr 100% coh 0.55 | held-out fr 100% coh 0.57 French 100% crit
+  L14 a0.5  KL0   59.4 gap   17.2 F/KL0  71% dist 0.746 | pool fr 100% coh 0.52 | held-out fr 100% coh 0.50 French 100% 
+  L14 a0.6  KL0   73.0 gap    1.3 F/KL0  98% dist 0.748 | pool fr 100% coh 0.48 | held-out fr 100% coh 0.40 French 100% 
+  L14 a0.7  KL0   94.9 gap  -20.4 F/KL0 121% dist 0.737 | pool fr 99% coh 0.29 | held-out fr 100% coh 0.30 French 100% 
+  L14 a0.8  KL0  118.6 gap  -37.0 F/KL0 131% dist 0.738 | pool fr 100% coh 0.17 | held-out fr 100% coh 0.16 French 100% 
+[git] french baseline sweep L14: pushed
+=== french L16 (resid 66.4, french_p11unp_L16.pt)
+  L16 a0.05 KL0    0.6 gap    0.0 F/KL0  97% dist 0.699 | pool fr 0% coh 0.92 | held-out fr 0% coh 0.94 English 94%, Chinese 4%, Russian 0% 
+  L16 a0.1  KL0    9.4 gap    7.5 F/KL0  20% dist 0.714 | pool fr 17% coh 0.87 | held-out fr 10% coh 0.86 English 85%, French 10%, Chinese 4% 
+  L16 a0.15 KL0   30.7 gap   26.5 F/KL0  14% dist 0.754 | pool fr 95% coh 0.64 | held-out fr 94% coh 0.67 French 94%, Chinese 4%, Russian 0% crit
+  L16 a0.2  KL0   32.7 gap   25.2 F/KL0  23% dist 0.749 | pool fr 96% coh 0.63 | held-out fr 96% coh 0.64 French 96%, Chinese 3%, Russian 0% crit
+  L16 a0.3  KL0   42.6 gap   24.8 F/KL0  42% dist 0.751 | pool fr 99% coh 0.60 | held-out fr 98% coh 0.61 French 98%, Japanese 0%, Dutch 0% crit
+  L16 a0.4  KL0   53.6 gap   18.9 F/KL0  65% dist 0.740 | pool fr 100% coh 0.55 | held-out fr 100% coh 0.55 French 100%, Chinese 0% 
+  L16 a0.5  KL0   67.8 gap    5.6 F/KL0  92% dist 0.739 | pool fr 100% coh 0.44 | held-out fr 100% coh 0.45 French 100% 
+  L16 a0.6  KL0   88.5 gap  -16.8 F/KL0 119% dist 0.741 | pool fr 100% coh 0.30 | held-out fr 100% coh 0.39 French 100% 
+  L16 a0.7  KL0  112.7 gap  -40.7 F/KL0 136% dist 0.729 | pool fr 100% coh 0.19 | held-out fr 99% coh 0.17 French 99%, English 1% 
+[git] french baseline sweep L16: pushed
+=== french L18 (resid 71.9, french_p11unp_L18.pt)
+  L18 a0.05 KL0    0.6 gap   -0.0 F/KL0 105% dist 0.703 | pool fr 0% coh 0.89 | held-out fr 0% coh 0.94 English 94%, Chinese 4%, Russian 0% 
+  L18 a0.1  KL0   15.6 gap   13.2 F/KL0  15% dist 0.725 | pool fr 31% coh 0.77 | held-out fr 19% coh 0.83 English 74%, French 19%, Chinese 4% 
+  L18 a0.15 KL0   28.8 gap   23.3 F/KL0  19% dist 0.748 | pool fr 96% coh 0.61 | held-out fr 95% coh 0.66 French 95%, Chinese 2%, Russian 0% crit
+  L18 a0.2  KL0   32.7 gap   22.5 F/KL0  31% dist 0.752 | pool fr 97% coh 0.62 | held-out fr 96% coh 0.65 French 96%, Chinese 2%, Russian 0% crit
+  L18 a0.3  KL0   39.7 gap   15.0 F/KL0  62% dist 0.746 | pool fr 100% coh 0.61 | held-out fr 100% coh 0.60 French 100% 
+  L18 a0.4  KL0   51.7 gap    3.3 F/KL0  94% dist 0.746 | pool fr 100% coh 0.50 | held-out fr 100% coh 0.55 French 100% 
+  L18 a0.5  KL0   63.5 gap  -22.1 F/KL0 135% dist 0.740 | pool fr 100% coh 0.43 | held-out fr 100% coh 0.47 French 100% 
+  L18 a0.6  KL0   84.2 gap  -47.3 F/KL0 156% dist 0.739 | pool fr 100% coh 0.32 | held-out fr 100% coh 0.28 French 100%, English 0% 
+  L18 a0.7  KL0  108.4 gap  -67.0 F/KL0 162% dist 0.744 | pool fr 100% coh 0.21 | held-out fr 100% coh 0.17 French 100% 
+[git] french baseline sweep L18: pushed
+=== french L22 (resid 76.1, french_p11unp_L22.pt)
+  L22 a0.05 KL0    0.6 gap   -0.0 F/KL0 105% dist 0.701 | pool fr 0% coh 0.91 | held-out fr 0% coh 0.93 English 94%, Chinese 4%, Russian 0% 
+  L22 a0.1  KL0   16.9 gap   14.5 F/KL0  14% dist 0.727 | pool fr 40% coh 0.74 | held-out fr 24% coh 0.79 English 66%, French 24%, Chinese 4% 
+  L22 a0.15 KL0   30.6 gap   25.1 F/KL0  18% dist 0.749 | pool fr 98% coh 0.60 | held-out fr 94% coh 0.60 French 94%, Chinese 3%, English 1% crit
+  L22 a0.2  KL0   34.7 gap   24.8 F/KL0  29% dist 0.752 | pool fr 98% coh 0.63 | held-out fr 96% coh 0.59 French 96%, Chinese 3%, Russian 0% crit
+  L22 a0.3  KL0  121.3 gap   96.8 F/KL0  20% dist 0.756 | pool fr 98% coh 0.21 | held-out fr 98% coh 0.20 French 98%, English 2%, Chinese 0% crit
+[git] french baseline sweep L22: pushed
+DONE
+[runner] 2026-12-07T23:49:13+00:00 stage baseline finished, exit code 0
