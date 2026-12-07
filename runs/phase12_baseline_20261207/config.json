@@ -1,0 +1,69 @@
+{
+ "config": {
+  "M": "<module 'phase11_paired' from '/root/hermes-steering-vectors/phase11_paired.py'>",
+  "RS": "<module 'rescreen_p4' from '/root/hermes-steering-vectors/rescreen_p4.py'>",
+  "NEUTRAL_SYSTEM": "",
+  "OUT_DIR": "/root/hermes-steering-vectors/runs",
+  "REPO_DIR": "/root/hermes-steering-vectors",
+  "VEC_DIR": "/root/hermes-steering-vectors/vectors",
+  "LANG": "french",
+  "LAYERS": [
+   4,
+   8,
+   10,
+   12,
+   14,
+   16,
+   18,
+   22
+  ],
+  "ALPHAS": [
+   0.05,
+   0.1,
+   0.15,
+   0.2,
+   0.3,
+   0.4,
+   0.5,
+   0.6,
+   0.7,
+   0.8,
+   1.0
+  ],
+  "HELDOUT": [
+   0,
+   200
+  ],
+  "PURITY_MIN": 0.9,
+  "COH_MIN": 0.7,
+  "GAP_MIN": 15.0,
+  "FFRAC_MAX": 0.6,
+  "DIST_MIN": 0.65,
+  "REBUILD_MIN_COS": 0.999,
+  "SAMPLE_STRIDE": 20,
+  "P": "<function P at 0x7d01e26a4ea0>"
+ },
+ "layers": [
+  4,
+  8,
+  10,
+  12,
+  14,
+  16,
+  18,
+  22
+ ],
+ "alphas": [
+  0.05,
+  0.1,
+  0.15,
+  0.2,
+  0.3,
+  0.4,
+  0.5,
+  0.6,
+  0.7,
+  0.8,
+  1.0
+ ]
+}
