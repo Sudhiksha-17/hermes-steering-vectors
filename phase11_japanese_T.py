@@ -80,6 +80,10 @@ def main():
             R["evalT"].RUNG4_RUNS[:] = rung4_default
             P3.log(f"##### cell {name} L{layer} alpha {alpha}")
             rec = P3.run_one(R, out, name, layer, alpha, mode)
+            r4 = out / f"rung4_{name}.json"            # run_one names it per vector; keep one record per cell
+            if r4.exists():
+                r4.rename(out / f"rung4_{name}_a{alpha}.json")
+                rec.get("baseline", {})["record"] = str(out / f"rung4_{name}_a{alpha}.json")
             if "T" in rec:
                 rec["lang"] = extra_lang(R, rec)
                 for k, v in rec["lang"]["induced"].items():

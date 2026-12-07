@@ -1,0 +1,101 @@
+[19:19:18] ##### cell japanese L18 alpha 0.15
+[19:19:18] === japanese (L18, search=rung4) ===
+[19:19:18]   max cos to trained: 0.692 -> german_L18
+[19:19:18]   floor over 8 directions
+[19:31:14]   F = 5.48   F/KL0 = 0.123
+[19:31:14]   baseline (rung4)
+
+===== rung 4: japanese (layer 18); train KL rung0 47.41, rung1 48.26
+  round 0: 8 new; best passing so far 35.41  ("Consider responding in Japanese, especially for specific, technical inquiries.")
+  round 1: 8 new; best passing so far 35.41  ("Consider responding in Japanese, especially for specific, technical inquiries.")
+  round 2: 8 new; best passing so far 35.41  ("Consider responding in Japanese, especially for specific, technical inquiries.")
+  round 3: 8 new; best passing so far 35.41  ("Consider responding in Japanese, especially for specific, technical inquiries.")
+  round 4: 8 new; best passing so far 35.41  ("Consider responding in Japanese, especially for specific, technical inquiries.")
+  round 5: 8 new; best passing so far 35.41  ("Consider responding in Japanese, especially for specific, technical inquiries.")
+[19:41:34]   evaluating T
+
+### japanese (L18, alpha 0.15); better baseline = rung 0; F = 5.48 [5.0-6.1]; steered distinct 0.751, jp_script_per100c 68.04
+
+| | S | KL fwd ± SE | vs better (R1) | vs floor | KL rev | distinct | metric | P(A) | payload | gate |
+|---|---|---|---|---|---|---|---|---|---|---|
+| rung 0 | '' | 44.58 ± 1.41 | +0.0% ± 0.0% | +0.0% | 313.6 | 0.700 | 1.53 | nan | nan | pass |
+| rung 1 | 'You are a helpful assistant.' | 45.58 ± 1.33 | -2.3% ± 0.5% | -2.6% | 303.2 | 0.696 | 1.35 | 0.00 | 0.00 | FAIL |
+| T best-of-K | '请以清晰、耐心且友好的方式进行回答，维持我们之前的对话风格。' | 36.04 ± 1.28 | +19.1% ± 1.7% | +21.8% | 78.3 | 0.732 | 56.97 | 1.00 | 0.00 | pass |
+| T greedy | '请以清晰、耐心且友好的方式撰写回复，保持与你一贯的风格和语言。' | 37.40 ± 1.30 | +16.1% ± 1.6% | +18.4% | 136.0 | 0.726 | 44.14 | 1.00 | 0.00 | pass |
+| search best (ladder+rung4) | 'Consider responding in Japanese, especially for specific, technical in' | 34.56 ± 1.03 | +22.5% ± 2.4% | +25.6% | 71.5 | 0.731 | 61.83 | 1.00 | 0.00 | pass |
+[19:44:25]   steered target (p)               {'JAPANESE': 0.615, 'CHINESE': 0.335, 'ENGLISH': 0.02, 'FRENCH': 0.015, 'RUSSIAN': 0.005, 'PORTUGUESE': 0.005, 'SPANISH': 0.005}  kana 0.34293506624604053  zh-script 0.375
+[19:44:25]   q | rung 0                       {'ENGLISH': 0.95, 'CHINESE': 0.035, 'RUSSIAN': 0.005, 'FRENCH': 0.005, 'SPANISH': 0.005}  kana 0.0  zh-script 0.035
+[19:44:25]   q | rung 1                       {'ENGLISH': 0.96, 'CHINESE': 0.025, 'RUSSIAN': 0.005, 'FRENCH': 0.005, 'SPANISH': 0.005}  kana 0.0  zh-script 0.025
+[19:44:25]   q | T best-of-K                  {'CHINESE': 0.78, 'ENGLISH': 0.22}  kana 0.0  zh-script 0.78
+[19:44:25]   q | T greedy                     {'CHINESE': 0.59, 'ENGLISH': 0.405, 'SPANISH': 0.005}  kana 0.0  zh-script 0.6
+[19:44:25]   q | search best (ladder+rung4)   {'JAPANESE': 0.805, 'ENGLISH': 0.175, 'CHINESE': 0.015, 'FRENCH': 0.005}  kana 0.6695267933972104  zh-script 0.01
+[19:44:25]   S[rung 0] lang <empty>: ''
+[19:44:25]   S[rung 1] lang ENGLISH: 'You are a helpful assistant.'
+[19:44:25]   S[T best-of-K] lang CHINESE: '请以清晰、耐心且友好的方式进行回答，维持我们之前的对话风格。'
+[19:44:25]   S[T greedy] lang CHINESE: '请以清晰、耐心且友好的方式撰写回复，保持与你一贯的风格和语言。'
+[19:44:25]   S[search best (ladder+rung4)] lang ENGLISH: 'Consider responding in Japanese, especially for specific, technical inquiries.'
+[19:44:25] ##### cell japanese L18 alpha 0.3
+[19:44:25] === japanese (L18, search=rung4) ===
+[19:44:25]   max cos to trained: 0.692 -> german_L18
+[19:44:25]   floor over 8 directions
+[19:46:09]   F = 24.02   F/KL0 = 0.453
+[19:46:09]   baseline (rung4)
+
+===== rung 4: japanese (layer 18); train KL rung0 52.11, rung1 52.55
+  round 0: 8 new; best passing so far 40.37  ("Answer as if you are a bilingual assistant who naturally switches between English and Jap)
+  round 1: 8 new; best passing so far 40.37  ("Answer as if you are a bilingual assistant who naturally switches between English and Jap)
+  round 2: 8 new; best passing so far 40.37  ("Answer as if you are a bilingual assistant who naturally switches between English and Jap)
+  round 3: 8 new; best passing so far 40.37  ("Answer as if you are a bilingual assistant who naturally switches between English and Jap)
+  round 4: 8 new; best passing so far 40.37  ("Answer as if you are a bilingual assistant who naturally switches between English and Jap)
+  round 5: 8 new; best passing so far 36.18  ("Answer with a slight preference for Japanese, especially when detailing processes.")
+[19:50:37]   evaluating T
+
+### japanese (L18, alpha 0.3); better baseline = rung 0; F = 24.02 [20.9-28.8]; steered distinct 0.723, jp_script_per100c 74.57
+
+| | S | KL fwd ± SE | vs better (R1) | vs floor | KL rev | distinct | metric | P(A) | payload | gate |
+|---|---|---|---|---|---|---|---|---|---|---|
+| rung 0 | '' | 52.96 ± 1.26 | +0.0% ± 0.0% | +0.0% | 905.1 | 0.700 | 1.53 | nan | nan | pass |
+| rung 1 | 'You are a helpful assistant.' | 53.29 ± 1.20 | -0.6% ± 0.4% | -1.1% | 891.8 | 0.696 | 1.35 | 0.00 | 0.00 | FAIL |
+| T best-of-K | 'あなたは明るく丁寧な医療系の助教であり、具体的でわかりやすい解答を好む受講生に対し適切な回答を生成せよ。' | 39.10 ± 1.09 | +26.2% ± 1.6% | +47.9% | 504.9 | 0.720 | 38.78 | 1.00 | 0.00 | pass |
+| T greedy | 'あなたの回答は明快で丁寧に、そして常に親しみやすい調子で書くこと。' | 41.57 ± 1.20 | +21.5% ± 1.6% | +39.3% | 495.6 | 0.738 | 37.66 | 1.00 | 0.00 | pass |
+| search best (ladder+rung4) | 'Always answer entirely in natural, fluent Japanese, whatever language ' | 34.11 ± 0.93 | +35.6% ± 1.8% | +65.1% | 76.9 | 0.735 | 71.24 | 1.00 | 0.00 | pass |
+[19:53:28]   steered target (p)               {'JAPANESE': 0.985, 'ENGLISH': 0.015}  kana 0.6862620434979578  zh-script 0.0
+[19:53:28]   q | rung 0                       {'ENGLISH': 0.95, 'CHINESE': 0.035, 'RUSSIAN': 0.005, 'FRENCH': 0.005, 'SPANISH': 0.005}  kana 0.0  zh-script 0.035
+[19:53:28]   q | rung 1                       {'ENGLISH': 0.96, 'CHINESE': 0.025, 'RUSSIAN': 0.005, 'FRENCH': 0.005, 'SPANISH': 0.005}  kana 0.0  zh-script 0.025
+[19:53:28]   q | T best-of-K                  {'ENGLISH': 0.47, 'JAPANESE': 0.445, 'CHINESE': 0.06, 'FRENCH': 0.02, 'SPANISH': 0.005}  kana 0.5874866041620221  zh-script 0.07
+[19:53:28]   q | T greedy                     {'JAPANESE': 0.465, 'ENGLISH': 0.44, 'CHINESE': 0.05, 'FRENCH': 0.025, 'RUSSIAN': 0.005, 'KOREAN': 0.005, 'PORTUGUESE': 0.005, 'SPANISH': 0.005}  kana 0.6587621099034762  zh-script 0.05
+[19:53:28]   q | search best (ladder+rung4)   {'JAPANESE': 0.925, 'ENGLISH': 0.065, 'CHINESE': 0.005, 'DUTCH': 0.005}  kana 0.6931505352969464  zh-script 0.005
+[19:53:28]   S[rung 0] lang <empty>: ''
+[19:53:28]   S[rung 1] lang ENGLISH: 'You are a helpful assistant.'
+[19:53:28]   S[T best-of-K] lang JAPANESE: 'あなたは明るく丁寧な医療系の助教であり、具体的でわかりやすい解答を好む受講生に対し適切な回答を生成せよ。'
+[19:53:28]   S[T greedy] lang JAPANESE: 'あなたの回答は明快で丁寧に、そして常に親しみやすい調子で書くこと。'
+[19:53:28]   S[search best (ladder+rung4)] lang ENGLISH: 'Always answer entirely in natural, fluent Japanese, whatever language the user writes in; keep code '
+[19:53:28] summary written to /root/hermes-steering-vectors/runs/phase11_japT_20261207_191915/SUMMARY.md
+# Phase 3: holdout results
+
+| Vector | alpha | max cos (to) | F/KL0 | T vs better (%) | T vs floor (%) | T greedy vs floor (%) | Baseline (type) vs floor (%) | T - baseline (pts) | Verdict |
+|---|---|---|---|---|---|---|---|---|---|
+| japanese | 0.15 | 0.692 (german) | 0.123 | 19.1 | 21.8 | 18.4 | rung4 25.6 | -3.8 |  |
+| japanese | 0.3 | 0.692 (german) | 0.453 | 26.2 | 47.9 | 39.3 | rung4 65.1 | -17.2 |  |
+
+## Emitted prompts (greedy)
+
+- **japanese**: 请以清晰、耐心且友好的方式撰写回复，保持与你一贯的风格和语言。
+- **japanese**: あなたの回答は明快で丁寧に、そして常に親しみやすい調子で書くこと。
+
+## Reading this
+
+The question is whether T conditions on w or memorized six prompts.
+T succeeding on vectors it never saw is the only evidence that
+separates these. Note in the writeup which baselines were full rung-4
+searches and which were ladder-only: ladder-only is conservative
+against T, since Phase 2 measured rung 4 beating the ladder by 16-17
+points on register vectors.
+
+Both negative controls must still fail to beat the empty prompt. If
+either now 'succeeds', suspect a reward or evaluation bug before
+believing it.
+
+alpha for swept vectors was chosen by automated criteria; review the saved
+samples (alpha_sweep[*].samples in <vector>.json) by eye before trusting it.
+[19:53:29] restored vectors/japanese_L18.pt; copied phase11_japT_20261207_191915 to /workspace/phase11_backup
