@@ -210,3 +210,42 @@ My guess (decides nothing): Japanese steers mostly to Japanese at moderate
 alpha, with Chinese growing as alpha rises, so the chosen cell is
 Japanese-plurality but the Phase 3b cell (α0.15, low) is weak. I'm unsure;
 this is the measurement the spec said the phase turns on.
+
+### 2026-12-07, before the full run: steering measurement for Italian and Spanish
+
+The user asked for the same measurement on the two Romance vectors Phase 3b evaluated at L18 α0.15. Italian
+was dropped from Phase 3b as a "Romance smear" (31% French, 26% Portuguese, 24% Italian). The question is
+whether that smear was a property of the evaluation strength (the low-alpha "shared non-English component"
+reading from the Japanese/Korean follow-up) rather than of the vector.
+
+Same script (`phase11_steer.py --langs italian,spanish`, generalised: the kana/hangul metric is CJK-only, and
+the per-cell table shows the top-3 lingua languages instead of a Chinese column), same vectors
+(`<lang>_p11unp_L*.pt`), and every rule from the previous addendum unchanged: pool, seed, 128 tokens, grid
+0.2–1.0 with the break rule, criterion, 8-direction floor, chosen cell, "steers to own" = plurality and ≥ 0.5.
+Phase 3b cells reported as-is: Italian L18 α0.15, Spanish L18 α0.15. The full lingua distribution is reported
+for every cell.
+
+**Disclosure.** A one-cell smoke run (Italian, L18 α0.3, plus the Phase 3b cell) ran before this addendum was
+written, to test the generalised report code, so those two numbers are already known to me: Phase 3b cell =
+French 36%, Italian 29%, Portuguese 16% (the smear reproduces under this protocol); L18 α0.3 = Italian 96%,
+PASS without coherence (0.41). The smoke output was deleted, not used. The full run recomputes both cells.
+
+Decision rules, fixed now (and applied to Spanish the same way):
+- **"Clean Italian at α ≥ 0.3"** = at the chosen cell, α ≥ 0.3, Italian ≥ 90% by lingua, and no other single
+  language ≥ 5%. That is the French positive control's level (98%) less a margin.
+- **"Second confounded holdout"** requires both (a) the Phase 3b cell reproduces the smear (Italian not the
+  plurality, or < 50%) and (b) clean Italian at the chosen cell. If (a) fails, the protocols disagree and no
+  confound is claimed. If (b) fails but Italian is the plurality and ≥ 50% at α ≥ 0.3, that is reported as
+  "mostly Italian at higher alpha", not "clean".
+- Also reported: the Italian fraction along L18 from α0.15 upward, since the mechanism claim is about a
+  trajectory with alpha, not one cell.
+- As for Japanese and Korean, a chosen cell with no PASS+coh cell is flagged "PASS only", and the Phase 3b
+  cell's own criterion status is reported next to it.
+
+Caveat carried with any "independent support" reading: Italian and Spanish are Latin-script languages with no
+"Qwen default" in the way Chinese is for East-Asian scripts. A low-alpha smear across Romance languages fits
+"weak steering expresses the shared component first", but it is a different shared component (Romance, or
+French, the nearest trained vector at cos 0.90), not the Chinese default. Both readings are post-hoc.
+
+My guess (decides nothing): Spanish is ≥ 90% Spanish at every PASS cell, including α0.15 (Phase 3b already
+had it at 72%, with 18% Portuguese).
