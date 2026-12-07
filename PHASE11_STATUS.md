@@ -266,3 +266,37 @@ default); for Italian it is Romance/French. So the low-alpha mechanism now has s
 Chinese default. It is still post-hoc, and the "shared component" is a different language in each case.
 The practical consequence: every Phase 3b language result at α0.15 was measured against a target that was not
 cleanly the named language, and a clean target costs coherence (0 PASS+coh cells across all four languages).
+
+## Null verification (2026-12-07): is the paired ≈ unpaired null real? (`phase11_verify.py`)
+
+No new vectors, no screening. Full output: `runs/phase11_paired_20261204/verify.md` (and `verify.json`).
+
+1. **Encoding symmetry: holds.** Both sides of every pair are fed as `ctxs[i] + tok.encode(text)`, with the
+   same `ctxs[i] = chat_ids(tok, prompt_i, "")`: explicit empty system block, user prompt, assistant header (21
+   tokens for the printed pair). None of the 256 contexts contains translation text. Neither response contains a
+   special token (no `<|im_end|>` on either side). `decode(encode(text)) == text` for 100% of originals and
+   translations. Recomputing the paired vectors through this path reproduces the saved files (cosine 1.00000 at
+   all 42 language × layer cells), so the code inspected is the code that built them. The one inherent
+   asymmetry is length: originals are cut at 96 tokens, while translations are as long as the target script
+   needs (134 tokens for the printed Japanese pair). Each side is token-weighted within itself.
+2. **Pairing integrity: holds.** The three printed pairs are faithful translations of their own originals.
+   Over all kept pairs, the anchor-token overlap (numbers and names kept untranslated) is 0.050–0.077 when
+   matched, against 0.002–0.005 at an offset of ±1. The length correlation is 0.74–0.96 matched, against −0.10
+   to +0.01 shifted. For 64–95% of translations, the best anchor match among all originals is the translation's
+   own original (chance is under 1%). No shuffle and no off-by-one.
+3. **Unpaired split-half reliability: 0.981–0.991** (mean over 50 splits). Paired is 0.993–0.998, or
+   0.993–0.997 when size-matched to 128 pairs. So the unpaired vectors are noisier by 1.8–6.2× in 1 − r, but both
+   are very high. Under "same true direction plus independent noise", the expected
+   cos(paired, unpaired) is **0.994–0.997**. The observed value is **0.977–0.992, below that ceiling in every one
+   of the 42 cells**. Noise accounts for only 18–51% of the dissimilarity. The two constructions are
+   **systematically different, but by a small amount**, and the gap grows with depth (largest at L18/L22;
+   Italian L22 is 0.977 against a 0.996 ceiling).
+
+**Correction to reading 1 above:** "no language vector moves by more than ~2° of angle" is wrong. Cosine
+0.977–0.992 is **7–12°**, and the noise ceiling alone is 4–6°. The gate decision is unaffected (the cosine
+threshold was 0.95), but "the same within noise" is not what the numbers say. The paired and unpaired vectors
+are reliably different by a few degrees beyond noise.
+
+Caveat on all of these cosines: a few massive-activation coordinates (about 1/3 of the squared norm) and the
+shared non-English component are stable and push every cosine, split-half included, toward 1. The ceiling
+comparison is between quantities inflated in the same way, but a top-k-trimmed split-half has not been computed.
