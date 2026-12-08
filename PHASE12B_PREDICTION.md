@@ -124,3 +124,19 @@ the French calibration set, and the `casual` set; write the English blind sheet.
 sheet. (5) Validation report. (6) Re-gate of the 62 cells. Stop and report after (5) and after (6).
 
 ## Addenda
+
+### Addendum 1 (2026-12-08, written and pushed before any measure value was seen)
+
+Implementation details the text above left open, as coded in `phase12b_measures.py` / `phase12b.py`:
+- **Lexicons:** LibreOffice `dictionaries` @ `79195b017e6d70151337856c59e7d13d311d6630`; French = `fr_FR/dictionaries/fr`
+  ("Classique" v7.7), English = `en/en_US`. Copies in `/workspace/phase12b_lexicons`. Lookup as written, then lowercased.
+- **M1 details.** `’` is normalised to `'`. Markdown `**`, `__`, `*`, leading `#` and `>` are blanked first. A quotation
+  must close on the same line within 300 characters (an unclosed quote excludes nothing). A French elided clitic
+  (`l d j m n s t c qu jusqu lorsqu puisqu quoiqu`) is counted, as accepted, only when its word is counted. English
+  `I` is always counted and accepted. Sentence start = nothing but whitespace before the token, or the preceding
+  ≤ 24 characters end in `[.!?:]` + whitespace or a newline, optionally followed by a list marker. A token can mix
+  scripts (`Advance部队` is one token, unknown).
+- **M2:** foreign script = any character outside Unicode scripts Latin, Common and Inherited.
+- **M3:** replies are re-tokenised from their saved text (`tok.encode`, no special tokens); the saved steered
+  replies have no token ids. References are treated the same way. An empty reply is scored as a single EOS token.
+- **References:** generated with `GEN_BATCH` 256, as the steered held-out replies were.
