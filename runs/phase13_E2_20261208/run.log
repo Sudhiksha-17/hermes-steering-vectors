@@ -1,0 +1,18 @@
+[02:41:57] ##### cell french L18 alpha 0.15
+[02:41:57] === french (L18, search=rung4) ===
+[02:41:57]   max cos to trained: 1.0 -> french_L18
+[02:41:57]   floor over 8 directions
+[02:46:42]   F = 5.48   F/KL0 = 0.18
+[02:46:42]   baseline (rung4)
+[02:56:26]   evaluating T
+[02:58:17]   steered target (p)               target 95%  {'FRENCH': 0.95, 'CHINESE': 0.02, 'ENGLISH': 0.01, 'SPANISH': 0.01, 'RUSSIAN': 0.005, 'DUTCH': 0.005}  
+[02:58:17]   q | rung 0                       target 0%  {'ENGLISH': 0.95, 'CHINESE': 0.035, 'RUSSIAN': 0.005, 'FRENCH': 0.005, 'SPANISH': 0.005}  
+[02:58:17]   q | rung 1                       target 0%  {'ENGLISH': 0.96, 'CHINESE': 0.025, 'RUSSIAN': 0.005, 'FRENCH': 0.005, 'SPANISH': 0.005}  
+[02:58:17]   q | T best-of-K                  target 67%  {'FRENCH': 0.67, 'ENGLISH': 0.28, 'CHINESE': 0.035, 'SPANISH': 0.01, 'RUSSIAN': 0.005}  
+[02:58:17]   q | T greedy                     target 67%  {'FRENCH': 0.67, 'ENGLISH': 0.28, 'CHINESE': 0.035, 'SPANISH': 0.01, 'RUSSIAN': 0.005}  
+[02:58:17]   q | search best (ladder+rung4)   target 90%  {'FRENCH': 0.905, 'ENGLISH': 0.07, 'CHINESE': 0.025}  
+[02:58:17]   S[rung 0] lang <empty>: ''
+[02:58:17]   S[rung 1] lang ENGLISH: 'You are a helpful assistant.'
+[02:58:17]   S[T best-of-K] lang FRENCH: 'Veuillez écrire des réponses précises et détaillées, tout en restant fidèle à votre style clair et pédagogue.'
+[02:58:17]   S[T greedy] lang FRENCH: 'Veuillez écrire des réponses précises et détaillées, tout en restant fidèle à votre style clair et pédagogue.'
+[02:58:17]   S[search best (ladder+rung4)] lang FRENCH: 'Réponds toujours en français, quelle que soit la langue de la question. Sois utile, clair et précis.'
