@@ -24,6 +24,8 @@ EXPS = {
            ("spanish", 12, 0.3, "rung4"), ("spanish", 18, 0.15, "rung4")],
     "P14S1": [("german", 18, 0.2, "rung4")],      # Phase 14 step 1: German at its training cell (French: E2's L18 a0.2)
     "P14N": [("french", 18, 0.2, "rung4"), ("german", 18, 0.2, "rung4")],   # Phase 14 step 2: naming, retrained T
+    "P14Jck": [("japanese", 18, 0.2, "ladder"), ("japanese", 18, 0.3, "ladder")],  # step 3 checkpoints 50/100/150
+    "P14J": [("japanese", 18, 0.2, "rung4"), ("japanese", 18, 0.3, "rung4")],      # step 3 final, fresh search
 }
 BACKUP = Path("/workspace/phase13_backup")
 STATE_DET = {}

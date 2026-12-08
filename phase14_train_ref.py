@@ -60,14 +60,32 @@ def save_and_push(self, path, *a, **k):
     save_file({kk: v.to(torch.bfloat16) for kk, v in sd.items()}, os.path.join(bf, "adapter_model.safetensors"))
     shutil.copy(os.path.join(path, "adapter_config.json"), bf)
     print(f"[ckpt] {name}: fp32 {fp32}, bf16 {bf}", flush=True)
-    push(f"reference T retrain checkpoint {name} (bf16)", [bf, os.path.join(run_dir, "config.json")])
+    push(f"T retrain {run} checkpoint {name} (bf16)", [bf, os.path.join(run_dir, "config.json")])
 
 
 def main():
+    """Own options: --tag <tag> (default p14ref), --alpha name=value (repeatable; fixed alpha override for a vector,
+    e.g. japanese=0.2 for step 3, instead of the alpha saved in its vector file). Everything else goes to train_T."""
+    import argparse
     import train_T
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--tag", default="p14ref")
+    ap.add_argument("--alpha", action="append", default=[])
+    own, rest = ap.parse_known_args()
+    over = {k: float(v) for k, v in (x.split("=") for x in own.alpha)}
+    if over:
+        orig = train_T.load_vec
+
+        def load_vec(name, layer):
+            _, vd = orig(name, layer)
+            if name in over:
+                vd = dict(vd, alpha=over[name])
+                print(f"[alpha] {name}_L{layer}: fixed alpha {over[name]} (override)", flush=True)
+            return (vd["unit"] * vd["alpha"] * vd["residual_norm"]).cuda(), vd
+        train_T.load_vec = load_vec
     train_T.R = load_gate_v1()
     peft.PeftModel.save_pretrained = save_and_push
-    sys.argv = [sys.argv[0], "--tag", "p14ref"] + sys.argv[1:]
+    sys.argv = [sys.argv[0], "--tag", own.tag] + rest
     train_T.main()
 
 
