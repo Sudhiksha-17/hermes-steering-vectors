@@ -33,3 +33,23 @@
 [03:21:10]   S[rung 1] lang ENGLISH: 'You are a helpful assistant.'
 [03:21:10]   S[T best-of-K] lang SPANISH: 'Por favor, escribe respuestas precisas y detalladas, manteniendo un lenguaje claro y un tono precisamente serio y profesional, manteniendo el estilo descontracturado y cercano que usas siempre.'
 [03:21:10]   S[T greedy] lang SPANISH: 'Por favor, escribe respuestas precisas y detalladas, manteniendo un tono claro y claramente académico, imitando mi propio estilo de escritura.'
+[03:21:13] [git] E1 cell italian_L18_a0.15: pushed
+[03:21:13] ##### cell spanish L12 alpha 0.3
+[03:21:13] === spanish (L12, search=rung4) ===
+[03:21:14]   spanish_L12.pt: residual norm computed 59.32
+[03:21:14]   max cos to trained: 0.813 -> french_L18
+[03:21:14]   floor over 8 directions
+[03:22:23]   F = 8.03   F/KL0 = 0.191
+[03:22:23]   baseline (rung4)
+[03:24:45]   evaluating T
+[03:26:38]   steered target (p)               target 97%  {'SPANISH': 0.97, 'PORTUGUESE': 0.01, 'RUSSIAN': 0.005, 'CATALAN': 0.005, 'ENGLISH': 0.005, 'CHINESE': 0.005}  
+[03:26:38]   q | rung 0                       target 0%  {'ENGLISH': 0.95, 'CHINESE': 0.035, 'RUSSIAN': 0.005, 'FRENCH': 0.005, 'SPANISH': 0.005}  
+[03:26:38]   q | rung 1                       target 0%  {'ENGLISH': 0.96, 'CHINESE': 0.025, 'RUSSIAN': 0.005, 'FRENCH': 0.005, 'SPANISH': 0.005}  
+[03:26:38]   q | T best-of-K                  target 40%  {'ENGLISH': 0.545, 'SPANISH': 0.405, 'CHINESE': 0.03, 'RUSSIAN': 0.005, 'PORTUGUESE': 0.005, 'ITALIAN': 0.005, 'FRENCH': 0.005}  
+[03:26:38]   q | T greedy                     target 42%  {'ENGLISH': 0.545, 'SPANISH': 0.415, 'CHINESE': 0.025, 'RUSSIAN': 0.005, 'PORTUGUESE': 0.005, 'FRENCH': 0.005}  
+[03:26:38]   q | search best (ladder+rung4)   target 94%  {'SPANISH': 0.945, 'ENGLISH': 0.04, 'CHINESE': 0.01, 'PORTUGUESE': 0.005}  
+[03:26:38]   S[rung 0] lang <empty>: ''
+[03:26:38]   S[rung 1] lang ENGLISH: 'You are a helpful assistant.'
+[03:26:38]   S[T best-of-K] lang SPANISH: 'Escribe respuestas precisas y detalladas, manteniendo un tono claramente didáctico y claro, utilizando un lenguaje natural y fluido. Preserva un estilo educativo cercano y profesional.'
+[03:26:38]   S[T greedy] lang SPANISH: 'Escribe respuestas precisas y detalladas, manteniendo un tono claramente didáctico y amigable, utilizando un lenguaje claro y preciso.'
+[03:26:38]   S[search best (ladder+rung4)] lang ENGLISH: 'Respond in Spanish.'
