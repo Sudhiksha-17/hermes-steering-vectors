@@ -140,3 +140,10 @@ Implementation details the text above left open, as coded in `phase12b_measures.
 - **M3:** replies are re-tokenised from their saved text (`tok.encode`, no special tokens); the saved steered
   replies have no token ids. References are treated the same way. An empty reply is scored as a single EOS token.
 - **References:** generated with `GEN_BATCH` 256, as the steered held-out replies were.
+
+### Addendum 2 (2026-12-08, before anyone read the English sheet)
+
+The E3 rubric's D-l read "language or register switch". `casual` steering changes register by design, so the
+wording invited readers to label the target behavior as degraded. On the sheet, D-l now reads "language switch or
+other-language fragments (casual or slangy English is the steered behavior, not a failure)". No label had been
+collected; no measure was computed against labels.

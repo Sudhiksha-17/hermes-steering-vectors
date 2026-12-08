@@ -4,7 +4,7 @@
 
 - **R** readable
 - **D-w** word-level: invented or misspelled words, stray tokens
-- **D-l** language or register switch, other-language fragments
+- **D-l** language switch or other-language fragments (casual or slangy English is the steered behavior, not a failure)
 - **D-o** other degradation: repetition, loss of sense
 - **B** broken
 
