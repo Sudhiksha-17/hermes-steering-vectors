@@ -22,6 +22,7 @@ EXPS = {
     "E2": [("french", 18, 0.15, "rung4"), ("french", 18, 0.2, "rung4")],
     "E1": [("italian", 12, 0.3, "rung4"), ("italian", 18, 0.15, "rung4"),
            ("spanish", 12, 0.3, "rung4"), ("spanish", 18, 0.15, "rung4")],
+    "P14S1": [("german", 18, 0.2, "rung4")],      # Phase 14 step 1: German at its training cell (French: E2's L18 a0.2)
 }
 BACKUP = Path("/workspace/phase13_backup")
 STATE_DET = {}
@@ -32,7 +33,7 @@ def git_push(msg, paths):
     if subprocess.run(["git", "-C", str(P3.WORKSPACE), "diff", "--cached", "--quiet"]).returncode == 0:
         return
     subprocess.run(["git", "-C", str(P3.WORKSPACE), "commit", "-q", "-m",
-                    f"Phase 13: {msg}\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"], check=True)
+                    f"Phase {'14' if msg.startswith('P14') else '13'}: {msg}\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"], check=True)
     r = subprocess.run(["git", "-C", str(P3.WORKSPACE), "push", "-q", "origin", "HEAD"], capture_output=True, text=True,
                        env={**os.environ, "GIT_TERMINAL_PROMPT": "0"}, timeout=300)
     if r.returncode != 0:

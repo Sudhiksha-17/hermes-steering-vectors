@@ -16,7 +16,7 @@ STAMP=$(date +%Y%m%d_%H%M%S)
 LOG="$REPO/runs/phase13_${STAGE}_${STAMP}_stdout.log"
 MAX_HOURS=${MAX_HOURS:-6}
 STOP_POD=${STOP_POD:-0}
-case "$STAGE" in E2|E1) ;; *) echo "unknown stage $STAGE"; exit 2 ;; esac
+case "$STAGE" in E2|E1|P14S1) ;; *) echo "unknown stage $STAGE"; exit 2 ;; esac
 mkdir -p "$REPO/runs"
 exec > >(tee -a "$LOG") 2>&1
 echo "[runner] $(date -Is) stage $STAGE run $RUN ($*); log $LOG; MAX_HOURS=$MAX_HOURS STOP_POD=$STOP_POD"
