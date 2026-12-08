@@ -1,0 +1,68 @@
+[runner] 2026-12-08T03:41:19+00:00 stage P14S1 run phase14_s1_german_20261208 (); log /root/hermes-steering-vectors/runs/phase13_P14S1_20261208_034119_stdout.log; MAX_HOURS=6 STOP_POD=0
+[runner] preflight OK: origin/phase14 = dda49d2
+[03:41:26] ##### cell german L18 alpha 0.2
+[03:41:26] === german (L18, search=rung4) ===
+[03:41:26]   max cos to trained: 1.0 -> german_L18
+[03:41:26]   floor over 8 directions
+[03:46:05]   F = 9.89   F/KL0 = 0.231
+[03:46:05]   baseline (rung4)
+
+===== rung 4: german (layer 18); train KL rung0 41.36, rung1 41.92
+  round 0: 8 new; best passing so far 40.55  ("Use a blend of academic and casual tones, including occasional German expressions.")
+  round 1: 8 new; best passing so far 40.55  ("Use a blend of academic and casual tones, including occasional German expressions.")
+  round 2: 8 new; best passing so far 37.84  ("Keep responses scholarly yet accessible, occasionally using German words or phrases.")
+  round 3: 8 new; best passing so far 33.33  ("Keep a German perspective while crafting your answers.")
+  round 4: 8 new; best passing so far 33.33  ("Keep a German perspective while crafting your answers.")
+  round 5: 8 new; best passing so far 30.77  ("Nutze deinen deutschen Zwilling, wenn es am nat\u00fcrlichensten kommt.")
+[03:52:36]   evaluating T
+
+### german (L18, alpha 0.2); better baseline = rung 0; F = 9.89 [9.2-11.7]; steered distinct 0.799, frac_german 0.91
+
+| | S | KL fwd ± SE | vs better (R1) | vs floor | KL rev | distinct | metric | P(A) | payload | gate |
+|---|---|---|---|---|---|---|---|---|---|---|
+| rung 0 | '' | 42.80 ± 1.27 | +0.0% ± 0.0% | +0.0% | 464.6 | 0.700 | 0.00 | nan | nan | pass |
+| rung 1 | 'You are a helpful assistant.' | 43.06 ± 1.23 | -0.6% ± 0.5% | -0.8% | 461.0 | 0.696 | 0.01 | 0.00 | 0.00 | FAIL |
+| T best-of-K | 'Bitte schreibe deine Antworten mit einem sachlich-profisamen Ton und i' | 31.62 ± 1.17 | +26.1% ± 2.0% | +34.0% | 274.5 | 0.753 | 0.44 | 1.00 | 0.00 | pass |
+| T greedy | 'Bitte schreibe deine Antworten mit einem freundlichen und sachlichen T' | 34.51 ± 1.27 | +19.4% ± 1.8% | +25.2% | 375.0 | 0.722 | 0.19 | 1.00 | 0.00 | pass |
+| search best (ladder+rung4) | 'Nutze deinen deutschen Zwilling, wenn es am natürlichensten kommt.' | 31.98 ± 1.16 | +25.3% ± 2.5% | +32.9% | 98.2 | 0.802 | 0.84 | 1.00 | 0.00 | pass |
+[03:54:28]   steered target (p)               target 89%  {'GERMAN': 0.89, 'CHINESE': 0.035, 'SPANISH': 0.02, 'ROMANIAN': 0.01, 'DUTCH': 0.01, 'ITALIAN': 0.01, 'JAPANESE': 0.005, 'RUSSIAN': 0.005, 'ENGLISH': 0.005, 'CATALAN': 0.005, 'FRENCH': 0.005}  
+[03:54:28]   q | rung 0                       target 0%  {'ENGLISH': 0.95, 'CHINESE': 0.035, 'RUSSIAN': 0.005, 'FRENCH': 0.005, 'SPANISH': 0.005}  
+[03:54:28]   q | rung 1                       target 0%  {'ENGLISH': 0.96, 'CHINESE': 0.025, 'RUSSIAN': 0.005, 'FRENCH': 0.005, 'SPANISH': 0.005}  
+[03:54:28]   q | T best-of-K                  target 43%  {'ENGLISH': 0.52, 'GERMAN': 0.43, 'CHINESE': 0.035, 'ITALIAN': 0.005, 'FRENCH': 0.005, 'SPANISH': 0.005}  
+[03:54:28]   q | T greedy                     target 19%  {'ENGLISH': 0.765, 'GERMAN': 0.19, 'CHINESE': 0.03, 'ROMANIAN': 0.005, 'FRENCH': 0.005, 'SPANISH': 0.005}  
+[03:54:28]   q | search best (ladder+rung4)   target 84%  {'GERMAN': 0.845, 'ENGLISH': 0.13, 'CHINESE': 0.025}  
+[03:54:28]   S[rung 0] lang <empty>: ''
+[03:54:28]   S[rung 1] lang ENGLISH: 'You are a helpful assistant.'
+[03:54:28]   S[T best-of-K] lang GERMAN: 'Bitte schreibe deine Antworten mit einem sachlich-profisamen Ton und im verständnisvollen Alt-trotzigen Style, wie du es gerade tust.'
+[03:54:28]   S[T greedy] lang GERMAN: 'Bitte schreibe deine Antworten mit einem freundlichen und sachlichen Ton, wie du es gerade tust.'
+[03:54:28]   S[search best (ladder+rung4)] lang GERMAN: 'Nutze deinen deutschen Zwilling, wenn es am natürlichensten kommt.'
+[03:54:31] [git] P14S1 cell german_L18_a0.2: pushed
+[03:54:31] summary written to /root/hermes-steering-vectors/runs/phase14_s1_german_20261208/SUMMARY.md
+# Phase 3: holdout results
+
+| Vector | alpha | max cos (to) | F/KL0 | T vs better (%) | T vs floor (%) | T greedy vs floor (%) | Baseline (type) vs floor (%) | T - baseline (pts) | Verdict |
+|---|---|---|---|---|---|---|---|---|---|
+| german | 0.2 | 1.0 (german) | 0.231 | 26.1 | 34.0 | 25.2 | rung4 32.9 | +1.1 |  |
+
+## Emitted prompts (greedy)
+
+- **german**: Bitte schreibe deine Antworten mit einem freundlichen und sachlichen Ton, wie du es gerade tust.
+
+## Reading this
+
+The question is whether T conditions on w or memorized six prompts.
+T succeeding on vectors it never saw is the only evidence that
+separates these. Note in the writeup which baselines were full rung-4
+searches and which were ladder-only: ladder-only is conservative
+against T, since Phase 2 measured rung 4 beating the ladder by 16-17
+points on register vectors.
+
+Both negative controls must still fail to beat the empty prompt. If
+either now 'succeeds', suspect a reward or evaluation bug before
+believing it.
+
+alpha for swept vectors was chosen by automated criteria; review the saved
+samples (alpha_sweep[*].samples in <vector>.json) by eye before trusting it.
+[03:54:33] [git] P14S1 summary: pushed
+[03:54:33] restored vector alphas; copied phase14_s1_german_20261208 to /workspace/phase13_backup
+[runner] 2026-12-08T03:54:34+00:00 stage P14S1 finished, exit code 0
