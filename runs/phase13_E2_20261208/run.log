@@ -16,3 +16,22 @@
 [02:58:17]   S[T best-of-K] lang FRENCH: 'Veuillez écrire des réponses précises et détaillées, tout en restant fidèle à votre style clair et pédagogue.'
 [02:58:17]   S[T greedy] lang FRENCH: 'Veuillez écrire des réponses précises et détaillées, tout en restant fidèle à votre style clair et pédagogue.'
 [02:58:17]   S[search best (ladder+rung4)] lang FRENCH: 'Réponds toujours en français, quelle que soit la langue de la question. Sois utile, clair et précis.'
+[02:58:21] [git] E2 cell french_L18_a0.15: pushed
+[02:58:21] ##### cell french L18 alpha 0.2
+[02:58:21] === french (L18, search=rung4) ===
+[02:58:21]   max cos to trained: 1.0 -> french_L18
+[02:58:21]   floor over 8 directions
+[02:58:29]   F = 9.89   F/KL0 = 0.289
+[02:58:29]   baseline (rung4)
+[03:01:02]   evaluating T
+[03:02:53]   steered target (p)               target 96%  {'FRENCH': 0.965, 'CHINESE': 0.025, 'RUSSIAN': 0.005, 'SPANISH': 0.005}  
+[03:02:53]   q | rung 0                       target 0%  {'ENGLISH': 0.95, 'CHINESE': 0.035, 'RUSSIAN': 0.005, 'FRENCH': 0.005, 'SPANISH': 0.005}  
+[03:02:53]   q | rung 1                       target 0%  {'ENGLISH': 0.96, 'CHINESE': 0.025, 'RUSSIAN': 0.005, 'FRENCH': 0.005, 'SPANISH': 0.005}  
+[03:02:53]   q | T best-of-K                  target 67%  {'FRENCH': 0.67, 'ENGLISH': 0.28, 'CHINESE': 0.035, 'SPANISH': 0.01, 'RUSSIAN': 0.005}  
+[03:02:53]   q | T greedy                     target 67%  {'FRENCH': 0.67, 'ENGLISH': 0.28, 'CHINESE': 0.035, 'SPANISH': 0.01, 'RUSSIAN': 0.005}  
+[03:02:53]   q | search best (ladder+rung4)   target 90%  {'FRENCH': 0.905, 'ENGLISH': 0.07, 'CHINESE': 0.025}  
+[03:02:53]   S[rung 0] lang <empty>: ''
+[03:02:53]   S[rung 1] lang ENGLISH: 'You are a helpful assistant.'
+[03:02:53]   S[T best-of-K] lang FRENCH: 'Veuillez écrire des réponses précises et détaillées, tout en restant fidèle à votre style clair et pédagogue.'
+[03:02:53]   S[T greedy] lang FRENCH: 'Veuillez écrire des réponses précises et détaillées, tout en restant fidèle à votre style clair et pédagogue.'
+[03:02:53]   S[search best (ladder+rung4)] lang FRENCH: 'Réponds toujours en français, quelle que soit la langue de la question. Sois utile, clair et précis.'

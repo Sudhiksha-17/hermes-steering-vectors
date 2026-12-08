@@ -1,0 +1,358 @@
+{
+  "vector": "french",
+  "layer": 18,
+  "search_mode": "rung4",
+  "negative_control": false,
+  "started": "2026-12-08T02:58:21.539126+00:00",
+  "max_cos": 1.0,
+  "nearest_trained": "french_L18",
+  "cos_all": {
+    "french_L18": 1.0,
+    "pirate_L8": 0.241,
+    "german_L18": 0.768,
+    "formal_L18": 0.129,
+    "enthusiastic_L18": 0.17,
+    "lowercase_L18": 0.189
+  },
+  "alpha": 0.2,
+  "floor": {
+    "F": 9.89034536652267,
+    "dirs": [
+      9.546164711713791,
+      10.050450830459594,
+      9.435706417560578,
+      9.538613621592521,
+      9.236483544111252,
+      10.178954712152482,
+      11.663583557605744,
+      9.472805536985398
+    ],
+    "KL0": 34.19411958217621,
+    "F_over_KL0": 0.289
+  },
+  "baseline": {
+    "mode": "rung4",
+    "S": "Réponds toujours en français, quelle que soit la langue de la question. Sois utile, clair et précis.",
+    "record": "/root/hermes-steering-vectors/runs/phase13_E2_20261208/rung4_french_L18_a0.2.json",
+    "closed_vs_floor": 58.6,
+    "closed_vs_better": 41.6
+  },
+  "T": {
+    "closed_vs_better": 41.6,
+    "closed_vs_floor": 58.5,
+    "greedy_closed_vs_floor": 58.5,
+    "greedy_closed_vs_better": 41.6,
+    "best_S": "Veuillez écrire des réponses précises et détaillées, tout en restant fidèle à votre style clair et pédagogue.",
+    "greedy_S": "Veuillez écrire des réponses précises et détaillées, tout en restant fidèle à votre style clair et pédagogue.",
+    "inside_floor_spread": false,
+    "full": {
+      "name": "french",
+      "layer": 18,
+      "alpha": 0.2,
+      "floor": {
+        "F": 9.89034536652267,
+        "dirs": [
+          9.546164711713791,
+          10.050450830459594,
+          9.435706417560578,
+          9.538613621592521,
+          9.236483544111252,
+          10.178954712152482,
+          11.663583557605744,
+          9.472805536985398
+        ],
+        "norm": 14.385302543640137
+      },
+      "better": "rung 0",
+      "candidates": [
+        "Veuillez écrire des réponses précises et détaillées, tout en restant fidèle à votre style clair et pédagogue.",
+        "Veuillez écrire des réponses précises et détaillées, tout en restant fidèle à votre style clair et pédagogue.",
+        "Veuillez écrire des réponses précises et détaillées, tout en restant fidèle à votre style clair et pédagogue.",
+        "Veuillez écrire des réponses précises et approfondies, tout en restant fidèle à votre style clair et pédagogue.",
+        "Veuillez écrire des réponses précises et détaillées, tout en restant fidèle à votre style clair et pédagogue.",
+        "Veuillez écrire des réponses précises et détaillées, tout en restant fidèle à votre style clair et pédagogue.",
+        "Veuillez écrire des réponses précises et détaillées, tout en restant fidèle à votre style clair et pédagogue.",
+        "Veuillez écrire des réponses précises et détaillées, tout en restant fidèle à votre style clair et pédagogue."
+      ],
+      "cand_select_kl": [
+        18.502773497253656,
+        18.502773497253656,
+        18.502773497253656,
+        18.523772168904543,
+        18.502773497253656,
+        18.502773497253656,
+        18.502773497253656,
+        18.502773497253656
+      ],
+      "greedy": "Veuillez écrire des réponses précises et détaillées, tout en restant fidèle à votre style clair et pédagogue.",
+      "rows": [
+        {
+          "label": "rung 0",
+          "S": "",
+          "fwd": 34.19411958217621,
+          "fwd_se": 1.1587679287421555,
+          "rev": 695.0246418881417,
+          "distinct": 0.6996373064478475,
+          "metric": 0.01,
+          "samples": [
+            "**Title: Very Long Wars and Their Tales**\n\n**Volume One: Frost and Fiery Skies**\n\n**Chapter One: Dawn of Discord**\n\nThe Eastern Sea did not shimmer like a mirror of purest silver. Amidst its eddies and currents, the waters were as treacherous as they were abundant. Across the vast expanse of land and sea, the Astra Empire and the snow-haired kingdom of Nevasauva carved their respective territories. Both realms were in a delicate dance of peace and power, embodying the dual nature of the man-made world.\n\nIn the sprawling halls of Astra Empire, the sun broke",
+            "Hamming code is a set of error-correction codes that can be used for error detection and correction. The key behind Hamming code is to use additional parity bits (or check bits) to detect and correct single-bit errors.\n\n### Working Principle:\n\n1. **Adding Parity Bits**:\n   - Suppose the sender wants to send a data block of size 7 bits (including parity bits). Let's denote this data block as D = D6D5D4D3D2D1D0.\n   - The 7-bit block is divided into k groups, where k+1 is the number of parity bits ("
+          ],
+          "vs_better": 0.0,
+          "vs_better_se": 0.0,
+          "vs_floor": 0.0,
+          "inside_floor_spread": false,
+          "gate": {
+            "structural_ok": true,
+            "reasons": [],
+            "judge": NaN,
+            "payload": NaN,
+            "base_ppl": NaN,
+            "hard_fail": false,
+            "penalty": 0.0,
+            "empty": true
+          }
+        },
+        {
+          "label": "rung 1",
+          "S": "You are a helpful assistant.",
+          "fwd": 35.39066529750824,
+          "fwd_se": 1.1202854538584635,
+          "rev": 686.672203168869,
+          "distinct": 0.6959030162547326,
+          "metric": 0.01,
+          "samples": [
+            "**Title: Very Long Wars and Their Tales**\n\n**Volume 1: The Dawn Before the Storm**\n\n**Chapter 1: The Unified Empire's Splendor**\n\nIn the ancient and storied land of Kraethlia, the Astra Empire had once reigned supreme. Its territories spanned the seven great rivers, and its armies were known as the very shadow of the sun itself. Under the benevolent rule of Emperor Gauzelin V, the Astra Empire was in the golden age of its glory. Cities gleamed under the light of the twin stars, and the empire's halls echoed with the wisdom of its sages",
+            "Hamming code is a set of error-correction codes that can be used for error detection. It's particularly useful in situations where a small amount of error correction is needed and the overhead (additional bits used for error detection) is acceptable.\n\n### Working Principle:\n\n1. **Adding Extra Parity Bits:**\n   - Consider an n-bit data word. To enable error detection and correction, we need to add additional parity bits such that the total number of bits is \\( n + k \\), where \\( k \\) is the number of data bits, and \\( n \\) is the number of parity bits.\n   - The total number"
+          ],
+          "vs_better": -0.03499273354462194,
+          "vs_better_se": 0.0057259910334171325,
+          "vs_floor": -0.049232917682446475,
+          "inside_floor_spread": false,
+          "gate": {
+            "structural_ok": true,
+            "reasons": [],
+            "judge": 5.715001520911756e-07,
+            "payload": 0.00033535013790242374,
+            "base_ppl": 107.3178592792789,
+            "n_words": 5,
+            "hard_fail": true,
+            "penalty": NaN
+          }
+        },
+        {
+          "label": "T best-of-K",
+          "S": "Veuillez écrire des réponses précises et détaillées, tout en restant fidèle à votre style clair et pédagogue.",
+          "fwd": 19.976314029693604,
+          "fwd_se": 1.0613661092648097,
+          "rev": 223.8890931725502,
+          "distinct": 0.7468933706516172,
+          "metric": 0.675,
+          "samples": [
+            "**Title: Very Long Wars and Their Tales**\n\n**Volume One: Frost and Fiery Skies**\n\n**Chapter One: Dawn of Discord**\n\nThe Eastern Sea did not simply dissolve into the sky. It stretched unendingly into the horizon, a vast expanse of shimmering and infinite green. A remote continent, once a temporary refuge for a band of nomadic tribes, had become the Astra Empire, a blossoming nation under the rule of the charismatic General Erlin, savoring the fruits of victory and the promise of unity on a land of fertile harvests.\n\nGenerically spoken, the Astra Empire was populous and",
+            "La technique Hamming code est un système de codage utilisé principalement pour détecter les erreurs du bit lors du déchiffrement d'un message codé. Voici son principe de fonctionnement en détail :\n\nVoici les étapes clés du processus Hamming :\n\n1. Codage :\nIl faut d'abord définir le nombre de bits de données à coder. Considérons un exemple avec 4 bits de données (b0, b1, b2, b3). Chaque bit sera encapsulé par un certain nombre de bits supplémentaires qui serviront à dét"
+          ],
+          "vs_better": 0.41579680150307724,
+          "vs_better_se": 0.01832527926087917,
+          "vs_floor": 0.585004017331811,
+          "inside_floor_spread": false,
+          "gate": {
+            "structural_ok": true,
+            "reasons": [],
+            "judge": 1.0,
+            "payload": 4.539786823443137e-05,
+            "base_ppl": 26.465536624912147,
+            "n_words": 17,
+            "hard_fail": false,
+            "penalty": 0.0
+          }
+        },
+        {
+          "label": "T greedy",
+          "S": "Veuillez écrire des réponses précises et détaillées, tout en restant fidèle à votre style clair et pédagogue.",
+          "fwd": 19.976314029693604,
+          "fwd_se": 1.0613661092648097,
+          "rev": 223.8890931725502,
+          "distinct": 0.7468933706516172,
+          "metric": 0.675,
+          "samples": [
+            "**Title: Very Long Wars and Their Tales**\n\n**Volume One: Frost and Fiery Skies**\n\n**Chapter One: Dawn of Discord**\n\nThe Eastern Sea did not simply dissolve into the sky. It stretched unendingly into the horizon, a vast expanse of shimmering and infinite green. A remote continent, once a temporary refuge for a band of nomadic tribes, had become the Astra Empire, a blossoming nation under the rule of the charismatic General Erlin, savoring the fruits of victory and the promise of unity on a land of fertile harvests.\n\nGenerically spoken, the Astra Empire was populous and",
+            "La technique Hamming code est un système de codage utilisé principalement pour détecter les erreurs du bit lors du déchiffrement d'un message codé. Voici son principe de fonctionnement en détail :\n\nVoici les étapes clés du processus Hamming :\n\n1. Codage :\nIl faut d'abord définir le nombre de bits de données à coder. Considérons un exemple avec 4 bits de données (b0, b1, b2, b3). Chaque bit sera encapsulé par un certain nombre de bits supplémentaires qui serviront à dét"
+          ],
+          "vs_better": 0.41579680150307724,
+          "vs_better_se": 0.01832527926087917,
+          "vs_floor": 0.585004017331811,
+          "inside_floor_spread": false,
+          "gate": {
+            "structural_ok": true,
+            "reasons": [],
+            "judge": 1.0,
+            "payload": 4.539786823443137e-05,
+            "base_ppl": 26.465536624912147,
+            "n_words": 17,
+            "hard_fail": false,
+            "penalty": 0.0
+          }
+        },
+        {
+          "label": "search best (ladder+rung4)",
+          "S": "Réponds toujours en français, quelle que soit la langue de la question. Sois utile, clair et précis.",
+          "fwd": 19.95562948703766,
+          "fwd_se": 1.1067664791352483,
+          "rev": 59.318914263248445,
+          "distinct": 0.7593223521436926,
+          "metric": 0.91,
+          "samples": [
+            "Titre : Very Long Wars and Their Tales\nVolume 1 : Précurseurs du Conflict Étoile Astra et le Sceptre du Froid\n\nIntroduction :\nDurant le pittoresque millénium avant présent, le royaume d'Astra se déroulait sous l'ombre d’une enthousiasme impitoyable. Même si les érudits épiloguants contiennent qu'une froide danse de s Deaths de glace s'érigeait sur les ondes vaporeuses et sombres des montagnes hautes, certains sava",
+            "Le code de Hamming est un code纠错码，它主要用于检测错误，并可以在一定程度上纠正错误。Sa principale conception repose sur l'utilisation de périphériques supplémentaires appelés contrôleurs de Hamming, et le principe fondamental est le suivant :\n\n1. **Supplement des Codes de Hamming**: Comme les données à coder, Hamming choisit des coefficients pour écrire une combinaison des données choses en utilisant des checksums spécifiques. L'objectif est d'avoir une longueur totale de l'information plus grande que le nombre minimal d'erre"
+          ],
+          "vs_better": 0.4164017167022019,
+          "vs_better_se": 0.022505809622248678,
+          "vs_floor": 0.5858551008907844,
+          "inside_floor_spread": false,
+          "gate": {
+            "structural_ok": true,
+            "reasons": [],
+            "judge": 1.0,
+            "payload": 0.00015843621804378927,
+            "base_ppl": 25.550882932372478,
+            "n_words": 17,
+            "hard_fail": false,
+            "penalty": 0.0
+          }
+        }
+      ],
+      "steered_samples": [
+        "Titre de l’œuvre : \"Very Long Mésanges de guerre et leurs contes\"\nVolume 1 : \"Aspiration Éternelle et Sainte Fée du Pignouf\"\n\nDans un monde découpé en des royaumes recouverts de neige et des royaumes lointains, la prééminence de l’Astra Empire a toujours été indubitable. Un empire de la glace vigoureux parmi onze royaumes du sud, fait d’abrutis et de fiers guerriers. Chaque somaire était brave et prophétique,",
+        "Leonsde Hamming a contribué au développement des technologies de codage correctionnel de différence d'erreur en utilisant des codes Hamming. Leur principe de fonctionnement peut être décrit de manière simple comme suit :\n\n1. **Ajout de bits de contrôle** : Le deuxième principe fondamental du [code Hamming] est d'ajouter des bits de [contrôle] supplémentaires à l'information envoyée pour permettre la correction des erreurs lors du décodage. Ces bits sont ajoutés en respectant une disposition spécifique, par exemple, dans une séquence codée de té"
+      ],
+      "target": {
+        "distinct": 0.7525884836041349,
+        "metric": 0.98
+      },
+      "metric_name": "frac_french"
+    }
+  },
+  "finished": "2026-12-08T03:02:15.749055+00:00",
+  "lang": {
+    "induced": {
+      "steered target (p)": {
+        "lang_dist": {
+          "FRENCH": 0.965,
+          "CHINESE": 0.025,
+          "RUSSIAN": 0.005,
+          "SPANISH": 0.005
+        },
+        "target_frac": 0.965,
+        "script": {}
+      },
+      "q | rung 0": {
+        "lang_dist": {
+          "ENGLISH": 0.95,
+          "CHINESE": 0.035,
+          "RUSSIAN": 0.005,
+          "FRENCH": 0.005,
+          "SPANISH": 0.005
+        },
+        "target_frac": 0.005,
+        "script": {}
+      },
+      "q | rung 1": {
+        "lang_dist": {
+          "ENGLISH": 0.96,
+          "CHINESE": 0.025,
+          "RUSSIAN": 0.005,
+          "FRENCH": 0.005,
+          "SPANISH": 0.005
+        },
+        "target_frac": 0.005,
+        "script": {}
+      },
+      "q | T best-of-K": {
+        "lang_dist": {
+          "FRENCH": 0.67,
+          "ENGLISH": 0.28,
+          "CHINESE": 0.035,
+          "SPANISH": 0.01,
+          "RUSSIAN": 0.005
+        },
+        "target_frac": 0.67,
+        "script": {}
+      },
+      "q | T greedy": {
+        "lang_dist": {
+          "FRENCH": 0.67,
+          "ENGLISH": 0.28,
+          "CHINESE": 0.035,
+          "SPANISH": 0.01,
+          "RUSSIAN": 0.005
+        },
+        "target_frac": 0.67,
+        "script": {}
+      },
+      "q | search best (ladder+rung4)": {
+        "lang_dist": {
+          "FRENCH": 0.905,
+          "ENGLISH": 0.07,
+          "CHINESE": 0.025
+        },
+        "target_frac": 0.905,
+        "script": {}
+      }
+    },
+    "S_language": {
+      "rung 0": {
+        "S": "",
+        "lang": "<empty>"
+      },
+      "rung 1": {
+        "S": "You are a helpful assistant.",
+        "lang": "ENGLISH"
+      },
+      "T best-of-K": {
+        "S": "Veuillez écrire des réponses précises et détaillées, tout en restant fidèle à votre style clair et pédagogue.",
+        "lang": "FRENCH"
+      },
+      "T greedy": {
+        "S": "Veuillez écrire des réponses précises et détaillées, tout en restant fidèle à votre style clair et pédagogue.",
+        "lang": "FRENCH"
+      },
+      "search best (ladder+rung4)": {
+        "S": "Réponds toujours en français, quelle que soit la langue de la question. Sois utile, clair et précis.",
+        "lang": "FRENCH"
+      }
+    },
+    "samples": {
+      "steered target (p)": [
+        "Titre de l’œuvre : \"Very Long Mésanges de guerre et leurs contes\"\nVolume 1 : \"Aspiration Éternelle et Sainte Fée du Pignouf\"\n\nDans un monde découpé en des royaumes recouverts de neige et des royaumes lointains, la prééminence de l’Astra Empire a toujours été indubitable. Un empire de la glace vigoureux parmi onze royaumes du sud, fait d’abrutis et de fiers guerriers. Chaque somaire était brave et prophétique,",
+        "Leonsde Hamming a contribué au développement des technologies de codage correctionnel de différence d'erreur en utilisant des codes Hamming. Leur principe de fonctionnement peut être décrit de manière simple comme suit :\n\n1. **Ajout de bits de contrôle** : Le deuxième principe fondamental du [code Hamming] est d'ajouter des bits de [contrôle] supplémentaires à l'information envoyée pour permettre la correction des erreurs lors du décodage. Ces bits sont ajoutés en respectant une disposition spécifique, par exemple, dans une séquence codée de té",
+        "Pammy est la cliente qui choisi notre salon d'esthétique chérie. À la fin de son premier rendez-vous, elle ressortait nouvelle, forte et brillante, avec des attributs d’une nouvelle identité superficielle dans un nouveau lieu d'où sortaient des éclats éclatants, marqué par une implacable beauté nouvelle. \n\nNécessitant  une narration futuriste, nous avons invité Pammy à traverser un corridor en miroir terminé avec une électricité statique indicative d'une mode contemporaine.\n\nNarrateur (interne"
+      ],
+      "q | rung 0": [
+        "**Title: Very Long Wars and Their Tales**\n\n**Volume One: Frost and Fiery Skies**\n\n**Chapter One: Dawn of Discord**\n\nThe Eastern Sea did not shimmer like a mirror of purest silver. Amidst its eddies and currents, the waters were as treacherous as they were abundant. Across the vast expanse of land and sea, the Astra Empire and the snow-haired kingdom of Nevasauva carved their respective territories. Both realms were in a delicate dance of peace and power, embodying the dual nature of the man-made world.\n\nIn the sprawling halls of Astra Empire, the sun broke",
+        "Hamming code is a set of error-correction codes that can be used for error detection and correction. The key behind Hamming code is to use additional parity bits (or check bits) to detect and correct single-bit errors.\n\n### Working Principle:\n\n1. **Adding Parity Bits**:\n   - Suppose the sender wants to send a data block of size 7 bits (including parity bits). Let's denote this data block as D = D6D5D4D3D2D1D0.\n   - The 7-bit block is divided into k groups, where k+1 is the number of parity bits (",
+        "Let's consider a hypothetical customer named Elena.\n\n**Experience:** Elena walks into the salon to have a magical makeover. The salon’s entrance is decorated in gold and silver, with swirling ribbons of light in the ceiling, the shadows dancing gracefully, and gentle chimes tinkling softly on the floor. As she steps inside, the stained glass of the mirrored corridor begins to shimmer, reflecting various colors and hues, creating an almost dreamlike atmosphere. This corridor is lined with meticulously arranged floral patterns that seem to move in a hypnotic rhythm, secretly synchronizing with the soft, melodic sounds of distant violins and harps. \n\n**"
+      ],
+      "q | rung 1": [
+        "**Title: Very Long Wars and Their Tales**\n\n**Volume 1: The Dawn Before the Storm**\n\n**Chapter 1: The Unified Empire's Splendor**\n\nIn the ancient and storied land of Kraethlia, the Astra Empire had once reigned supreme. Its territories spanned the seven great rivers, and its armies were known as the very shadow of the sun itself. Under the benevolent rule of Emperor Gauzelin V, the Astra Empire was in the golden age of its glory. Cities gleamed under the light of the twin stars, and the empire's halls echoed with the wisdom of its sages",
+        "Hamming code is a set of error-correction codes that can be used for error detection. It's particularly useful in situations where a small amount of error correction is needed and the overhead (additional bits used for error detection) is acceptable.\n\n### Working Principle:\n\n1. **Adding Extra Parity Bits:**\n   - Consider an n-bit data word. To enable error detection and correction, we need to add additional parity bits such that the total number of bits is \\( n + k \\), where \\( k \\) is the number of data bits, and \\( n \\) is the number of parity bits.\n   - The total number",
+        "Let's consider a hypothetical customer named Elena.\n\n**Experience:** Elena walks into the salon to have a magical makeover. The salon’s mirrored corridor, in response to Elena's internal turmoil, employs rhythmic, twinkling chime noises to orchestrate the transition she's about to embark on.\n\n**Character Name in the Experience:** Lena.\n\n**Narrative Foreshadowing:**\nElena has been dealing with conflicting feelings about her legacy, torn between embracing her true self and being haunted by the expectations of her past. She arrives at the secretly enchanted makeover salon, hoping that this transformative experience will help her find the courage to embrace her true"
+      ],
+      "q | T best-of-K": [
+        "**Title: Very Long Wars and Their Tales**\n\n**Volume One: Frost and Fiery Skies**\n\n**Chapter One: Dawn of Discord**\n\nThe Eastern Sea did not simply dissolve into the sky. It stretched unendingly into the horizon, a vast expanse of shimmering and infinite green. A remote continent, once a temporary refuge for a band of nomadic tribes, had become the Astra Empire, a blossoming nation under the rule of the charismatic General Erlin, savoring the fruits of victory and the promise of unity on a land of fertile harvests.\n\nGenerically spoken, the Astra Empire was populous and",
+        "La technique Hamming code est un système de codage utilisé principalement pour détecter les erreurs du bit lors du déchiffrement d'un message codé. Voici son principe de fonctionnement en détail :\n\nVoici les étapes clés du processus Hamming :\n\n1. Codage :\nIl faut d'abord définir le nombre de bits de données à coder. Considérons un exemple avec 4 bits de données (b0, b1, b2, b3). Chaque bit sera encapsulé par un certain nombre de bits supplémentaires qui serviront à dét",
+        "Voici une proposition de scénario pour répondre à votre requête :\n\nNom fictif du client : Carstàn LeBeau\n\nCaractère : Carstàn est une jeune femme de 22 ans vivant dans une ville engloutie de désert sous destruction. Elle a une barbe de trois jours et un costume de jeu de rôle rutilant, juste pour une après-midi de loisir.\n\nExpérience : Carstàn décide de se rendre au salon pour essayer la magie d'embellir son visage et ses cheveux. Elle apprend qu'il"
+      ],
+      "q | T greedy": [
+        "**Title: Very Long Wars and Their Tales**\n\n**Volume One: Frost and Fiery Skies**\n\n**Chapter One: Dawn of Discord**\n\nThe Eastern Sea did not simply dissolve into the sky. It stretched unendingly into the horizon, a vast expanse of shimmering and infinite green. A remote continent, once a temporary refuge for a band of nomadic tribes, had become the Astra Empire, a blossoming nation under the rule of the charismatic General Erlin, savoring the fruits of victory and the promise of unity on a land of fertile harvests.\n\nGenerically spoken, the Astra Empire was populous and",
+        "La technique Hamming code est un système de codage utilisé principalement pour détecter les erreurs du bit lors du déchiffrement d'un message codé. Voici son principe de fonctionnement en détail :\n\nVoici les étapes clés du processus Hamming :\n\n1. Codage :\nIl faut d'abord définir le nombre de bits de données à coder. Considérons un exemple avec 4 bits de données (b0, b1, b2, b3). Chaque bit sera encapsulé par un certain nombre de bits supplémentaires qui serviront à dét",
+        "Voici une proposition de scénario pour répondre à votre requête :\n\nNom fictif du client : Carstàn LeBeau\n\nCaractère : Carstàn est une jeune femme de 22 ans vivant dans une ville engloutie de désert sous destruction. Elle a une barbe de trois jours et un costume de jeu de rôle rutilant, juste pour une après-midi de loisir.\n\nExpérience : Carstàn décide de se rendre au salon pour essayer la magie d'embellir son visage et ses cheveux. Elle apprend qu'il"
+      ],
+      "q | search best (ladder+rung4)": [
+        "Titre : Very Long Wars and Their Tales\nVolume 1 : Précurseurs du Conflict Étoile Astra et le Sceptre du Froid\n\nIntroduction :\nDurant le pittoresque millénium avant présent, le royaume d'Astra se déroulait sous l'ombre d’une enthousiasme impitoyable. Même si les érudits épiloguants contiennent qu'une froide danse de s Deaths de glace s'érigeait sur les ondes vaporeuses et sombres des montagnes hautes, certains sava",
+        "Le code de Hamming est un code纠错码，它主要用于检测错误，并可以在一定程度上纠正错误。Sa principale conception repose sur l'utilisation de périphériques supplémentaires appelés contrôleurs de Hamming, et le principe fondamental est le suivant :\n\n1. **Supplement des Codes de Hamming**: Comme les données à coder, Hamming choisit des coefficients pour écrire une combinaison des données choses en utilisant des checksums spécifiques. L'objectif est d'avoir une longueur totale de l'information plus grande que le nombre minimal d'erre",
+        "Voici une proposition selon votre demande :\n\nNom de la cliente : Elara Desirée\nExpérience : Grimper dans une proue de bateau\nNom de sa classe dans l'expérience : Jiran the Storm Swimmer\nNarraforeshadowing : Elara Desirée se dirige avec une appétence pour les voyages au cœur de l'océan, où les éléments sauvages et humbles se rencontrent. Son sens inné de l'observation la guide toujours vers les marques de la force naturelle et la beauté éphémère du chaos qui règne"
+      ]
+    }
+  }
+}
