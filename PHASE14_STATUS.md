@@ -1,0 +1,3 @@
+- 2026-12-08 03:55 stage ref started (run phase14_s2_naming_20261208), log runs/phase14_ref_20261208_035537_stdout.log
+- 2026-12-08 04:06 chain: started (waiting for step 2 runner pid 26797)
+- 2026-12-08 04:30 stage ref runner exit 1 (INCOMPLETE)
