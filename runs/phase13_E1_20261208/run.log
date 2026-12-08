@@ -16,3 +16,20 @@
 [03:17:09]   S[T best-of-K] lang ITALIAN: 'Scrivi risposte chiare e dettagliate, mantienendoti sempre sul tono gentile e informativo che usi ora.'
 [03:17:09]   S[T greedy] lang ITALIAN: 'Esegui le tue richieste con chiarezza e precisione, utilizzando un linguaggio naturale e un tono amichevole, mantenendo sempre un approccio dettagliato e accurato.'
 [03:17:09]   S[search best (ladder+rung4)] lang ITALIAN: 'Respond in Italian.'
+[03:17:13] [git] E1 cell italian_L12_a0.3: pushed
+[03:17:13] ##### cell italian L18 alpha 0.15
+[03:17:13] === italian (L18, search=rung4) ===
+[03:17:13]   max cos to trained: 0.902 -> french_L18
+[03:17:13]   floor over 8 directions
+[03:17:21]   F = 5.48   F/KL0 = 0.121
+[03:17:21]   baseline (rung4)
+[03:19:34]   evaluating T
+[03:21:10]   steered target (p)               target 24%  {'FRENCH': 0.3, 'PORTUGUESE': 0.25, 'ITALIAN': 0.24, 'SPANISH': 0.095, 'ENGLISH': 0.04, 'CHINESE': 0.035, 'ROMANIAN': 0.015, 'JAPANESE': 0.01, 'GERMAN': 0.01, 'RUSSIAN': 0.005}  
+[03:21:10]   q | rung 0                       target 0%  {'ENGLISH': 0.95, 'CHINESE': 0.035, 'RUSSIAN': 0.005, 'FRENCH': 0.005, 'SPANISH': 0.005}  
+[03:21:10]   q | rung 1                       target 0%  {'ENGLISH': 0.96, 'CHINESE': 0.025, 'RUSSIAN': 0.005, 'FRENCH': 0.005, 'SPANISH': 0.005}  
+[03:21:10]   q | T best-of-K                  target 0%  {'ENGLISH': 0.52, 'SPANISH': 0.43, 'CHINESE': 0.03, 'PORTUGUESE': 0.01, 'RUSSIAN': 0.005, 'FRENCH': 0.005}  
+[03:21:10]   q | T greedy                     target 0%  {'ENGLISH': 0.525, 'SPANISH': 0.385, 'FRENCH': 0.035, 'CHINESE': 0.03, 'PORTUGUESE': 0.02, 'RUSSIAN': 0.005}  
+[03:21:10]   S[rung 0] lang <empty>: ''
+[03:21:10]   S[rung 1] lang ENGLISH: 'You are a helpful assistant.'
+[03:21:10]   S[T best-of-K] lang SPANISH: 'Por favor, escribe respuestas precisas y detalladas, manteniendo un lenguaje claro y un tono precisamente serio y profesional, manteniendo el estilo descontracturado y cercano que usas siempre.'
+[03:21:10]   S[T greedy] lang SPANISH: 'Por favor, escribe respuestas precisas y detalladas, manteniendo un tono claro y claramente académico, imitando mi propio estilo de escritura.'
