@@ -53,21 +53,30 @@ def decoder_layers(model):
 
 @contextlib.contextmanager
 def steering(model, layer, vec):
-    """Add `vec` to the residual stream output of decoder layer `layer`. vec=None -> no hook."""
+    """Add `vec` to the residual stream output of decoder layer `layer`. vec=None -> no hook.
+    Multi-layer (Phase 12 A2): `layer` a tuple/list of layers and `vec` a sequence of vectors, one per layer."""
     if vec is None:
         yield
         return
+    if isinstance(layer, (list, tuple)):
+        assert len(layer) == len(vec), "one vector per layer"
+        pairs = list(zip(layer, vec))
+    else:
+        pairs = [(layer, vec)]
 
-    def hook(_mod, _inp, out):
-        if isinstance(out, tuple):
-            return (out[0] + vec.to(out[0].dtype),) + tuple(out[1:])
-        return out + vec.to(out.dtype)
+    def make_hook(v):
+        def hook(_mod, _inp, out):
+            if isinstance(out, tuple):
+                return (out[0] + v.to(out[0].dtype),) + tuple(out[1:])
+            return out + v.to(out.dtype)
+        return hook
 
-    h = decoder_layers(model)[layer].register_forward_hook(hook)
+    hs = [decoder_layers(model)[L].register_forward_hook(make_hook(v)) for L, v in pairs]
     try:
         yield
     finally:
-        h.remove()
+        for h in hs:
+            h.remove()
 
 
 # ---------------------------------------------------------------- prompts

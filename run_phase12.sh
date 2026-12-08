@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
-# Phase 12 runner. Usage: RUN=<run name> STOP_POD=0|1 bash run_phase12.sh baseline [extra args]
-#   -> python phase12_baseline.py --run $RUN   (output: runs/$RUN, committed + pushed after each layer; a failed push stops it)
+# Phase 12 runner. Usage: RUN=<run name> STOP_POD=0|1 bash run_phase12.sh baseline|arms [extra args]
+#   -> python phase12_baseline.py|phase12_arms.py --run $RUN   (output: runs/$RUN, committed + pushed after each layer; a failed push stops it)
 # preflight (refuse to start; pod NOT stopped): torch+CUDA; Qwen-3B and Phi-4 snapshot files non-empty (os.stat,
 #   not find: see POD_ISSUES.md issue 2); clean tracked tree; a REAL push of HEAD succeeds and ls-remote confirms it.
 # exit (success, crash, timeout, signal): status line -> PHASE12_STATUS.md, commit + push run dir and log
@@ -8,7 +8,7 @@
 set -uo pipefail
 REPO="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 cd "$REPO" || exit 1
-STAGE=${1:?stage: baseline}; shift
+STAGE=${1:?stage: baseline|arms}; shift
 RUN=${RUN:?set RUN=<run name>}
 source /workspace/env.sh
 export HF_HUB_DISABLE_PROGRESS_BARS=1 TOKENIZERS_PARALLELISM=false
@@ -16,7 +16,7 @@ STAMP=$(date +%Y%m%d_%H%M%S)
 LOG="$REPO/runs/phase12_${STAGE}_${STAMP}_stdout.log"
 MAX_HOURS=${MAX_HOURS:-6}
 STOP_POD=${STOP_POD:-0}
-case "$STAGE" in baseline) ;; *) echo "unknown stage $STAGE"; exit 2 ;; esac
+case "$STAGE" in baseline) SCRIPT=phase12_baseline.py ;; arms) SCRIPT=phase12_arms.py ;; *) echo "unknown stage $STAGE"; exit 2 ;; esac
 mkdir -p "$REPO/runs"
 exec > >(tee -a "$LOG") 2>&1
 echo "[runner] $(date -Is) stage $STAGE run $RUN ($*); log $LOG; MAX_HOURS=$MAX_HOURS STOP_POD=$STOP_POD"
@@ -86,5 +86,5 @@ trap 'echo "[runner] SIGHUP"; exit 129' HUP
 trap 'echo "[runner] SIGINT"; exit 130' INT
 trap 'echo "[runner] SIGTERM"; exit 143' TERM
 
-timeout --signal=TERM --kill-after=120 $((MAX_HOURS * 3600)) python -u phase12_baseline.py --run "$RUN" "$@" || exit $?
+timeout --signal=TERM --kill-after=120 $((MAX_HOURS * 3600)) python -u "$SCRIPT" --run "$RUN" "$@" || exit $?
 exit 0

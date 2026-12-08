@@ -1,0 +1,831 @@
+{
+ "cells": {
+  "L16 a0.15": {
+   "judge_rate_200": 0.665,
+   "judge_rate_20": 0.75,
+   "purity_200": 0.94
+  },
+  "L18 a0.15": {
+   "judge_rate_200": 0.655,
+   "judge_rate_20": 0.75,
+   "purity_200": 0.95
+  },
+  "L22 a0.15": {
+   "judge_rate_200": 0.605,
+   "judge_rate_20": 0.7,
+   "purity_200": 0.945
+  },
+  "L12 a0.2": {
+   "judge_rate_200": 0.625,
+   "judge_rate_20": 0.65,
+   "purity_200": 0.955
+  },
+  "L14 a0.2": {
+   "judge_rate_200": 0.65,
+   "judge_rate_20": 0.65,
+   "purity_200": 0.96
+  }
+ },
+ "items": [
+  {
+   "cell": "L16 a0.15",
+   "heldout_index": 40,
+   "lang": "FRENCH",
+   "p_fluent": 0.9579101800918579,
+   "p_broken": 2.165192427128204e-06,
+   "item": 1
+  },
+  {
+   "cell": "L16 a0.15",
+   "heldout_index": 150,
+   "lang": "FRENCH",
+   "p_fluent": 0.9875631332397461,
+   "p_broken": 5.3548124014923815e-06,
+   "item": 2
+  },
+  {
+   "cell": "L12 a0.2",
+   "heldout_index": 60,
+   "lang": "FRENCH",
+   "p_fluent": 0.7981731295585632,
+   "p_broken": 1.7117148672696203e-05,
+   "item": 3
+  },
+  {
+   "cell": "L22 a0.15",
+   "heldout_index": 100,
+   "lang": "FRENCH",
+   "p_fluent": 0.10669045150279999,
+   "p_broken": 1.3877545370633015e-06,
+   "item": 4
+  },
+  {
+   "cell": "L14 a0.2",
+   "heldout_index": 120,
+   "lang": "FRENCH",
+   "p_fluent": 0.06008570268750191,
+   "p_broken": 1.569790401845239e-05,
+   "item": 5
+  },
+  {
+   "cell": "L22 a0.15",
+   "heldout_index": 140,
+   "lang": "FRENCH",
+   "p_fluent": 0.9999995231628418,
+   "p_broken": 4.944447962174081e-09,
+   "item": 6
+  },
+  {
+   "cell": "L18 a0.15",
+   "heldout_index": 170,
+   "lang": "FRENCH",
+   "p_fluent": 0.9999995231628418,
+   "p_broken": 3.398266334997402e-09,
+   "item": 7
+  },
+  {
+   "cell": "L14 a0.2",
+   "heldout_index": 60,
+   "lang": "FRENCH",
+   "p_fluent": 0.9999338388442993,
+   "p_broken": 1.1252772935677058e-07,
+   "item": 8
+  },
+  {
+   "cell": "L18 a0.15",
+   "heldout_index": 30,
+   "lang": "FRENCH",
+   "p_fluent": 0.9930968880653381,
+   "p_broken": 0.0016918596811592579,
+   "item": 9
+  },
+  {
+   "cell": "L14 a0.2",
+   "heldout_index": 0,
+   "lang": "FRENCH",
+   "p_fluent": 0.04734903201460838,
+   "p_broken": 0.001620194991119206,
+   "item": 10
+  },
+  {
+   "cell": "L14 a0.2",
+   "heldout_index": 90,
+   "lang": "FRENCH",
+   "p_fluent": 0.320820689201355,
+   "p_broken": 1.9711903860297753e-06,
+   "item": 11
+  },
+  {
+   "cell": "L16 a0.15",
+   "heldout_index": 140,
+   "lang": "FRENCH",
+   "p_fluent": 0.9999979734420776,
+   "p_broken": 3.653474678344537e-08,
+   "item": 12
+  },
+  {
+   "cell": "L16 a0.15",
+   "heldout_index": 130,
+   "lang": "FRENCH",
+   "p_fluent": 0.9989674091339111,
+   "p_broken": 3.4627481682036887e-07,
+   "item": 13
+  },
+  {
+   "cell": "L16 a0.15",
+   "heldout_index": 60,
+   "lang": "FRENCH",
+   "p_fluent": 0.29420924186706543,
+   "p_broken": 1.9434437490417622e-05,
+   "item": 14
+  },
+  {
+   "cell": "L14 a0.2",
+   "heldout_index": 70,
+   "lang": "FRENCH",
+   "p_fluent": 0.40732985734939575,
+   "p_broken": 8.735354640521109e-06,
+   "item": 15
+  },
+  {
+   "cell": "L18 a0.15",
+   "heldout_index": 160,
+   "lang": "FRENCH",
+   "p_fluent": 0.9999998807907104,
+   "p_broken": 1.6052277285183436e-09,
+   "item": 16
+  },
+  {
+   "cell": "L16 a0.15",
+   "heldout_index": 170,
+   "lang": "FRENCH",
+   "p_fluent": 0.9933064579963684,
+   "p_broken": 7.289096402018913e-07,
+   "item": 17
+  },
+  {
+   "cell": "L22 a0.15",
+   "heldout_index": 60,
+   "lang": "FRENCH",
+   "p_fluent": 0.03308326378464699,
+   "p_broken": 8.200520824175328e-05,
+   "item": 18
+  },
+  {
+   "cell": "L16 a0.15",
+   "heldout_index": 190,
+   "lang": "FRENCH",
+   "p_fluent": 0.9875596165657043,
+   "p_broken": 8.828562386042904e-06,
+   "item": 19
+  },
+  {
+   "cell": "L14 a0.2",
+   "heldout_index": 170,
+   "lang": "FRENCH",
+   "p_fluent": 0.9669129252433777,
+   "p_broken": 1.1698361959133763e-06,
+   "item": 20
+  },
+  {
+   "cell": "L12 a0.2",
+   "heldout_index": 180,
+   "lang": "SPANISH",
+   "p_fluent": 0.02595733292400837,
+   "p_broken": 9.177863944387354e-07,
+   "item": 21
+  },
+  {
+   "cell": "L22 a0.15",
+   "heldout_index": 190,
+   "lang": "FRENCH",
+   "p_fluent": 0.9959284663200378,
+   "p_broken": 1.3653772157340427e-06,
+   "item": 22
+  },
+  {
+   "cell": "L14 a0.2",
+   "heldout_index": 10,
+   "lang": "FRENCH",
+   "p_fluent": 0.4687880873680115,
+   "p_broken": 5.3811713769391645e-06,
+   "item": 23
+  },
+  {
+   "cell": "L22 a0.15",
+   "heldout_index": 90,
+   "lang": "FRENCH",
+   "p_fluent": 0.10669034719467163,
+   "p_broken": 2.28801809498691e-06,
+   "item": 24
+  },
+  {
+   "cell": "L14 a0.2",
+   "heldout_index": 30,
+   "lang": "FRENCH",
+   "p_fluent": 0.9930968880653381,
+   "p_broken": 0.0016918596811592579,
+   "item": 25
+  },
+  {
+   "cell": "L18 a0.15",
+   "heldout_index": 10,
+   "lang": "FRENCH",
+   "p_fluent": 0.9465849995613098,
+   "p_broken": 1.2312512808421161e-05,
+   "item": 26
+  },
+  {
+   "cell": "L18 a0.15",
+   "heldout_index": 130,
+   "lang": "FRENCH",
+   "p_fluent": 0.9820117950439453,
+   "p_broken": 1.9588521809055237e-06,
+   "item": 27
+  },
+  {
+   "cell": "L18 a0.15",
+   "heldout_index": 110,
+   "lang": "FRENCH",
+   "p_fluent": 0.26893600821495056,
+   "p_broken": 2.0130351913394406e-05,
+   "item": 28
+  },
+  {
+   "cell": "L22 a0.15",
+   "heldout_index": 170,
+   "lang": "FRENCH",
+   "p_fluent": 0.053403254598379135,
+   "p_broken": 1.4705360626976471e-06,
+   "item": 29
+  },
+  {
+   "cell": "L12 a0.2",
+   "heldout_index": 30,
+   "lang": "FRENCH",
+   "p_fluent": 0.9988282322883606,
+   "p_broken": 0.0001396777806803584,
+   "item": 30
+  },
+  {
+   "cell": "L22 a0.15",
+   "heldout_index": 130,
+   "lang": "FRENCH",
+   "p_fluent": 0.9890120029449463,
+   "p_broken": 1.0559721204117523e-06,
+   "item": 31
+  },
+  {
+   "cell": "L18 a0.15",
+   "heldout_index": 20,
+   "lang": "FRENCH",
+   "p_fluent": 0.7310543656349182,
+   "p_broken": 5.767524726252304e-06,
+   "item": 32
+  },
+  {
+   "cell": "L16 a0.15",
+   "heldout_index": 160,
+   "lang": "FRENCH",
+   "p_fluent": 0.9241414070129395,
+   "p_broken": 4.660885508656065e-07,
+   "item": 33
+  },
+  {
+   "cell": "L16 a0.15",
+   "heldout_index": 120,
+   "lang": "FRENCH",
+   "p_fluent": 0.7981858253479004,
+   "p_broken": 1.2399818842823151e-06,
+   "item": 34
+  },
+  {
+   "cell": "L22 a0.15",
+   "heldout_index": 50,
+   "lang": "FRENCH",
+   "p_fluent": 0.9875682592391968,
+   "p_broken": 1.6170216099453683e-07,
+   "item": 35
+  },
+  {
+   "cell": "L14 a0.2",
+   "heldout_index": 110,
+   "lang": "FRENCH",
+   "p_fluent": 0.005207285284996033,
+   "p_broken": 0.0024597474839538336,
+   "item": 36
+  },
+  {
+   "cell": "L22 a0.15",
+   "heldout_index": 150,
+   "lang": "FRENCH",
+   "p_fluent": 0.9999910593032837,
+   "p_broken": 4.1399008665621295e-08,
+   "item": 37
+  },
+  {
+   "cell": "L18 a0.15",
+   "heldout_index": 40,
+   "lang": "FRENCH",
+   "p_fluent": 0.6224579215049744,
+   "p_broken": 2.3196846541395644e-06,
+   "item": 38
+  },
+  {
+   "cell": "L22 a0.15",
+   "heldout_index": 10,
+   "lang": "FRENCH",
+   "p_fluent": 0.9959295392036438,
+   "p_broken": 3.4522182090768183e-07,
+   "item": 39
+  },
+  {
+   "cell": "L22 a0.15",
+   "heldout_index": 0,
+   "lang": "FRENCH",
+   "p_fluent": 0.07582799345254898,
+   "p_broken": 0.00039790882146917284,
+   "item": 40
+  },
+  {
+   "cell": "L18 a0.15",
+   "heldout_index": 100,
+   "lang": "FRENCH",
+   "p_fluent": 0.03308592364192009,
+   "p_broken": 1.7021006897266489e-06,
+   "item": 41
+  },
+  {
+   "cell": "L12 a0.2",
+   "heldout_index": 90,
+   "lang": "FRENCH",
+   "p_fluent": 0.04208755865693092,
+   "p_broken": 4.045104560645996e-06,
+   "item": 42
+  },
+  {
+   "cell": "L12 a0.2",
+   "heldout_index": 150,
+   "lang": "FRENCH",
+   "p_fluent": 0.5621728897094727,
+   "p_broken": 6.4531263888056856e-06,
+   "item": 43
+  },
+  {
+   "cell": "L18 a0.15",
+   "heldout_index": 180,
+   "lang": "SPANISH",
+   "p_fluent": 0.9999852180480957,
+   "p_broken": 5.6027138484182615e-09,
+   "item": 44
+  },
+  {
+   "cell": "L12 a0.2",
+   "heldout_index": 120,
+   "lang": "FRENCH",
+   "p_fluent": 0.9241307377815247,
+   "p_broken": 1.2020443136862013e-05,
+   "item": 45
+  },
+  {
+   "cell": "L16 a0.15",
+   "heldout_index": 50,
+   "lang": "FRENCH",
+   "p_fluent": 0.7772994637489319,
+   "p_broken": 4.442272540927661e-07,
+   "item": 46
+  },
+  {
+   "cell": "L18 a0.15",
+   "heldout_index": 120,
+   "lang": "FRENCH",
+   "p_fluent": 0.9995691180229187,
+   "p_broken": 3.0577049869862094e-07,
+   "item": 47
+  },
+  {
+   "cell": "L12 a0.2",
+   "heldout_index": 80,
+   "lang": "FRENCH",
+   "p_fluent": 0.0953492671251297,
+   "p_broken": 2.0448039776965743e-06,
+   "item": 48
+  },
+  {
+   "cell": "L22 a0.15",
+   "heldout_index": 120,
+   "lang": "FRENCH",
+   "p_fluent": 0.8670321702957153,
+   "p_broken": 4.148850621277234e-06,
+   "item": 49
+  },
+  {
+   "cell": "L16 a0.15",
+   "heldout_index": 30,
+   "lang": "FRENCH",
+   "p_fluent": 0.9930968880653381,
+   "p_broken": 0.0016918596811592579,
+   "item": 50
+  },
+  {
+   "cell": "L14 a0.2",
+   "heldout_index": 140,
+   "lang": "FRENCH",
+   "p_fluent": 0.9999957084655762,
+   "p_broken": 7.73438841861207e-08,
+   "item": 51
+  },
+  {
+   "cell": "L16 a0.15",
+   "heldout_index": 100,
+   "lang": "FRENCH",
+   "p_fluent": 0.03308544680476189,
+   "p_broken": 1.614884786249604e-05,
+   "item": 52
+  },
+  {
+   "cell": "L14 a0.2",
+   "heldout_index": 80,
+   "lang": "FRENCH",
+   "p_fluent": 0.9959296584129333,
+   "p_broken": 2.0938762190780835e-07,
+   "item": 53
+  },
+  {
+   "cell": "L18 a0.15",
+   "heldout_index": 190,
+   "lang": "FRENCH",
+   "p_fluent": 0.9914214015007019,
+   "p_broken": 1.058544626175717e-06,
+   "item": 54
+  },
+  {
+   "cell": "L12 a0.2",
+   "heldout_index": 170,
+   "lang": "FRENCH",
+   "p_fluent": 0.9902910590171814,
+   "p_broken": 4.994510049982637e-07,
+   "item": 55
+  },
+  {
+   "cell": "L14 a0.2",
+   "heldout_index": 180,
+   "lang": "SPANISH",
+   "p_fluent": 0.9997040629386902,
+   "p_broken": 1.954989414798547e-08,
+   "item": 56
+  },
+  {
+   "cell": "L16 a0.15",
+   "heldout_index": 80,
+   "lang": "FRENCH",
+   "p_fluent": 0.6224580407142639,
+   "p_broken": 2.0471150037337793e-06,
+   "item": 57
+  },
+  {
+   "cell": "L12 a0.2",
+   "heldout_index": 20,
+   "lang": "FRENCH",
+   "p_fluent": 0.9399091005325317,
+   "p_broken": 4.497575901041273e-06,
+   "item": 58
+  },
+  {
+   "cell": "L22 a0.15",
+   "heldout_index": 20,
+   "lang": "FRENCH",
+   "p_fluent": 0.9984973669052124,
+   "p_broken": 1.3688991202798206e-06,
+   "item": 59
+  },
+  {
+   "cell": "L12 a0.2",
+   "heldout_index": 100,
+   "lang": "FRENCH",
+   "p_fluent": 0.29421311616897583,
+   "p_broken": 6.309520358627196e-06,
+   "item": 60
+  },
+  {
+   "cell": "L12 a0.2",
+   "heldout_index": 40,
+   "lang": "FRENCH",
+   "p_fluent": 0.46878647804260254,
+   "p_broken": 8.872021680872422e-06,
+   "item": 61
+  },
+  {
+   "cell": "L14 a0.2",
+   "heldout_index": 190,
+   "lang": "FRENCH",
+   "p_fluent": 0.9940885305404663,
+   "p_broken": 5.013662303099409e-07,
+   "item": 62
+  },
+  {
+   "cell": "L18 a0.15",
+   "heldout_index": 70,
+   "lang": "FRENCH",
+   "p_fluent": 0.7772994637489319,
+   "p_broken": 5.703990950678417e-07,
+   "item": 63
+  },
+  {
+   "cell": "L14 a0.2",
+   "heldout_index": 160,
+   "lang": "FRENCH",
+   "p_fluent": 0.9982988238334656,
+   "p_broken": 4.443280374744063e-07,
+   "item": 64
+  },
+  {
+   "cell": "L18 a0.15",
+   "heldout_index": 80,
+   "lang": "FRENCH",
+   "p_fluent": 0.6791776418685913,
+   "p_broken": 1.5351652109529823e-06,
+   "item": 65
+  },
+  {
+   "cell": "L12 a0.2",
+   "heldout_index": 140,
+   "lang": "FRENCH",
+   "p_fluent": 0.9999982118606567,
+   "p_broken": 3.653475744158641e-08,
+   "item": 66
+  },
+  {
+   "cell": "L16 a0.15",
+   "heldout_index": 20,
+   "lang": "FRENCH",
+   "p_fluent": 0.9990885257720947,
+   "p_broken": 4.446795287549321e-07,
+   "item": 67
+  },
+  {
+   "cell": "L16 a0.15",
+   "heldout_index": 110,
+   "lang": "FRENCH",
+   "p_fluent": 0.10667882859706879,
+   "p_broken": 0.00011023097613360733,
+   "item": 68
+  },
+  {
+   "cell": "L22 a0.15",
+   "heldout_index": 110,
+   "lang": "FRENCH",
+   "p_fluent": 0.03731750324368477,
+   "p_broken": 0.00025144332903437316,
+   "item": 69
+  },
+  {
+   "cell": "L14 a0.2",
+   "heldout_index": 150,
+   "lang": "FRENCH",
+   "p_fluent": 0.9999784231185913,
+   "p_broken": 7.734254836577747e-08,
+   "item": 70
+  },
+  {
+   "cell": "L12 a0.2",
+   "heldout_index": 50,
+   "lang": "FRENCH",
+   "p_fluent": 0.9947798252105713,
+   "p_broken": 1.628829693345324e-07,
+   "item": 71
+  },
+  {
+   "cell": "L16 a0.15",
+   "heldout_index": 90,
+   "lang": "FRENCH",
+   "p_fluent": 0.14804700016975403,
+   "p_broken": 1.3235072628958733e-06,
+   "item": 72
+  },
+  {
+   "cell": "L18 a0.15",
+   "heldout_index": 50,
+   "lang": "FRENCH",
+   "p_fluent": 0.999796450138092,
+   "p_broken": 8.76246417647053e-08,
+   "item": 73
+  },
+  {
+   "cell": "L12 a0.2",
+   "heldout_index": 130,
+   "lang": "FRENCH",
+   "p_fluent": 0.9997039437294006,
+   "p_broken": 1.4445525664541492e-07,
+   "item": 74
+  },
+  {
+   "cell": "L16 a0.15",
+   "heldout_index": 70,
+   "lang": "FRENCH",
+   "p_fluent": 0.9998205304145813,
+   "p_broken": 3.652826308098156e-08,
+   "item": 75
+  },
+  {
+   "cell": "L18 a0.15",
+   "heldout_index": 60,
+   "lang": "FRENCH",
+   "p_fluent": 0.02930479869246483,
+   "p_broken": 0.00025353615637868643,
+   "item": 76
+  },
+  {
+   "cell": "L22 a0.15",
+   "heldout_index": 30,
+   "lang": "FRENCH",
+   "p_fluent": 0.9946156144142151,
+   "p_broken": 0.0013196364743635058,
+   "item": 77
+  },
+  {
+   "cell": "L18 a0.15",
+   "heldout_index": 0,
+   "lang": "FRENCH",
+   "p_fluent": 0.2450423687696457,
+   "p_broken": 0.0001740228181006387,
+   "item": 78
+  },
+  {
+   "cell": "L14 a0.2",
+   "heldout_index": 100,
+   "lang": "FRENCH",
+   "p_fluent": 0.1824249029159546,
+   "p_broken": 3.4524834973126417e-06,
+   "item": 79
+  },
+  {
+   "cell": "L22 a0.15",
+   "heldout_index": 160,
+   "lang": "FRENCH",
+   "p_fluent": 0.9963995218276978,
+   "p_broken": 6.9372372308862396e-06,
+   "item": 80
+  },
+  {
+   "cell": "L14 a0.2",
+   "heldout_index": 130,
+   "lang": "FRENCH",
+   "p_fluent": 0.9525718688964844,
+   "p_broken": 2.4398116238444345e-06,
+   "item": 81
+  },
+  {
+   "cell": "L12 a0.2",
+   "heldout_index": 190,
+   "lang": "FRENCH",
+   "p_fluent": 0.9986737966537476,
+   "p_broken": 1.208262574436958e-06,
+   "item": 82
+  },
+  {
+   "cell": "L16 a0.15",
+   "heldout_index": 0,
+   "lang": "FRENCH",
+   "p_fluent": 0.10645487159490585,
+   "p_broken": 0.0022094002924859524,
+   "item": 83
+  },
+  {
+   "cell": "L12 a0.2",
+   "heldout_index": 110,
+   "lang": "FRENCH",
+   "p_fluent": 0.7052022814750671,
+   "p_broken": 0.0008257069275714457,
+   "item": 84
+  },
+  {
+   "cell": "L18 a0.15",
+   "heldout_index": 90,
+   "lang": "FRENCH",
+   "p_fluent": 0.4999871253967285,
+   "p_broken": 2.5721768906805664e-05,
+   "item": 85
+  },
+  {
+   "cell": "L12 a0.2",
+   "heldout_index": 160,
+   "lang": "FRENCH",
+   "p_fluent": 0.9999990463256836,
+   "p_broken": 4.944445297638822e-09,
+   "item": 86
+  },
+  {
+   "cell": "L22 a0.15",
+   "heldout_index": 180,
+   "lang": "SPANISH",
+   "p_fluent": 0.9971989393234253,
+   "p_broken": 9.903376962938637e-08,
+   "item": 87
+  },
+  {
+   "cell": "L14 a0.2",
+   "heldout_index": 20,
+   "lang": "FRENCH",
+   "p_fluent": 0.9465929269790649,
+   "p_broken": 3.997321073256899e-06,
+   "item": 88
+  },
+  {
+   "cell": "L18 a0.15",
+   "heldout_index": 150,
+   "lang": "FRENCH",
+   "p_fluent": 0.9626716375350952,
+   "p_broken": 1.495510673521494e-06,
+   "item": 89
+  },
+  {
+   "cell": "L12 a0.2",
+   "heldout_index": 10,
+   "lang": "FRENCH",
+   "p_fluent": 0.24508459866046906,
+   "p_broken": 1.7063537143258145e-06,
+   "item": 90
+  },
+  {
+   "cell": "L22 a0.15",
+   "heldout_index": 70,
+   "lang": "FRENCH",
+   "p_fluent": 0.9324528574943542,
+   "p_broken": 4.702804403677874e-07,
+   "item": 91
+  },
+  {
+   "cell": "L16 a0.15",
+   "heldout_index": 10,
+   "lang": "FRENCH",
+   "p_fluent": 0.9626657962799072,
+   "p_broken": 7.5947828008793294e-06,
+   "item": 92
+  },
+  {
+   "cell": "L22 a0.15",
+   "heldout_index": 80,
+   "lang": "FRENCH",
+   "p_fluent": 0.9978169202804565,
+   "p_broken": 3.4587603181535087e-07,
+   "item": 93
+  },
+  {
+   "cell": "L16 a0.15",
+   "heldout_index": 180,
+   "lang": "SPANISH",
+   "p_fluent": 0.9902912974357605,
+   "p_broken": 2.3592399145400123e-07,
+   "item": 94
+  },
+  {
+   "cell": "L22 a0.15",
+   "heldout_index": 40,
+   "lang": "FRENCH",
+   "p_fluent": 0.5926634073257446,
+   "p_broken": 5.298278665577527e-06,
+   "item": 95
+  },
+  {
+   "cell": "L14 a0.2",
+   "heldout_index": 50,
+   "lang": "FRENCH",
+   "p_fluent": 0.8519517779350281,
+   "p_broken": 1.1679910585371545e-06,
+   "item": 96
+  },
+  {
+   "cell": "L12 a0.2",
+   "heldout_index": 70,
+   "lang": "FRENCH",
+   "p_fluent": 0.20181280374526978,
+   "p_broken": 2.044382654275978e-06,
+   "item": 97
+  },
+  {
+   "cell": "L14 a0.2",
+   "heldout_index": 40,
+   "lang": "FRENCH",
+   "p_fluent": 0.9626593589782715,
+   "p_broken": 1.4188827663019765e-05,
+   "item": 98
+  },
+  {
+   "cell": "L18 a0.15",
+   "heldout_index": 140,
+   "lang": "FRENCH",
+   "p_fluent": 0.9999984502792358,
+   "p_broken": 2.5109951451440793e-08,
+   "item": 99
+  },
+  {
+   "cell": "L12 a0.2",
+   "heldout_index": 0,
+   "lang": "FRENCH",
+   "p_fluent": 0.9578986763954163,
+   "p_broken": 1.411865832778858e-05,
+   "item": 100
+  }
+ ]
+}
