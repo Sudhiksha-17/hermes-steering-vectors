@@ -23,6 +23,7 @@ EXPS = {
     "E1": [("italian", 12, 0.3, "rung4"), ("italian", 18, 0.15, "rung4"),
            ("spanish", 12, 0.3, "rung4"), ("spanish", 18, 0.15, "rung4")],
     "P14S1": [("german", 18, 0.2, "rung4")],      # Phase 14 step 1: German at its training cell (French: E2's L18 a0.2)
+    "P14N": [("french", 18, 0.2, "rung4"), ("german", 18, 0.2, "rung4")],   # Phase 14 step 2: naming, retrained T
 }
 BACKUP = Path("/workspace/phase13_backup")
 STATE_DET = {}
@@ -74,7 +75,11 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--exp", required=True, choices=sorted(EXPS))
     ap.add_argument("--run", default=None)
+    ap.add_argument("--lora", default=None, help="T checkpoint (default: Phase 5 step 200)")
     args = ap.parse_args()
+    global LORA
+    if args.lora:
+        LORA = Path(args.lora)
     cells = EXPS[args.exp]
     stamp = datetime.now(timezone.utc).strftime("%Y%m%d_%H%M%S")
     out = P3.RUNS / (args.run or f"phase13_{args.exp}_{stamp}")
