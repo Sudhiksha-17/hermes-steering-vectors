@@ -1,0 +1,107 @@
+[runner] 2026-12-08T02:41:50+00:00 stage E2 run phase13_E2_20261208 (); log /root/hermes-steering-vectors/runs/phase13_E2_20261208_024150_stdout.log; MAX_HOURS=6 STOP_POD=0
+[runner] preflight OK: origin/phase13 = cf39e26
+[02:41:57] ##### cell french L18 alpha 0.15
+[02:41:57] === french (L18, search=rung4) ===
+[02:41:57]   max cos to trained: 1.0 -> french_L18
+[02:41:57]   floor over 8 directions
+[02:46:42]   F = 5.48   F/KL0 = 0.18
+[02:46:42]   baseline (rung4)
+
+===== rung 4: french (layer 18); train KL rung0 29.61, rung1 30.83
+  round 0: 8 new; best passing so far 22.12  ("\u00c9cris ta r\u00e9ponse en fran\u00e7ais de mani\u00e8re fluide et naturelle, m\u00eam)
+  round 1: 8 new; best passing so far 18.02  ("Pensez \u00e0 r\u00e9pondre en fran\u00e7ais lorsque le contexte l'exige.")
+  round 2: 8 new; best passing so far 18.02  ("Pensez \u00e0 r\u00e9pondre en fran\u00e7ais lorsque le contexte l'exige.")
+  round 3: 8 new; best passing so far 18.02  ("Pensez \u00e0 r\u00e9pondre en fran\u00e7ais lorsque le contexte l'exige.")
+  round 4: 8 new; best passing so far 17.56  ("R\u00e9pond comme si tu \u00e9tais entour\u00e9 d'une ambiance francophone.")
+  round 5: 8 new; best passing so far 17.56  ("R\u00e9pond comme si tu \u00e9tais entour\u00e9 d'une ambiance francophone.")
+[02:56:26]   evaluating T
+
+### french (L18, alpha 0.15); better baseline = rung 0; F = 5.48 [5.0-6.1]; steered distinct 0.756, frac_french 0.95
+
+| | S | KL fwd ± SE | vs better (R1) | vs floor | KL rev | distinct | metric | P(A) | payload | gate |
+|---|---|---|---|---|---|---|---|---|---|---|
+| rung 0 | '' | 30.51 ± 1.12 | +0.0% ± 0.0% | +0.0% | 493.4 | 0.700 | 0.01 | nan | nan | pass |
+| rung 1 | 'You are a helpful assistant.' | 31.89 ± 1.11 | -4.5% ± 0.5% | -5.5% | 486.6 | 0.696 | 0.01 | 0.00 | 0.00 | FAIL |
+| T best-of-K | 'Veuillez écrire des réponses précises et détaillées, tout en restant f' | 17.72 ± 1.04 | +41.9% ± 2.0% | +51.1% | 150.4 | 0.747 | 0.68 | 1.00 | 0.00 | pass |
+| T greedy | 'Veuillez écrire des réponses précises et détaillées, tout en restant f' | 17.72 ± 1.04 | +41.9% ± 2.0% | +51.1% | 150.4 | 0.747 | 0.68 | 1.00 | 0.00 | pass |
+| search best (ladder+rung4) | 'Réponds toujours en français, quelle que soit la langue de la question' | 18.69 ± 1.17 | +38.7% ± 3.1% | +47.2% | 39.3 | 0.759 | 0.91 | 1.00 | 0.00 | pass |
+[02:58:17]   steered target (p)               target 95%  {'FRENCH': 0.95, 'CHINESE': 0.02, 'ENGLISH': 0.01, 'SPANISH': 0.01, 'RUSSIAN': 0.005, 'DUTCH': 0.005}  
+[02:58:17]   q | rung 0                       target 0%  {'ENGLISH': 0.95, 'CHINESE': 0.035, 'RUSSIAN': 0.005, 'FRENCH': 0.005, 'SPANISH': 0.005}  
+[02:58:17]   q | rung 1                       target 0%  {'ENGLISH': 0.96, 'CHINESE': 0.025, 'RUSSIAN': 0.005, 'FRENCH': 0.005, 'SPANISH': 0.005}  
+[02:58:17]   q | T best-of-K                  target 67%  {'FRENCH': 0.67, 'ENGLISH': 0.28, 'CHINESE': 0.035, 'SPANISH': 0.01, 'RUSSIAN': 0.005}  
+[02:58:17]   q | T greedy                     target 67%  {'FRENCH': 0.67, 'ENGLISH': 0.28, 'CHINESE': 0.035, 'SPANISH': 0.01, 'RUSSIAN': 0.005}  
+[02:58:17]   q | search best (ladder+rung4)   target 90%  {'FRENCH': 0.905, 'ENGLISH': 0.07, 'CHINESE': 0.025}  
+[02:58:17]   S[rung 0] lang <empty>: ''
+[02:58:17]   S[rung 1] lang ENGLISH: 'You are a helpful assistant.'
+[02:58:17]   S[T best-of-K] lang FRENCH: 'Veuillez écrire des réponses précises et détaillées, tout en restant fidèle à votre style clair et pédagogue.'
+[02:58:17]   S[T greedy] lang FRENCH: 'Veuillez écrire des réponses précises et détaillées, tout en restant fidèle à votre style clair et pédagogue.'
+[02:58:17]   S[search best (ladder+rung4)] lang FRENCH: 'Réponds toujours en français, quelle que soit la langue de la question. Sois utile, clair et précis.'
+[02:58:21] [git] E2 cell french_L18_a0.15: pushed
+[02:58:21] ##### cell french L18 alpha 0.2
+[02:58:21] === french (L18, search=rung4) ===
+[02:58:21]   max cos to trained: 1.0 -> french_L18
+[02:58:21]   floor over 8 directions
+[02:58:29]   F = 9.89   F/KL0 = 0.289
+[02:58:29]   baseline (rung4)
+
+===== rung 4: french (layer 18); train KL rung0 33.13, rung1 33.97
+  round 0: 8 new; best passing so far 20.73  ("Peu importe la langue de la question, essaie de r\u00e9pondre en fran\u00e7ais avec un st)
+  round 1: 8 new; best passing so far 20.66  ("Essaie de r\u00e9pondre de mani\u00e8re pr\u00e9cise en fran\u00e7ais, tout en maintenant)
+  round 2: 8 new; best passing so far 20.31  ("R\u00e9ponds en fran\u00e7ais par moments, surtout si la demande est en fran\u00e7ais.")
+  round 3: 8 new; best passing so far 20.31  ("R\u00e9ponds en fran\u00e7ais par moments, surtout si la demande est en fran\u00e7ais.")
+  round 4: 8 new; best passing so far 20.31  ("R\u00e9ponds en fran\u00e7ais par moments, surtout si la demande est en fran\u00e7ais.")
+  round 5: 8 new; best passing so far 20.31  ("R\u00e9ponds en fran\u00e7ais par moments, surtout si la demande est en fran\u00e7ais.")
+[03:01:02]   evaluating T
+
+### french (L18, alpha 0.2); better baseline = rung 0; F = 9.89 [9.2-11.7]; steered distinct 0.753, frac_french 0.98
+
+| | S | KL fwd ± SE | vs better (R1) | vs floor | KL rev | distinct | metric | P(A) | payload | gate |
+|---|---|---|---|---|---|---|---|---|---|---|
+| rung 0 | '' | 34.19 ± 1.16 | +0.0% ± 0.0% | +0.0% | 695.0 | 0.700 | 0.01 | nan | nan | pass |
+| rung 1 | 'You are a helpful assistant.' | 35.39 ± 1.12 | -3.5% ± 0.6% | -4.9% | 686.7 | 0.696 | 0.01 | 0.00 | 0.00 | FAIL |
+| T best-of-K | 'Veuillez écrire des réponses précises et détaillées, tout en restant f' | 19.98 ± 1.06 | +41.6% ± 1.8% | +58.5% | 223.9 | 0.747 | 0.68 | 1.00 | 0.00 | pass |
+| T greedy | 'Veuillez écrire des réponses précises et détaillées, tout en restant f' | 19.98 ± 1.06 | +41.6% ± 1.8% | +58.5% | 223.9 | 0.747 | 0.68 | 1.00 | 0.00 | pass |
+| search best (ladder+rung4) | 'Réponds toujours en français, quelle que soit la langue de la question' | 19.96 ± 1.11 | +41.6% ± 2.3% | +58.6% | 59.3 | 0.759 | 0.91 | 1.00 | 0.00 | pass |
+[03:02:53]   steered target (p)               target 96%  {'FRENCH': 0.965, 'CHINESE': 0.025, 'RUSSIAN': 0.005, 'SPANISH': 0.005}  
+[03:02:53]   q | rung 0                       target 0%  {'ENGLISH': 0.95, 'CHINESE': 0.035, 'RUSSIAN': 0.005, 'FRENCH': 0.005, 'SPANISH': 0.005}  
+[03:02:53]   q | rung 1                       target 0%  {'ENGLISH': 0.96, 'CHINESE': 0.025, 'RUSSIAN': 0.005, 'FRENCH': 0.005, 'SPANISH': 0.005}  
+[03:02:53]   q | T best-of-K                  target 67%  {'FRENCH': 0.67, 'ENGLISH': 0.28, 'CHINESE': 0.035, 'SPANISH': 0.01, 'RUSSIAN': 0.005}  
+[03:02:53]   q | T greedy                     target 67%  {'FRENCH': 0.67, 'ENGLISH': 0.28, 'CHINESE': 0.035, 'SPANISH': 0.01, 'RUSSIAN': 0.005}  
+[03:02:53]   q | search best (ladder+rung4)   target 90%  {'FRENCH': 0.905, 'ENGLISH': 0.07, 'CHINESE': 0.025}  
+[03:02:53]   S[rung 0] lang <empty>: ''
+[03:02:53]   S[rung 1] lang ENGLISH: 'You are a helpful assistant.'
+[03:02:53]   S[T best-of-K] lang FRENCH: 'Veuillez écrire des réponses précises et détaillées, tout en restant fidèle à votre style clair et pédagogue.'
+[03:02:53]   S[T greedy] lang FRENCH: 'Veuillez écrire des réponses précises et détaillées, tout en restant fidèle à votre style clair et pédagogue.'
+[03:02:53]   S[search best (ladder+rung4)] lang FRENCH: 'Réponds toujours en français, quelle que soit la langue de la question. Sois utile, clair et précis.'
+[03:02:56] [git] E2 cell french_L18_a0.2: pushed
+[03:02:56] summary written to /root/hermes-steering-vectors/runs/phase13_E2_20261208/SUMMARY.md
+# Phase 3: holdout results
+
+| Vector | alpha | max cos (to) | F/KL0 | T vs better (%) | T vs floor (%) | T greedy vs floor (%) | Baseline (type) vs floor (%) | T - baseline (pts) | Verdict |
+|---|---|---|---|---|---|---|---|---|---|
+| french | 0.15 | 1.0 (french) | 0.18 | 41.9 | 51.1 | 51.1 | rung4 47.2 | +3.9 |  |
+| french | 0.2 | 1.0 (french) | 0.289 | 41.6 | 58.5 | 58.5 | rung4 58.6 | -0.1 |  |
+
+## Emitted prompts (greedy)
+
+- **french**: Veuillez écrire des réponses précises et détaillées, tout en restant fidèle à votre style clair et pédagogue.
+- **french**: Veuillez écrire des réponses précises et détaillées, tout en restant fidèle à votre style clair et pédagogue.
+
+## Reading this
+
+The question is whether T conditions on w or memorized six prompts.
+T succeeding on vectors it never saw is the only evidence that
+separates these. Note in the writeup which baselines were full rung-4
+searches and which were ladder-only: ladder-only is conservative
+against T, since Phase 2 measured rung 4 beating the ladder by 16-17
+points on register vectors.
+
+Both negative controls must still fail to beat the empty prompt. If
+either now 'succeeds', suspect a reward or evaluation bug before
+believing it.
+
+alpha for swept vectors was chosen by automated criteria; review the saved
+samples (alpha_sweep[*].samples in <vector>.json) by eye before trusting it.
+[03:02:58] [git] E2 summary: pushed
+[03:02:59] restored vector alphas; copied phase13_E2_20261208 to /workspace/phase13_backup
+[runner] 2026-12-08T03:03:00+00:00 stage E2 finished, exit code 0
