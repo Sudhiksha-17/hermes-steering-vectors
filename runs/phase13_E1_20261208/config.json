@@ -1,0 +1,44 @@
+{
+ "exp": "E1",
+ "lora": "/workspace/phase5_ckpt/phase5_train_20261202_224447/lora_step200",
+ "cells": [
+  [
+   "italian",
+   12,
+   0.3,
+   "rung4"
+  ],
+  [
+   "italian",
+   18,
+   0.15,
+   "rung4"
+  ],
+  [
+   "spanish",
+   12,
+   0.3,
+   "rung4"
+  ],
+  [
+   "spanish",
+   18,
+   0.15,
+   "rung4"
+  ]
+ ],
+ "rung4_default": [
+  "/root/hermes-steering-vectors/runs/phase1b_rung4_20261123_001216.json",
+  "/root/hermes-steering-vectors/runs/phase1b_rung4_20261123_023404.json"
+ ],
+ "n_floor_dirs": 8,
+ "heldout": [
+  0,
+  200
+ ],
+ "select": [
+  64,
+  192
+ ],
+ "max_new": 128
+}
