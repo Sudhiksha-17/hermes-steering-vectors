@@ -8,3 +8,4 @@
 - 2026-12-09 02:21 training done: runs/phase2_train_20261209_003316_p14ref, final /workspace/phase14_ckpt/phase2_train_20261209_003316_p14ref/lora_step200
 - 2026-12-09 02:56 stage ref runner exit 0 (COMPLETE)
 - 2026-12-09 02:56 chain: step 3 started (Japanese-only T, L18 alpha 0.2 fixed, gate v1)
+- 2026-12-09 04:27 chain: finished, exit 0 (COMPLETE)
