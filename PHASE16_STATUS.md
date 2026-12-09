@@ -30,3 +30,4 @@
 - 2026-12-09 23:08 arm bases1: started (training)
 - 2026-12-09 23:35 arm bases1: training done: runs/phase2_train_20261209_231329_p16bases1
 - 2026-12-09 23:35 arm bases1: drift check passed
+- 2026-12-09 23:48 arm bases1: checkpoint 200 evaluated
