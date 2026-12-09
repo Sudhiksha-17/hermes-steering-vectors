@@ -17,3 +17,4 @@
 - 2026-12-09 20:16 arm base: training done: runs/phase2_train_20261209_195350_p16base
 - 2026-12-09 20:16 arm base: drift check passed
 - 2026-12-09 20:32 arm base: checkpoint 50 evaluated
+- 2026-12-09 20:46 arm base: checkpoint 100 evaluated

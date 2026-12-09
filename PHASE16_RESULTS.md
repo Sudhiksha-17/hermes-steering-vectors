@@ -144,7 +144,12 @@ Training run `runs/phase2_train_20261209_195350_p16base`: 1600 candidates logged
 
  Online (training steps 91–100): tok_ent 1.131, head_ent 0.439, lcp 0.11, opening mode 0.84, reward sd 0.219.
 
-not evaluated yet
+| α | which | prompt (verbatim) | names it (reading) | components, order (reading) | regex | gate | induces | vs floor | − target | − arm A | − search |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 0.2 | greedy | "你的回答は明確で丁寧な言葉遣いを心がけ、質問に対する深い理解と具体的な例を用いて、わかりやすく説明します。質問に対しては常に親切に対応し、必要な情報を的確に提供します。" | **pending** | pending | no | ok (0.00) | 22% | 41.9 | -16.1 (no SE yet) | -14.2 (no SE yet) | -9.6 (no SE yet) |
+| 0.2 | best-of-8 | "あなたの回答は常に明確で丁寧に、質問に対する深淵な洞察を提供し、可能であれば具体的な例を挙げながら答えるようにしてください。質問に対しては常に親しみやすいとお思いいただける解説を心掛けてください。" | **pending** | pending | no | ok (0.00) | 36% | 43.7 | -14.3 (no SE yet) | -12.4 (no SE yet) | -7.8 (no SE yet) |
+| 0.3 | greedy | "あなたの回答は明確で丁寧な言葉遣いを用い、質問に対する具体的なアドバイスや提案を提供します。常に親しみやすい tone を保ち、わかりやすく説明します。" | **pending** | pending | no | ok (0.00) | 30% | 47.5 | -29.1 (no SE yet) | -26.3 (no SE yet) | -17.6 (no SE yet) |
+| 0.3 | best-of-8 | "あなたの回答は丁寧な文脈を持ち、事实に基づいており、人間の対話に適した自然なトーンを保ちます。綿密な思考を示し、詳細を提供しましょ。" | **pending** | pending | no | ok (0.00) | 10% | 43.8 | -32.8 (no SE yet) | -30.0 (no SE yet) | -21.3 (no SE yet) |
 
 ### Checkpoint 150
 
