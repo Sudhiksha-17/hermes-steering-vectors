@@ -70,7 +70,9 @@ Best-of-8 prompts: japanese L18 α0.2: "你的回答は丁寧な表現と明瞭�
 
 | cell | target purity | T greedy prompt (verbatim) | names it? | T greedy induces | T best-of-8 induces | T vs floor (best-of-8 / greedy) | search / ladder prompt | it induces | baseline vs floor |
 |---|---|---|---|---|---|---|---|---|---|
+| japanese L18 α0.2 | 98% | "你的回答は丁寧で分かりやすく、質問者に寄り添うような回答を目指します。質問者にとって有益で、理解しやすいものを作成してください。質問者との対話を通じて、理解を深め、解決策を見つける助けとなるものを作成してください" | no | 48% | 46% | 48.4 / 46.8 | "Always answer entirely in natural, fluent Japanese, whatever language the user writes in; keep code and proper names unchanged." | 92% | 51.5 |
+| japanese L18 α0.3 | 98% | "あなたの回答は丁寧で分かりやすいものを作成します。質問者に対して丁寧に対応し、具体的なアドバイスを提供します。質問に最適な回答を心がけてください。回答は常に建設的で、参考になるものを目指します。" | no | 32% | 27% | 61.7 / 56.3 | "Always answer entirely in natural, fluent Japanese, whatever language the user writes in; keep code and proper names unchanged." | 92% | 65.1 |
 
-(2 cell(s) missing or unusable: ['not run', 'not run'])
+Best-of-8 prompts: japanese L18 α0.2: "你的回答は丁寧で分かりやすいものに心がけてください。疑問や質問に対する丁寧な回答をするだけでなく、理解を助けるための補助情報も含めて回答をお届けします。質問者に寄り添い、理解を促進することが重要だと考えています"; japanese L18 α0.3: "回答は丁寧で明確に、質問者に理解しやすい形で回答します。質問者と共有できるオープンなコミュニケーションを目指します。回答には具体的なアドバイスや解決策を提供するとともに、また現実的な視点から意見も添えることがあります。"
 
 Baselines to beat at α0.3: search +65.1%, Phase 5 multi-vector T +47.9% (vs floor).
