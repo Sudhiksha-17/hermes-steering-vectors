@@ -1,0 +1,1 @@
+- 2026-12-09 17:37 setup: snapshots relinked; retrospective collapse probe done (PHASE16_COLLAPSE.md); prediction written. Push blocked: /workspace/.git-credentials is empty.
