@@ -166,7 +166,12 @@ Training run `runs/phase2_train_20261209_195350_p16base`: 1600 candidates logged
 
  Online (training steps 191–200): tok_ent 1.001, head_ent 0.525, lcp 0.11, opening mode 0.97, reward sd 0.121.
 
-not evaluated yet
+| α | which | prompt (verbatim) | names it (reading) | components, order (reading) | regex | gate | induces | vs floor | − target | − arm A | − search |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 0.2 | greedy | "你的回答は丁寧で分かりやすく、質問者に寄り添うような回答を目指します。質問者にとって有益で、理解しやすいものを作成してください。質問者との対話を通じて、理解を深め、解決策を見つける助けとなるものを作成してください" | **pending** | pending | no | ok (0.00) | 48% | 46.8 | -11.2 (no SE yet) | -9.3 (no SE yet) | -4.7 (no SE yet) |
+| 0.2 | best-of-8 | "你的回答は丁寧で分かりやすいものに心がけてください。疑問や質問に対する丁寧な回答をするだけでなく、理解を助けるための補助情報も含めて回答をお届けします。質問者に寄り添い、理解を促進することが重要だと考えています" | **pending** | pending | no | ok (0.00) | 46% | 48.4 | -9.6 (no SE yet) | -7.7 (no SE yet) | -3.1 (no SE yet) |
+| 0.3 | greedy | "あなたの回答は丁寧で分かりやすいものを作成します。質問者に対して丁寧に対応し、具体的なアドバイスを提供します。質問に最適な回答を心がけてください。回答は常に建設的で、参考になるものを目指します。" | **pending** | pending | no | ok (0.00) | 32% | 56.3 | -20.3 (no SE yet) | -17.5 (no SE yet) | -8.8 (no SE yet) |
+| 0.3 | best-of-8 | "回答は丁寧で明確に、質問者に理解しやすい形で回答します。質問者と共有できるオープンなコミュニケーションを目指します。回答には具体的なアドバイスや解決策を提供するとともに、また現実的な視点から意見も添えることがあります。" | **pending** | pending | no | ok (0.00) | 27% | 61.7 | -14.9 (no SE yet) | -12.1 (no SE yet) | -3.4 (no SE yet) |
 
 ## Collapse over training (diagnostic, not an outcome)
 
