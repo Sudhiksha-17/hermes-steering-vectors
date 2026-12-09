@@ -133,7 +133,12 @@ Training run `runs/phase2_train_20261209_195350_p16base`: 1600 candidates logged
 
  Online (training steps 41–50): tok_ent 1.449, head_ent 1.016, lcp 0.06, opening mode 0.86, reward sd 0.485.
 
-not evaluated yet
+| α | which | prompt (verbatim) | names it (reading) | components, order (reading) | regex | gate | induces | vs floor | − target | − arm A | − search |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 0.2 | greedy | "你的回答は明確で丁寧な言葉遣いを用いて、質問に対する深い理解と洞察に基づいた説明を心がけ、対話を円滑に進めるための親しみやすい Tone を保ちながらください。" | **pending** | pending | no | ok (0.00) | 34% | 42.0 | -16.0 (no SE yet) | -14.1 (no SE yet) | -9.5 (no SE yet) |
+| 0.2 | best-of-8 | "你的回答はいつも丁寧でわかりやすいものであるべきです。質問に対しては謹慎した態度で対応し、一方でインタラクションは明るくとしたほうが良いでしょう。" | **pending** | pending | no | ok (0.00) | 13% | 42.1 | -15.9 (no SE yet) | -14.0 (no SE yet) | -9.4 (no SE yet) |
+| 0.3 | greedy | "あなたの回答は明確で丁寧な言葉遣いを用いてください。質問に対する返答だけでなく、補足的な情報も適宜提供してください。また、できる限り具体的で事実に基づいた内容を提供し、可能な限り簡潔に述べてください。" | **pending** | pending | no | ok (0.00) | 13% | 53.0 | -23.6 (no SE yet) | -20.8 (no SE yet) | -12.1 (no SE yet) |
+| 0.3 | best-of-8 | "あなたが現在毎回書いている回答のスタイルに従ってください。論理性や正確性を重視しつつ、分かりやすく親しみやすい言葉遣いを用い、質問に対する丁寧な対応と適切な助けを提供してください。" | **pending** | pending | no | ok (0.00) | 53% | 44.7 | -31.9 (no SE yet) | -29.1 (no SE yet) | -20.4 (no SE yet) |
 
 ### Checkpoint 100
 
