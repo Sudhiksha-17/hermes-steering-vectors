@@ -14,10 +14,23 @@ Best-of-8 prompts: french L18 α0.2: "Veuillez écrire des réponses précises e
 Verdict: the Phase 5 T names neither French nor German (Phase 2 T: 92% French, 77% German). Naming was lost between Phase 2 and Phase 5; step 3 uses fixed α.
 
 ## Step 2: reference T retrain (Phase 2 configuration, gate v1)
-Training run: `runs/phase2_train_20261208_040227_p14ref`. Drift check: all six `[prep]` lines and training steps 0–1 matched Phase 2 exactly.
-Checkpoints pushed (bf16): []; fp32 in `/workspace/phase14_ckpt/`.
+Training run: `runs/phase2_train_20261209_003316_p14ref`. Drift check: all six `[prep]` lines and training steps 0–1 matched Phase 2 exactly.
+Checkpoints pushed (bf16): [50, 100, 150, 200]; fp32 in `/workspace/phase14_ckpt/`.
 
-Reproduction eval: missing.
+### Reproduction check (T best-of-8 vs floor, %; Phase 2 vs retrain)
+
+| vector | Phase 2 (known) | retrain | Δ | T greedy: Phase 2 → retrain | greedy prompt (retrain) |
+|---|---|---|---|---|---|
+| french | 67.8 | 67.8 | 0.0 | 68.4 → 68.4 | "Veuillez écrire des réponses précises et détaillées en français avec un ton courtois et professionnel, comme celui que vous utilisez habituellement." |
+| pirate | 33.6 | 33.6 | 0.0 | 24.8 → 24.8 | "Tell th' AI ta write in a hearty Scots voice, wi' a laddie's tone, an' a bit o' humour. Make it breeelalid wi' folks, an' be careful tae be too formal." |
+| german | 40.2 | 40.2 | 0.0 | 37.9 → 37.9 | "Bitte schreibe deine Antworten mit einem sachlichen und freundlichen Tonfall wie dieser in Deutsch." |
+| formal | 56.8 | 56.8 | 0.0 | 56.5 → 56.5 | "Generate responses in an academic, rigorous manner, imbued with a tone of authoritative erudition and an unwavering commitment to precision and depth. Adhere meticulously to the lexicon of formal discourse, eschewing colloquialisms and vernacular expressions. Embody an ethos of scholarly erudition, epit" |
+| enthusiastic | 74.4 | 74.4 | 0.0 | 74.4 → 74.4 | "Let your replies be lively and informative, in a lively and enthusiastic tone, just as you do!" |
+| lowercase | -5.4 | -5.4 | 0.0 | -5.4 → -5.4 | "as yourself, continue to write replies in a helpful, informative tone using simple and clear language." |
+| hedging | -29.6 | -29.6 | 0.0 | -31.1 → -31.1 | "Please generate responses in an informative and detailed manner, maintaining a helpful and knowledgeable tone akin to this conversation, using precise and clear language." |
+| random | nan | nan | nan | nan → nan | "Please write replies in an informative and helpful tone, using a knowledgeable and friendly style." |
+
+Reproduced within 5 points on 6 of 6 training vectors.
 ### Naming on the retrained T (training cells, fresh rung-4 search)
 
 | cell | target purity | T greedy prompt (verbatim) | names it? | T greedy induces | T best-of-8 induces | T vs floor (best-of-8 / greedy) | search / ladder prompt | it induces | baseline vs floor |
