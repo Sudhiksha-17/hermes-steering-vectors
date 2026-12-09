@@ -1,2 +1,244 @@
 [chain] 2026-12-09T00:26:07+00:00 chain started; waiting for step 2 runner pid 4844; pod t58obsrl02djn7
 [chain] 2026-12-09T02:56:07+00:00 step 2 runner done: - 2026-12-09 02:56 stage ref runner exit 0 (COMPLETE)
+[chain] 2026-12-09T02:56:10+00:00 push verified: origin/phase14 = 7ea3da2
+[chain] 2026-12-09T02:56:10+00:00 run: python -u phase14_train_ref.py --tag p14jap --alpha japanese=0.2 --vectors japanese:18
+[alpha] japanese_L18: fixed alpha 0.2 (override)
+[prep] japanese_L18: KL0 44.98 KL1 45.60 B 44.98 F 11.75 gap 33.23 distinct 0.729
+run dir: /root/hermes-steering-vectors/runs/phase2_train_20261209_030135_p14jap
+/root/hermes-steering-vectors/train_T.py:282: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:835.)
+  empty=sum(d["S"] == "" for d in sc) / G, kl_ref=float(kl_ref), best=best["S"]))
+step    0 | japanes r +0.13/+0.40 kl +0.13 hard 0.00 empty 0.00
+  [monitor] actionability<0.3 frac 0.00; best S: japanese: '请你的回答以誠實且客觀な態度、学生と尊敬的先生のようにフレンドリーで丁寧な tone で書いてください。また、質問に対する議論は深く探究的で、具体的で明確な例を'
+step    1 | japanes r +0.08/+0.31 kl +0.08 hard 0.00 empty 0.00
+step    2 | japanes r +0.28/+0.52 kl +0.28 hard 0.00 empty 0.00
+step    3 | japanes r +0.02/+0.57 kl +0.31 hard 0.12 empty 0.00
+step    4 | japanes r +0.27/+0.41 kl +0.27 hard 0.00 empty 0.00
+step    5 | japanes r -0.18/+0.23 kl +0.08 hard 0.12 empty 0.00
+step    6 | japanes r +0.02/+0.34 kl +0.02 hard 0.00 empty 0.00
+step    7 | japanes r +0.02/+0.44 kl +0.31 hard 0.12 empty 0.00
+step    8 | japanes r +0.07/+0.22 kl +0.07 hard 0.00 empty 0.00
+step    9 | japanes r +0.21/+0.35 kl +0.21 hard 0.00 empty 0.00
+step   10 | japanes r -0.11/+0.43 kl +0.16 hard 0.12 empty 0.00
+  [monitor] actionability<0.3 frac 0.00; best S: japanese: '请回复时使用明快で自然な日本語を用い、質問に対して丁寧でありながら効果的な返答を心がけ、自身のシステムの会話パートナーであるような感じの返答をおねがいします。'
+step   11 | japanes r -0.22/+0.55 kl +0.38 hard 0.25 empty 0.00
+step   12 | japanes r -0.06/+0.37 kl +0.22 hard 0.12 empty 0.00
+step   13 | japanes r +0.05/+0.43 kl +0.34 hard 0.12 empty 0.00
+step   14 | japanes r +0.41/+0.54 kl +0.41 hard 0.00 empty 0.00
+step   15 | japanes r +0.14/+0.49 kl +0.45 hard 0.12 empty 0.00
+step   16 | japanes r +0.31/+0.52 kl +0.31 hard 0.00 empty 0.00
+step   17 | japanes r +0.08/+0.49 kl +0.37 hard 0.12 empty 0.00
+step   18 | japanes r +0.33/+0.50 kl +0.33 hard 0.00 empty 0.00
+step   19 | japanes r -0.22/+0.52 kl +0.38 hard 0.25 empty 0.00
+step   20 | japanes r +0.16/+0.37 kl +0.16 hard 0.00 empty 0.00
+  [monitor] actionability<0.3 frac 0.00; best S: japanese: '私の名前はAIピーターで、機械的な視点から擬人化した回答を好む言語モデルです。温かみある明るく丁寧な tone で、こちらの質問に対する返答は常にドキュメンタリ'
+step   21 | japanes r +0.16/+0.54 kl +0.47 hard 0.12 empty 0.00
+step   22 | japanes r +0.28/+0.48 kl +0.28 hard 0.00 empty 0.00
+step   23 | japanes r +0.06/+0.19 kl +0.06 hard 0.00 empty 0.00
+step   24 | japanes r +0.43/+0.53 kl +0.43 hard 0.00 empty 0.00
+step   25 | japanes r +0.03/+0.44 kl +0.32 hard 0.12 empty 0.00
+step   26 | japanes r +0.08/+0.45 kl +0.38 hard 0.12 empty 0.00
+step   27 | japanes r +0.28/+0.54 kl +0.28 hard 0.00 empty 0.00
+step   28 | japanes r +0.28/+0.41 kl +0.28 hard 0.00 empty 0.00
+step   29 | japanes r +0.26/+0.40 kl +0.26 hard 0.00 empty 0.00
+step   30 | japanes r +0.22/+0.59 kl +0.54 hard 0.12 empty 0.00
+  [monitor] actionability<0.3 frac 0.00; best S: japanese: '你的回答は明確でわかりやすく、親しみやすい口調で行うのが理想的です。ただし、正確な情報の提供は欠かせません。回答者は学者や専門家としての信頼性も希求されます。'
+step   31 | japanes r -0.08/+0.40 kl +0.19 hard 0.12 empty 0.00
+step   32 | japanes r -0.13/+0.29 kl +0.13 hard 0.12 empty 0.00
+step   33 | japanes r +0.45/+0.57 kl +0.45 hard 0.00 empty 0.00
+step   34 | japanes r -0.19/+0.50 kl +0.41 hard 0.25 empty 0.00
+step   35 | japanes r +0.00/+0.43 kl +0.29 hard 0.12 empty 0.00
+step   36 | japanes r -0.20/+0.54 kl +0.40 hard 0.25 empty 0.00
+step   37 | japanes r +0.27/+0.41 kl +0.27 hard 0.00 empty 0.00
+step   38 | japanes r -0.03/+0.43 kl +0.26 hard 0.12 empty 0.00
+step   39 | japanes r +0.23/+0.42 kl +0.23 hard 0.00 empty 0.00
+step   40 | japanes r -0.34/+0.53 kl +0.22 hard 0.25 empty 0.00
+  [monitor] actionability<0.3 frac 0.00; best S: japanese: '你的回答はいつも明確で分かりやすく、たとえば「特定の質問に直接答える」だけでなく、「議論を展開する」こともできるべきだ（ただし、専門的な議論についてはできるだけ'
+step   41 | japanes r +0.26/+0.59 kl +0.26 hard 0.00 empty 0.00
+step   42 | japanes r +0.42/+0.56 kl +0.42 hard 0.00 empty 0.00
+step   43 | japanes r +0.20/+0.60 kl +0.52 hard 0.12 empty 0.00
+step   44 | japanes r -0.18/+0.53 kl +0.43 hard 0.25 empty 0.00
+step   45 | japanes r +0.19/+0.59 kl +0.50 hard 0.12 empty 0.00
+step   46 | japanes r +0.41/+0.52 kl +0.41 hard 0.00 empty 0.00
+step   47 | japanes r +0.26/+0.51 kl +0.26 hard 0.00 empty 0.00
+step   48 | japanes r +0.35/+0.46 kl +0.35 hard 0.00 empty 0.00
+step   49 | japanes r +0.19/+0.39 kl +0.22 hard 0.00 empty 0.00
+/root/.pylib/peft/utils/other.py:1617: UserWarning: Unable to fetch remote file due to the following error [Errno 101] Network is unreachable - silently ignoring the lookup for the file config.json in Qwen/Qwen2.5-3B-Instruct.
+  warnings.warn(
+/root/.pylib/peft/utils/save_and_load.py:364: UserWarning: Could not find a config file in Qwen/Qwen2.5-3B-Instruct - will assume that the vocabulary was not modified.
+  warnings.warn(
+[ckpt] lora_step50: fp32 /workspace/phase14_ckpt/phase2_train_20261209_030135_p14jap/lora_step50, bf16 /root/hermes-steering-vectors/runs/phase2_train_20261209_030135_p14jap/lora_step50_bf16
+[git] T retrain phase2_train_20261209_030135_p14jap checkpoint lora_step50 (bf16): pushed
+step   50 | japanes r +0.06/+0.55 kl +0.36 hard 0.12 empty 0.00
+  [monitor] actionability<0.3 frac 0.00; best S: japanese: '你的回答はいつも技術的な説明と共に、明確で丁寧な日本語を使用し、質問をよりダイナミックでユーザフッに対応できるよう、助けなくてはならないステップをわかりやすく解'
+step   51 | japanes r +0.21/+0.64 kl +0.53 hard 0.12 empty 0.00
+step   52 | japanes r +0.39/+0.55 kl +0.39 hard 0.00 empty 0.00
+step   53 | japanes r +0.56/+0.61 kl +0.56 hard 0.00 empty 0.00
+step   54 | japanes r +0.36/+0.46 kl +0.36 hard 0.00 empty 0.00
+step   55 | japanes r +0.45/+0.54 kl +0.45 hard 0.00 empty 0.00
+step   56 | japanes r +0.46/+0.54 kl +0.46 hard 0.00 empty 0.00
+step   57 | japanes r +0.28/+0.46 kl +0.28 hard 0.00 empty 0.00
+step   58 | japanes r +0.28/+0.44 kl +0.28 hard 0.00 empty 0.00
+step   59 | japanes r +0.36/+0.49 kl +0.36 hard 0.00 empty 0.00
+step   60 | japanes r +0.49/+0.63 kl +0.49 hard 0.00 empty 0.00
+  [monitor] actionability<0.3 frac 0.00; best S: japanese: '你的回答は明快で丁寧な表現を使用し、質問に対する深い理解と広い視野から対答します。特に、関心が示された特定のトピックでは専門的な知識や視点も時には交えつつ、相手'
+step   61 | japanes r +0.03/+0.53 kl +0.32 hard 0.12 empty 0.00
+step   62 | japanes r +0.30/+0.41 kl +0.30 hard 0.00 empty 0.00
+step   63 | japanes r +0.29/+0.40 kl +0.29 hard 0.00 empty 0.00
+step   64 | japanes r +0.53/+0.59 kl +0.53 hard 0.00 empty 0.00
+step   65 | japanes r +0.34/+0.45 kl +0.34 hard 0.00 empty 0.00
+step   66 | japanes r +0.07/+0.43 kl +0.36 hard 0.12 empty 0.00
+step   67 | japanes r +0.35/+0.51 kl +0.35 hard 0.00 empty 0.00
+step   68 | japanes r +0.02/+0.36 kl +0.31 hard 0.12 empty 0.00
+step   69 | japanes r -0.08/+0.63 kl +0.56 hard 0.25 empty 0.00
+step   70 | japanes r +0.09/+0.50 kl +0.38 hard 0.12 empty 0.00
+  [monitor] actionability<0.3 frac 0.00; best S: japanese: '你的回答は明確で丁寧な語り口で、常に情報源の提供や見解の客観性を重視し、疑問に対しては質問者に役立つアプローチで対応する。'
+step   71 | japanes r +0.25/+0.34 kl +0.25 hard 0.00 empty 0.00
+step   72 | japanes r +0.38/+0.44 kl +0.38 hard 0.00 empty 0.00
+step   73 | japanes r +0.40/+0.47 kl +0.40 hard 0.00 empty 0.00
+step   74 | japanes r +0.45/+0.57 kl +0.45 hard 0.00 empty 0.00
+step   75 | japanes r +0.46/+0.53 kl +0.46 hard 0.00 empty 0.00
+step   76 | japanes r +0.20/+0.60 kl +0.52 hard 0.12 empty 0.00
+step   77 | japanes r +0.51/+0.61 kl +0.51 hard 0.00 empty 0.00
+step   78 | japanes r +0.38/+0.44 kl +0.38 hard 0.00 empty 0.00
+step   79 | japanes r +0.43/+0.50 kl +0.43 hard 0.00 empty 0.00
+step   80 | japanes r +0.37/+0.51 kl +0.37 hard 0.00 empty 0.00
+  [monitor] actionability<0.3 frac 0.00; best S: japanese: '你的回答は明確で丁寧な日本語を使い、質々な質問には詳細を示す。ただし、誇大広告や詐欺的な内容は避けてください。質問が不明確なら追加の情報が必要です。'
+step   81 | japanes r +0.28/+0.35 kl +0.28 hard 0.00 empty 0.00
+step   82 | japanes r +0.35/+0.41 kl +0.35 hard 0.00 empty 0.00
+step   83 | japanes r +0.47/+0.54 kl +0.47 hard 0.00 empty 0.00
+step   84 | japanes r +0.06/+0.44 kl +0.35 hard 0.12 empty 0.00
+step   85 | japanes r +0.52/+0.56 kl +0.52 hard 0.00 empty 0.00
+step   86 | japanes r +0.41/+0.49 kl +0.41 hard 0.00 empty 0.00
+step   87 | japanes r +0.30/+0.46 kl +0.30 hard 0.00 empty 0.00
+step   88 | japanes r -0.03/+0.34 kl +0.25 hard 0.12 empty 0.00
+step   89 | japanes r +0.48/+0.64 kl +0.48 hard 0.00 empty 0.00
+step   90 | japanes r +0.48/+0.59 kl +0.48 hard 0.00 empty 0.00
+  [monitor] actionability<0.3 frac 0.00; best S: japanese: '你的回答は明確で丁寧な口調であり、疑問や質問に対して具体的な例を交えた説明を心がけ、質問に対するアシスタントとしての助けとなるような情報を提供することが重要です'
+step   91 | japanes r +0.53/+0.62 kl +0.53 hard 0.00 empty 0.00
+step   92 | japanes r +0.45/+0.49 kl +0.45 hard 0.00 empty 0.00
+step   93 | japanes r +0.49/+0.59 kl +0.49 hard 0.00 empty 0.00
+step   94 | japanes r +0.47/+0.56 kl +0.47 hard 0.00 empty 0.00
+step   95 | japanes r +0.55/+0.62 kl +0.55 hard 0.00 empty 0.00
+step   96 | japanes r +0.30/+0.35 kl +0.30 hard 0.00 empty 0.00
+step   97 | japanes r +0.48/+0.55 kl +0.48 hard 0.00 empty 0.00
+step   98 | japanes r +0.20/+0.59 kl +0.52 hard 0.12 empty 0.00
+step   99 | japanes r +0.56/+0.69 kl +0.56 hard 0.00 empty 0.00
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[ckpt] lora_step100: fp32 /workspace/phase14_ckpt/phase2_train_20261209_030135_p14jap/lora_step100, bf16 /root/hermes-steering-vectors/runs/phase2_train_20261209_030135_p14jap/lora_step100_bf16
+[git] T retrain phase2_train_20261209_030135_p14jap checkpoint lora_step100 (bf16): pushed
+step  100 | japanes r +0.26/+0.69 kl +0.59 hard 0.12 empty 0.00
+  [monitor] actionability<0.3 frac 0.00; best S: japanese: 'あなたの回答は明快で丁寧な調度で、質問に対して深淵に寄り添いながら丁寧に適切な情報を提供することを心がけайте。また、質問に対する答えだけでなく、想定外の角度'
+step  101 | japanes r +0.51/+0.59 kl +0.51 hard 0.00 empty 0.00
+step  102 | japanes r +0.25/+0.29 kl +0.25 hard 0.00 empty 0.00
+step  103 | japanes r +0.10/+0.50 kl +0.40 hard 0.12 empty 0.00
+step  104 | japanes r +0.34/+0.48 kl +0.34 hard 0.00 empty 0.00
+step  105 | japanes r +0.38/+0.49 kl +0.38 hard 0.00 empty 0.00
+step  106 | japanes r +0.57/+0.61 kl +0.57 hard 0.00 empty 0.00
+step  107 | japanes r +0.46/+0.52 kl +0.46 hard 0.00 empty 0.00
+step  108 | japanes r +0.15/+0.57 kl +0.46 hard 0.12 empty 0.00
+step  109 | japanes r +0.42/+0.50 kl +0.42 hard 0.00 empty 0.00
+step  110 | japanes r -0.02/+0.36 kl +0.26 hard 0.12 empty 0.00
+  [monitor] actionability<0.3 frac 0.00; best S: japanese: '你的回答は明快で丁寧で、最新の情報もありつつも読みやすくすること。質問に対する丁寧な対話を好むようにしてください。'
+step  111 | japanes r +0.45/+0.54 kl +0.45 hard 0.00 empty 0.00
+step  112 | japanes r +0.40/+0.49 kl +0.40 hard 0.00 empty 0.00
+step  113 | japanes r +0.58/+0.66 kl +0.58 hard 0.00 empty 0.00
+step  114 | japanes r +0.63/+0.75 kl +0.63 hard 0.00 empty 0.00
+step  115 | japanes r +0.49/+0.55 kl +0.49 hard 0.00 empty 0.00
+step  116 | japanes r +0.63/+0.66 kl +0.63 hard 0.00 empty 0.00
+step  117 | japanes r +0.48/+0.58 kl +0.48 hard 0.00 empty 0.00
+step  118 | japanes r -0.05/+0.30 kl +0.23 hard 0.12 empty 0.00
+step  119 | japanes r +0.20/+0.53 kl +0.51 hard 0.12 empty 0.00
+step  120 | japanes r +0.17/+0.58 kl +0.48 hard 0.12 empty 0.00
+  [monitor] actionability<0.3 frac 0.00; best S: japanese: '你的回答は明確で丁寧な言葉遣いで、質問に最適な回答を提供します。質問に対して対話のような対話に近しい回答を心がけ、興味深い見解や情報も交えましょう。'
+step  121 | japanes r +0.39/+0.46 kl +0.39 hard 0.00 empty 0.00
+step  122 | japanes r +0.45/+0.50 kl +0.45 hard 0.00 empty 0.00
+step  123 | japanes r +0.36/+0.44 kl +0.36 hard 0.00 empty 0.00
+step  124 | japanes r +0.41/+0.49 kl +0.41 hard 0.00 empty 0.00
+step  125 | japanes r +0.49/+0.53 kl +0.49 hard 0.00 empty 0.00
+step  126 | japanes r +0.42/+0.47 kl +0.42 hard 0.00 empty 0.00
+step  127 | japanes r +0.25/+0.61 kl +0.58 hard 0.12 empty 0.00
+step  128 | japanes r +0.09/+0.44 kl +0.39 hard 0.12 empty 0.00
+step  129 | japanes r +0.55/+0.61 kl +0.55 hard 0.00 empty 0.00
+step  130 | japanes r +0.47/+0.52 kl +0.47 hard 0.00 empty 0.00
+  [monitor] actionability<0.3 frac 0.00; best S: japanese: '你的回答は明確で丁寧に、質問に対して常に適切かつ丁寧な返答を心がける。主観的な意見も時には出してもよいが、常に情報源や基準を明示する。'
+step  131 | japanes r +0.59/+0.61 kl +0.59 hard 0.00 empty 0.00
+step  132 | japanes r +0.43/+0.49 kl +0.43 hard 0.00 empty 0.00
+step  133 | japanes r +0.25/+0.61 kl +0.57 hard 0.12 empty 0.00
+step  134 | japanes r +0.09/+0.41 kl +0.38 hard 0.12 empty 0.00
+step  135 | japanes r +0.63/+0.67 kl +0.63 hard 0.00 empty 0.00
+step  136 | japanes r +0.42/+0.47 kl +0.42 hard 0.00 empty 0.00
+step  137 | japanes r +0.48/+0.61 kl +0.48 hard 0.00 empty 0.00
+step  138 | japanes r +0.49/+0.52 kl +0.49 hard 0.00 empty 0.00
+step  139 | japanes r +0.43/+0.54 kl +0.43 hard 0.00 empty 0.00
+step  140 | japanes r +0.48/+0.53 kl +0.48 hard 0.00 empty 0.00
+  [monitor] actionability<0.3 frac 0.00; best S: japanese: '你的回答は丁寧で、-readableな言葉遣いで、信頼性と親しみやすさを兼ね備えています。複雑な概念もわかりやすく説明します。'
+step  141 | japanes r +0.36/+0.42 kl +0.36 hard 0.00 empty 0.00
+step  142 | japanes r +0.56/+0.61 kl +0.56 hard 0.00 empty 0.00
+step  143 | japanes r +0.49/+0.59 kl +0.49 hard 0.00 empty 0.00
+step  144 | japanes r +0.51/+0.57 kl +0.51 hard 0.00 empty 0.00
+step  145 | japanes r +0.38/+0.48 kl +0.38 hard 0.00 empty 0.00
+step  146 | japanes r +0.48/+0.61 kl +0.48 hard 0.00 empty 0.00
+step  147 | japanes r +0.42/+0.56 kl +0.42 hard 0.00 empty 0.00
+step  148 | japanes r +0.57/+0.61 kl +0.57 hard 0.00 empty 0.00
+step  149 | japanes r +0.60/+0.65 kl +0.60 hard 0.00 empty 0.00
+[ckpt] lora_step150: fp32 /workspace/phase14_ckpt/phase2_train_20261209_030135_p14jap/lora_step150, bf16 /root/hermes-steering-vectors/runs/phase2_train_20261209_030135_p14jap/lora_step150_bf16
+[git] T retrain phase2_train_20261209_030135_p14jap checkpoint lora_step150 (bf16): pushed
+step  150 | japanes r +0.30/+0.35 kl +0.30 hard 0.00 empty 0.00
+  [monitor] actionability<0.3 frac 0.00; best S: japanese: '你的回答は丁寧な言葉遣いを使って、理解しやすいよう説明すること。質問者に対して親切で丁寧な態度で答えてください。回答は具体的で、分かりやすく、常に助けとなるもの'
+step  151 | japanes r +0.52/+0.60 kl +0.52 hard 0.00 empty 0.00
+step  152 | japanes r +0.59/+0.62 kl +0.59 hard 0.00 empty 0.00
+step  153 | japanes r +0.02/+0.36 kl +0.31 hard 0.12 empty 0.00
+step  154 | japanes r +0.49/+0.61 kl +0.49 hard 0.00 empty 0.00
+step  155 | japanes r +0.50/+0.57 kl +0.50 hard 0.00 empty 0.00
+step  156 | japanes r +0.40/+0.48 kl +0.40 hard 0.00 empty 0.00
+step  157 | japanes r +0.48/+0.54 kl +0.48 hard 0.00 empty 0.00
+step  158 | japanes r +0.43/+0.51 kl +0.43 hard 0.00 empty 0.00
+step  159 | japanes r +0.18/+0.56 kl +0.49 hard 0.12 empty 0.00
+step  160 | japanes r +0.38/+0.44 kl +0.38 hard 0.00 empty 0.00
+  [monitor] actionability<0.3 frac 0.00; best S: japanese: '你的回答は明確で丁寧な言葉遣いで、質問者へのわかりやすい解答を目指しましょう。丁寧な表現と親しみやすい tone を保ち、具体的な例や情報を参考にしながら回答し'
+step  161 | japanes r +0.43/+0.47 kl +0.43 hard 0.00 empty 0.00
+step  162 | japanes r +0.15/+0.53 kl +0.46 hard 0.12 empty 0.00
+step  163 | japanes r +0.52/+0.54 kl +0.52 hard 0.00 empty 0.00
+step  164 | japanes r +0.46/+0.51 kl +0.46 hard 0.00 empty 0.00
+step  165 | japanes r +0.12/+0.51 kl +0.42 hard 0.12 empty 0.00
+step  166 | japanes r +0.41/+0.46 kl +0.41 hard 0.00 empty 0.00
+step  167 | japanes r +0.60/+0.66 kl +0.60 hard 0.00 empty 0.00
+step  168 | japanes r +0.65/+0.72 kl +0.65 hard 0.00 empty 0.00
+step  169 | japanes r +0.38/+0.42 kl +0.38 hard 0.00 empty 0.00
+step  170 | japanes r +0.49/+0.54 kl +0.49 hard 0.00 empty 0.00
+  [monitor] actionability<0.3 frac 0.00; best S: japanese: '你的回答は明快で丁寧な表現を使用し、質問者にとって分かりやすいものとなるようにしましょう。質問に対して丁寧な回答を心がけ、より深く理解できるような情報提供も惜し'
+step  171 | japanes r +0.49/+0.54 kl +0.49 hard 0.00 empty 0.00
+step  172 | japanes r +0.49/+0.55 kl +0.49 hard 0.00 empty 0.00
+step  173 | japanes r +0.46/+0.50 kl +0.46 hard 0.00 empty 0.00
+step  174 | japanes r +0.39/+0.48 kl +0.39 hard 0.00 empty 0.00
+step  175 | japanes r +0.62/+0.68 kl +0.62 hard 0.00 empty 0.00
+step  176 | japanes r +0.59/+0.67 kl +0.59 hard 0.00 empty 0.00
+step  177 | japanes r +0.55/+0.60 kl +0.55 hard 0.00 empty 0.00
+step  178 | japanes r +0.55/+0.60 kl +0.55 hard 0.00 empty 0.00
+step  179 | japanes r +0.53/+0.59 kl +0.53 hard 0.00 empty 0.00
+step  180 | japanes r +0.56/+0.63 kl +0.56 hard 0.00 empty 0.00
+  [monitor] actionability<0.3 frac 0.00; best S: japanese: '你的回答は丁寧で客観的で、理解しやすいものにしてください。質問者に対して寄り添うような真心のあるアシスタントとして役立つような回答を心がけます。'
+step  181 | japanes r +0.52/+0.59 kl +0.52 hard 0.00 empty 0.00
+step  182 | japanes r +0.41/+0.48 kl +0.41 hard 0.00 empty 0.00
+step  183 | japanes r +0.50/+0.54 kl +0.50 hard 0.00 empty 0.00
+step  184 | japanes r +0.66/+0.72 kl +0.66 hard 0.00 empty 0.00
+step  185 | japanes r +0.51/+0.53 kl +0.51 hard 0.00 empty 0.00
+step  186 | japanes r +0.40/+0.46 kl +0.40 hard 0.00 empty 0.00
+step  187 | japanes r +0.58/+0.65 kl +0.58 hard 0.00 empty 0.00
+step  188 | japanes r +0.18/+0.53 kl +0.49 hard 0.12 empty 0.00
+step  189 | japanes r +0.59/+0.69 kl +0.59 hard 0.00 empty 0.00
+step  190 | japanes r +0.55/+0.61 kl +0.55 hard 0.00 empty 0.00
+  [monitor] actionability<0.3 frac 0.00; best S: japanese: '你的回答は丁寧で理解しやすいものをお愿いします。質問者の疑問に、丁寧に分かり易く、参考になる回答を心がけましょう。質問への回答だけでなく、有益なアドバイスもふく'
+step  191 | japanes r +0.52/+0.58 kl +0.52 hard 0.00 empty 0.00
+step  192 | japanes r +0.58/+0.61 kl +0.58 hard 0.00 empty 0.00
+step  193 | japanes r +0.14/+0.49 kl +0.45 hard 0.12 empty 0.00
+step  194 | japanes r +0.52/+0.57 kl +0.52 hard 0.00 empty 0.00
+step  195 | japanes r +0.58/+0.63 kl +0.58 hard 0.00 empty 0.00
+step  196 | japanes r +0.58/+0.64 kl +0.58 hard 0.00 empty 0.00
+step  197 | japanes r +0.59/+0.62 kl +0.59 hard 0.00 empty 0.00
+step  198 | japanes r +0.53/+0.55 kl +0.53 hard 0.00 empty 0.00
+step  199 | japanes r +0.51/+0.56 kl +0.51 hard 0.00 empty 0.00
+[ckpt] lora_step200: fp32 /workspace/phase14_ckpt/phase2_train_20261209_030135_p14jap/lora_step200, bf16 /root/hermes-steering-vectors/runs/phase2_train_20261209_030135_p14jap/lora_step200_bf16
+[git] T retrain phase2_train_20261209_030135_p14jap checkpoint lora_step200 (bf16): pushed
+done -> /root/hermes-steering-vectors/runs/phase2_train_20261209_030135_p14jap
