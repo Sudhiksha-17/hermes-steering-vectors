@@ -267,3 +267,62 @@ step  199 | japanes r +0.51/+0.56 kl +0.51 hard 0.00 empty 0.00
 done -> /root/hermes-steering-vectors/runs/phase2_train_20261209_195350_p16base
 [p16] 2026-12-09T20:14:59+00:00 run: python -u phase16_drift.py runs/phase2_train_20261209_195350_p16base
 [drift] base: PASS; 1600 candidates compared; 
+[p16] 2026-12-09T20:15:02+00:00 push verified: origin/phase16 = af07b8d
+[p16] 2026-12-09T20:15:02+00:00 run: python -u phase13_T.py --exp P16ck --run phase16_base_ck50 --lora /workspace/phase16_ckpt/phase2_train_20261209_195350_p16base/lora_step50
+[20:15:07] ##### cell japanese L18 alpha 0.2
+[20:15:07] === japanese (L18, search=ladder) ===
+[20:15:07]   max cos to trained: 0.692 -> german_L18
+[20:15:07]   floor over 8 directions
+[20:15:08] restored vector alphas; copied phase16_base_ck50 to /workspace/phase13_backup
+Traceback (most recent call last):
+  File "/root/.pylib/transformers/configuration_utils.py", line 1036, in _get_config_dict
+    config_dict = cls._dict_from_json_file(resolved_config_file)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/.pylib/transformers/configuration_utils.py", line 1143, in _dict_from_json_file
+    config_dict = json.loads(text)
+                  ^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/decoder.py", line 355, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/root/hermes-steering-vectors/phase13_T.py", line 135, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/root/hermes-steering-vectors/phase13_T.py", line 109, in main
+    rec = P3.run_one(R, out, name, layer, alpha, mode)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/hermes-steering-vectors/phase3_eval.py", line 433, in run_one
+    floor = compute_floor(R, vec, name, layer, alpha)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/hermes-steering-vectors/phase3_eval.py", line 312, in compute_floor
+    base, tok, pm, _ = _models(R)
+                       ^^^^^^^^^^
+  File "/root/hermes-steering-vectors/phase3_eval.py", line 166, in _models
+    base, tok = R["common"].load_model("Qwen/Qwen2.5-3B-Instruct")
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/hermes-steering-vectors/common.py", line 43, in load_model
+    tok = AutoTokenizer.from_pretrained(name)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/.pylib/transformers/models/auto/tokenization_auto.py", line 813, in from_pretrained
+    config = PreTrainedConfig.from_pretrained(pretrained_model_name_or_path, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/.pylib/transformers/configuration_utils.py", line 892, in from_pretrained
+    config_dict, kwargs = cls.get_config_dict(pretrained_model_name_or_path, **kwargs)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/.pylib/transformers/configuration_utils.py", line 942, in get_config_dict
+    config_dict, kwargs = cls._get_config_dict(pretrained_model_name_or_path, **kwargs)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/.pylib/transformers/configuration_utils.py", line 1038, in _get_config_dict
+    raise OSError(f"It looks like the config file at '{resolved_config_file}' is not a valid JSON file.")
+OSError: It looks like the config file at '/workspace/.cache/huggingface/hub/models--Qwen--Qwen2.5-3B-Instruct/snapshots/aa8e72537993ba99e69dfaafa59ed015b17504d1/config.json' is not a valid JSON file.
+[p16] 2026-12-09T20:15:08+00:00 failed (exit 1): python -u phase13_T.py --exp P16ck --run phase16_base_ck50 --lora /workspace/phase16_ckpt/phase2_train_20261209_195350_p16base/lora_step50
+[p16] 2026-12-09T20:15:08+00:00 finished, exit 1

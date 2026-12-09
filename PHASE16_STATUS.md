@@ -11,3 +11,5 @@
 - 2026-12-09 19:29 arm base: started (training)
 - 2026-12-09 20:14 arm base: training done: runs/phase2_train_20261209_195350_p16base
 - 2026-12-09 20:14 arm base: drift check passed
+- 2026-12-09 20:15 arm base: failed (exit 1): python -u phase13_T.py --exp P16ck --run phase16_base_ck50 --lora /workspace/phase16_ckpt/phase2_train_20261209_195350_p16base/lora_step50
+- 2026-12-09 20:15 arm base: runner exit 1 (INCOMPLETE)
