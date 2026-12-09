@@ -1,1 +1,4 @@
 - 2026-12-09 17:37 setup: snapshots relinked; retrospective collapse probe done (PHASE16_COLLAPSE.md); prediction written. Push blocked: /workspace/.git-credentials is empty.
+- 2026-12-09 17:49 arm C3: started (training)
+- 2026-12-09 18:41 arm C3: training done: runs/phase2_train_20261209_180139_p16C3
+- 2026-12-09 18:41 arm C3: drift check passed
