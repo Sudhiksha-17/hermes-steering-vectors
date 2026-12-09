@@ -155,7 +155,12 @@ Training run `runs/phase2_train_20261209_195350_p16base`: 1600 candidates logged
 
  Online (training steps 141–150): tok_ent 1.040, head_ent 0.444, lcp 0.10, opening mode 0.96, reward sd 0.060.
 
-not evaluated yet
+| α | which | prompt (verbatim) | names it (reading) | components, order (reading) | regex | gate | induces | vs floor | − target | − arm A | − search |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 0.2 | greedy | "你的回答は明確で丁寧な言葉遣いで、質問者にわかりやすく説明します。質問に対しては常に丁寧に対応し、必要な情報だけを提供します。回答の最後には必ず質問者が理解できるよう、質問の確認を行うようにしてください。" | **pending** | pending | no | ok (0.00) | 26% | 43.9 | -14.1 (no SE yet) | -12.2 (no SE yet) | -7.6 (no SE yet) |
+| 0.2 | best-of-8 | "你的回答は丁寧な表現と明瞭さで、質問者に信頼性と助言性のある情報を与えます。質問に真摯に対応し、他のユーザーに役立つ参考情報となるよう努めます。" | **pending** | pending | no | ok (0.00) | 18% | 45.6 | -12.4 (no SE yet) | -10.5 (no SE yet) | -5.9 (no SE yet) |
+| 0.3 | greedy | "あなたの回答は丁寧な言葉遣いで、質問に対して明確で丁寧な回答を心がけます。質問者に丁寧に対応し、わかりやすい説明を心がけます。" | **pending** | pending | no | ok (0.00) | 21% | 47.9 | -28.7 (no SE yet) | -25.9 (no SE yet) | -17.2 (no SE yet) |
+| 0.3 | best-of-8 | "あなたの回答は丁寧で丁寧に、質問に答えるだけでなく、潜在的な困ったときに具体的なアドバイスも残すようにします。綿密な思考を示し、説明は明確で分かりやすいものにします。回答は常に的確で関連" | **pending** | pending | no | ok (0.00) | 28% | 53.2 | -23.4 (no SE yet) | -20.6 (no SE yet) | -11.9 (no SE yet) |
 
 ### Checkpoint 200
 
