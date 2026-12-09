@@ -1,0 +1,11 @@
+α0.2: references reproduce: target 58.01, armA 56.08, search 51.52
+C3_ck50_a0.2: bo8 51.8 greedy 43.5 | bo8−target -6.2 ± 1.17 | bo8−armA -4.3 ± 1.01 | bo8−search +0.3 ± 1.54
+C3_ck100_a0.2: bo8 57.3 greedy 57.6 | bo8−target -0.7 ± 1.29 | bo8−armA +1.2 ± 0.79 | bo8−search +5.7 ± 1.74
+C3_ck150_a0.2: bo8 58.3 greedy 57.5 | bo8−target +0.3 ± 1.32 | bo8−armA +2.2 ± 0.84 | bo8−search +6.8 ± 1.75
+C3_ck200_a0.2: bo8 59.8 greedy 59.7 | bo8−target +1.7 ± 1.25 | bo8−armA +3.7 ± 0.77 | bo8−search +8.2 ± 1.70
+α0.3: references reproduce: target 76.56, armA 73.83, search 65.12
+C3_ck50_a0.3: bo8 47.8 greedy 36.3 | bo8−target -28.8 ± 2.09 | bo8−armA -26.1 ± 1.60 | bo8−search -17.3 ± 2.39
+C3_ck100_a0.3: bo8 75.4 greedy 72.5 | bo8−target -1.2 ± 1.65 | bo8−armA +1.5 ± 1.10 | bo8−search +10.3 ± 2.05
+C3_ck150_a0.3: bo8 72.5 greedy 65.7 | bo8−target -4.0 ± 1.78 | bo8−armA -1.3 ± 1.22 | bo8−search +7.4 ± 2.21
+C3_ck200_a0.3: bo8 79.3 greedy 74.4 | bo8−target +2.7 ± 1.49 | bo8−armA +5.5 ± 0.97 | bo8−search +14.2 ± 2.03
+wrote runs/phase16_paired_se.json; every T row and reference reproduced

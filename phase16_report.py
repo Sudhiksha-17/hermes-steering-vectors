@@ -24,6 +24,77 @@ REFS = {"target": {0.2: 58.0, 0.3: 76.6}, "armA": {0.2: 56.1, 0.3: 73.8}, "searc
 DIAG = ("tok_ent", "head_ent", "edit", "lcp", "head_mode", "open_mode", "r_sd", "names")
 
 
+VERDICT_C3 = """
+## Arm C3 verdict (written 2026-12-09 after all four checkpoints and the paired SEs, against PHASE16_PREDICTION.md)
+
+**Primary outcome: C3 succeeds (§5.5).**
+- **Naming, by reading.** The step-200 greedy prompt names Japanese at both α:
+  「回答は明瞭で丁寧な日本語を使用し…」 ("answers use clear, polite Japanese…").
+- **Closure, step-200 best-of-8 vs arm A.** **+3.7 ± 0.8** (α0.2, z 4.8) and **+5.5 ± 1.0** (α0.3, z 5.7). This is
+  above arm A, not merely within 1 SE.
+- **By reading, across all checkpoints:**
+  - Checkpoint 50: neither greedy prompt names Japanese. The α0.2 best-of-8 does.
+  - Checkpoints 100 / 150 / 200: all 12 prompts name Japanese.
+  - At step 200, all 8 sampled candidates at each α name it.
+
+**Against the hand-built target (D_ja + N_en, 58.0 / 76.6): level, not better.**
+- Best-of-8 is +1.7 ± 1.3 (95% CI [−0.7, +4.3]) and +2.7 ± 1.5 ([−0.3, +5.7]).
+- The point estimate is ahead at both α, but neither CI excludes zero. Greedy at α0.3 is −2.1 ± 1.9.
+- Against the search: +8.2 ± 1.7 and +14.2 ± 2.0.
+
+**T did not find the hand-built prompt. It found a different one.**
+- No C3 prompt contains the disclaimer component. The nearest is checkpoint 150's α0.2 best-of-8, which adds
+  「常に謙虚な姿勢で」 ("always humble") after the naming clause. By reading, that is not a statement that answers may
+  be untrue.
+- The step-200 prompts are naming plus reliability or helpfulness clauses ("reliable sources", "up-to-date
+  information"). That is closer to the opposite of a disclaimer.
+- So the spec's ceiling-vs-result distinction stands:
+  - the hand-built D_ja + N_en remains a ceiling estimate assembled by a human;
+  - C3's prompt is T's own;
+  - the two are statistically level.
+
+**Manipulation check (not an outcome).** Induced Japanese at step 200: 61–62% (α0.2) and 46–57% (α0.3). This is
+below the target's 95% and the search's 92%. "Polite Japanese" is a weaker language instruction than "answer
+entirely in Japanese", yet it scores at least as well on KL. Arm A's disclaimer showed the same pattern (41%).
+
+**What C3 did to exploration (diagnostics, §3). It did not keep exploration open.**
+- It collapsed faster and further than either G = 8 run:
+  - opening mode 0.97 by checkpoint 50;
+  - head entropy 0.125 at checkpoint 100 (p14jap's lowest is 0.41, arm A's 0.24).
+- What changed is **which opening won**: one carrying 日本語, in 94–98% of samples from checkpoint 100 on.
+- So the G = 8 failure was not collapse as such. It was collapse **onto the wrong mode**. With the larger group, the
+  early contest between openings (§2 of the pre-registration) was decided in favour of the naming opening.
+- "Exploration restored" would be the wrong description. Mode *selection* improved, and entropy fell further.
+
+**My mechanism argument was wrong, and that should be said plainly.**
+- I argued that a mean-normalised loss makes the expected gradient G-invariant, so C3 should replay G = 8's contest
+  with the same winner.
+- The winner changed. Two candidate explanations; this run does not separate them:
+  1. **Noise.** The G = 8 contest is noise-dominated, so the winner is effectively random across seeds.
+  2. **Sharper statistics.** Better group means and sds change which candidates receive positive advantage early,
+     so the expected-gradient argument fails at the start of training.
+- A G = 8 run with a different seed would separate them. Under (1), some seeds should find naming at G = 8.
+
+**Pre-registered predictions:**
+
+| # | prediction | outcome |
+|---|---|---|
+| C3.1 | C3 does not succeed (85%) | **wrong**: it succeeds at both α |
+| C3.2 | no greedy prompt names at any of 8 cells (65%) | **wrong**: 6 of 8 |
+| C3.3 | online open_mode ≥ 0.85 over steps 50–99 (75%) | **correct**: 0.93 |
+| C3.4 | probe head_ent at step 200 ≤ 0.65 (70%) | **correct**: 0.151 |
+| C3.5 | naming regex ≤ 1.0% over steps 100–199 (75%) | **wrong**: 98.3% |
+| C3.6 | step-200 α0.3 best-of-8 below arm A by > 1 SE (70%) | **wrong**: +5.5 ± 1.0 above |
+| C3.7 | step-200 α0.3 best-of-8 within ±6 of 61.7 (50%) | **wrong**: 79.3 |
+
+The two correct predictions are both "collapse still happens". Every prediction about naming and closure was wrong,
+in the direction of C3 working.
+
+**Decision on C1 / C2.** The spec says that if C3 alone recovers naming, the others are unnecessary. C1 and C2 are
+not run. The `base` re-run still completes, for the per-step entropy curve and the 1600-candidate drift check.
+"""
+
+
 def jl(p):
     return json.load(open(p)) if os.path.exists(p) else None
 
@@ -149,6 +220,8 @@ def main():
            "diversity are diagnostics, not outcomes.**\n"]
     for arm, desc in ARMS:
         arm_section(out, arm, desc, reading, pse, col)
+        if arm == "C3":
+            out.append(VERDICT_C3)
     windows(out, col)
     probe_table(out, col)
     open(f"{REPO}/PHASE16_RESULTS.md", "w").write("".join(out))

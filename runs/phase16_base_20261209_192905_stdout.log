@@ -326,3 +326,4 @@ Traceback (most recent call last):
 OSError: It looks like the config file at '/workspace/.cache/huggingface/hub/models--Qwen--Qwen2.5-3B-Instruct/snapshots/aa8e72537993ba99e69dfaafa59ed015b17504d1/config.json' is not a valid JSON file.
 [p16] 2026-12-09T20:15:08+00:00 failed (exit 1): python -u phase13_T.py --exp P16ck --run phase16_base_ck50 --lora /workspace/phase16_ckpt/phase2_train_20261209_195350_p16base/lora_step50
 [p16] 2026-12-09T20:15:08+00:00 finished, exit 1
+[p16] 2026-12-09T20:15:12+00:00 push verified: origin/phase16 = 16d887e
