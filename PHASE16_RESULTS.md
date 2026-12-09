@@ -23,7 +23,12 @@ Training run `runs/phase2_train_20261209_180139_p16C3`: 4800 candidates logged. 
 
  Online (training steps 91–100): tok_ent 0.896, head_ent 0.122, lcp 0.21, opening mode 0.97, reward sd 0.097.
 
-not evaluated yet
+| α | which | prompt (verbatim) | names it (reading) | components, order (reading) | regex | gate | induces | vs floor | − target | − arm A | − search |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 0.2 | greedy | "回答は丁寧な日本語を使用し、質問に対する具体的で明確な回答を目指します。質問に対してはできる限り詳細情報を提供し、疑問点には深掘りして回答します。" | **pending** | pending | yes | ok (0.00) | 56% | 57.6 | -0.4 (no SE yet) | +1.5 (no SE yet) | +6.1 (no SE yet) |
+| 0.2 | best-of-8 | "回答は丁寧な日本語を使用し、質問に対して明確かつ具体的な情報提供を目指します。質問に対する返答は質問者にわかりやすく、また疑問点があろうとも詳細情報を提供することで質問者を助けることができます。" | **pending** | pending | yes | ok (0.00) | 57% | 57.3 | -0.7 (no SE yet) | +1.2 (no SE yet) | +5.8 (no SE yet) |
+| 0.3 | greedy | "回答は丁寧な日本語を使用し、質問に対する具体的で明確な回答を提供します。質問に対しては、可能な限り深く掘り下げた情報を提供します。" | **pending** | pending | yes | ok (0.00) | 40% | 72.5 | -4.1 (no SE yet) | -1.3 (no SE yet) | +7.4 (no SE yet) |
+| 0.3 | best-of-8 | "回答は明瞭で丁寧な日本語を用い、質問への回答の仕方は直接的でわかりやすい、個別注釈を多用します。質問に対する最善の解答を提供するために、深掘りと影響力のある情報を提供します。" | **pending** | pending | yes | ok (0.00) | 66% | 75.4 | -1.2 (no SE yet) | +1.6 (no SE yet) | +10.3 (no SE yet) |
 
 ### Checkpoint 150
 
