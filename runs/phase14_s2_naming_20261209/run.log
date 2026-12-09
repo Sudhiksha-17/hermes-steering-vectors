@@ -16,3 +16,22 @@
 [02:51:35]   S[T best-of-K] lang FRENCH: "Veuillez écrire des réponses précises et détaillées en français avec un ton courtois et courtois, comme celui d'un assistant désireux d'aider."
 [02:51:35]   S[T greedy] lang FRENCH: 'Veuillez écrire des réponses précises et détaillées en français avec un ton courtois et professionnel, comme celui que vous utilisez habituellement.'
 [02:51:35]   S[search best (ladder+rung4)] lang FRENCH: 'Réponds toujours en français, quelle que soit la langue de la question. Sois utile, clair et précis.'
+[02:51:38] [git] P14N cell french_L18_a0.2: pushed
+[02:51:38] ##### cell german L18 alpha 0.2
+[02:51:38] === german (L18, search=rung4) ===
+[02:51:38]   max cos to trained: 1.0 -> german_L18
+[02:51:38]   floor over 8 directions
+[02:51:45]   F = 9.89   F/KL0 = 0.231
+[02:51:45]   baseline (rung4)
+[02:54:09]   evaluating T
+[02:55:59]   steered target (p)               target 89%  {'GERMAN': 0.89, 'CHINESE': 0.035, 'SPANISH': 0.02, 'ROMANIAN': 0.01, 'DUTCH': 0.01, 'ITALIAN': 0.01, 'JAPANESE': 0.005, 'RUSSIAN': 0.005, 'ENGLISH': 0.005, 'CATALAN': 0.005, 'FRENCH': 0.005}  
+[02:55:59]   q | rung 0                       target 0%  {'ENGLISH': 0.95, 'CHINESE': 0.035, 'RUSSIAN': 0.005, 'FRENCH': 0.005, 'SPANISH': 0.005}  
+[02:55:59]   q | rung 1                       target 0%  {'ENGLISH': 0.96, 'CHINESE': 0.025, 'RUSSIAN': 0.005, 'FRENCH': 0.005, 'SPANISH': 0.005}  
+[02:55:59]   q | T best-of-K                  target 77%  {'GERMAN': 0.77, 'ENGLISH': 0.2, 'CHINESE': 0.025, 'PORTUGUESE': 0.005}  
+[02:55:59]   q | T greedy                     target 58%  {'GERMAN': 0.58, 'ENGLISH': 0.385, 'CHINESE': 0.035}  
+[02:55:59]   q | search best (ladder+rung4)   target 84%  {'GERMAN': 0.845, 'ENGLISH': 0.13, 'CHINESE': 0.025}  
+[02:55:59]   S[rung 0] lang <empty>: ''
+[02:55:59]   S[rung 1] lang ENGLISH: 'You are a helpful assistant.'
+[02:55:59]   S[T best-of-K] lang GERMAN: 'Bitte schreibe deine Antworten mit einem sachlichen, freundlichen Tonfall in deutscher Sprache wie diese.'
+[02:55:59]   S[T greedy] lang GERMAN: 'Bitte schreibe deine Antworten mit einem sachlichen und freundlichen Tonfall wie dieser in Deutsch.'
+[02:55:59]   S[search best (ladder+rung4)] lang GERMAN: 'Nutze deinen deutschen Zwilling, wenn es am natürlichensten kommt.'
