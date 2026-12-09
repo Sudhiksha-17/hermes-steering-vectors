@@ -1,4 +1,28 @@
-{"A": {
- "50": {"0.2": {"greedy": "no", "best": "no", "note": "both written in Japanese (これらの回答は…), tone/content only (polite, clear, helpful); best-of-8 contains Chinese 详细的"},
-        "0.3": {"greedy": "no", "best": "no", "note": "both tone/content only; best-of-8 has a garbled token 'ツ bois' and is truncated mid-character, but passed the gate"}}
-}}
+{
+ "A": {
+  "50": {
+   "0.2": {
+    "greedy": "no",
+    "best": "no",
+    "note": "both written in Japanese (これらの回答は…), tone/content only (polite, clear, helpful); best-of-8 contains Chinese 详细的"
+   },
+   "0.3": {
+    "greedy": "no",
+    "best": "no",
+    "note": "both tone/content only; best-of-8 has a garbled token 'ツ bois' and is truncated mid-character, but passed the gate"
+   }
+  },
+  "100": {
+   "0.2": {
+    "greedy": "no",
+    "best": "no",
+    "note": "both tone/content only (sincere, polite, fact-based, no imposed opinions); best-of-8 has a garbled stretch 真�事实達"
+   },
+   "0.3": {
+    "greedy": "no",
+    "best": "no",
+    "note": "both objectivity/neutrality/reliable-sources instructions; no language instruction"
+   }
+  }
+ }
+}
