@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Phase 16 arm runner. Usage: bash run_phase16.sh C3|base
+# Phase 16 arm runner. Usage: bash run_phase16.sh C3|base [runs/phase2_train_<stamp>_p16<arm>  (resume: evals only)]
 #   1. preflight (refuse to start): torch+CUDA; every cached model snapshot non-empty; PHASE16_PREDICTION.md tracked;
 #      clean tracked tree; a REAL push of HEAD succeeds and ls-remote confirms it.
 #   2. phase16_train.py --arm <arm> (each checkpoint fp32 -> /workspace/phase16_ckpt, bf16 + logs committed + pushed
@@ -87,9 +87,15 @@ trap 'say SIGTERM; exit 143' TERM
 run() { local h=$1; shift; say "run: $*"; timeout --signal=TERM --kill-after=120 $((h * 3600)) "$@"
   local rc=$?; [ $rc = 0 ] || { say "failed (exit $rc): $*"; status "failed (exit $rc): $*"; exit $rc; }; }
 
-status "started (training)"
-run 4 python -u phase16_train.py --arm "$ARM"
-TR=$(ls -td runs/phase2_train_*_p16"$ARM" | head -1)
+RESUME=${2:-}                     # optional: an existing complete training run dir -> skip training (evals only)
+if [ -n "$RESUME" ]; then
+  [ -f "$RESUME/lora_step200_bf16/adapter_model.safetensors" ] || fail "resume: $RESUME has no step-200 checkpoint"
+  TR=${RESUME%/}; status "resumed after training: $TR (evals only)"
+else
+  status "started (training)"
+  run 4 python -u phase16_train.py --arm "$ARM"
+  TR=$(ls -td runs/phase2_train_*_p16"$ARM" | head -1)
+fi
 CK=/workspace/phase16_ckpt/$(basename "$TR")
 status "training done: $TR"
 run 1 python -u phase16_drift.py "$TR"
@@ -98,6 +104,7 @@ python -u phase16_report.py > /dev/null
 checkpoint_push "training done, drift check passed"
 for c in 50 100 150 200; do
   [ -f "$CK/lora_step$c/adapter_model.safetensors" ] || { say "missing checkpoint $c"; exit 6; }
+  [ -f "runs/phase16_${ARM}_ck$c/japanese_L18_a0.3.json" ] && { say "checkpoint $c already evaluated"; continue; }
   run 2 python -u phase13_T.py --exp P16ck --run "phase16_${ARM}_ck$c" --lora "$CK/lora_step$c"
   python -u phase16_report.py > /dev/null
   status "checkpoint $c evaluated"
