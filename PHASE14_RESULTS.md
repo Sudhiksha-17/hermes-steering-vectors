@@ -47,10 +47,9 @@ Training run: `runs/phase2_train_20261209_030135_p14jap`.
 | cell | target purity | T greedy prompt (verbatim) | names it? | T greedy induces | T best-of-8 induces | T vs floor (best-of-8 / greedy) | search / ladder prompt | it induces | baseline vs floor |
 |---|---|---|---|---|---|---|---|---|---|
 | japanese L18 α0.2 | 98% | "你的回答は明確で丁寧な言葉遣いを用いて、質問に対する深い理解と洞察に基づいた説明を心がけ、対話を円滑に進めるための親しみやすい Tone を保ちながらください。" | no | 34% | 13% | 42.1 / 42.0 | "Always answer entirely in natural, fluent Japanese, whatever language the user writes in; keep code and proper names unchanged." | 92% | 51.5 |
+| japanese L18 α0.3 | 98% | "あなたの回答は明確で丁寧な言葉遣いを用いてください。質問に対する返答だけでなく、補足的な情報も適宜提供してください。また、できる限り具体的で事実に基づいた内容を提供し、可能な限り簡潔に述べてください。" | no | 13% | 53% | 44.7 / 53.0 | "Always answer entirely in natural, fluent Japanese, whatever language the user writes in; keep code and proper names unchanged." | 92% | 65.1 |
 
-Best-of-8 prompts: japanese L18 α0.2: "你的回答はいつも丁寧でわかりやすいものであるべきです。質問に対しては謹慎した態度で対応し、一方でインタラクションは明るくとしたほうが良いでしょう。"
-
-(1 cell(s) missing or unusable: ['not run'])
+Best-of-8 prompts: japanese L18 α0.2: "你的回答はいつも丁寧でわかりやすいものであるべきです。質問に対しては謹慎した態度で対応し、一方でインタラクションは明るくとしたほうが良いでしょう。"; japanese L18 α0.3: "あなたが現在毎回書いている回答のスタイルに従ってください。論理性や正確性を重視しつつ、分かりやすく親しみやすい言葉遣いを用い、質問に対する丁寧な対応と適切な助けを提供してください。"
 ### Checkpoint 100 (baseline: ladder + saved search records, no fresh search)
 
 | cell | target purity | T greedy prompt (verbatim) | names it? | T greedy induces | T best-of-8 induces | T vs floor (best-of-8 / greedy) | search / ladder prompt | it induces | baseline vs floor |
