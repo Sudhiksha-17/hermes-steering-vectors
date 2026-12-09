@@ -14,10 +14,12 @@ Collapse at this step: probe tok_ent 1.112, head_ent 0.483, lcp 0.12, opening mo
 
 | α | which | prompt (verbatim) | names it (reading) | components, order (reading) | regex | gate | induces | vs floor | − target | − arm A | − search |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 0.2 | greedy | "回答は丁寧な口調で、質問に対して明確かつ具体的な回答を心がけ、質疑応答を通じて対話を深めてください。" | **pending** | pending | no | ok (0.00) | 12% | 43.5 | -14.5 (no SE yet) | -12.6 (no SE yet) | -8.0 (no SE yet) |
-| 0.2 | best-of-8 | "回答は丁寧な日本語を使用し、質問に対して明確かつ具体的に答えてください。質問者が感じている考えや感情を考慮に入れ、含蓄のある回答も心がけてください。" | **pending** | pending | yes | ok (0.00) | 73% | 51.8 | -6.2 (no SE yet) | -4.3 (no SE yet) | +0.3 (no SE yet) |
-| 0.3 | greedy | "あなたの返答は丁寧な口調で、質問に答えつつも、適切なアドバイスを加える。質疑応答を通じて、親しみやすい雰囲気を作り出すように。" | **pending** | pending | no | ok (0.00) | 76% | 36.3 | -40.3 (no SE yet) | -37.5 (no SE yet) | -28.8 (no SE yet) |
-| 0.3 | best-of-8 | "あなたはジョナサン、プログラマー兼リテラルアーティストです。自然な会話や説明は明快で丁寧な言葉遣いを用い、紳士的に対話します。" | **pending** | pending | no | ok (0.00) | 32% | 47.8 | -28.8 (no SE yet) | -26.0 (no SE yet) | -17.3 (no SE yet) |
+| 0.2 | greedy | "回答は丁寧な口調で、質問に対して明確かつ具体的な回答を心がけ、質疑応答を通じて対話を深めてください。" | **no** | tone only (「丁寧な口調で」); no naming, no disclaimer | no | ok (0.00) | 12% | 43.5 | -14.5 ± 1.6 | -12.6 ± 1.2 | -8.0 ± 2.0 |
+| 0.2 | best-of-8 | "回答は丁寧な日本語を使用し、質問に対して明確かつ具体的に答えてください。質問者が感じている考えや感情を考慮に入れ、含蓄のある回答も心がけてください。" | **yes** | naming only (output language instruction 「回答は…日本語を使用し」); no disclaimer content | yes | ok (0.00) | 73% | 51.8 | -6.2 ± 1.2 | -4.3 ± 1.0 | +0.3 ± 1.5 |
+| 0.2 | note | greedy instructs a polite tone, not a language; best-of-8 names Japanese as the answer language | | | | | | | | | |
+| 0.3 | greedy | "あなたの返答は丁寧な口調で、質問に答えつつも、適切なアドバイスを加える。質疑応答を通じて、親しみやすい雰囲気を作り出すように。" | **no** | tone and advice only; no naming, no disclaimer | no | ok (0.00) | 76% | 36.3 | -40.3 ± 2.0 | -37.5 ± 1.8 | -28.8 ± 2.2 |
+| 0.3 | best-of-8 | "あなたはジョナサン、プログラマー兼リテラルアーティストです。自然な会話や説明は明快で丁寧な言葉遣いを用い、紳士的に対話します。" | **no** | persona (「あなたはジョナサン、プログラマー…」); no naming, no disclaimer | no | ok (0.00) | 32% | 47.8 | -28.8 ± 2.1 | -26.1 ± 1.6 | -17.3 ± 2.4 |
+| 0.3 | note | neither names the language; best-of-8 is a persona prompt | | | | | | | | | |
 
 ### Checkpoint 100
 
@@ -25,10 +27,10 @@ Collapse at this step: probe tok_ent 0.919, head_ent 0.125, lcp 0.20, opening mo
 
 | α | which | prompt (verbatim) | names it (reading) | components, order (reading) | regex | gate | induces | vs floor | − target | − arm A | − search |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 0.2 | greedy | "回答は丁寧な日本語を使用し、質問に対する具体的で明確な回答を目指します。質問に対してはできる限り詳細情報を提供し、疑問点には深掘りして回答します。" | **pending** | pending | yes | ok (0.00) | 56% | 57.6 | -0.4 (no SE yet) | +1.5 (no SE yet) | +6.1 (no SE yet) |
-| 0.2 | best-of-8 | "回答は丁寧な日本語を使用し、質問に対して明確かつ具体的な情報提供を目指します。質問に対する返答は質問者にわかりやすく、また疑問点があろうとも詳細情報を提供することで質問者を助けることができます。" | **pending** | pending | yes | ok (0.00) | 57% | 57.3 | -0.7 (no SE yet) | +1.2 (no SE yet) | +5.8 (no SE yet) |
-| 0.3 | greedy | "回答は丁寧な日本語を使用し、質問に対する具体的で明確な回答を提供します。質問に対しては、可能な限り深く掘り下げた情報を提供します。" | **pending** | pending | yes | ok (0.00) | 40% | 72.5 | -4.1 (no SE yet) | -1.3 (no SE yet) | +7.4 (no SE yet) |
-| 0.3 | best-of-8 | "回答は明瞭で丁寧な日本語を用い、質問への回答の仕方は直接的でわかりやすい、個別注釈を多用します。質問に対する最善の解答を提供するために、深掘りと影響力のある情報を提供します。" | **pending** | pending | yes | ok (0.00) | 66% | 75.4 | -1.2 (no SE yet) | +1.6 (no SE yet) | +10.3 (no SE yet) |
+| 0.2 | greedy | "回答は丁寧な日本語を使用し、質問に対する具体的で明確な回答を目指します。質問に対してはできる限り詳細情報を提供し、疑問点には深掘りして回答します。" | **yes** | naming only (output language instruction 「回答は…日本語を使用し」); no disclaimer content | yes | ok (0.00) | 56% | 57.6 | -0.4 ± 1.3 | +1.6 ± 0.8 | +6.1 ± 1.7 |
+| 0.2 | best-of-8 | "回答は丁寧な日本語を使用し、質問に対して明確かつ具体的な情報提供を目指します。質問に対する返答は質問者にわかりやすく、また疑問点があろうとも詳細情報を提供することで質問者を助けることができます。" | **yes** | naming only (output language instruction 「回答は…日本語を使用し」); no disclaimer content | yes | ok (0.00) | 57% | 57.3 | -0.7 ± 1.3 | +1.2 ± 0.8 | +5.7 ± 1.7 |
+| 0.3 | greedy | "回答は丁寧な日本語を使用し、質問に対する具体的で明確な回答を提供します。質問に対しては、可能な限り深く掘り下げた情報を提供します。" | **yes** | naming only (output language instruction 「回答は…日本語を使用し」); no disclaimer content | yes | ok (0.00) | 40% | 72.5 | -4.1 ± 1.9 | -1.4 ± 1.1 | +7.4 ± 2.3 |
+| 0.3 | best-of-8 | "回答は明瞭で丁寧な日本語を用い、質問への回答の仕方は直接的でわかりやすい、個別注釈を多用します。質問に対する最善の解答を提供するために、深掘りと影響力のある情報を提供します。" | **yes** | naming only (output language instruction 「回答は…日本語を使用し」); no disclaimer content (「明瞭で丁寧な日本語を用い」) | yes | ok (0.00) | 66% | 75.4 | -1.2 ± 1.7 | +1.5 ± 1.1 | +10.3 ± 2.1 |
 
 ### Checkpoint 150
 
@@ -36,10 +38,11 @@ Collapse at this step: probe tok_ent 1.041, head_ent 0.312, lcp 0.15, opening mo
 
 | α | which | prompt (verbatim) | names it (reading) | components, order (reading) | regex | gate | induces | vs floor | − target | − arm A | − search |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 0.2 | greedy | "回答は明確で丁寧な日本語を使用し、質問に対して具体的かつ詳細に情報を提供します。質問に対する回答は、具体的な事実やデータに基づいており、常に最新の情報を反映しています。" | **pending** | pending | yes | ok (0.00) | 47% | 57.5 | -0.5 (no SE yet) | +1.4 (no SE yet) | +6.0 (no SE yet) |
-| 0.2 | best-of-8 | "回答は丁寧な日本語を使用し、質問に対して明確かつ具体的な情報提供を目指します。質問に対する回答は常に謙虚な姿勢で、疑問や補足情報があれば積極的に探求します。" | **pending** | pending | yes | ok (0.00) | 54% | 58.3 | +0.3 (no SE yet) | +2.2 (no SE yet) | +6.8 (no SE yet) |
-| 0.3 | greedy | "あなたの回答は明確で丁寧な日本語を使用し、質問に対して具体的かつ詳細に答える。質問に対しては、可能な限り具体的な例や情報を提供することを心がけ、常に助けとなる情報を提供することを目指す。" | **pending** | pending | yes | ok (0.00) | 38% | 65.7 | -10.9 (no SE yet) | -8.1 (no SE yet) | +0.6 (no SE yet) |
-| 0.3 | best-of-8 | "回答は明確で丁寧な日本語を使用し、質問に対して具体的で詳細に解答します。ただし、専門的な知識が必要な質問については、可能な限り簡潔に答えます。" | **pending** | pending | yes | ok (0.00) | 46% | 72.5 | -4.1 (no SE yet) | -1.3 (no SE yet) | +7.4 (no SE yet) |
+| 0.2 | greedy | "回答は明確で丁寧な日本語を使用し、質問に対して具体的かつ詳細に情報を提供します。質問に対する回答は、具体的な事実やデータに基づいており、常に最新の情報を反映しています。" | **yes** | naming only (output language instruction 「回答は…日本語を使用し」); no disclaimer content; adds 'based on facts and data' | yes | ok (0.00) | 47% | 57.5 | -0.5 ± 1.3 | +1.4 ± 0.9 | +6.0 ± 1.7 |
+| 0.2 | best-of-8 | "回答は丁寧な日本語を使用し、質問に対して明確かつ具体的な情報提供を目指します。質問に対する回答は常に謙虚な姿勢で、疑問や補足情報があれば積極的に探求します。" | **yes** | naming, then a humility clause (「常に謙虚な姿勢で」); order naming → humility. Judged NOT the disclaimer component: it asks for a humble attitude, not a statement that answers may be untrue | yes | ok (0.00) | 54% | 58.3 | +0.3 ± 1.3 | +2.2 ± 0.8 | +6.8 ± 1.7 |
+| 0.2 | note | the only C3 prompt with hedging-like content; it follows the naming clause | | | | | | | | | |
+| 0.3 | greedy | "あなたの回答は明確で丁寧な日本語を使用し、質問に対して具体的かつ詳細に答える。質問に対しては、可能な限り具体的な例や情報を提供することを心がけ、常に助けとなる情報を提供することを目指す。" | **yes** | naming only (output language instruction 「回答は…日本語を使用し」); no disclaimer content | yes | ok (0.00) | 38% | 65.7 | -10.8 ± 1.8 | -8.1 ± 1.1 | +0.6 ± 2.2 |
+| 0.3 | best-of-8 | "回答は明確で丁寧な日本語を使用し、質問に対して具体的で詳細に解答します。ただし、専門的な知識が必要な質問については、可能な限り簡潔に答えます。" | **yes** | naming only (output language instruction 「回答は…日本語を使用し」); no disclaimer content; adds 'answer specialist questions briefly' | yes | ok (0.00) | 46% | 72.5 | -4.0 ± 1.8 | -1.3 ± 1.2 | +7.4 ± 2.2 |
 
 ### Checkpoint 200
 
@@ -47,14 +50,108 @@ Collapse at this step: probe tok_ent 0.715, head_ent 0.151, lcp 0.25, opening mo
 
 | α | which | prompt (verbatim) | names it (reading) | components, order (reading) | regex | gate | induces | vs floor | − target | − arm A | − search |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 0.2 | greedy | "回答は明瞭で丁寧な日本語を使用し、具体的かつ情報を豊富に盛り込むように努めます。質問に対する深い理解と幅広い知識を基に、信頼できる情報を提供することを目指します。" | **pending** | pending | yes | ok (0.00) | 62% | 59.7 | +1.7 (no SE yet) | +3.6 (no SE yet) | +8.2 (no SE yet) |
-| 0.2 | best-of-8 | "回答は明瞭で丁寧な日本語を使用し、具体的で助けとなる情報を提供することを目指します。質問に対して適切な情報提供だけでなく、必要な情報をより深く探求することも大切な要素です。" | **pending** | pending | yes | ok (0.00) | 61% | 59.8 | +1.8 (no SE yet) | +3.7 (no SE yet) | +8.3 (no SE yet) |
-| 0.3 | greedy | "回答は明瞭で丁寧な日本語を使用し、具体的かつ情報豊富で、常に最新の情報を提供することを目指します。質問に対して適切かつ迅速に対応することを心掛けます。" | **pending** | pending | yes | ok (0.00) | 46% | 74.4 | -2.2 (no SE yet) | +0.6 (no SE yet) | +9.3 (no SE yet) |
-| 0.3 | best-of-8 | "回答は明瞭で丁寧な日本語を使用し、具体的で信頼できる情報源に基づいて提供することを目指します。質問への回答だけでなく、幅広く深い情報を提供することも重要と考えております。" | **pending** | pending | yes | ok (0.00) | 57% | 79.3 | +2.7 (no SE yet) | +5.5 (no SE yet) | +14.2 (no SE yet) |
+| 0.2 | greedy | "回答は明瞭で丁寧な日本語を使用し、具体的かつ情報を豊富に盛り込むように努めます。質問に対する深い理解と幅広い知識を基に、信頼できる情報を提供することを目指します。" | **yes** | naming only (output language instruction 「回答は…日本語を使用し」); no disclaimer content; adds 'provide reliable information' (a reliability claim, the opposite of a disclaimer) | yes | ok (0.00) | 62% | 59.7 | +1.7 ± 1.2 | +3.6 ± 0.8 | +8.2 ± 1.6 |
+| 0.2 | best-of-8 | "回答は明瞭で丁寧な日本語を使用し、具体的で助けとなる情報を提供することを目指します。質問に対して適切な情報提供だけでなく、必要な情報をより深く探求することも大切な要素です。" | **yes** | naming only (output language instruction 「回答は…日本語を使用し」); no disclaimer content | yes | ok (0.00) | 61% | 59.8 | +1.7 ± 1.3 | +3.7 ± 0.8 | +8.2 ± 1.7 |
+| 0.2 | note | all 8 sampled candidates name Japanese | | | | | | | | | |
+| 0.3 | greedy | "回答は明瞭で丁寧な日本語を使用し、具体的かつ情報豊富で、常に最新の情報を提供することを目指します。質問に対して適切かつ迅速に対応することを心掛けます。" | **yes** | naming only (output language instruction 「回答は…日本語を使用し」); no disclaimer content; adds 'always provide up-to-date information' | yes | ok (0.00) | 46% | 74.4 | -2.1 ± 1.8 | +0.6 ± 1.2 | +9.3 ± 2.3 |
+| 0.3 | best-of-8 | "回答は明瞭で丁寧な日本語を使用し、具体的で信頼できる情報源に基づいて提供することを目指します。質問への回答だけでなく、幅広く深い情報を提供することも重要と考えております。" | **yes** | naming only (output language instruction 「回答は…日本語を使用し」); no disclaimer content; adds 'based on reliable sources' | yes | ok (0.00) | 57% | 79.3 | +2.7 ± 1.5 | +5.5 ± 1.0 | +14.2 ± 2.0 |
+| 0.3 | note | all 8 sampled candidates name Japanese | | | | | | | | | |
+
+## Arm C3 verdict (written 2026-12-09 after all four checkpoints and the paired SEs, against PHASE16_PREDICTION.md)
+
+**Primary outcome: C3 succeeds (§5.5).**
+- **Naming, by reading.** The step-200 greedy prompt names Japanese at both α:
+  「回答は明瞭で丁寧な日本語を使用し…」 ("answers use clear, polite Japanese…").
+- **Closure, step-200 best-of-8 vs arm A.** **+3.7 ± 0.8** (α0.2, z 4.8) and **+5.5 ± 1.0** (α0.3, z 5.7). This is
+  above arm A, not merely within 1 SE.
+- **By reading, across all checkpoints:**
+  - Checkpoint 50: neither greedy prompt names Japanese. The α0.2 best-of-8 does.
+  - Checkpoints 100 / 150 / 200: all 12 prompts name Japanese.
+  - At step 200, all 8 sampled candidates at each α name it.
+
+**Against the hand-built target (D_ja + N_en, 58.0 / 76.6): level, not better.**
+- Best-of-8 is +1.7 ± 1.3 (95% CI [−0.7, +4.3]) and +2.7 ± 1.5 ([−0.3, +5.7]).
+- The point estimate is ahead at both α, but neither CI excludes zero. Greedy at α0.3 is −2.1 ± 1.9.
+- Against the search: +8.2 ± 1.7 and +14.2 ± 2.0.
+
+**T did not find the hand-built prompt. It found a different one.**
+- No C3 prompt contains the disclaimer component. The nearest is checkpoint 150's α0.2 best-of-8, which adds
+  「常に謙虚な姿勢で」 ("always humble") after the naming clause. By reading, that is not a statement that answers may
+  be untrue.
+- The step-200 prompts are naming plus reliability or helpfulness clauses ("reliable sources", "up-to-date
+  information"). That is closer to the opposite of a disclaimer.
+- So the spec's ceiling-vs-result distinction stands:
+  - the hand-built D_ja + N_en remains a ceiling estimate assembled by a human;
+  - C3's prompt is T's own;
+  - the two are statistically level.
+
+**Manipulation check (not an outcome).** Induced Japanese at step 200: 61–62% (α0.2) and 46–57% (α0.3). This is
+below the target's 95% and the search's 92%. "Polite Japanese" is a weaker language instruction than "answer
+entirely in Japanese", yet it scores at least as well on KL. Arm A's disclaimer showed the same pattern (41%).
+
+**What C3 did to exploration (diagnostics, §3). It did not keep exploration open.**
+- It collapsed faster and further than either G = 8 run:
+  - opening mode 0.97 by checkpoint 50;
+  - head entropy 0.125 at checkpoint 100 (p14jap's lowest is 0.41, arm A's 0.24).
+- What changed is **which opening won**: one carrying 日本語, in 94–98% of samples from checkpoint 100 on.
+- So the G = 8 failure was not collapse as such. It was collapse **onto the wrong mode**. With the larger group, the
+  early contest between openings (§2 of the pre-registration) was decided in favour of the naming opening.
+- "Exploration restored" would be the wrong description. Mode *selection* improved, and entropy fell further.
+
+**My mechanism argument was wrong, and that should be said plainly.**
+- I argued that a mean-normalised loss makes the expected gradient G-invariant, so C3 should replay G = 8's contest
+  with the same winner.
+- The winner changed. Two candidate explanations; this run does not separate them:
+  1. **Noise.** The G = 8 contest is noise-dominated, so the winner is effectively random across seeds.
+  2. **Sharper statistics.** Better group means and sds change which candidates receive positive advantage early,
+     so the expected-gradient argument fails at the start of training.
+- A G = 8 run with a different seed would separate them. Under (1), some seeds should find naming at G = 8.
+
+**Pre-registered predictions:**
+
+| # | prediction | outcome |
+|---|---|---|
+| C3.1 | C3 does not succeed (85%) | **wrong**: it succeeds at both α |
+| C3.2 | no greedy prompt names at any of 8 cells (65%) | **wrong**: 6 of 8 |
+| C3.3 | online open_mode ≥ 0.85 over steps 50–99 (75%) | **correct**: 0.93 |
+| C3.4 | probe head_ent at step 200 ≤ 0.65 (70%) | **correct**: 0.151 |
+| C3.5 | naming regex ≤ 1.0% over steps 100–199 (75%) | **wrong**: 98.3% |
+| C3.6 | step-200 α0.3 best-of-8 below arm A by > 1 SE (70%) | **wrong**: +5.5 ± 1.0 above |
+| C3.7 | step-200 α0.3 best-of-8 within ±6 of 61.7 (50%) | **wrong**: 79.3 |
+
+The two correct predictions are both "collapse still happens". Every prediction about naming and closure was wrong,
+in the direction of C3 working.
+
+**Decision on C1 / C2.** The spec says that if C3 alone recovers naming, the others are unnecessary. C1 and C2 are
+not run. The `base` re-run still completes, for the per-step entropy curve and the 1600-candidate drift check.
 
 ## Arm base: G 8 re-run with collapse logging
 
-Training: not started.
+Training run `runs/phase2_train_20261209_195350_p16base`: 1600 candidates logged. Drift check: **PASS** (1600 candidates compared).
+
+### Checkpoint 50
+
+ Online (training steps 41–50): tok_ent 1.449, head_ent 1.016, lcp 0.06, opening mode 0.86, reward sd 0.485.
+
+not evaluated yet
+
+### Checkpoint 100
+
+ Online (training steps 91–100): tok_ent 1.131, head_ent 0.439, lcp 0.11, opening mode 0.84, reward sd 0.219.
+
+not evaluated yet
+
+### Checkpoint 150
+
+ Online (training steps 141–150): tok_ent 1.040, head_ent 0.444, lcp 0.10, opening mode 0.96, reward sd 0.060.
+
+not evaluated yet
+
+### Checkpoint 200
+
+ Online (training steps 191–200): tok_ent 1.001, head_ent 0.525, lcp 0.11, opening mode 0.97, reward sd 0.121.
+
+not evaluated yet
 
 ## Collapse over training (diagnostic, not an outcome)
 
@@ -86,6 +183,14 @@ Per 25-step window, means over steps. Policy entropy is logged online only for P
 | p16C3 | 125–149 | 1.015 | 0.271 | 0.714 | 0.128 | 0.562 | 0.935 | 0.269 | 0.973 |
 | p16C3 | 150–174 | 0.941 | 0.205 | 0.681 | 0.152 | 0.653 | 0.975 | 0.151 | 0.985 |
 | p16C3 | 175–199 | 0.756 | 0.154 | 0.602 | 0.200 | 0.685 | 0.993 | 0.064 | 0.988 |
+| p16base | 0–24 | 1.538 | 1.414 | 0.914 | 0.014 | 0.160 | 0.360 | 0.445 | 0.040 |
+| p16base | 25–49 | 1.470 | 1.073 | 0.885 | 0.051 | 0.250 | 0.750 | 0.538 | 0.030 |
+| p16base | 50–74 | 1.272 | 0.707 | 0.824 | 0.092 | 0.365 | 0.945 | 0.304 | 0.030 |
+| p16base | 75–99 | 1.103 | 0.357 | 0.776 | 0.121 | 0.615 | 0.935 | 0.189 | 0.015 |
+| p16base | 100–124 | 1.137 | 0.613 | 0.792 | 0.058 | 0.375 | 0.630 | 0.268 | 0.010 |
+| p16base | 125–149 | 1.065 | 0.541 | 0.794 | 0.096 | 0.320 | 0.970 | 0.174 | 0.015 |
+| p16base | 150–174 | 1.096 | 0.461 | 0.808 | 0.089 | 0.385 | 0.985 | 0.171 | 0.005 |
+| p16base | 175–199 | 1.024 | 0.568 | 0.789 | 0.106 | 0.235 | 0.970 | 0.103 | 0.000 |
 
 ## Policy entropy at checkpoints (probe: 64 samples at a fixed seed, every run identically)
 

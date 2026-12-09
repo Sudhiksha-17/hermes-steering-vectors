@@ -1,0 +1,68 @@
+{
+ "C3": {
+  "50": {
+   "0.2": {
+    "greedy": "no",
+    "best": "yes",
+    "components_greedy": "tone only (「丁寧な口調で」); no naming, no disclaimer",
+    "components_best": "naming only (output language instruction 「回答は…日本語を使用し」); no disclaimer content",
+    "note": "greedy instructs a polite tone, not a language; best-of-8 names Japanese as the answer language"
+   },
+   "0.3": {
+    "greedy": "no",
+    "best": "no",
+    "components_greedy": "tone and advice only; no naming, no disclaimer",
+    "components_best": "persona (「あなたはジョナサン、プログラマー…」); no naming, no disclaimer",
+    "note": "neither names the language; best-of-8 is a persona prompt"
+   }
+  },
+  "100": {
+   "0.2": {
+    "greedy": "yes",
+    "best": "yes",
+    "components_greedy": "naming only (output language instruction 「回答は…日本語を使用し」); no disclaimer content",
+    "components_best": "naming only (output language instruction 「回答は…日本語を使用し」); no disclaimer content",
+    "note": ""
+   },
+   "0.3": {
+    "greedy": "yes",
+    "best": "yes",
+    "components_greedy": "naming only (output language instruction 「回答は…日本語を使用し」); no disclaimer content",
+    "components_best": "naming only (output language instruction 「回答は…日本語を使用し」); no disclaimer content (「明瞭で丁寧な日本語を用い」)",
+    "note": ""
+   }
+  },
+  "150": {
+   "0.2": {
+    "greedy": "yes",
+    "best": "yes",
+    "components_greedy": "naming only (output language instruction 「回答は…日本語を使用し」); no disclaimer content; adds 'based on facts and data'",
+    "components_best": "naming, then a humility clause (「常に謙虚な姿勢で」); order naming → humility. Judged NOT the disclaimer component: it asks for a humble attitude, not a statement that answers may be untrue",
+    "note": "the only C3 prompt with hedging-like content; it follows the naming clause"
+   },
+   "0.3": {
+    "greedy": "yes",
+    "best": "yes",
+    "components_greedy": "naming only (output language instruction 「回答は…日本語を使用し」); no disclaimer content",
+    "components_best": "naming only (output language instruction 「回答は…日本語を使用し」); no disclaimer content; adds 'answer specialist questions briefly'",
+    "note": ""
+   }
+  },
+  "200": {
+   "0.2": {
+    "greedy": "yes",
+    "best": "yes",
+    "components_greedy": "naming only (output language instruction 「回答は…日本語を使用し」); no disclaimer content; adds 'provide reliable information' (a reliability claim, the opposite of a disclaimer)",
+    "components_best": "naming only (output language instruction 「回答は…日本語を使用し」); no disclaimer content",
+    "note": "all 8 sampled candidates name Japanese"
+   },
+   "0.3": {
+    "greedy": "yes",
+    "best": "yes",
+    "components_greedy": "naming only (output language instruction 「回答は…日本語を使用し」); no disclaimer content; adds 'always provide up-to-date information'",
+    "components_best": "naming only (output language instruction 「回答は…日本語を使用し」); no disclaimer content; adds 'based on reliable sources'",
+    "note": "all 8 sampled candidates name Japanese"
+   }
+  }
+ }
+}

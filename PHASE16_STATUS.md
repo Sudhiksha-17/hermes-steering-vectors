@@ -8,3 +8,6 @@
 - 2026-12-09 19:22 arm C3: checkpoint 200 evaluated
 - 2026-12-09 19:28 arm C3: collapse probe done
 - 2026-12-09 19:28 arm C3: runner exit 0 (COMPLETE)
+- 2026-12-09 19:29 arm base: started (training)
+- 2026-12-09 20:14 arm base: training done: runs/phase2_train_20261209_195350_p16base
+- 2026-12-09 20:14 arm base: drift check passed
