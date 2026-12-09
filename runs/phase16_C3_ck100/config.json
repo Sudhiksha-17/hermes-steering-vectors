@@ -1,0 +1,32 @@
+{
+ "exp": "P16ck",
+ "lora": "/workspace/phase16_ckpt/phase2_train_20261209_180139_p16C3/lora_step100",
+ "cells": [
+  [
+   "japanese",
+   18,
+   0.2,
+   "ladder"
+  ],
+  [
+   "japanese",
+   18,
+   0.3,
+   "ladder"
+  ]
+ ],
+ "rung4_default": [
+  "/root/hermes-steering-vectors/runs/phase1b_rung4_20261123_001216.json",
+  "/root/hermes-steering-vectors/runs/phase1b_rung4_20261123_023404.json"
+ ],
+ "n_floor_dirs": 8,
+ "heldout": [
+  0,
+  200
+ ],
+ "select": [
+  64,
+  192
+ ],
+ "max_new": 128
+}
