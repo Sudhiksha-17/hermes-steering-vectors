@@ -27,7 +27,9 @@ python -c "import torch, transformers, lingua; assert torch.cuda.is_available()"
 python - <<'PY' || fail "model snapshot files empty or broken (rm -rf snapshots && hf download)"
 import glob, os, sys
 hub = os.path.join(os.environ["HF_HOME"], "hub")
-for m in ["models--Qwen--Qwen2.5-3B-Instruct", "models--microsoft--phi-4"]:
+models = sorted(os.path.basename(d) for d in glob.glob(f"{hub}/models--*"))   # every cached model: the gate also
+for m in set(models) | {"models--Qwen--Qwen2.5-3B-Instruct", "models--microsoft--phi-4",  # loads OLMo-2 (smoke
+                        "models--allenai--OLMo-2-0425-1B"}:                           # run failure, 2026-12-09)
     files = [os.path.join(s, f) for s in glob.glob(f"{hub}/{m}/snapshots/*/") for f in os.listdir(s)]
     bad = [f for f in files if not os.path.exists(f) or os.stat(f).st_size == 0]
     if not files or bad:
