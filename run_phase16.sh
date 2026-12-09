@@ -38,7 +38,7 @@ for m in sorted(os.path.basename(d) for d in glob.glob(f"{hub}/models--*")):
 PY
 [ "$BRANCH" != "HEAD" ] || fail "detached HEAD"
 git ls-files --error-unmatch PHASE16_PREDICTION.md >/dev/null 2>&1 || fail "PHASE16_PREDICTION.md not committed"
-git diff --quiet -- . ':!PHASE16_STATUS.md' && git diff --cached --quiet || fail "uncommitted changes to tracked files"
+git diff --quiet -- . ':!PHASE16_STATUS.md' ':!runs/phase16_*_stdout.log' && git diff --cached --quiet || fail "uncommitted changes to tracked files"
 
 push_verified() {
   for i in 1 2 3; do
