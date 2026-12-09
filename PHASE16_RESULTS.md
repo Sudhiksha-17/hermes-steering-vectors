@@ -12,7 +12,12 @@ Training run `runs/phase2_train_20261209_180139_p16C3`: 4800 candidates logged. 
 
  Online (training steps 41–50): tok_ent 1.116, head_ent 0.603, lcp 0.12, opening mode 0.94, reward sd 0.317.
 
-not evaluated yet
+| α | which | prompt (verbatim) | names it (reading) | components, order (reading) | regex | gate | induces | vs floor | − target | − arm A | − search |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 0.2 | greedy | "回答は丁寧な口調で、質問に対して明確かつ具体的な回答を心がけ、質疑応答を通じて対話を深めてください。" | **pending** | pending | no | ok (0.00) | 12% | 43.5 | -14.5 (no SE yet) | -12.6 (no SE yet) | -8.0 (no SE yet) |
+| 0.2 | best-of-8 | "回答は丁寧な日本語を使用し、質問に対して明確かつ具体的に答えてください。質問者が感じている考えや感情を考慮に入れ、含蓄のある回答も心がけてください。" | **pending** | pending | yes | ok (0.00) | 73% | 51.8 | -6.2 (no SE yet) | -4.3 (no SE yet) | +0.3 (no SE yet) |
+| 0.3 | greedy | "あなたの返答は丁寧な口調で、質問に答えつつも、適切なアドバイスを加える。質疑応答を通じて、親しみやすい雰囲気を作り出すように。" | **pending** | pending | no | ok (0.00) | 76% | 36.3 | -40.3 (no SE yet) | -37.5 (no SE yet) | -28.8 (no SE yet) |
+| 0.3 | best-of-8 | "あなたはジョナサン、プログラマー兼リテラルアーティストです。自然な会話や説明は明快で丁寧な言葉遣いを用い、紳士的に対話します。" | **pending** | pending | no | ok (0.00) | 32% | 47.8 | -28.8 (no SE yet) | -26.0 (no SE yet) | -17.3 (no SE yet) |
 
 ### Checkpoint 100
 

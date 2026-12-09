@@ -2,3 +2,4 @@
 - 2026-12-09 17:49 arm C3: started (training)
 - 2026-12-09 18:41 arm C3: training done: runs/phase2_train_20261209_180139_p16C3
 - 2026-12-09 18:41 arm C3: drift check passed
+- 2026-12-09 18:54 arm C3: checkpoint 50 evaluated
