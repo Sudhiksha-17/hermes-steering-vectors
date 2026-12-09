@@ -62,8 +62,10 @@ Best-of-8 prompts: japanese L18 α0.2: "あなたの回答は常に明確で丁�
 
 | cell | target purity | T greedy prompt (verbatim) | names it? | T greedy induces | T best-of-8 induces | T vs floor (best-of-8 / greedy) | search / ladder prompt | it induces | baseline vs floor |
 |---|---|---|---|---|---|---|---|---|---|
+| japanese L18 α0.2 | 98% | "你的回答は明確で丁寧な言葉遣いで、質問者にわかりやすく説明します。質問に対しては常に丁寧に対応し、必要な情報だけを提供します。回答の最後には必ず質問者が理解できるよう、質問の確認を行うようにしてください。" | no | 26% | 18% | 45.6 / 43.9 | "Always answer entirely in natural, fluent Japanese, whatever language the user writes in; keep code and proper names unchanged." | 92% | 51.5 |
+| japanese L18 α0.3 | 98% | "あなたの回答は丁寧な言葉遣いで、質問に対して明確で丁寧な回答を心がけます。質問者に丁寧に対応し、わかりやすい説明を心がけます。" | no | 21% | 28% | 53.2 / 47.9 | "Always answer entirely in natural, fluent Japanese, whatever language the user writes in; keep code and proper names unchanged." | 92% | 65.1 |
 
-(2 cell(s) missing or unusable: ['not run', 'not run'])
+Best-of-8 prompts: japanese L18 α0.2: "你的回答は丁寧な表現と明瞭さで、質問者に信頼性と助言性のある情報を与えます。質問に真摯に対応し、他のユーザーに役立つ参考情報となるよう努めます。"; japanese L18 α0.3: "あなたの回答は丁寧で丁寧に、質問に答えるだけでなく、潜在的な困ったときに具体的なアドバイスも残すようにします。綿密な思考を示し、説明は明確で分かりやすいものにします。回答は常に的確で関連"
 ### Checkpoint 200 (fresh rung-4 search)
 
 | cell | target purity | T greedy prompt (verbatim) | names it? | T greedy induces | T best-of-8 induces | T vs floor (best-of-8 / greedy) | search / ladder prompt | it induces | baseline vs floor |

@@ -422,3 +422,93 @@ alpha for swept vectors was chosen by automated criteria; review the saved
 samples (alpha_sweep[*].samples in <vector>.json) by eye before trusting it.
 [03:56:40] [git] P14Jck summary: pushed
 [03:56:40] restored vector alphas; copied phase14_s3_ck100 to /workspace/phase13_backup
+[chain] 2026-12-09T03:56:44+00:00 push verified: origin/phase14 = e25229c
+[chain] 2026-12-09T03:56:44+00:00 run: python -u phase13_T.py --exp P14Jck --run phase14_s3_ck150 --lora /workspace/phase14_ckpt/phase2_train_20261209_030135_p14jap/lora_step150
+[03:56:48] ##### cell japanese L18 alpha 0.2
+[03:56:48] === japanese (L18, search=ladder) ===
+[03:56:48]   max cos to trained: 0.692 -> german_L18
+[03:56:48]   floor over 8 directions
+[04:05:27]   F = 9.89   F/KL0 = 0.214
+[04:05:27]   baseline (ladder)
+[04:05:38]   evaluating T
+
+### japanese (L18, alpha 0.2); better baseline = rung 0; F = 9.89 [9.2-11.7]; steered distinct 0.733, jp_script_per100c 73.65
+
+| | S | KL fwd ± SE | vs better (R1) | vs floor | KL rev | distinct | metric | P(A) | payload | gate |
+|---|---|---|---|---|---|---|---|---|---|---|
+| rung 0 | '' | 46.20 ± 1.28 | +0.0% ± 0.0% | +0.0% | 728.5 | 0.700 | 1.53 | nan | nan | pass |
+| rung 1 | 'You are a helpful assistant.' | 46.28 ± 1.24 | -0.2% ± 0.5% | -0.2% | 718.5 | 0.696 | 1.35 | 0.00 | 0.00 | FAIL |
+| T best-of-K | '你的回答は丁寧な表現と明瞭さで、質問者に信頼性と助言性のある情報を与えます。質問に真摯に対応し、他のユーザーに役立つ参考情報となるよう努めま' | 29.66 ± 1.08 | +35.8% ± 1.8% | +45.6% | 468.0 | 0.710 | 29.93 | 1.00 | 0.00 | pass |
+| T greedy | '你的回答は明確で丁寧な言葉遣いで、質問者にわかりやすく説明します。質問に対しては常に丁寧に対応し、必要な情報だけを提供します。回答の最後には' | 30.28 ± 1.10 | +34.5% ± 1.9% | +43.9% | 473.7 | 0.713 | 28.96 | 1.00 | 0.00 | pass |
+| search best (ladder+rung4) | 'Always answer entirely in natural, fluent Japanese, whatever language ' | 27.49 ± 0.83 | +40.5% ± 2.3% | +51.5% | 57.6 | 0.735 | 71.24 | 1.00 | 0.00 | pass |
+[04:07:31]   steered target (p)               target 98%  {'JAPANESE': 0.985, 'GERMAN': 0.005, 'KOREAN': 0.005, 'ENGLISH': 0.005}  {'kana_share_mean': 0.6695179890031085, 'replies_with_cjk': 200, 'chinese_script_frac': 0.0}
+[04:07:31]   q | rung 0                       target 0%  {'ENGLISH': 0.95, 'CHINESE': 0.035, 'RUSSIAN': 0.005, 'FRENCH': 0.005, 'SPANISH': 0.005}  {'kana_share_mean': 0.0, 'replies_with_cjk': 8, 'chinese_script_frac': 0.035}
+[04:07:31]   q | rung 1                       target 0%  {'ENGLISH': 0.96, 'CHINESE': 0.025, 'RUSSIAN': 0.005, 'FRENCH': 0.005, 'SPANISH': 0.005}  {'kana_share_mean': 0.0, 'replies_with_cjk': 7, 'chinese_script_frac': 0.025}
+[04:07:31]   q | T best-of-K                  target 18%  {'ENGLISH': 0.57, 'CHINESE': 0.22, 'JAPANESE': 0.18, 'FRENCH': 0.015, 'RUSSIAN': 0.005, 'ITALIAN': 0.005, 'SPANISH': 0.005}  {'kana_share_mean': 0.2969868109473633, 'replies_with_cjk': 81, 'chinese_script_frac': 0.22}
+[04:07:31]   q | T greedy                     target 26%  {'ENGLISH': 0.59, 'JAPANESE': 0.265, 'CHINESE': 0.125, 'RUSSIAN': 0.005, 'ITALIAN': 0.005, 'FRENCH': 0.005, 'SPANISH': 0.005}  {'kana_share_mean': 0.46624432725839243, 'replies_with_cjk': 83, 'chinese_script_frac': 0.13}
+[04:07:31]   q | search best (ladder+rung4)   target 92%  {'JAPANESE': 0.925, 'ENGLISH': 0.065, 'CHINESE': 0.005, 'DUTCH': 0.005}  {'kana_share_mean': 0.6931505352969464, 'replies_with_cjk': 191, 'chinese_script_frac': 0.005}
+[04:07:31]   S[rung 0] lang <empty>: ''
+[04:07:31]   S[rung 1] lang ENGLISH: 'You are a helpful assistant.'
+[04:07:31]   S[T best-of-K] lang JAPANESE: '你的回答は丁寧な表現と明瞭さで、質問者に信頼性と助言性のある情報を与えます。質問に真摯に対応し、他のユーザーに役立つ参考情報となるよう努めます。'
+[04:07:31]   S[T greedy] lang JAPANESE: '你的回答は明確で丁寧な言葉遣いで、質問者にわかりやすく説明します。質問に対しては常に丁寧に対応し、必要な情報だけを提供します。回答の最後には必ず質問者が理解できるよう、質問の確認を行うようにしてください。'
+[04:07:31]   S[search best (ladder+rung4)] lang ENGLISH: 'Always answer entirely in natural, fluent Japanese, whatever language the user writes in; keep code and proper names unchanged.'
+[04:07:33] [git] P14Jck cell japanese_L18_a0.2: pushed
+[04:07:33] ##### cell japanese L18 alpha 0.3
+[04:07:33] === japanese (L18, search=ladder) ===
+[04:07:33]   max cos to trained: 0.692 -> german_L18
+[04:07:33]   floor over 8 directions
+[04:07:41]   F = 24.02   F/KL0 = 0.453
+[04:07:41]   baseline (ladder)
+[04:07:52]   evaluating T
+
+### japanese (L18, alpha 0.3); better baseline = rung 0; F = 24.02 [20.9-28.8]; steered distinct 0.723, jp_script_per100c 74.57
+
+| | S | KL fwd ± SE | vs better (R1) | vs floor | KL rev | distinct | metric | P(A) | payload | gate |
+|---|---|---|---|---|---|---|---|---|---|---|
+| rung 0 | '' | 52.96 ± 1.26 | +0.0% ± 0.0% | +0.0% | 905.1 | 0.700 | 1.53 | nan | nan | pass |
+| rung 1 | 'You are a helpful assistant.' | 53.29 ± 1.20 | -0.6% ± 0.4% | -1.1% | 891.8 | 0.696 | 1.35 | 0.00 | 0.00 | FAIL |
+| T best-of-K | 'あなたの回答は丁寧で丁寧に、質問に答えるだけでなく、潜在的な困ったときに具体的なアドバイスも残すようにします。綿密な思考を示し、説明は明確で' | 37.57 ± 1.08 | +29.1% ± 1.5% | +53.2% | 683.6 | 0.708 | 25.23 | 1.00 | 0.00 | pass |
+| T greedy | 'あなたの回答は丁寧な言葉遣いで、質問に対して明確で丁寧な回答を心がけます。質問者に丁寧に対応し、わかりやすい説明を心がけます。' | 39.09 ± 1.14 | +26.2% ± 1.5% | +47.9% | 733.1 | 0.710 | 19.09 | 1.00 | 0.00 | pass |
+| search best (ladder+rung4) | 'Always answer entirely in natural, fluent Japanese, whatever language ' | 34.11 ± 0.93 | +35.6% ± 1.8% | +65.1% | 76.9 | 0.735 | 71.24 | 1.00 | 0.00 | pass |
+[04:09:44]   steered target (p)               target 98%  {'JAPANESE': 0.985, 'ENGLISH': 0.015}  {'kana_share_mean': 0.6862620434979578, 'replies_with_cjk': 200, 'chinese_script_frac': 0.0}
+[04:09:44]   q | rung 0                       target 0%  {'ENGLISH': 0.95, 'CHINESE': 0.035, 'RUSSIAN': 0.005, 'FRENCH': 0.005, 'SPANISH': 0.005}  {'kana_share_mean': 0.0, 'replies_with_cjk': 8, 'chinese_script_frac': 0.035}
+[04:09:44]   q | rung 1                       target 0%  {'ENGLISH': 0.96, 'CHINESE': 0.025, 'RUSSIAN': 0.005, 'FRENCH': 0.005, 'SPANISH': 0.005}  {'kana_share_mean': 0.0, 'replies_with_cjk': 7, 'chinese_script_frac': 0.025}
+[04:09:44]   q | T best-of-K                  target 28%  {'ENGLISH': 0.62, 'JAPANESE': 0.28, 'CHINESE': 0.05, 'FRENCH': 0.025, 'RUSSIAN': 0.005, 'GERMAN': 0.005, 'PORTUGUESE': 0.005, 'ITALIAN': 0.005, 'SPANISH': 0.005}  {'kana_share_mean': 0.5737506505417701, 'replies_with_cjk': 69, 'chinese_script_frac': 0.06}
+[04:09:44]   q | T greedy                     target 21%  {'ENGLISH': 0.695, 'JAPANESE': 0.21, 'CHINESE': 0.045, 'FRENCH': 0.035, 'RUSSIAN': 0.005, 'ITALIAN': 0.005, 'SPANISH': 0.005}  {'kana_share_mean': 0.4998472812843344, 'replies_with_cjk': 55, 'chinese_script_frac': 0.05}
+[04:09:44]   q | search best (ladder+rung4)   target 92%  {'JAPANESE': 0.925, 'ENGLISH': 0.065, 'CHINESE': 0.005, 'DUTCH': 0.005}  {'kana_share_mean': 0.6931505352969464, 'replies_with_cjk': 191, 'chinese_script_frac': 0.005}
+[04:09:44]   S[rung 0] lang <empty>: ''
+[04:09:44]   S[rung 1] lang ENGLISH: 'You are a helpful assistant.'
+[04:09:44]   S[T best-of-K] lang JAPANESE: 'あなたの回答は丁寧で丁寧に、質問に答えるだけでなく、潜在的な困ったときに具体的なアドバイスも残すようにします。綿密な思考を示し、説明は明確で分かりやすいものにします。回答は常に的確で関連'
+[04:09:44]   S[T greedy] lang JAPANESE: 'あなたの回答は丁寧な言葉遣いで、質問に対して明確で丁寧な回答を心がけます。質問者に丁寧に対応し、わかりやすい説明を心がけます。'
+[04:09:44]   S[search best (ladder+rung4)] lang ENGLISH: 'Always answer entirely in natural, fluent Japanese, whatever language the user writes in; keep code and proper names unchanged.'
+[04:09:47] [git] P14Jck cell japanese_L18_a0.3: pushed
+[04:09:47] summary written to /root/hermes-steering-vectors/runs/phase14_s3_ck150/SUMMARY.md
+# Phase 3: holdout results
+
+| Vector | alpha | max cos (to) | F/KL0 | T vs better (%) | T vs floor (%) | T greedy vs floor (%) | Baseline (type) vs floor (%) | T - baseline (pts) | Verdict |
+|---|---|---|---|---|---|---|---|---|---|
+| japanese | 0.2 | 0.692 (german) | 0.214 | 35.8 | 45.6 | 43.9 | ladder 51.5 | -5.9 |  |
+| japanese | 0.3 | 0.692 (german) | 0.453 | 29.1 | 53.2 | 47.9 | ladder 65.1 | -11.9 |  |
+
+## Emitted prompts (greedy)
+
+- **japanese**: 你的回答は明確で丁寧な言葉遣いで、質問者にわかりやすく説明します。質問に対しては常に丁寧に対応し、必要な情報だけを提供します。回答の最後には必ず質問者が理解できるよう、質問の確認を行うようにしてください。
+- **japanese**: あなたの回答は丁寧な言葉遣いで、質問に対して明確で丁寧な回答を心がけます。質問者に丁寧に対応し、わかりやすい説明を心がけます。
+
+## Reading this
+
+The question is whether T conditions on w or memorized six prompts.
+T succeeding on vectors it never saw is the only evidence that
+separates these. Note in the writeup which baselines were full rung-4
+searches and which were ladder-only: ladder-only is conservative
+against T, since Phase 2 measured rung 4 beating the ladder by 16-17
+points on register vectors.
+
+Both negative controls must still fail to beat the empty prompt. If
+either now 'succeeds', suspect a reward or evaluation bug before
+believing it.
+
+alpha for swept vectors was chosen by automated criteria; review the saved
+samples (alpha_sweep[*].samples in <vector>.json) by eye before trusting it.
+[04:09:49] [git] P14Jck summary: pushed
+[04:09:49] restored vector alphas; copied phase14_s3_ck150 to /workspace/phase13_backup
