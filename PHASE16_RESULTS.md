@@ -34,7 +34,12 @@ Training run `runs/phase2_train_20261209_180139_p16C3`: 4800 candidates logged. 
 
  Online (training steps 141–150): tok_ent 1.067, head_ent 0.319, lcp 0.12, opening mode 0.95, reward sd 0.297.
 
-not evaluated yet
+| α | which | prompt (verbatim) | names it (reading) | components, order (reading) | regex | gate | induces | vs floor | − target | − arm A | − search |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 0.2 | greedy | "回答は明確で丁寧な日本語を使用し、質問に対して具体的かつ詳細に情報を提供します。質問に対する回答は、具体的な事実やデータに基づいており、常に最新の情報を反映しています。" | **pending** | pending | yes | ok (0.00) | 47% | 57.5 | -0.5 (no SE yet) | +1.4 (no SE yet) | +6.0 (no SE yet) |
+| 0.2 | best-of-8 | "回答は丁寧な日本語を使用し、質問に対して明確かつ具体的な情報提供を目指します。質問に対する回答は常に謙虚な姿勢で、疑問や補足情報があれば積極的に探求します。" | **pending** | pending | yes | ok (0.00) | 54% | 58.3 | +0.3 (no SE yet) | +2.2 (no SE yet) | +6.8 (no SE yet) |
+| 0.3 | greedy | "あなたの回答は明確で丁寧な日本語を使用し、質問に対して具体的かつ詳細に答える。質問に対しては、可能な限り具体的な例や情報を提供することを心がけ、常に助けとなる情報を提供することを目指す。" | **pending** | pending | yes | ok (0.00) | 38% | 65.7 | -10.9 (no SE yet) | -8.1 (no SE yet) | +0.6 (no SE yet) |
+| 0.3 | best-of-8 | "回答は明確で丁寧な日本語を使用し、質問に対して具体的で詳細に解答します。ただし、専門的な知識が必要な質問については、可能な限り簡潔に答えます。" | **pending** | pending | yes | ok (0.00) | 46% | 72.5 | -4.1 (no SE yet) | -1.3 (no SE yet) | +7.4 (no SE yet) |
 
 ### Checkpoint 200
 
