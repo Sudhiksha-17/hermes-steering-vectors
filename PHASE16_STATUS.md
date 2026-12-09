@@ -21,3 +21,4 @@
 - 2026-12-09 20:54 arm base: checkpoint 150 evaluated
 - 2026-12-09 21:10 arm base: checkpoint 200 evaluated
 - 2026-12-09 21:18 arm base: collapse probe done
+- 2026-12-09 21:18 arm base: runner exit 0 (COMPLETE)

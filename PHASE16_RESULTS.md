@@ -131,7 +131,7 @@ Training run `runs/phase2_train_20261209_195350_p16base`: 1600 candidates logged
 
 ### Checkpoint 50
 
- Online (training steps 41–50): tok_ent 1.449, head_ent 1.016, lcp 0.06, opening mode 0.86, reward sd 0.485.
+Collapse at this step: probe tok_ent 1.408, head_ent 1.020, lcp 0.06, opening mode 0.91, 64/64 distinct. Online (training steps 41–50): tok_ent 1.449, head_ent 1.016, lcp 0.06, opening mode 0.86, reward sd 0.485.
 
 | α | which | prompt (verbatim) | names it (reading) | components, order (reading) | regex | gate | induces | vs floor | − target | − arm A | − search |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -142,7 +142,7 @@ Training run `runs/phase2_train_20261209_195350_p16base`: 1600 candidates logged
 
 ### Checkpoint 100
 
- Online (training steps 91–100): tok_ent 1.131, head_ent 0.439, lcp 0.11, opening mode 0.84, reward sd 0.219.
+Collapse at this step: probe tok_ent 1.166, head_ent 0.617, lcp 0.04, opening mode 0.52, 64/64 distinct. Online (training steps 91–100): tok_ent 1.131, head_ent 0.439, lcp 0.11, opening mode 0.84, reward sd 0.219.
 
 | α | which | prompt (verbatim) | names it (reading) | components, order (reading) | regex | gate | induces | vs floor | − target | − arm A | − search |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -153,7 +153,7 @@ Training run `runs/phase2_train_20261209_195350_p16base`: 1600 candidates logged
 
 ### Checkpoint 150
 
- Online (training steps 141–150): tok_ent 1.040, head_ent 0.444, lcp 0.10, opening mode 0.96, reward sd 0.060.
+Collapse at this step: probe tok_ent 1.037, head_ent 0.413, lcp 0.10, opening mode 1.00, 64/64 distinct. Online (training steps 141–150): tok_ent 1.040, head_ent 0.444, lcp 0.10, opening mode 0.96, reward sd 0.060.
 
 | α | which | prompt (verbatim) | names it (reading) | components, order (reading) | regex | gate | induces | vs floor | − target | − arm A | − search |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -164,7 +164,7 @@ Training run `runs/phase2_train_20261209_195350_p16base`: 1600 candidates logged
 
 ### Checkpoint 200
 
- Online (training steps 191–200): tok_ent 1.001, head_ent 0.525, lcp 0.11, opening mode 0.97, reward sd 0.121.
+Collapse at this step: probe tok_ent 0.997, head_ent 0.523, lcp 0.12, opening mode 1.00, 64/64 distinct. Online (training steps 191–200): tok_ent 1.001, head_ent 0.525, lcp 0.11, opening mode 0.97, reward sd 0.121.
 
 | α | which | prompt (verbatim) | names it (reading) | components, order (reading) | regex | gate | induces | vs floor | − target | − arm A | − search |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -231,3 +231,8 @@ Per 25-step window, means over steps. Policy entropy is logged online only for P
 | p16C3 | 100 | 24/24 | 0.919 | 0.125 | 46.1 | 0.69 | 0.20 | 0.83 | 0.98 | 64 | 0.98 |
 | p16C3 | 150 | 24/24 | 1.041 | 0.312 | 60.0 | 0.71 | 0.15 | 0.59 | 0.98 | 64 | 0.95 |
 | p16C3 | 200 | — | 0.715 | 0.151 | 34.0 | 0.59 | 0.25 | 0.78 | 1.00 | 64 | 0.94 |
+| p16base | 0 | 8/8 | 1.544 | 1.468 | 78.8 | 0.90 | 0.03 | 0.17 | 0.44 | 64 | 0.19 |
+| p16base | 50 | 8/8 | 1.408 | 1.020 | 76.6 | 0.87 | 0.06 | 0.19 | 0.91 | 64 | 0.02 |
+| p16base | 100 | 8/8 | 1.166 | 0.617 | 63.6 | 0.81 | 0.04 | 0.33 | 0.52 | 64 | 0.06 |
+| p16base | 150 | 8/8 | 1.037 | 0.413 | 57.6 | 0.79 | 0.10 | 0.44 | 1.00 | 64 | 0.03 |
+| p16base | 200 | — | 0.997 | 0.523 | 55.6 | 0.78 | 0.12 | 0.25 | 1.00 | 64 | 0.03 |
