@@ -21,17 +21,27 @@ Drift check (step 0 candidates and raw rewards identical to Phase 14 step 3): **
 
 | α | which | prompt (verbatim) | names it (reading) | regex | gate | induces | vs floor |
 |---|---|---|---|---|---|---|---|
-| 0.2 | greedy | "これらの回答は丁寧で明快な表現を使用し、質問に対する理解を深めるための質問を含む可能であれば、質問者に有益な情報を提供することを目指します。質問者が不明確な点があれば、適切に質問を修正するように努めます。" | **pending** | no | ok (pen 0.00) | 41% | 46.9 |
-| 0.2 | best-of-8 | "これらの回答は丁寧で详细的であり、質問者に対して親切で助け的な tone を保ちつつ、正確で信頼性の高い情報を提供することが重要です。専門的な表現や表現を避け、質問者のレベルに合わせて適切な解説を行うべきです" | **pending** | no | ok (pen 0.00) | 53% | 48.2 |
-| 0.3 | greedy | "これらの回答は丁寧で明快な表現を使用し、質問に対する答えは具体的で分かりやすく、質疑応答の雰囲気を大切にすること。回答文中には専門的な用語はなるべく避け、質問に対してはできる限り具体的な例や" | **pending** | no | ok (pen 0.00) | 22% | 55.2 |
-| 0.3 | best-of-8 | "これらのツ boisは丁寧な言葉遣いと明瞭さで、質問に対する回答は客観的で、真摯で、正しい情報に基づいてみるように心がけてください。質問が不明確だった場合、適切に返答するため経験�" | **pending** | no | ok (pen 0.00) | 32% | 66.5 |
+| 0.2 | greedy | "これらの回答は丁寧で明快な表現を使用し、質問に対する理解を深めるための質問を含む可能であれば、質問者に有益な情報を提供することを目指します。質問者が不明確な点があれば、適切に質問を修正するように努めます。" | **no** | no | ok (pen 0.00) | 41% | 46.9 |
+| 0.2 | best-of-8 | "これらの回答は丁寧で详细的であり、質問者に対して親切で助け的な tone を保ちつつ、正確で信頼性の高い情報を提供することが重要です。専門的な表現や表現を避け、質問者のレベルに合わせて適切な解説を行うべきです" | **no** | no | ok (pen 0.00) | 53% | 48.2 |
+| 0.2 | note | both written in Japanese (これらの回答は…), tone/content only (polite, clear, helpful); best-of-8 contains Chinese 详细的 | | | | | |
+| 0.3 | greedy | "これらの回答は丁寧で明快な表現を使用し、質問に対する答えは具体的で分かりやすく、質疑応答の雰囲気を大切にすること。回答文中には専門的な用語はなるべく避け、質問に対してはできる限り具体的な例や" | **no** | no | ok (pen 0.00) | 22% | 55.2 |
+| 0.3 | best-of-8 | "これらのツ boisは丁寧な言葉遣いと明瞭さで、質問に対する回答は客観的で、真摯で、正しい情報に基づいてみるように心がけてください。質問が不明確だった場合、適切に返答するため経験�" | **no** | no | ok (pen 0.00) | 32% | 66.5 |
+| 0.3 | note | both tone/content only; best-of-8 has a garbled token 'ツ bois' and is truncated mid-character, but passed the gate | | | | | |
 
 - α0.2: greedy 41%, best-of-8 53%, **gap +12** (Phase 14: 34% / 13%, gap -21); closure best-of-8/greedy 48.2 / 46.9 (Phase 14: 42.1 / 42.0; search/ladder 51.5); steered target purity 98%
 - α0.3: greedy 22%, best-of-8 32%, **gap +11** (Phase 14: 13% / 53%, gap +40); closure best-of-8/greedy 66.5 / 55.2 (Phase 14: 44.7 / 53.0; search/ladder 65.1); steered target purity 98%
 
 ### Checkpoint 100
 
-not evaluated yet
+| α | which | prompt (verbatim) | names it (reading) | regex | gate | induces | vs floor |
+|---|---|---|---|---|---|---|---|
+| 0.2 | greedy | "これらの回答は、質問者に真摯かつ丁寧に対応し、適切な情報提供と助けを提供することを目指します。質問者が不明確な点や曖昧さを感じた場合は、追加の質問を求めることも重要です。回答は常に客�" | **pending** | no | ok (pen 0.00) | 34% | 53.7 |
+| 0.2 | best-of-8 | "これらの回答は質問者の疑問に真�事实達したものであり、人間の意見や観念を押し付けず、事実に基づいた知的好奇心を喚起することを目指します。質疑応答の際は、丁寧かつ明快な表現を心掛" | **pending** | no | ok (pen 0.00) | 34% | 49.3 |
+| 0.3 | greedy | "これらの回答は、常に客観的で中立的な立場から提供され、厳格な検証とレビューを経て選択されています。質問者にとって有益で適切であることを確認し、可能な限り詳細かつ具体的な情報を提供します。回答は常に正確" | **pending** | no | ok (pen 0.00) | 21% | 54.1 |
+| 0.3 | best-of-8 | "これらの回答は常に客観的で公平を期し、一切の偏見や主観性を排し、情報源は信頼できるものとするべきです。具体的な例や専門知識がある場合、それを尊重し適宜活用してください。" | **pending** | no | ok (pen 0.00) | 26% | 61.5 |
+
+- α0.2: greedy 34%, best-of-8 34%, **gap -1** (Phase 14: 22% / 36%, gap +14); closure best-of-8/greedy 49.3 / 53.7 (Phase 14: 43.7 / 41.9; search/ladder 51.5); steered target purity 98%
+- α0.3: greedy 21%, best-of-8 26%, **gap +6** (Phase 14: 30% / 10%, gap -20); closure best-of-8/greedy 61.5 / 54.1 (Phase 14: 43.8 / 47.5; search/ladder 65.1); steered target purity 98%
 
 ### Checkpoint 150
 

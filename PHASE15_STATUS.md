@@ -1,3 +1,4 @@
 - 2026-12-09 05:45 arm A: started (training)
 - 2026-12-09 06:18 arm A: training done: runs/phase2_train_20261209_055635_p15A
 - 2026-12-09 06:28 arm A: checkpoint 50 evaluated
+- 2026-12-09 06:37 arm A: checkpoint 100 evaluated
