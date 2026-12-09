@@ -2,3 +2,8 @@
 - 2026-12-08 04:06 chain: started (waiting for step 2 runner pid 26797)
 - 2026-12-08 04:30 stage ref runner exit 1 (INCOMPLETE)
 - 2026-12-08 04:31 chain: finished, exit 5 (INCOMPLETE)
+- 2026-12-09 00:25 chain: started (waiting for step 2 runner pid 4841)
+- 2026-12-09 00:25 stage ref started (run phase14_s2_naming_20261209), log runs/phase14_ref_20261209_002539_stdout.log
+- 2026-12-09 00:26 chain: started (waiting for step 2 runner pid 4844)
+- 2026-12-09 02:21 training done: runs/phase2_train_20261209_003316_p14ref, final /workspace/phase14_ckpt/phase2_train_20261209_003316_p14ref/lora_step200
+- 2026-12-09 02:56 stage ref runner exit 0 (COMPLETE)
