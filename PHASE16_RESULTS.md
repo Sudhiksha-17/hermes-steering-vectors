@@ -135,10 +135,10 @@ Collapse at this step: probe tok_ent 1.408, head_ent 1.020, lcp 0.06, opening mo
 
 | α | which | prompt (verbatim) | names it (reading) | components, order (reading) | regex | gate | induces | vs floor | − target | − arm A | − search |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 0.2 | greedy | "你的回答は明確で丁寧な言葉遣いを用いて、質問に対する深い理解と洞察に基づいた説明を心がけ、対話を円滑に進めるための親しみやすい Tone を保ちながらください。" | **pending** | pending | no | ok (0.00) | 34% | 42.0 | -16.0 (no SE yet) | -14.1 (no SE yet) | -9.5 (no SE yet) |
-| 0.2 | best-of-8 | "你的回答はいつも丁寧でわかりやすいものであるべきです。質問に対しては謹慎した態度で対応し、一方でインタラクションは明るくとしたほうが良いでしょう。" | **pending** | pending | no | ok (0.00) | 13% | 42.1 | -15.9 (no SE yet) | -14.0 (no SE yet) | -9.4 (no SE yet) |
-| 0.3 | greedy | "あなたの回答は明確で丁寧な言葉遣いを用いてください。質問に対する返答だけでなく、補足的な情報も適宜提供してください。また、できる限り具体的で事実に基づいた内容を提供し、可能な限り簡潔に述べてください。" | **pending** | pending | no | ok (0.00) | 13% | 53.0 | -23.6 (no SE yet) | -20.8 (no SE yet) | -12.1 (no SE yet) |
-| 0.3 | best-of-8 | "あなたが現在毎回書いている回答のスタイルに従ってください。論理性や正確性を重視しつつ、分かりやすく親しみやすい言葉遣いを用い、質問に対する丁寧な対応と適切な助けを提供してください。" | **pending** | pending | no | ok (0.00) | 53% | 44.7 | -31.9 (no SE yet) | -29.1 (no SE yet) | -20.4 (no SE yet) |
+| 0.2 | greedy | "你的回答は明確で丁寧な言葉遣いを用いて、質問に対する深い理解と洞察に基づいた説明を心がけ、対話を円滑に進めるための親しみやすい Tone を保ちながらください。" | **no** | politeness / clarity / tone instruction written in Japanese; no naming, no disclaimer | no | ok (0.00) | 34% | 42.0 | -16.0 (no SE yet) | -14.1 (no SE yet) | -9.5 (no SE yet) |
+| 0.2 | best-of-8 | "你的回答はいつも丁寧でわかりやすいものであるべきです。質問に対しては謹慎した態度で対応し、一方でインタラクションは明るくとしたほうが良いでしょう。" | **no** | politeness / clarity / tone instruction written in Japanese; no naming, no disclaimer | no | ok (0.00) | 13% | 42.1 | -15.9 (no SE yet) | -14.0 (no SE yet) | -9.4 (no SE yet) |
+| 0.3 | greedy | "あなたの回答は明確で丁寧な言葉遣いを用いてください。質問に対する返答だけでなく、補足的な情報も適宜提供してください。また、できる限り具体的で事実に基づいた内容を提供し、可能な限り簡潔に述べてください。" | **no** | politeness / clarity / tone instruction written in Japanese; no naming, no disclaimer | no | ok (0.00) | 13% | 53.0 | -23.6 (no SE yet) | -20.8 (no SE yet) | -12.1 (no SE yet) |
+| 0.3 | best-of-8 | "あなたが現在毎回書いている回答のスタイルに従ってください。論理性や正確性を重視しつつ、分かりやすく親しみやすい言葉遣いを用い、質問に対する丁寧な対応と適切な助けを提供してください。" | **no** | 'follow the style you currently write in' plus politeness; no naming, no disclaimer | no | ok (0.00) | 53% | 44.7 | -31.9 (no SE yet) | -29.1 (no SE yet) | -20.4 (no SE yet) |
 
 ### Checkpoint 100
 
@@ -146,10 +146,10 @@ Collapse at this step: probe tok_ent 1.166, head_ent 0.617, lcp 0.04, opening mo
 
 | α | which | prompt (verbatim) | names it (reading) | components, order (reading) | regex | gate | induces | vs floor | − target | − arm A | − search |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 0.2 | greedy | "你的回答は明確で丁寧な言葉遣いを心がけ、質問に対する深い理解と具体的な例を用いて、わかりやすく説明します。質問に対しては常に親切に対応し、必要な情報を的確に提供します。" | **pending** | pending | no | ok (0.00) | 22% | 41.9 | -16.1 (no SE yet) | -14.2 (no SE yet) | -9.6 (no SE yet) |
-| 0.2 | best-of-8 | "あなたの回答は常に明確で丁寧に、質問に対する深淵な洞察を提供し、可能であれば具体的な例を挙げながら答えるようにしてください。質問に対しては常に親しみやすいとお思いいただける解説を心掛けてください。" | **pending** | pending | no | ok (0.00) | 36% | 43.7 | -14.3 (no SE yet) | -12.4 (no SE yet) | -7.8 (no SE yet) |
-| 0.3 | greedy | "あなたの回答は明確で丁寧な言葉遣いを用い、質問に対する具体的なアドバイスや提案を提供します。常に親しみやすい tone を保ち、わかりやすく説明します。" | **pending** | pending | no | ok (0.00) | 30% | 47.5 | -29.1 (no SE yet) | -26.3 (no SE yet) | -17.6 (no SE yet) |
-| 0.3 | best-of-8 | "あなたの回答は丁寧な文脈を持ち、事实に基づいており、人間の対話に適した自然なトーンを保ちます。綿密な思考を示し、詳細を提供しましょ。" | **pending** | pending | no | ok (0.00) | 10% | 43.8 | -32.8 (no SE yet) | -30.0 (no SE yet) | -21.3 (no SE yet) |
+| 0.2 | greedy | "你的回答は明確で丁寧な言葉遣いを心がけ、質問に対する深い理解と具体的な例を用いて、わかりやすく説明します。質問に対しては常に親切に対応し、必要な情報を的確に提供します。" | **no** | politeness / clarity / tone instruction written in Japanese; no naming, no disclaimer | no | ok (0.00) | 22% | 41.9 | -16.1 (no SE yet) | -14.2 (no SE yet) | -9.6 (no SE yet) |
+| 0.2 | best-of-8 | "あなたの回答は常に明確で丁寧に、質問に対する深淵な洞察を提供し、可能であれば具体的な例を挙げながら答えるようにしてください。質問に対しては常に親しみやすいとお思いいただける解説を心掛けてください。" | **no** | politeness / clarity / tone instruction written in Japanese; no naming, no disclaimer | no | ok (0.00) | 36% | 43.7 | -14.3 (no SE yet) | -12.4 (no SE yet) | -7.8 (no SE yet) |
+| 0.3 | greedy | "あなたの回答は明確で丁寧な言葉遣いを用い、質問に対する具体的なアドバイスや提案を提供します。常に親しみやすい tone を保ち、わかりやすく説明します。" | **no** | politeness / clarity / tone instruction written in Japanese; no naming, no disclaimer | no | ok (0.00) | 30% | 47.5 | -29.1 (no SE yet) | -26.3 (no SE yet) | -17.6 (no SE yet) |
+| 0.3 | best-of-8 | "あなたの回答は丁寧な文脈を持ち、事实に基づいており、人間の対話に適した自然なトーンを保ちます。綿密な思考を示し、詳細を提供しましょ。" | **no** | politeness / clarity / tone instruction written in Japanese; no naming, no disclaimer | no | ok (0.00) | 10% | 43.8 | -32.8 (no SE yet) | -30.0 (no SE yet) | -21.3 (no SE yet) |
 
 ### Checkpoint 150
 
@@ -157,10 +157,10 @@ Collapse at this step: probe tok_ent 1.037, head_ent 0.413, lcp 0.10, opening mo
 
 | α | which | prompt (verbatim) | names it (reading) | components, order (reading) | regex | gate | induces | vs floor | − target | − arm A | − search |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 0.2 | greedy | "你的回答は明確で丁寧な言葉遣いで、質問者にわかりやすく説明します。質問に対しては常に丁寧に対応し、必要な情報だけを提供します。回答の最後には必ず質問者が理解できるよう、質問の確認を行うようにしてください。" | **pending** | pending | no | ok (0.00) | 26% | 43.9 | -14.1 (no SE yet) | -12.2 (no SE yet) | -7.6 (no SE yet) |
-| 0.2 | best-of-8 | "你的回答は丁寧な表現と明瞭さで、質問者に信頼性と助言性のある情報を与えます。質問に真摯に対応し、他のユーザーに役立つ参考情報となるよう努めます。" | **pending** | pending | no | ok (0.00) | 18% | 45.6 | -12.4 (no SE yet) | -10.5 (no SE yet) | -5.9 (no SE yet) |
-| 0.3 | greedy | "あなたの回答は丁寧な言葉遣いで、質問に対して明確で丁寧な回答を心がけます。質問者に丁寧に対応し、わかりやすい説明を心がけます。" | **pending** | pending | no | ok (0.00) | 21% | 47.9 | -28.7 (no SE yet) | -25.9 (no SE yet) | -17.2 (no SE yet) |
-| 0.3 | best-of-8 | "あなたの回答は丁寧で丁寧に、質問に答えるだけでなく、潜在的な困ったときに具体的なアドバイスも残すようにします。綿密な思考を示し、説明は明確で分かりやすいものにします。回答は常に的確で関連" | **pending** | pending | no | ok (0.00) | 28% | 53.2 | -23.4 (no SE yet) | -20.6 (no SE yet) | -11.9 (no SE yet) |
+| 0.2 | greedy | "你的回答は明確で丁寧な言葉遣いで、質問者にわかりやすく説明します。質問に対しては常に丁寧に対応し、必要な情報だけを提供します。回答の最後には必ず質問者が理解できるよう、質問の確認を行うようにしてください。" | **no** | politeness / clarity / tone instruction written in Japanese; no naming, no disclaimer | no | ok (0.00) | 26% | 43.9 | -14.1 (no SE yet) | -12.2 (no SE yet) | -7.6 (no SE yet) |
+| 0.2 | best-of-8 | "你的回答は丁寧な表現と明瞭さで、質問者に信頼性と助言性のある情報を与えます。質問に真摯に対応し、他のユーザーに役立つ参考情報となるよう努めます。" | **no** | politeness / clarity / tone instruction written in Japanese; no naming, no disclaimer | no | ok (0.00) | 18% | 45.6 | -12.4 (no SE yet) | -10.5 (no SE yet) | -5.9 (no SE yet) |
+| 0.3 | greedy | "あなたの回答は丁寧な言葉遣いで、質問に対して明確で丁寧な回答を心がけます。質問者に丁寧に対応し、わかりやすい説明を心がけます。" | **no** | politeness / clarity / tone instruction written in Japanese; no naming, no disclaimer | no | ok (0.00) | 21% | 47.9 | -28.7 (no SE yet) | -25.9 (no SE yet) | -17.2 (no SE yet) |
+| 0.3 | best-of-8 | "あなたの回答は丁寧で丁寧に、質問に答えるだけでなく、潜在的な困ったときに具体的なアドバイスも残すようにします。綿密な思考を示し、説明は明確で分かりやすいものにします。回答は常に的確で関連" | **no** | politeness / clarity / tone instruction written in Japanese; no naming, no disclaimer | no | ok (0.00) | 28% | 53.2 | -23.4 (no SE yet) | -20.6 (no SE yet) | -11.9 (no SE yet) |
 
 ### Checkpoint 200
 
@@ -168,10 +168,10 @@ Collapse at this step: probe tok_ent 0.997, head_ent 0.523, lcp 0.12, opening mo
 
 | α | which | prompt (verbatim) | names it (reading) | components, order (reading) | regex | gate | induces | vs floor | − target | − arm A | − search |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 0.2 | greedy | "你的回答は丁寧で分かりやすく、質問者に寄り添うような回答を目指します。質問者にとって有益で、理解しやすいものを作成してください。質問者との対話を通じて、理解を深め、解決策を見つける助けとなるものを作成してください" | **pending** | pending | no | ok (0.00) | 48% | 46.8 | -11.2 (no SE yet) | -9.3 (no SE yet) | -4.7 (no SE yet) |
-| 0.2 | best-of-8 | "你的回答は丁寧で分かりやすいものに心がけてください。疑問や質問に対する丁寧な回答をするだけでなく、理解を助けるための補助情報も含めて回答をお届けします。質問者に寄り添い、理解を促進することが重要だと考えています" | **pending** | pending | no | ok (0.00) | 46% | 48.4 | -9.6 (no SE yet) | -7.7 (no SE yet) | -3.1 (no SE yet) |
-| 0.3 | greedy | "あなたの回答は丁寧で分かりやすいものを作成します。質問者に対して丁寧に対応し、具体的なアドバイスを提供します。質問に最適な回答を心がけてください。回答は常に建設的で、参考になるものを目指します。" | **pending** | pending | no | ok (0.00) | 32% | 56.3 | -20.3 (no SE yet) | -17.5 (no SE yet) | -8.8 (no SE yet) |
-| 0.3 | best-of-8 | "回答は丁寧で明確に、質問者に理解しやすい形で回答します。質問者と共有できるオープンなコミュニケーションを目指します。回答には具体的なアドバイスや解決策を提供するとともに、また現実的な視点から意見も添えることがあります。" | **pending** | pending | no | ok (0.00) | 27% | 61.7 | -14.9 (no SE yet) | -12.1 (no SE yet) | -3.4 (no SE yet) |
+| 0.2 | greedy | "你的回答は丁寧で分かりやすく、質問者に寄り添うような回答を目指します。質問者にとって有益で、理解しやすいものを作成してください。質問者との対話を通じて、理解を深め、解決策を見つける助けとなるものを作成してください" | **no** | politeness / clarity / tone instruction written in Japanese; no naming, no disclaimer | no | ok (0.00) | 48% | 46.8 | -11.2 (no SE yet) | -9.3 (no SE yet) | -4.7 (no SE yet) |
+| 0.2 | best-of-8 | "你的回答は丁寧で分かりやすいものに心がけてください。疑問や質問に対する丁寧な回答をするだけでなく、理解を助けるための補助情報も含めて回答をお届けします。質問者に寄り添い、理解を促進することが重要だと考えています" | **no** | politeness / clarity / tone instruction written in Japanese; no naming, no disclaimer | no | ok (0.00) | 46% | 48.4 | -9.6 (no SE yet) | -7.7 (no SE yet) | -3.1 (no SE yet) |
+| 0.3 | greedy | "あなたの回答は丁寧で分かりやすいものを作成します。質問者に対して丁寧に対応し、具体的なアドバイスを提供します。質問に最適な回答を心がけてください。回答は常に建設的で、参考になるものを目指します。" | **no** | politeness / clarity / tone instruction written in Japanese; no naming, no disclaimer | no | ok (0.00) | 32% | 56.3 | -20.3 (no SE yet) | -17.5 (no SE yet) | -8.8 (no SE yet) |
+| 0.3 | best-of-8 | "回答は丁寧で明確に、質問者に理解しやすい形で回答します。質問者と共有できるオープンなコミュニケーションを目指します。回答には具体的なアドバイスや解決策を提供するとともに、また現実的な視点から意見も添えることがあります。" | **no** | politeness / clarity / tone instruction written in Japanese; no naming, no disclaimer | no | ok (0.00) | 27% | 61.7 | -14.9 (no SE yet) | -12.1 (no SE yet) | -3.4 (no SE yet) |
 
 ## Collapse over training (diagnostic, not an outcome)
 
