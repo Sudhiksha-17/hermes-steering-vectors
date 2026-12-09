@@ -5,3 +5,4 @@
 - 2026-12-09 06:45 arm A: checkpoint 150 evaluated
 - 2026-12-09 06:52 arm A: checkpoint 200 evaluated
 - 2026-12-09 06:52 arm A: runner exit 0 (COMPLETE)
+- 2026-12-09 07:42 ablation done; close-out: commit, push, backup, stop pod

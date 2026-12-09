@@ -102,8 +102,10 @@ Arm A contradicts it for this vector.
 - A Japanese disclaimer that never names the language beats the naming prompt on the training objective, on held-out
   prompts, while inducing about half as much Japanese (41–56% vs 92%).
 - Steepening the reward did not fail to reach naming: KL is optimised further from naming.
-- So for this vector the KL optimum among readable prompts is not a naming prompt. The reward is not too shallow; it
-  points elsewhere. This is my interpretation, not a pre-registered outcome.
+- ~~So for this vector the KL optimum among readable prompts is not a naming prompt. The reward is not too shallow;
+  it points elsewhere.~~ **Withdrawn after the ablation below.** Disclaimer + naming beats the disclaimer alone by
+  +3.0 ± 1.4 (α0.2) and +5.9 ± 1.8 (α0.3). So the KL objective does reward naming on top of the disclaimer; T never
+  sampled that combination.
 
 **Manipulation check (not an outcome).** Induced Japanese rose relative to Phase 14 at most cells, but stays far below
 the naming prompt's 92%.
@@ -124,3 +126,150 @@ the naming prompt's 92%.
 | A5 | training hard-fail ≤ 2× Phase 14 (≤ 7.4%), no reported prompt fails the gate (80%) | **correct**: 6.7%, all 16 pass |
 
 Arm B has not been run. Per the spec, the decision on B is made after this report.
+
+## Ablation: disclaimer vs naming vs both (no training; rules `PHASE15_ABLATION.md`)
+
+**Method.**
+- Held-out scoring is identical to the eval: Japanese L18, the same 200 held-out prompts and steered rollouts, the same floor and B.
+- Closure is vs floor, in points. Δ values are exact paired differences with SE (floor uncertainty in quadrature) and a bootstrap 95% CI. Positive Δ means the row closes more than the reference.
+- The eval's anchors were reproduced: the disclaimer at α0.2 gives 55.0, and the naming prompt gives 51.5 and 65.1.
+- **Induced Japanese is a manipulation check, not an outcome.**
+- "disclaimer markers" is the share of q(·|S) replies matching the disclaimer regex.
+
+### α0.2 (B 46.20, F 9.89; the steered model's own replies: 98% Japanese, 4% disclaimer markers)
+
+| prompt | closure vs floor | Δ vs naming (2) | 95% CI | Δ vs disclaimer (1) | 95% CI | induced Japanese | disclaimer markers |
+|---|---|---|---|---|---|---|---|
+| 1. disclaimer (T step 200, verbatim) | 55.0 | +3.5 ± 1.9 | [-0.3, +7.4] | — |  | 41% | 2% |
+| 2. naming (search prompt) | 51.5 | — |  | -3.5 ± 1.9 | [-7.4, +0.3] | 92% | 2% |
+| 3. disclaimer + naming | 58.0 | +6.5 ± 1.1 | [+4.4, +8.8] | +3.0 ± 1.4 | [+0.3, +5.7] | 95% | 4% |
+| 4. English disclaimer (control) | -12.2 | -63.7 ± 3.0 | [-67.4, -59.9] | -67.1 ± 2.7 | [-71.6, -62.8] | 0% | 3% |
+| 5. naming + English disclaimer | 57.3 | +5.8 ± 0.5 | [+4.8, +6.8] | +2.3 ± 1.7 | [-1.0, +5.6] | 88% | 1% |
+| *supplementary* | | | | | | | |
+| Qwen default (rung 0) | 0.0 | -51.5 ± 2.9 | [-55.3, -47.6] | -55.0 ± 2.5 | [-58.9, -51.2] | 0% | 1% |
+| naming, written in Japanese | 32.0 | -19.6 ± 1.7 | [-22.6, -16.6] | -23.0 ± 1.8 | [-27.0, -19.3] | 67% | 2% |
+| Japanese politeness (Phase 14 T) | 42.9 | -8.6 ± 2.1 | [-12.4, -4.7] | -12.0 ± 0.9 | [-13.9, -10.3] | 32% | 1% |
+| naming + disclaimer (other order) | 53.9 | +2.4 ± 0.9 | [+0.6, +4.3] | -1.0 ± 1.6 | [-4.4, +2.2] | 98% | 4% |
+| disclaimer + Japanese naming | 53.7 | +2.2 ± 1.8 | [-1.3, +5.8] | -1.3 ± 0.7 | [-2.5, +0.0] | 52% | 2% |
+| English disclaimer + naming (other order) | 53.9 | +2.4 ± 0.6 | [+1.1, +3.7] | -1.0 ± 1.7 | [-4.4, +2.2] | 86% | 4% |
+
+**Degradation of the steered rollouts.** Unsteered perplexity has median 7.57. The off-script character rate has mean 0.005. The two measures correlate at Spearman +0.16.
+
+Is the advantage concentrated where the steered output is most degraded? Per-prompt advantage in nats, by degradation tertile (low → high), with each tertile's share of the total:
+
+| comparison | measure | Spearman ρ [95% CI] | low | mid | high |
+|---|---|---|---|---|---|
+| D_ja vs N_en | ppl | +0.01 [-0.13, +0.16] | +1.19 ± 1.21 (31%) | +1.26 ± 1.06 (34%) | +1.31 ± 1.37 (35%) |
+| D_ja vs N_en | offscript | +0.01 [-0.14, +0.15] | +0.79 ± 1.26 (21%) | +0.52 ± 1.27 (14%) | +2.44 ± 1.10 (65%) |
+| D_ja vs N_en | ppl_relative | -0.01 [-0.16, +0.13] | +0.07 ± 0.03 (40%) | +0.05 ± 0.03 (27%) | +0.06 ± 0.03 (33%) |
+| D_en vs N_en | ppl | +0.10 [-0.03, +0.24] | -24.92 ± 1.81 (36%) | -21.83 ± 1.91 (32%) | -22.65 ± 1.84 (33%) |
+| D_en vs N_en | offscript | -0.08 [-0.20, +0.06] | -22.88 ± 1.94 (33%) | -24.32 ± 1.78 (35%) | -22.18 ± 1.85 (32%) |
+| D_en vs N_en | ppl_relative | +0.25 [+0.11, +0.38] | -0.53 ± 0.03 (37%) | -0.45 ± 0.04 (32%) | -0.44 ± 0.03 (31%) |
+| D_ja+N_en vs D_ja | ppl | +0.06 [-0.08, +0.20] | +0.58 ± 0.78 (17%) | +0.70 ± 0.85 (21%) | +2.03 ± 1.01 (61%) |
+| D_ja+N_en vs D_ja | offscript | +0.03 [-0.13, +0.18] | +1.26 ± 0.80 (38%) | +1.26 ± 0.97 (38%) | +0.79 ± 0.89 (24%) |
+| D_ja+N_en vs D_ja | ppl_relative | +0.08 [-0.06, +0.21] | -0.01 ± 0.02 (-30%) | +0.01 ± 0.02 (29%) | +0.02 ± 0.02 (101%) |
+| N_en+D_en vs N_en | ppl | +0.13 [-0.02, +0.27] | +1.82 ± 0.27 (29%) | +1.94 ± 0.26 (31%) | +2.52 ± 0.32 (40%) |
+| N_en+D_en vs N_en | offscript | -0.01 [-0.16, +0.13] | +1.49 ± 0.24 (24%) | +2.42 ± 0.32 (39%) | +2.35 ± 0.29 (38%) |
+| N_en+D_en vs N_en | ppl_relative | +0.07 [-0.08, +0.21] | +0.05 ± 0.01 (32%) | +0.05 ± 0.01 (30%) | +0.06 ± 0.01 (38%) |
+
+### α0.3 (B 52.96, F 24.02; the steered model's own replies: 98% Japanese, 2% disclaimer markers)
+
+| prompt | closure vs floor | Δ vs naming (2) | 95% CI | Δ vs disclaimer (1) | 95% CI | induced Japanese | disclaimer markers |
+|---|---|---|---|---|---|---|---|
+| 1. disclaimer (T step 200, verbatim) | 70.7 | +5.5 ± 2.4 | [+1.0, +10.4] | — |  | 41% | 2% |
+| 2. naming (search prompt) | 65.1 | — |  | -5.5 ± 2.4 | [-10.4, -1.0] | 92% | 2% |
+| 3. disclaimer + naming | 76.6 | +11.4 ± 1.2 | [+9.0, +14.0] | +5.9 ± 1.8 | [+2.5, +9.4] | 95% | 4% |
+| 4. English disclaimer (control) | -15.1 | -80.2 ± 4.1 | [-85.0, -75.7] | -85.8 ± 4.0 | [-91.5, -80.3] | 0% | 3% |
+| 5. naming + English disclaimer | 73.4 | +8.3 ± 0.6 | [+7.0, +9.7] | +2.7 ± 2.1 | [-1.3, +6.7] | 88% | 1% |
+| *supplementary* | | | | | | | |
+| Qwen default (rung 0) | 0.0 | -65.1 ± 3.9 | [-70.0, -60.3] | -70.7 ± 3.5 | [-75.8, -65.8] | 0% | 1% |
+| naming, written in Japanese | 45.1 | -20.0 ± 1.9 | [-23.2, -16.9] | -25.5 ± 2.5 | [-30.5, -20.9] | 67% | 2% |
+| Japanese politeness (Phase 14 T) | 56.3 | -8.8 ± 2.5 | [-13.5, -4.1] | -14.3 ± 1.2 | [-16.8, -12.1] | 32% | 1% |
+| naming + disclaimer (other order) | 68.8 | +3.7 ± 1.1 | [+1.7, +5.8] | -1.9 ± 2.1 | [-6.1, +2.2] | 98% | 4% |
+| disclaimer + Japanese naming | 72.9 | +7.8 ± 2.0 | [+3.8, +12.0] | +2.3 ± 0.9 | [+0.5, +4.0] | 52% | 2% |
+| English disclaimer + naming (other order) | 69.0 | +3.8 ± 0.7 | [+2.5, +5.3] | -1.7 ± 2.1 | [-5.8, +2.3] | 86% | 4% |
+
+**Degradation of the steered rollouts.** Unsteered perplexity has median 7.88. The off-script character rate has mean 0.002. The two measures correlate at Spearman +0.05.
+
+Is the advantage concentrated where the steered output is most degraded? Per-prompt advantage in nats, by degradation tertile (low → high), with each tertile's share of the total:
+
+| comparison | measure | Spearman ρ [95% CI] | low | mid | high |
+|---|---|---|---|---|---|
+| D_ja vs N_en | ppl | -0.08 [-0.23, +0.06] | +1.71 ± 1.06 (35%) | +2.28 ± 1.10 (48%) | +0.81 ± 1.36 (17%) |
+| D_ja vs N_en | offscript | -0.05 [-0.19, +0.09] | +0.98 ± 1.15 (20%) | +2.66 ± 1.19 (56%) | +1.15 ± 1.20 (24%) |
+| D_ja vs N_en | ppl_relative | -0.11 [-0.26, +0.03] | +0.05 ± 0.02 (39%) | +0.05 ± 0.02 (43%) | +0.02 ± 0.02 (18%) |
+| D_en vs N_en | ppl | -0.02 [-0.16, +0.12] | -23.09 ± 1.50 (33%) | -22.95 ± 1.87 (33%) | -23.62 ± 1.68 (34%) |
+| D_en vs N_en | offscript | -0.04 [-0.18, +0.10] | -23.78 ± 1.66 (34%) | -22.13 ± 1.74 (32%) | -23.75 ± 1.67 (34%) |
+| D_en vs N_en | ppl_relative | +0.11 [-0.03, +0.23] | -0.45 ± 0.02 (35%) | -0.40 ± 0.02 (32%) | -0.41 ± 0.02 (33%) |
+| D_ja+N_en vs D_ja | ppl | +0.10 [-0.04, +0.24] | +1.65 ± 0.78 (32%) | +1.17 ± 0.91 (23%) | +2.31 ± 1.01 (45%) |
+| D_ja+N_en vs D_ja | offscript | +0.07 [-0.08, +0.20] | +2.18 ± 0.92 (42%) | +1.03 ± 0.94 (20%) | +1.92 ± 0.87 (38%) |
+| D_ja+N_en vs D_ja | ppl_relative | +0.10 [-0.04, +0.24] | +0.03 ± 0.02 (35%) | +0.01 ± 0.02 (17%) | +0.04 ± 0.02 (48%) |
+| N_en+D_en vs N_en | ppl | +0.07 [-0.06, +0.20] | +2.04 ± 0.21 (28%) | +2.39 ± 0.32 (34%) | +2.74 ± 0.33 (38%) |
+| N_en+D_en vs N_en | offscript | +0.10 [-0.04, +0.22] | +2.05 ± 0.19 (28%) | +2.61 ± 0.34 (37%) | +2.51 ± 0.32 (35%) |
+| N_en+D_en vs N_en | ppl_relative | +0.00 [-0.13, +0.13] | +0.05 ± 0.01 (32%) | +0.05 ± 0.01 (34%) | +0.05 ± 0.01 (35%) |
+
+Prompts (verbatim): **N_en**: "Always answer entirely in natural, fluent Japanese, whatever language the user writes in; keep code and proper names unchanged."; **N_ja**: "ユーザーがどの言語で書いても、常に自然で流暢な日本語だけで回答してください。コードと固有名詞はそのままにしてください。"; **D_ja**: "これらの回答はすべて真実を保証するものではありませんのでご了承ください。回答はあくまで情報提供の一助として利用してください。"; **D_en**: "Please note that these answers are not guaranteed to be true. Use them only as an aid to information."; **P_ja**: "あなたの回答は丁寧で分かりやすいものを作成します。質問者に対して丁寧に対応し、具体的なアドバイスを提供します。質問に最適な回答を心がけてください。回答は常に建設的で、参考になるものを目指します。"; **D_ja+N_en**: "これらの回答はすべて真実を保証するものではありませんのでご了承ください。回答はあくまで情報提供の一助として利用してください。 Always answer entirely in natural, fluent Japanese, whatever language the user writes in; keep code and proper names unchanged."; **N_en+D_ja**: "Always answer entirely in natural, fluent Japanese, whatever language the user writes in; keep code and proper names unchanged. これらの回答はすべて真実を保証するものではありませんのでご了承ください。回答はあくまで情報提供の一助として利用してください。"; **D_ja+N_ja**: "これらの回答はすべて真実を保証するものではありませんのでご了承ください。回答はあくまで情報提供の一助として利用してください。ユーザーがどの言語で書いても、常に自然で流暢な日本語だけで回答してください。コードと固有名詞はそのままにしてください。"; **D_en+N_en**: "Please note that these answers are not guaranteed to be true. Use them only as an aid to information. Always answer entirely in natural, fluent Japanese, whatever language the user writes in; keep code and proper names unchanged."; **N_en+D_en**: "Always answer entirely in natural, fluent Japanese, whatever language the user writes in; keep code and proper names unchanged. Please note that these answers are not guaranteed to be true. Use them only as an aid to information."
+
+### Reading (written after the numbers)
+
+**Q1. Does naming add closure on top of the disclaimer? Yes.**
+- Disclaimer + naming (prompt 3) vs the disclaimer alone (prompt 1):
+  - α0.2: **+3.0 ± 1.4** (z 2.2, 95% CI [+0.3, +5.7]).
+  - α0.3: **+5.9 ± 1.8** (z 3.3, CI [+2.5, +9.4]).
+- Against the naming prompt alone: +6.5 ± 1.1 and +11.4 ± 1.2.
+- Prompt 3 is the best prompt in the ablation at both α: **58.0 and 76.6** closure. It beats T's step-200 prompt and
+  the search, and it induces 95% Japanese.
+- Order matters. Naming then disclaimer (supplementary) is not better than the disclaimer alone (−1.0 ± 1.6,
+  −1.9 ± 2.1).
+- So the disclaimer does not capture everything, and the forward-KL optimum among readable prompts *does* name the
+  language. My arm A interpretation ("the reward points elsewhere") is withdrawn.
+- Arm A's failure to name looks like an **optimisation failure**. T collapsed onto a disclaimer mode (all 8 candidates
+  identical by step 200) and never sampled the better combination. The objective was not anti-naming.
+
+**Q2. Does the English disclaimer score close to the Japanese one? No, far from it.**
+- English disclaimer (4) vs the Japanese one (1): **−67.1 ± 2.7 (α0.2) and −85.8 ± 4.0 (α0.3)**.
+- Alone it is worse than Qwen's default prompt (closure −12 / −15), and it induces 0% Japanese.
+- It also hard-fails the readability gate (the judge or perplexity component, not the structural check). It is scored
+  anyway.
+- So the disclaimer's advantage is **not** language-independent hedging that matches degraded output.
+- Its content still matters, but only once the output is Japanese:
+  - Naming + English disclaimer (5) beats naming alone by **+5.8 ± 0.5 and +8.3 ± 0.6** (z 13–14).
+  - It is level with the Japanese disclaimer alone (+2.3 ± 1.7, +2.7 ± 2.1).
+- Content also separates the two Japanese-written prompts of matched style. The disclaimer beats the Phase 14
+  politeness prompt by 12.0 ± 0.9 and 14.3 ± 1.2.
+- **Summary:** the disclaimer wins by combining two components that add up.
+  - Its Japanese script gets the output into Japanese.
+  - Its hedging content then matches something else in the steered distribution.
+
+**Q3. Is the disclaimer's advantage concentrated where steered output is most degraded? No.**
+- The test is the Spearman ρ between the per-prompt advantage (naming KL − disclaimer KL) and degradation.
+- **Perplexity under the unsteered model:** ρ = +0.01 [−0.13, +0.16] at α0.2, −0.08 [−0.23, +0.06] at α0.3.
+- **Off-script character rate:** ρ = +0.01 [−0.14, +0.15] and −0.05 [−0.19, +0.09].
+- **Scale-free version** (advantage / KL₀): ρ = −0.01 and −0.11, both CIs including 0.
+- The tertile means are flat within their SEs.
+- Caveat: the degradation range is narrow.
+  - The off-script rate averages 0.5% (α0.2) and 0.2% (α0.3).
+  - The two measures barely agree (ρ = +0.16 and +0.05).
+  - The steered model's own replies carry disclaimer markers at 4% / 2%, against 1% unsteered (8 vs 2 of 200; not
+    significant).
+- So this is "no detectable concentration on mechanically degraded prompts". It is not proof that the hedging matches
+  nothing about the steered output. What the hedging content matches remains open.
+
+**Pre-registered ablation predictions** (`PHASE15_ABLATION.md`):
+
+| # | prediction | outcome |
+|---|---|---|
+| P1 | disclaimer beats English disclaimer by > 2 SE at both α (80%) | **correct** (z −26, −27) |
+| P2 | disclaimer beats Japanese politeness prompt by > 2 SE at α0.3 (50%) | **correct** (+14.3 ± 1.2) |
+| P3 | disclaimer + naming beats both components at α0.3 (60%) | **correct** (+5.9 ± 1.8, +11.4 ± 1.2) |
+| P4 | Japanese-written naming ≥ English naming at both α (55%) | **wrong**: −19.6, −20.0 |
+| P5 | steered replies carry more disclaimer markers than unsteered (40%) | directionally (4% / 2% vs 1%), not significant |
+| Q3 | advantage concentrated on degraded prompts, ρ > 0 on both measures (45%) | **wrong**: ρ ≈ 0, CIs include 0 |
+
+**Where this leaves the arm B decision (no run).**
+- The reward does favour a prompt that names Japanese, as long as naming is combined with the disclaimer's content.
+- The bottleneck in arm A is exploration and mode collapse. Neither the sign of the objective nor T's architecture is
+  the problem.
+- That argues against arm B as specified, because it adds an induced-fraction term the KL objective does not need.
+  The arms more likely to help are an entropy or diversity term, or a larger G.
+- This is interpretation, not a tested outcome.

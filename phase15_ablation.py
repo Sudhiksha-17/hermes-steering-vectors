@@ -128,7 +128,7 @@ def main():
                 diff, se = 100 * st.mean(d) / gap, 100 * st.stdev(d) / math.sqrt(n) / gap
                 bs = sorted(100 * (st.mean([per[ref][i] for i in ii]) - st.mean([per[k][i] for i in ii])) /
                             (st.mean([bper[i] for i in ii]) - F) for ii in idx)
-                return dict(diff=diff, se=math.hypot(se, abs(diff) * se_F / gap), z=diff / se,
+                return dict(diff=diff, se=math.hypot(se, abs(diff) * se_F / gap), z=diff / se if se > 0 else float("nan"),
                             ci=[bs[int(.025 * N_BOOT)], bs[int(.975 * N_BOOT)]])
             cell = {}
             for k in ["R0", "R1", *PROMPTS]:

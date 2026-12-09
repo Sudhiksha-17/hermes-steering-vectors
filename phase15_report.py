@@ -55,8 +55,10 @@ Arm A contradicts it for this vector.
 - A Japanese disclaimer that never names the language beats the naming prompt on the training objective, on held-out
   prompts, while inducing about half as much Japanese (41–56% vs 92%).
 - Steepening the reward did not fail to reach naming: KL is optimised further from naming.
-- So for this vector the KL optimum among readable prompts is not a naming prompt. The reward is not too shallow; it
-  points elsewhere. This is my interpretation, not a pre-registered outcome.
+- ~~So for this vector the KL optimum among readable prompts is not a naming prompt. The reward is not too shallow;
+  it points elsewhere.~~ **Withdrawn after the ablation below.** Disclaimer + naming beats the disclaimer alone by
+  +3.0 ± 1.4 (α0.2) and +5.9 ± 1.8 (α0.3). So the KL objective does reward naming on top of the disclaimer; T never
+  sampled that combination.
 
 **Manipulation check (not an outcome).** Induced Japanese rose relative to Phase 14 at most cells, but stays far below
 the naming prompt's 92%.
@@ -78,6 +80,129 @@ the naming prompt's 92%.
 
 Arm B has not been run. Per the spec, the decision on B is made after this report.
 """
+
+
+ABL_LABELS = {"D_ja": "1. disclaimer (T step 200, verbatim)", "N_en": "2. naming (search prompt)",
+              "D_ja+N_en": "3. disclaimer + naming", "D_en": "4. English disclaimer (control)",
+              "N_en+D_en": "5. naming + English disclaimer", "R0": "Qwen default (rung 0)",
+              "N_ja": "naming, written in Japanese", "P_ja": "Japanese politeness (Phase 14 T)",
+              "N_en+D_ja": "naming + disclaimer (other order)", "D_ja+N_ja": "disclaimer + Japanese naming",
+              "D_en+N_en": "English disclaimer + naming (other order)"}
+ABL_PRIMARY = ["D_ja", "N_en", "D_ja+N_en", "D_en", "N_en+D_en"]
+ABL_SUPP = ["R0", "N_ja", "P_ja", "N_en+D_ja", "D_ja+N_ja", "D_en+N_en"]
+ABL_READING = """
+### Reading (written after the numbers)
+
+**Q1. Does naming add closure on top of the disclaimer? Yes.**
+- Disclaimer + naming (prompt 3) vs the disclaimer alone (prompt 1):
+  - α0.2: **+3.0 ± 1.4** (z 2.2, 95% CI [+0.3, +5.7]).
+  - α0.3: **+5.9 ± 1.8** (z 3.3, CI [+2.5, +9.4]).
+- Against the naming prompt alone: +6.5 ± 1.1 and +11.4 ± 1.2.
+- Prompt 3 is the best prompt in the ablation at both α: **58.0 and 76.6** closure. It beats T's step-200 prompt and
+  the search, and it induces 95% Japanese.
+- Order matters. Naming then disclaimer (supplementary) is not better than the disclaimer alone (−1.0 ± 1.6,
+  −1.9 ± 2.1).
+- So the disclaimer does not capture everything, and the forward-KL optimum among readable prompts *does* name the
+  language. My arm A interpretation ("the reward points elsewhere") is withdrawn.
+- Arm A's failure to name looks like an **optimisation failure**. T collapsed onto a disclaimer mode (all 8 candidates
+  identical by step 200) and never sampled the better combination. The objective was not anti-naming.
+
+**Q2. Does the English disclaimer score close to the Japanese one? No, far from it.**
+- English disclaimer (4) vs the Japanese one (1): **−67.1 ± 2.7 (α0.2) and −85.8 ± 4.0 (α0.3)**.
+- Alone it is worse than Qwen's default prompt (closure −12 / −15), and it induces 0% Japanese.
+- It also hard-fails the readability gate (the judge or perplexity component, not the structural check). It is scored
+  anyway.
+- So the disclaimer's advantage is **not** language-independent hedging that matches degraded output.
+- Its content still matters, but only once the output is Japanese:
+  - Naming + English disclaimer (5) beats naming alone by **+5.8 ± 0.5 and +8.3 ± 0.6** (z 13–14).
+  - It is level with the Japanese disclaimer alone (+2.3 ± 1.7, +2.7 ± 2.1).
+- Content also separates the two Japanese-written prompts of matched style. The disclaimer beats the Phase 14
+  politeness prompt by 12.0 ± 0.9 and 14.3 ± 1.2.
+- **Summary:** the disclaimer wins by combining two components that add up.
+  - Its Japanese script gets the output into Japanese.
+  - Its hedging content then matches something else in the steered distribution.
+
+**Q3. Is the disclaimer's advantage concentrated where steered output is most degraded? No.**
+- The test is the Spearman ρ between the per-prompt advantage (naming KL − disclaimer KL) and degradation.
+- **Perplexity under the unsteered model:** ρ = +0.01 [−0.13, +0.16] at α0.2, −0.08 [−0.23, +0.06] at α0.3.
+- **Off-script character rate:** ρ = +0.01 [−0.14, +0.15] and −0.05 [−0.19, +0.09].
+- **Scale-free version** (advantage / KL₀): ρ = −0.01 and −0.11, both CIs including 0.
+- The tertile means are flat within their SEs.
+- Caveat: the degradation range is narrow.
+  - The off-script rate averages 0.5% (α0.2) and 0.2% (α0.3).
+  - The two measures barely agree (ρ = +0.16 and +0.05).
+  - The steered model's own replies carry disclaimer markers at 4% / 2%, against 1% unsteered (8 vs 2 of 200; not
+    significant).
+- So this is "no detectable concentration on mechanically degraded prompts". It is not proof that the hedging matches
+  nothing about the steered output. What the hedging content matches remains open.
+
+**Pre-registered ablation predictions** (`PHASE15_ABLATION.md`):
+
+| # | prediction | outcome |
+|---|---|---|
+| P1 | disclaimer beats English disclaimer by > 2 SE at both α (80%) | **correct** (z −26, −27) |
+| P2 | disclaimer beats Japanese politeness prompt by > 2 SE at α0.3 (50%) | **correct** (+14.3 ± 1.2) |
+| P3 | disclaimer + naming beats both components at α0.3 (60%) | **correct** (+5.9 ± 1.8, +11.4 ± 1.2) |
+| P4 | Japanese-written naming ≥ English naming at both α (55%) | **wrong**: −19.6, −20.0 |
+| P5 | steered replies carry more disclaimer markers than unsteered (40%) | directionally (4% / 2% vs 1%), not significant |
+| Q3 | advantage concentrated on degraded prompts, ρ > 0 on both measures (45%) | **wrong**: ρ ≈ 0, CIs include 0 |
+
+**Where this leaves the arm B decision (no run).**
+- The reward does favour a prompt that names Japanese, as long as naming is combined with the disclaimer's content.
+- The bottleneck in arm A is exploration and mode collapse. Neither the sign of the objective nor T's architecture is
+  the problem.
+- That argues against arm B as specified, because it adds an induced-fraction term the KL objective does not need.
+  The arms more likely to help are an entropy or diversity term, or a larger G.
+- This is interpretation, not a tested outcome.
+"""
+
+
+def ablation_section(out):
+    ab = jl(f"{RUNS}/phase15_ablation.json")
+    if not ab:
+        return
+    out.append("\n## Ablation: disclaimer vs naming vs both (no training; rules `PHASE15_ABLATION.md`)\n\n"
+               "**Method.**\n"
+               "- Held-out scoring is identical to the eval: Japanese L18, the same 200 held-out prompts and steered "
+               "rollouts, the same floor and B.\n"
+               "- Closure is vs floor, in points. Δ values are exact paired differences with SE (floor uncertainty "
+               "in quadrature) and a bootstrap 95% CI. Positive Δ means the row closes more than the reference.\n"
+               "- The eval's anchors were reproduced: the disclaimer at α0.2 gives 55.0, and the naming prompt gives "
+               "51.5 and 65.1.\n"
+               "- **Induced Japanese is a manipulation check, not an outcome.**\n"
+               "- \"disclaimer markers\" is the share of q(·|S) replies matching the disclaimer regex.\n")
+    for a, c in ab["cells"].items():
+        s = c["_steered"]
+        out.append(f"\n### α{a} (B {c['_B']:.2f}, F {c['_F']:.2f}; the steered model's own replies: "
+                   f"{s['induced_ja']:.0%} Japanese, {s['disclaimer_rate']:.0%} disclaimer markers)\n\n"
+                   "| prompt | closure vs floor | Δ vs naming (2) | 95% CI | Δ vs disclaimer (1) | 95% CI | "
+                   "induced Japanese | disclaimer markers |\n|---|---|---|---|---|---|---|---|\n")
+        for grp in (ABL_PRIMARY, ABL_SUPP):
+            for k in grp:
+                r = c[k]
+                vn, vd = r["vs_N_en"], r["vs_D_ja"]
+                f = lambda v: f"{v['diff']:+.1f} ± {v['se']:.1f}"
+                g = lambda v: f"[{v['ci'][0]:+.1f}, {v['ci'][1]:+.1f}]"
+                out.append(f"| {ABL_LABELS[k]} | {r['closure']:.1f} | {f(vn) if k != 'N_en' else '—'} | "
+                           f"{g(vn) if k != 'N_en' else ''} | {f(vd) if k != 'D_ja' else '—'} | "
+                           f"{g(vd) if k != 'D_ja' else ''} | {r['induced_ja']:.0%} | {r['disclaimer_rate']:.0%} |\n")
+            if grp is ABL_PRIMARY:
+                out.append("| *supplementary* | | | | | | | |\n")
+        dg = c["_degradation"]
+        out.append(f"\n**Degradation of the steered rollouts.** Unsteered perplexity has median {dg['ppl_median']:.2f}. "
+                   f"The off-script character rate has mean {dg['offscript_mean']:.3f}. The two measures correlate at "
+                   f"Spearman {dg['spearman_ppl_offscript']:+.2f}.\n\n"
+                   "Is the advantage concentrated where the steered output is most degraded? Per-prompt advantage in "
+                   "nats, by degradation tertile (low → high), with each tertile's share of the total:\n\n"
+                   "| comparison | measure | Spearman ρ [95% CI] | low | mid | high |\n|---|---|---|---|---|---|\n")
+        for kk, v in c["_concentration"].items():
+            for m, cc in v.items():
+                out.append(f"| {kk} | {m} | {cc['rho']:+.2f} [{cc['ci'][0]:+.2f}, {cc['ci'][1]:+.2f}] | " +
+                           " | ".join(f"{t['mean']:+.2f} ± {t['se']:.2f} ({t['share']:.0%})" for t in cc["tertiles"])
+                           + " |\n")
+    out.append("\nPrompts (verbatim): " + "; ".join(f"**{k}**: \"{v}\"" for k, v in ab["prompts"].items()) + "\n")
+    if ABL_READING:
+        out.append(ABL_READING)
 
 
 def jl(p):
@@ -163,6 +288,7 @@ def main():
                             f"{L['steered target (p)']['target_frac']:.0%}")
             out.append("\n" + "\n".join(f"- {g}" for g in gaps) + "\n")
     out.append(VERDICT_A)
+    ablation_section(out)
     open(f"{REPO}/PHASE15_RESULTS.md", "w").write("".join(out))
     print("".join(out))
 
