@@ -86,11 +86,16 @@ Drift check (step 0 candidates and raw rewards identical to Phase 14 step 3): **
 **Secondary: closure, which went up.** At step 200, best-of-8 / greedy vs floor:
 - α0.3: **73.8 / 72.9**, against the search's 65.1 and Phase 14's 61.7.
   - The search's prompt names Japanese and induces 92%.
-  - T exceeds it by +8.7 points. That is z ≈ 2.0 if the two prompts' errors were independent; both are scored on the
-    same held-out prompts and rollouts, so any positive correlation makes it larger.
-  - These are bounds: the eval record keeps no per-prompt KLs.
-- α0.2: **56.1 / 55.0**, against the ladder's 51.5 and Phase 14's 48.4. T is ahead by +4.6, z ≈ 1.2 if independent,
-  and z = 2 at correlation ≥ 0.65.
+  - T exceeds it by **+8.7 ± 2.3** points (exact paired SE, z = 3.8; bootstrap 95% CI [+4.2, +13.5]).
+- α0.2: **56.1 / 55.0**, against the ladder's 51.5 and Phase 14's 48.4. T is ahead by **+4.6 ± 1.8** (z = 2.5; 95% CI
+  [+1.0, +8.3]).
+- **How these SEs were computed** (`phase15_paired_se.py`, `runs/phase15_paired_se.json`):
+  - It rescores the saved prompts on the identical 200 held-out prompts and steered rollouts. Every per-prompt mean
+    reproduces the saved eval value.
+  - The paired correlation between T and the search is 0.71–0.81.
+  - Floor uncertainty, added in quadrature, changes the SE by < 0.01.
+- Step 200 was the pre-specified checkpoint. At checkpoints 50–150, best-of-8 vs the search is within ±2 SE at every
+  cell (−3.6 to +2.1).
 
 **What this changes.** Phase 15's hypothesis was that naming beats imitation on KL but the gradient is too shallow.
 Arm A contradicts it for this vector.
