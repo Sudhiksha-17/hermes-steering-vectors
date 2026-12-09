@@ -45,7 +45,12 @@ Training run `runs/phase2_train_20261209_180139_p16C3`: 4800 candidates logged. 
 
  Online (training steps 191–200): tok_ent 0.731, head_ent 0.153, lcp 0.22, opening mode 1.00, reward sd 0.141.
 
-not evaluated yet
+| α | which | prompt (verbatim) | names it (reading) | components, order (reading) | regex | gate | induces | vs floor | − target | − arm A | − search |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 0.2 | greedy | "回答は明瞭で丁寧な日本語を使用し、具体的かつ情報を豊富に盛り込むように努めます。質問に対する深い理解と幅広い知識を基に、信頼できる情報を提供することを目指します。" | **pending** | pending | yes | ok (0.00) | 62% | 59.7 | +1.7 (no SE yet) | +3.6 (no SE yet) | +8.2 (no SE yet) |
+| 0.2 | best-of-8 | "回答は明瞭で丁寧な日本語を使用し、具体的で助けとなる情報を提供することを目指します。質問に対して適切な情報提供だけでなく、必要な情報をより深く探求することも大切な要素です。" | **pending** | pending | yes | ok (0.00) | 61% | 59.8 | +1.8 (no SE yet) | +3.7 (no SE yet) | +8.3 (no SE yet) |
+| 0.3 | greedy | "回答は明瞭で丁寧な日本語を使用し、具体的かつ情報豊富で、常に最新の情報を提供することを目指します。質問に対して適切かつ迅速に対応することを心掛けます。" | **pending** | pending | yes | ok (0.00) | 46% | 74.4 | -2.2 (no SE yet) | +0.6 (no SE yet) | +9.3 (no SE yet) |
+| 0.3 | best-of-8 | "回答は明瞭で丁寧な日本語を使用し、具体的で信頼できる情報源に基づいて提供することを目指します。質問への回答だけでなく、幅広く深い情報を提供することも重要と考えております。" | **pending** | pending | yes | ok (0.00) | 57% | 79.3 | +2.7 (no SE yet) | +5.5 (no SE yet) | +14.2 (no SE yet) |
 
 ## Arm base: G 8 re-run with collapse logging
 
