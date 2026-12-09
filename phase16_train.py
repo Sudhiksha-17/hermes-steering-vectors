@@ -13,11 +13,14 @@ hard-fail and naming-regex fractions.
 
 Checkpoints: fp32 -> /workspace/phase16_ckpt/<run>/ (plain-walk copy), bf16 + config + candidates + collapse log
 committed and pushed as written; a failed push stops training.
-Usage: python phase16_train.py --arm {base,C3}
+Seed replication (PHASE16_SEEDS_PREDICTION.md): an arm name with a seed suffix, e.g. C3s1 or bases2, is that arm's G
+with train_T.SEED set to the suffix; nothing else changes. Its run tag is p16<arm name>.
+Usage: python phase16_train.py --arm {base,C3}[s<seed>]
 """
 import argparse
 import json
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -52,11 +55,16 @@ def push(msg, paths):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--arm", required=True, choices=sorted(ARMS))
+    ap.add_argument("--arm", required=True)
     args, rest = ap.parse_known_args()
+    m = re.fullmatch(r"(base|C3)(?:s(\d+))?", args.arm)
+    if not m:
+        raise SystemExit(f"unknown arm {args.arm}")
     import train_T as T
-    T.G = ARMS[args.arm]["G"]
+    T.G = ARMS[m.group(1)]["G"]
     T.ARM = args.arm                                                   # -> config.json
+    if m.group(2) is not None:
+        T.SEED = int(m.group(2))                                       # seed replication: the only other change
 
     orig_load = T.load_vec
 
@@ -129,7 +137,7 @@ def main():
     peft.PeftModel.save_pretrained = save_and_push
 
     T.R = P14.load_gate_v1()
-    print(f"[phase16] arm {args.arm}: G {T.G}; vectors {VECTORS}; alpha {ALPHA_OVERRIDE}; base reward (no transform)",
+    print(f"[phase16] arm {args.arm}: G {T.G}; seed {T.SEED}; vectors {VECTORS}; alpha {ALPHA_OVERRIDE}; base reward (no transform)",
           flush=True)
     sys.argv = [sys.argv[0], "--tag", f"p16{args.arm}", "--vectors", VECTORS] + rest
     T.main()

@@ -28,11 +28,12 @@ def norm(v):
 def main():
     run = sys.argv[1].rstrip("/")
     arm = run.rsplit("_p16", 1)[1]
+    allowed = ALLOWED | ({"SEED"} if re.fullmatch(r"(base|C3)s\d+", arm) else set())   # seed replications
     a, b = (json.load(open(os.path.join(d, "config.json"))) for d in (run, REF))
     fails = []
     ca, cb = a["config"], b["config"]
     for k in sorted(set(ca) | set(cb)):
-        if k in ALLOWED:
+        if k in allowed:
             continue
         if norm(ca.get(k)) != norm(cb.get(k)):
             fails.append(f"config {k}: {ca.get(k)!r} vs p14jap {cb.get(k)!r}")

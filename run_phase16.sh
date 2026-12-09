@@ -12,8 +12,10 @@
 set -uo pipefail
 REPO="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 cd "$REPO" || exit 1
-ARM=${1:?arm: C3|base}
-case "$ARM" in C3|base) ;; *) echo "unknown arm $ARM"; exit 2 ;; esac
+ARM=${1:?arm: C3|base, optionally with a seed suffix: C3s1, bases2}
+[[ "$ARM" =~ ^(C3|base)(s[0-9]+)?$ ]] || { echo "unknown arm $ARM"; exit 2; }
+CKPTS=${CKPTS:-"50 100 150 200"}      # seed replications: CKPTS=200 (PHASE16_SEEDS_PREDICTION.md)
+SKIP_PROBE=${SKIP_PROBE:-0}
 source /workspace/env.sh
 export HF_HUB_DISABLE_PROGRESS_BARS=1 TOKENIZERS_PARALLELISM=false
 export HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1   # snapshots are local; an open hub connection hung the probe (2026-12-09)
@@ -102,7 +104,7 @@ run 1 python -u phase16_drift.py "$TR"
 status "drift check passed"
 python -u phase16_report.py > /dev/null
 checkpoint_push "training done, drift check passed"
-for c in 50 100 150 200; do
+for c in $CKPTS; do
   [ -f "$CK/lora_step$c/adapter_model.safetensors" ] || { say "missing checkpoint $c"; exit 6; }
   [ -f "runs/phase16_${ARM}_ck$c/japanese_L18_a0.3.json" ] && { say "checkpoint $c already evaluated"; continue; }
   run 2 python -u phase13_T.py --exp P16ck --run "phase16_${ARM}_ck$c" --lora "$CK/lora_step$c"
@@ -110,7 +112,9 @@ for c in 50 100 150 200; do
   status "checkpoint $c evaluated"
   checkpoint_push "checkpoint $c eval"
 done
-run 1 python -u phase16_collapse.py
-status "collapse probe done"
-checkpoint_push "collapse probe"
+if [ "$SKIP_PROBE" = 0 ]; then
+  run 1 python -u phase16_collapse.py
+  status "collapse probe done"
+  checkpoint_push "collapse probe"
+fi
 exit 0

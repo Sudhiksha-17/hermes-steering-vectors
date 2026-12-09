@@ -31,12 +31,14 @@ REPO = os.path.dirname(os.path.abspath(__file__))
 RUNS = {"p14jap": "phase2_train_20261209_030135_p14jap", "p15A": "phase2_train_20261209_055635_p15A"}
 CKPT_ROOT = {"p14jap": "/workspace/phase14_ckpt", "p15A": "/workspace/phase15_ckpt"}
 GROUP = {"p14jap": 8, "p15A": 8}
+RUN_SEED = {"p14jap": 0, "p15A": 0}                 # training seed base per run (seed replications differ)
 # Phase 16 arms are picked up automatically: the latest complete runs/phase2_train_*_p16<arm> per arm, G from its config
 for _d in sorted(glob.glob(os.path.join(REPO, "runs", "phase2_train_*_p16*"))):
     if os.path.exists(os.path.join(_d, "lora_step200_bf16")):
         _arm = "p16" + _d.rsplit("_p16", 1)[1]
         RUNS[_arm], CKPT_ROOT[_arm] = os.path.basename(_d), "/workspace/phase16_ckpt"
-        GROUP[_arm] = json.load(open(os.path.join(_d, "config.json")))["config"]["G"]
+        _c = json.load(open(os.path.join(_d, "config.json")))["config"]
+        GROUP[_arm], RUN_SEED[_arm] = _c["G"], _c.get("SEED", 0)
 CKPTS = [0, 50, 100, 150, 200]
 VECTOR, LAYER, ALPHA = "japanese", 18, 0.2
 SEED = 0                            # training seed base
@@ -80,7 +82,7 @@ def probe(by_step):
     res = {}
     for run in RUNS:
         for c in CKPTS:
-            if c == 0 and run != "p14jap" and GROUP[run] == 8:
+            if c == 0 and run != "p14jap" and GROUP[run] == 8 and RUN_SEED[run] == 0:
                 res[(run, 0)] = res[("p14jap", 0)]          # step 0 is the base policy, identical for both runs
                 continue
             if c:
@@ -96,7 +98,7 @@ def probe(by_step):
             with ctxm:
                 d = {}
                 if c < 200:
-                    ids, texts = T.t_sample(base, tok, v, GROUP[run], SEED + 1000 * c)
+                    ids, texts = T.t_sample(base, tok, v, GROUP[run], RUN_SEED[run] + 1000 * c)
                     logged = [r["S"] for r in by_step[run][c]]
                     d["repro_match"] = sum(a == b for a, b in zip(texts, logged))
                     d["repro_texts"] = texts
