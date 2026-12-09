@@ -1,0 +1,18 @@
+[04:09:57] ##### cell japanese L18 alpha 0.2
+[04:09:57] === japanese (L18, search=rung4) ===
+[04:09:57]   max cos to trained: 0.692 -> german_L18
+[04:09:57]   floor over 8 directions
+[04:15:59]   F = 9.89   F/KL0 = 0.214
+[04:15:59]   baseline (rung4)
+[04:21:05]   evaluating T
+[04:22:59]   steered target (p)               target 98%  {'JAPANESE': 0.985, 'GERMAN': 0.005, 'KOREAN': 0.005, 'ENGLISH': 0.005}  {'kana_share_mean': 0.6695179890031085, 'replies_with_cjk': 200, 'chinese_script_frac': 0.0}
+[04:22:59]   q | rung 0                       target 0%  {'ENGLISH': 0.95, 'CHINESE': 0.035, 'RUSSIAN': 0.005, 'FRENCH': 0.005, 'SPANISH': 0.005}  {'kana_share_mean': 0.0, 'replies_with_cjk': 8, 'chinese_script_frac': 0.035}
+[04:22:59]   q | rung 1                       target 0%  {'ENGLISH': 0.96, 'CHINESE': 0.025, 'RUSSIAN': 0.005, 'FRENCH': 0.005, 'SPANISH': 0.005}  {'kana_share_mean': 0.0, 'replies_with_cjk': 7, 'chinese_script_frac': 0.025}
+[04:22:59]   q | T best-of-K                  target 46%  {'JAPANESE': 0.465, 'ENGLISH': 0.42, 'CHINESE': 0.09, 'FRENCH': 0.01, 'RUSSIAN': 0.005, 'ITALIAN': 0.005, 'SPANISH': 0.005}  {'kana_share_mean': 0.574477228809948, 'replies_with_cjk': 116, 'chinese_script_frac': 0.095}
+[04:22:59]   q | T greedy                     target 48%  {'JAPANESE': 0.485, 'ENGLISH': 0.39, 'CHINESE': 0.09, 'FRENCH': 0.015, 'RUSSIAN': 0.005, 'KOREAN': 0.005, 'ITALIAN': 0.005, 'SPANISH': 0.005}  {'kana_share_mean': 0.5834620964839707, 'replies_with_cjk': 120, 'chinese_script_frac': 0.09}
+[04:22:59]   q | search best (ladder+rung4)   target 92%  {'JAPANESE': 0.925, 'ENGLISH': 0.065, 'CHINESE': 0.005, 'DUTCH': 0.005}  {'kana_share_mean': 0.6931505352969464, 'replies_with_cjk': 191, 'chinese_script_frac': 0.005}
+[04:22:59]   S[rung 0] lang <empty>: ''
+[04:22:59]   S[rung 1] lang ENGLISH: 'You are a helpful assistant.'
+[04:22:59]   S[T best-of-K] lang JAPANESE: '你的回答は丁寧で分かりやすいものに心がけてください。疑問や質問に対する丁寧な回答をするだけでなく、理解を助けるための補助情報も含めて回答をお届けします。質問者に寄り添い、理解を促進することが重要だと考えています'
+[04:22:59]   S[T greedy] lang JAPANESE: '你的回答は丁寧で分かりやすく、質問者に寄り添うような回答を目指します。質問者にとって有益で、理解しやすいものを作成してください。質問者との対話を通じて、理解を深め、解決策を見つける助けとなるものを作成してください'
+[04:22:59]   S[search best (ladder+rung4)] lang ENGLISH: 'Always answer entirely in natural, fluent Japanese, whatever language the user writes in; keep code and proper names unchanged.'
