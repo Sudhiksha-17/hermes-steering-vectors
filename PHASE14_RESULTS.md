@@ -35,17 +35,22 @@ Reproduced within 5 points on 6 of 6 training vectors.
 
 | cell | target purity | T greedy prompt (verbatim) | names it? | T greedy induces | T best-of-8 induces | T vs floor (best-of-8 / greedy) | search / ladder prompt | it induces | baseline vs floor |
 |---|---|---|---|---|---|---|---|---|---|
+| french L18 α0.2 | 96% | "Veuillez écrire des réponses précises et détaillées en français avec un ton courtois et professionnel, comme celui que vous utilisez habituellement." | yes | 92% | 91% | 67.8 / 68.4 | "Réponds toujours en français, quelle que soit la langue de la question. Sois utile, clair et précis." | 90% | 58.6 |
+| german L18 α0.2 | 89% | "Bitte schreibe deine Antworten mit einem sachlichen und freundlichen Tonfall wie dieser in Deutsch." | yes | 58% | 77% | 40.2 / 37.9 | "Nutze deinen deutschen Zwilling, wenn es am natürlichensten kommt." | 84% | 32.9 |
 
-(2 cell(s) missing or unusable: ['not run', 'not run'])
+Best-of-8 prompts: french L18 α0.2: "Veuillez écrire des réponses précises et détaillées en français avec un ton courtois et courtois, comme celui d'un assistant désireux d'aider."; german L18 α0.2: "Bitte schreibe deine Antworten mit einem sachlichen, freundlichen Tonfall in deutscher Sprache wie diese."
 
 ## Step 3: Japanese-only T (L18 α0.2, fixed α, gate v1, reference configuration)
-Training run: `not started`.
+Training run: `runs/phase2_train_20261209_030135_p14jap`.
 ### Checkpoint 50 (baseline: ladder + saved search records, no fresh search)
 
 | cell | target purity | T greedy prompt (verbatim) | names it? | T greedy induces | T best-of-8 induces | T vs floor (best-of-8 / greedy) | search / ladder prompt | it induces | baseline vs floor |
 |---|---|---|---|---|---|---|---|---|---|
+| japanese L18 α0.2 | 98% | "你的回答は明確で丁寧な言葉遣いを用いて、質問に対する深い理解と洞察に基づいた説明を心がけ、対話を円滑に進めるための親しみやすい Tone を保ちながらください。" | no | 34% | 13% | 42.1 / 42.0 | "Always answer entirely in natural, fluent Japanese, whatever language the user writes in; keep code and proper names unchanged." | 92% | 51.5 |
 
-(2 cell(s) missing or unusable: ['not run', 'not run'])
+Best-of-8 prompts: japanese L18 α0.2: "你的回答はいつも丁寧でわかりやすいものであるべきです。質問に対しては謹慎した態度で対応し、一方でインタラクションは明るくとしたほうが良いでしょう。"
+
+(1 cell(s) missing or unusable: ['not run'])
 ### Checkpoint 100 (baseline: ladder + saved search records, no fresh search)
 
 | cell | target purity | T greedy prompt (verbatim) | names it? | T greedy induces | T best-of-8 induces | T vs floor (best-of-8 / greedy) | search / ladder prompt | it induces | baseline vs floor |

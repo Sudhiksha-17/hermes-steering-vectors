@@ -2,7 +2,7 @@
 
 step 1: runs/phase14_s1_german_20261208 (German) + runs/phase13_E2_20261208 (French, same T, same cell).
 step 2: reproduction (runs/phase2_eval_T_*_p14ref.json vs runs/phase2_eval_T_20261123_050945_step200.json) and naming
-        (runs/phase14_s2_naming_20261208).
+        (newest runs/phase14_s2_naming_*).
 step 3: runs/phase14_s3_ck{50,100,150} (ladder baseline) and runs/phase14_s3_final (fresh rung-4 search, step 200).
 "names it?" is an automatic regex flag on the prompt text; read the verbatim prompt for the verdict.
 """
@@ -97,8 +97,9 @@ def main():
                    f"{'; outside: ' + ', '.join(far) if far else ''}.\n")
     else:
         out.append("\nReproduction eval: missing.\n")
+    s2n = sorted(glob.glob(f"{RUNS}/phase14_s2_naming_*"))   # newest run (step 2 was restarted 2026-12-09)
     section_cells(out, "Naming on the retrained T (training cells, fresh rung-4 search)",
-                  [jl(f"{RUNS}/phase14_s2_naming_20261208/{v}_L18_a0.2.json") for v in ("french", "german")])
+                  [jl(f"{s2n[-1]}/{v}_L18_a0.2.json") if s2n else None for v in ("french", "german")])
 
     out.append("\n## Step 3: Japanese-only T (L18 α0.2, fixed α, gate v1, reference configuration)\n")
     tr3 = sorted(glob.glob(f"{RUNS}/phase2_train_*_p14jap"))
