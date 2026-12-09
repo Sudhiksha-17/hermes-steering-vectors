@@ -6,3 +6,4 @@
 - 2026-12-09 19:04 arm C3: checkpoint 100 evaluated
 - 2026-12-09 19:14 arm C3: checkpoint 150 evaluated
 - 2026-12-09 19:22 arm C3: checkpoint 200 evaluated
+- 2026-12-09 19:28 arm C3: collapse probe done

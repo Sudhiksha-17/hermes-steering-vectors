@@ -627,3 +627,20 @@ alpha for swept vectors was chosen by automated criteria; review the saved
 samples (alpha_sweep[*].samples in <vector>.json) by eye before trusting it.
 [19:22:39] [git] P16ck summary: pushed
 [19:22:40] restored vector alphas; copied phase16_C3_ck200 to /workspace/phase13_backup
+[p16] 2026-12-09T19:22:44+00:00 push verified: origin/phase16 = 5928b59
+[p16] 2026-12-09T19:22:44+00:00 run: python -u phase16_collapse.py
+[probe] p14jap ck0: repro 8/8  train tok_ent 1.565  probe tok_ent 1.544 seq_nll 78.8 uniq 1.00 edit 0.90 distinct 64/64
+[probe] p14jap ck50: repro 8/8  train tok_ent 1.570  probe tok_ent 1.408 seq_nll 76.6 uniq 1.00 edit 0.87 distinct 64/64
+[probe] p14jap ck100: repro 8/8  train tok_ent 1.176  probe tok_ent 1.166 seq_nll 63.6 uniq 1.00 edit 0.81 distinct 64/64
+[probe] p14jap ck150: repro 8/8  train tok_ent 1.025  probe tok_ent 1.037 seq_nll 57.6 uniq 1.00 edit 0.79 distinct 64/64
+[probe] p14jap ck200: repro -/8  train tok_ent nan  probe tok_ent 0.997 seq_nll 55.6 uniq 1.00 edit 0.78 distinct 64/64
+[probe] p15A ck50: repro 8/8  train tok_ent 1.220  probe tok_ent 1.256 seq_nll 77.9 uniq 1.00 edit 0.87 distinct 64/64
+[probe] p15A ck100: repro 8/8  train tok_ent 1.311  probe tok_ent 1.323 seq_nll 79.8 uniq 1.00 edit 0.90 distinct 64/64
+[probe] p15A ck150: repro 8/8  train tok_ent 1.218  probe tok_ent 1.119 seq_nll 68.5 uniq 1.00 edit 0.88 distinct 64/64
+[probe] p15A ck200: repro -/8  train tok_ent nan  probe tok_ent 0.729 seq_nll 32.6 uniq 1.00 edit 0.66 distinct 64/64
+[probe] p16C3 ck0: repro 24/24  train tok_ent 1.526  probe tok_ent 1.544 seq_nll 78.8 uniq 1.00 edit 0.90 distinct 64/64
+[probe] p16C3 ck50: repro 24/24  train tok_ent 1.121  probe tok_ent 1.112 seq_nll 57.5 uniq 1.00 edit 0.79 distinct 64/64
+[probe] p16C3 ck100: repro 24/24  train tok_ent 0.852  probe tok_ent 0.919 seq_nll 46.1 uniq 1.00 edit 0.69 distinct 64/64
+[probe] p16C3 ck150: repro 24/24  train tok_ent 1.063  probe tok_ent 1.041 seq_nll 60.0 uniq 1.00 edit 0.71 distinct 64/64
+[probe] p16C3 ck200: repro -/24  train tok_ent nan  probe tok_ent 0.715 seq_nll 34.0 uniq 1.00 edit 0.59 distinct 64/64
+-> /root/hermes-steering-vectors/runs/phase16_collapse.json, /root/hermes-steering-vectors/PHASE16_COLLAPSE.md
