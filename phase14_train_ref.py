@@ -44,6 +44,20 @@ def push(msg, paths):
     print(f"[git] {msg}: pushed", flush=True)
 
 
+def copy_tree_plain(src, dst):
+    """Copy file bytes only. /workspace rejects chmod, so shutil.copytree fails there even with
+    copy_function=shutil.copyfile: it still calls copystat on every directory (step-50 crash, 2026-12-08).
+    Each file is checked for size after the copy (the volume has produced zero-byte files)."""
+    for root, _, files in os.walk(src):
+        out = os.path.join(dst, os.path.relpath(root, src))
+        os.makedirs(out, exist_ok=True)
+        for f in files:
+            s, d = os.path.join(root, f), os.path.join(out, f)
+            shutil.copyfile(s, d)
+            if os.path.getsize(d) != os.path.getsize(s):
+                raise SystemExit(f"[ckpt] copy size mismatch: {d}")
+
+
 _orig_save = peft.PeftModel.save_pretrained
 
 
@@ -53,7 +67,7 @@ def save_and_push(self, path, *a, **k):
     run = os.path.basename(run_dir)
     fp32 = os.path.join(CKPT_ROOT, run, name)
     os.makedirs(os.path.dirname(fp32), exist_ok=True)
-    shutil.copytree(path, fp32, dirs_exist_ok=True)
+    copy_tree_plain(path, fp32)
     bf = f"{path}_bf16"
     os.makedirs(bf, exist_ok=True)
     sd = load_file(os.path.join(path, "adapter_model.safetensors"))
