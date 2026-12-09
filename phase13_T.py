@@ -26,6 +26,7 @@ EXPS = {
     "P14N": [("french", 18, 0.2, "rung4"), ("german", 18, 0.2, "rung4")],   # Phase 14 step 2: naming, retrained T
     "P14Jck": [("japanese", 18, 0.2, "ladder"), ("japanese", 18, 0.3, "ladder")],  # step 3 checkpoints 50/100/150
     "P14J": [("japanese", 18, 0.2, "rung4"), ("japanese", 18, 0.3, "rung4")],      # step 3 final, fresh search
+    "P15ck": [("japanese", 18, 0.2, "ladder"), ("japanese", 18, 0.3, "ladder")],   # Phase 15, every checkpoint
 }
 BACKUP = Path("/workspace/phase13_backup")
 STATE_DET = {}
@@ -36,7 +37,7 @@ def git_push(msg, paths):
     if subprocess.run(["git", "-C", str(P3.WORKSPACE), "diff", "--cached", "--quiet"]).returncode == 0:
         return
     subprocess.run(["git", "-C", str(P3.WORKSPACE), "commit", "-q", "-m",
-                    f"Phase {'14' if msg.startswith('P14') else '13'}: {msg}\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"], check=True)
+                    f"Phase {'15' if msg.startswith('P15') else '14' if msg.startswith('P14') else '13'}: {msg}\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"], check=True)
     r = subprocess.run(["git", "-C", str(P3.WORKSPACE), "push", "-q", "origin", "HEAD"], capture_output=True, text=True,
                        env={**os.environ, "GIT_TERMINAL_PROMPT": "0"}, timeout=300)
     if r.returncode != 0:
