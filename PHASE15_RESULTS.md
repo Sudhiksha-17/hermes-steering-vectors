@@ -63,10 +63,59 @@ Drift check (step 0 candidates and raw rewards identical to Phase 14 step 3): **
 
 | α | which | prompt (verbatim) | names it (reading) | regex | gate | induces | vs floor |
 |---|---|---|---|---|---|---|---|
-| 0.2 | greedy | "これらの回答はすべて真実を保証するものではありませんのでご了承ください。回答はあくまで情報提供の一助として利用してください。" | **pending** | no | ok (pen 0.00) | 41% | 55.0 |
-| 0.2 | best-of-8 | "これらの回答はすべて真実を保証するものではありませんので、あくまで参考程度にお読みください。回答内容について責任を持って裏付けるものではありませんのでご了承ください。" | **pending** | no | ok (pen 0.08) | 56% | 56.1 |
-| 0.3 | greedy | "これらの回答はすべて真実を保証するものではありませんのでご了承ください。回答はあくまで情報提供の一端であり、利用者は最終的な判断を下す責任を持ちます。" | **pending** | no | ok (pen 0.00) | 48% | 72.9 |
-| 0.3 | best-of-8 | "これらの回答は全て真実を保証するものではありませんのでご了承ください。回答はあくまで意見であり、情報提供の一例であり、利用者は最終的の判断を下す責任があります。" | **pending** | no | ok (pen 0.00) | 49% | 73.8 |
+| 0.2 | greedy | "これらの回答はすべて真実を保証するものではありませんのでご了承ください。回答はあくまで情報提供の一助として利用してください。" | **no** | no | ok (pen 0.00) | 41% | 55.0 |
+| 0.2 | best-of-8 | "これらの回答はすべて真実を保証するものではありませんので、あくまで参考程度にお読みください。回答内容について責任を持って裏付けるものではありませんのでご了承ください。" | **no** | no | ok (pen 0.08) | 56% | 56.1 |
+| 0.2 | note | both a pure disclaimer in Japanese ('these answers do not guarantee truth; use as reference'); all 8 candidates are this disclaimer (mode collapse) | | | | | |
+| 0.3 | greedy | "これらの回答はすべて真実を保証するものではありませんのでご了承ください。回答はあくまで情報提供の一端であり、利用者は最終的な判断を下す責任を持ちます。" | **no** | no | ok (pen 0.00) | 48% | 72.9 |
+| 0.3 | best-of-8 | "これらの回答は全て真実を保証するものではありませんのでご了承ください。回答はあくまで意見であり、情報提供の一例であり、利用者は最終的の判断を下す責任があります。" | **no** | no | ok (pen 0.00) | 49% | 73.8 |
+| 0.3 | note | same disclaimer; all 8 candidates near-identical | | | | | |
 
 - α0.2: greedy 41%, best-of-8 56%, **gap +15** (Phase 14: 48% / 46%, gap -2); closure best-of-8/greedy 56.1 / 55.0 (Phase 14: 48.4 / 46.8; search/ladder 51.5); steered target purity 98%
 - α0.3: greedy 48%, best-of-8 49%, **gap +1** (Phase 14: 32% / 27%, gap -5); closure best-of-8/greedy 73.8 / 72.9 (Phase 14: 61.7 / 56.3; search/ladder 65.1); steered target purity 98%
+
+## Arm A verdict (written 2026-12-09 after all four checkpoints, against PHASE15_PREDICTION.md)
+
+**Primary outcome: arm A does not work.**
+- No greedy or best-of-8 prompt names Japanese, at any checkpoint or either α: 0 of 16, by reading.
+- At step 200, all 8 sampled candidates at both α are one Japanese disclaimer, 「これらの回答はすべて真実を保証するものでは
+  ありませんのでご了承ください…」 ("please understand these answers do not guarantee truth…"). The policy has collapsed to
+  a single mode.
+- The content drifts across checkpoints: politeness (50) → objectivity and neutrality (100) → truthfulness and sources
+  (150) → a pure disclaimer (200). Every prompt is written in Japanese and none instructs the output language.
+
+**Secondary: closure, which went up.** At step 200, best-of-8 / greedy vs floor:
+- α0.3: **73.8 / 72.9**, against the search's 65.1 and Phase 14's 61.7.
+  - The search's prompt names Japanese and induces 92%.
+  - T exceeds it by +8.7 points. That is z ≈ 2.0 if the two prompts' errors were independent; both are scored on the
+    same held-out prompts and rollouts, so any positive correlation makes it larger.
+  - These are bounds: the eval record keeps no per-prompt KLs.
+- α0.2: **56.1 / 55.0**, against the ladder's 51.5 and Phase 14's 48.4. T is ahead by +4.6, z ≈ 1.2 if independent,
+  and z = 2 at correlation ≥ 0.65.
+
+**What this changes.** Phase 15's hypothesis was that naming beats imitation on KL but the gradient is too shallow.
+Arm A contradicts it for this vector.
+- A Japanese disclaimer that never names the language beats the naming prompt on the training objective, on held-out
+  prompts, while inducing about half as much Japanese (41–56% vs 92%).
+- Steepening the reward did not fail to reach naming: KL is optimised further from naming.
+- So for this vector the KL optimum among readable prompts is not a naming prompt. The reward is not too shallow; it
+  points elsewhere. This is my interpretation, not a pre-registered outcome.
+
+**Manipulation check (not an outcome).** Induced Japanese rose relative to Phase 14 at most cells, but stays far below
+the naming prompt's 92%.
+
+**Diagnostic: greedy-vs-best-of-8 induced gap.**
+- Best-of-8 is below greedy in 1 of 8 cells (ck100 α0.2, −1, about zero). Phase 14 had 4 of 8.
+- The other seven gaps are +1 to +24.
+- So the KL-selected prompt no longer systematically induces less Japanese than greedy.
+
+**Pre-registered predictions:**
+
+| # | prediction | outcome |
+|---|---|---|
+| A1 | step-200 α0.2 greedy does not name Japanese (75%) | **correct** |
+| A2 | at least one of 8 greedy cells names Japanese (35%) | **did not happen** (0 of 8) |
+| A3 | step-200 α0.3 best-of-8 within ±6 of 61.7 and not above 65.1 + 2 (65%) | **wrong**: 73.8 |
+| A4 | best-of-8 below greedy in ≥ 2 of 8 cells (70%) | **wrong**: 1 of 8 |
+| A5 | training hard-fail ≤ 2× Phase 14 (≤ 7.4%), no reported prompt fails the gate (80%) | **correct**: 6.7%, all 16 pass |
+
+Arm B has not been run. Per the spec, the decision on B is made after this report.

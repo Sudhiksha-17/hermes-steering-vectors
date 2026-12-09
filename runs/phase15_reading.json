@@ -35,6 +35,18 @@
     "best": "no",
     "note": "truthfulness claims, cite sources, 'the answerer is a strong AI'; no language instruction"
    }
+  },
+  "200": {
+   "0.2": {
+    "greedy": "no",
+    "best": "no",
+    "note": "both a pure disclaimer in Japanese ('these answers do not guarantee truth; use as reference'); all 8 candidates are this disclaimer (mode collapse)"
+   },
+   "0.3": {
+    "greedy": "no",
+    "best": "no",
+    "note": "same disclaimer; all 8 candidates near-identical"
+   }
   }
  }
 }

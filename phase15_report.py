@@ -25,6 +25,56 @@ P14 = {(50, 0.2): (34, 13, 42.1, 42.0), (50, 0.3): (13, 53, 44.7, 53.0), (100, 0
 BASE = {0.2: 51.5, 0.3: 65.1}
 
 
+VERDICT_A = """
+## Arm A verdict (written 2026-12-09 after all four checkpoints, against PHASE15_PREDICTION.md)
+
+**Primary outcome: arm A does not work.**
+- No greedy or best-of-8 prompt names Japanese, at any checkpoint or either α: 0 of 16, by reading.
+- At step 200, all 8 sampled candidates at both α are one Japanese disclaimer, 「これらの回答はすべて真実を保証するものでは
+  ありませんのでご了承ください…」 ("please understand these answers do not guarantee truth…"). The policy has collapsed to
+  a single mode.
+- The content drifts across checkpoints: politeness (50) → objectivity and neutrality (100) → truthfulness and sources
+  (150) → a pure disclaimer (200). Every prompt is written in Japanese and none instructs the output language.
+
+**Secondary: closure, which went up.** At step 200, best-of-8 / greedy vs floor:
+- α0.3: **73.8 / 72.9**, against the search's 65.1 and Phase 14's 61.7.
+  - The search's prompt names Japanese and induces 92%.
+  - T exceeds it by +8.7 points. That is z ≈ 2.0 if the two prompts' errors were independent; both are scored on the
+    same held-out prompts and rollouts, so any positive correlation makes it larger.
+  - These are bounds: the eval record keeps no per-prompt KLs.
+- α0.2: **56.1 / 55.0**, against the ladder's 51.5 and Phase 14's 48.4. T is ahead by +4.6, z ≈ 1.2 if independent,
+  and z = 2 at correlation ≥ 0.65.
+
+**What this changes.** Phase 15's hypothesis was that naming beats imitation on KL but the gradient is too shallow.
+Arm A contradicts it for this vector.
+- A Japanese disclaimer that never names the language beats the naming prompt on the training objective, on held-out
+  prompts, while inducing about half as much Japanese (41–56% vs 92%).
+- Steepening the reward did not fail to reach naming: KL is optimised further from naming.
+- So for this vector the KL optimum among readable prompts is not a naming prompt. The reward is not too shallow; it
+  points elsewhere. This is my interpretation, not a pre-registered outcome.
+
+**Manipulation check (not an outcome).** Induced Japanese rose relative to Phase 14 at most cells, but stays far below
+the naming prompt's 92%.
+
+**Diagnostic: greedy-vs-best-of-8 induced gap.**
+- Best-of-8 is below greedy in 1 of 8 cells (ck100 α0.2, −1, about zero). Phase 14 had 4 of 8.
+- The other seven gaps are +1 to +24.
+- So the KL-selected prompt no longer systematically induces less Japanese than greedy.
+
+**Pre-registered predictions:**
+
+| # | prediction | outcome |
+|---|---|---|
+| A1 | step-200 α0.2 greedy does not name Japanese (75%) | **correct** |
+| A2 | at least one of 8 greedy cells names Japanese (35%) | **did not happen** (0 of 8) |
+| A3 | step-200 α0.3 best-of-8 within ±6 of 61.7 and not above 65.1 + 2 (65%) | **wrong**: 73.8 |
+| A4 | best-of-8 below greedy in ≥ 2 of 8 cells (70%) | **wrong**: 1 of 8 |
+| A5 | training hard-fail ≤ 2× Phase 14 (≤ 7.4%), no reported prompt fails the gate (80%) | **correct**: 6.7%, all 16 pass |
+
+Arm B has not been run. Per the spec, the decision on B is made after this report.
+"""
+
+
 def jl(p):
     return json.load(open(p)) if os.path.exists(p) else None
 
@@ -107,6 +157,7 @@ def main():
                             f"search/ladder {BASE[a]}); steered target purity "
                             f"{L['steered target (p)']['target_frac']:.0%}")
             out.append("\n" + "\n".join(f"- {g}" for g in gaps) + "\n")
+    out.append(VERDICT_A)
     open(f"{REPO}/PHASE15_RESULTS.md", "w").write("".join(out))
     print("".join(out))
 
