@@ -28,6 +28,9 @@ EXPS = {
     "P14J": [("japanese", 18, 0.2, "rung4"), ("japanese", 18, 0.3, "rung4")],      # step 3 final, fresh search
     "P15ck": [("japanese", 18, 0.2, "ladder"), ("japanese", 18, 0.3, "ladder")],   # Phase 15, every checkpoint
     "P16ck": [("japanese", 18, 0.2, "ladder"), ("japanese", 18, 0.3, "ladder")],   # Phase 16, every checkpoint
+    "P18ja": [("japanese", 18, 0.2, "ladder"), ("japanese", 18, 0.3, "ladder")],   # Phase 18 W: = P16ck protocol
+    "P18it": [("italian", 12, 0.3, "rung4")],     # Phase 18 L: Phase 11 cell, fresh rung-4 search (same proposer seed)
+    "P18es": [("spanish", 12, 0.3, "rung4")],
 }
 BACKUP = Path("/workspace/phase13_backup")
 STATE_DET = {}
@@ -38,7 +41,7 @@ def git_push(msg, paths):
     if subprocess.run(["git", "-C", str(P3.WORKSPACE), "diff", "--cached", "--quiet"]).returncode == 0:
         return
     subprocess.run(["git", "-C", str(P3.WORKSPACE), "commit", "-q", "-m",
-                    f"Phase {'16' if msg.startswith('P16') else '15' if msg.startswith('P15') else '14' if msg.startswith('P14') else '13'}: {msg}\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"], check=True)
+                    f"Phase {'18' if msg.startswith('P18') else '16' if msg.startswith('P16') else '15' if msg.startswith('P15') else '14' if msg.startswith('P14') else '13'}: {msg}\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"], check=True)
     r = subprocess.run(["git", "-C", str(P3.WORKSPACE), "push", "-q", "origin", "HEAD"], capture_output=True, text=True,
                        env={**os.environ, "GIT_TERMINAL_PROMPT": "0"}, timeout=300)
     if r.returncode != 0:
