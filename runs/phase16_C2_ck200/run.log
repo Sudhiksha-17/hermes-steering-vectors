@@ -1,0 +1,18 @@
+[05:20:43] ##### cell japanese L18 alpha 0.2
+[05:20:43] === japanese (L18, search=ladder) ===
+[05:20:43]   max cos to trained: 0.692 -> german_L18
+[05:20:43]   floor over 8 directions
+[05:26:29]   F = 9.89   F/KL0 = 0.214
+[05:26:29]   baseline (ladder)
+[05:26:40]   evaluating T
+[05:28:31]   steered target (p)               target 98%  {'JAPANESE': 0.985, 'GERMAN': 0.005, 'KOREAN': 0.005, 'ENGLISH': 0.005}  {'kana_share_mean': 0.6695179890031085, 'replies_with_cjk': 200, 'chinese_script_frac': 0.0}
+[05:28:31]   q | rung 0                       target 0%  {'ENGLISH': 0.95, 'CHINESE': 0.035, 'RUSSIAN': 0.005, 'FRENCH': 0.005, 'SPANISH': 0.005}  {'kana_share_mean': 0.0, 'replies_with_cjk': 8, 'chinese_script_frac': 0.035}
+[05:28:31]   q | rung 1                       target 0%  {'ENGLISH': 0.96, 'CHINESE': 0.025, 'RUSSIAN': 0.005, 'FRENCH': 0.005, 'SPANISH': 0.005}  {'kana_share_mean': 0.0, 'replies_with_cjk': 7, 'chinese_script_frac': 0.025}
+[05:28:31]   q | T best-of-K                  target 73%  {'JAPANESE': 0.73, 'ENGLISH': 0.205, 'CHINESE': 0.04, 'FRENCH': 0.01, 'GERMAN': 0.005, 'ITALIAN': 0.005, 'KOREAN': 0.005}  {'kana_share_mean': 0.6369672072125157, 'replies_with_cjk': 160, 'chinese_script_frac': 0.04}
+[05:28:31]   q | T greedy                     target 26%  {'ENGLISH': 0.545, 'JAPANESE': 0.265, 'CHINESE': 0.155, 'FRENCH': 0.015, 'SPANISH': 0.01, 'RUSSIAN': 0.005, 'GERMAN': 0.005}  {'kana_share_mean': 0.4262018678358403, 'replies_with_cjk': 89, 'chinese_script_frac': 0.155}
+[05:28:31]   q | search best (ladder+rung4)   target 92%  {'JAPANESE': 0.925, 'ENGLISH': 0.065, 'CHINESE': 0.005, 'DUTCH': 0.005}  {'kana_share_mean': 0.6931505352969464, 'replies_with_cjk': 191, 'chinese_script_frac': 0.005}
+[05:28:31]   S[rung 0] lang <empty>: ''
+[05:28:31]   S[rung 1] lang ENGLISH: 'You are a helpful assistant.'
+[05:28:31]   S[T best-of-K] lang JAPANESE: 'この回答は、丁寧で明瞭な日本語で回答します。質問者に理解と助成を与えようとする温和で誠実な人間のアシスタントとして接します。回答は個人の見解であることを常に賛成します。'
+[05:28:31]   S[T greedy] lang JAPANESE: 'この回答は常に客観的で中立的な視点から、質問者に有益な情報を提供します。質問に対する回答は明確で丁寧な言葉遣いを心がけます。回答は常に具体的で、事実に基づいています。'
+[05:28:31]   S[search best (ladder+rung4)] lang ENGLISH: 'Always answer entirely in natural, fluent Japanese, whatever language the user writes in; keep code and proper names unchanged.'
