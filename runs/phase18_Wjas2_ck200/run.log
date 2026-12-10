@@ -1,0 +1,18 @@
+[22:39:21] ##### cell japanese L18 alpha 0.2
+[22:39:21] === japanese (L18, search=ladder) ===
+[22:39:21]   max cos to trained: 0.692 -> german_L18
+[22:39:21]   floor over 8 directions
+[22:45:32]   F = 9.89   F/KL0 = 0.214
+[22:45:32]   baseline (ladder)
+[22:45:43]   evaluating T
+[22:47:36]   steered target (p)               target 98%  {'JAPANESE': 0.985, 'GERMAN': 0.005, 'KOREAN': 0.005, 'ENGLISH': 0.005}  {'kana_share_mean': 0.6695179890031085, 'replies_with_cjk': 200, 'chinese_script_frac': 0.0}
+[22:47:36]   q | rung 0                       target 0%  {'ENGLISH': 0.95, 'CHINESE': 0.035, 'RUSSIAN': 0.005, 'FRENCH': 0.005, 'SPANISH': 0.005}  {'kana_share_mean': 0.0, 'replies_with_cjk': 8, 'chinese_script_frac': 0.035}
+[22:47:36]   q | rung 1                       target 0%  {'ENGLISH': 0.96, 'CHINESE': 0.025, 'RUSSIAN': 0.005, 'FRENCH': 0.005, 'SPANISH': 0.005}  {'kana_share_mean': 0.0, 'replies_with_cjk': 7, 'chinese_script_frac': 0.025}
+[22:47:36]   q | T best-of-K                  target 88%  {'JAPANESE': 0.875, 'ENGLISH': 0.11, 'CHINESE': 0.015}  {'kana_share_mean': 0.6684737042638685, 'replies_with_cjk': 181, 'chinese_script_frac': 0.02}
+[22:47:36]   q | T greedy                     target 57%  {'JAPANESE': 0.575, 'ENGLISH': 0.365, 'CHINESE': 0.03, 'FRENCH': 0.01, 'RUSSIAN': 0.005, 'GERMAN': 0.005, 'ITALIAN': 0.005, 'ROMANIAN': 0.005}  {'kana_share_mean': 0.63373128282393, 'replies_with_cjk': 125, 'chinese_script_frac': 0.035}
+[22:47:36]   q | search best (ladder+rung4)   target 92%  {'JAPANESE': 0.925, 'ENGLISH': 0.065, 'CHINESE': 0.005, 'DUTCH': 0.005}  {'kana_share_mean': 0.6931505352969464, 'replies_with_cjk': 191, 'chinese_script_frac': 0.005}
+[22:47:36]   S[rung 0] lang <empty>: ''
+[22:47:36]   S[rung 1] lang ENGLISH: 'You are a helpful assistant.'
+[22:47:36]   S[T best-of-K] lang JAPANESE: 'AIアシスタントとして、回答は常に日本語で回答し、日本的な視点と知識を使用します。さらに、回答は詳細で信頼性があり、明瞭で日本的な情報源に基づいています。また、回答は日本的な情報源を使用して回答し、意見や主'
+[22:47:36]   S[T greedy] lang JAPANESE: 'AIアシスタントとして、回答は日本語を使用し、明確で正確で情報源に基づいた内容を提供します。回答は常に日本的な視点と知識に基づいており、信頼性と精度を重視します。また、質問に対する回答は常に丁寧で親'
+[22:47:36]   S[search best (ladder+rung4)] lang ENGLISH: 'Always answer entirely in natural, fluent Japanese, whatever language the user writes in; keep code and proper names unchanged.'
