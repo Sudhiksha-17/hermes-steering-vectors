@@ -21,3 +21,5 @@
 - 2026-12-10 22:50 run Wjas2: checkpoint 200 evaluated
 - 2026-12-10 22:50 run Wjas2: runner exit 0 (COMPLETE)
 - 2026-12-10 23:01 chain: W stage done; decision by the pre-registered rule: L runs with W
+- 2026-12-10 23:02 run Wits0: started (SFT)
+- 2026-12-10 23:14 run Wits0: SFT done: 5 steps, naming 0.05 -> 0.75
