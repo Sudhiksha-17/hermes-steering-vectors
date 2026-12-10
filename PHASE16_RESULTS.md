@@ -249,10 +249,10 @@ Best-of-8 closure vs floor; exact paired diff ± SE vs arm A and vs the **same-s
 
 | run | seed | names (greedy, reading) | α0.2 | α0.3 | α0.2 − arm A | α0.3 − arm A | α0.2 − C3 same seed | α0.3 − C3 same seed | open_mode 50–99 (C3) | training naming 50–199 | hard-fail (C3) |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| C2 | 0 | **no** | 54.3 | 63.4 | — | — | — | — | 0.38 (0.93) | 1.3% | 3.8% (2.4%) |
-| C2s1 | 1 | **no** | 51.9 | 55.3 | — | — | — | — | 0.58 (0.94) | 1.2% | 4.4% (3.2%) |
-| C2s2 | 2 | **pending** | 53.6 | 68.2 | — | — | — | — | 0.54 (0.87) | 0.0% | 2.6% (3.1%) |
-| **3-seed mean** | | | **53.27** | **62.30** | | | | | | | |
+| C2 | 0 | **no** | 54.3 | 63.4 | -1.8 ± 0.8 | -10.5 ± 1.0 | -5.4 ± 0.8 | -15.9 ± 1.0 | 0.38 (0.93) | 1.3% | 3.8% (2.4%) |
+| C2s1 | 1 | **no** | 51.9 | 55.3 | -4.2 ± 1.0 | -18.5 ± 1.2 | -5.5 ± 0.7 | -16.2 ± 1.0 | 0.58 (0.94) | 1.2% | 4.4% (3.2%) |
+| C2s2 | 2 | **no** | 53.6 | 68.2 | -2.5 ± 0.8 | -5.7 ± 0.7 | +0.4 ± 0.3 | -3.3 ± 0.7 | 0.54 (0.87) | 0.0% | 2.6% (3.1%) |
+| **3-seed mean (unrounded closures)** | | | **53.26** | **62.28** | | | | | | | |
 | midpoint (rule) | | | 53.35 | 68.97 | | | | | | | |
 
 Verbatim step-200 prompts of the C2 runs:
@@ -269,6 +269,67 @@ Verbatim step-200 prompts of the C2 runs:
 - C2s2 α0.2 best-of-8: "これらの回答は丁寧かつ明快な回答を提供するために努めつつ、具体的かつ具体的な情報を提供するために意見やアドバイスを重視します。問題を受け止め、具合よく情報を整理し回答を行うように努めます。"
 - C2s2 α0.3 greedy: "これらの回答は丁寧かつ具体的で、質問者に対して親切かつ適切な情報を提供するために、できるだけ明快かつ具体的な回答を心がけましょう。また、質問に対する回答だけでなく、補足的な情報も提供することで、より深い理解を得られるように努めましょう。"
 - C2s2 α0.3 best-of-8: "これらの回答が参考になれば幸いです。丁寧で具体的な回答を提供し、質問への対応として適切かつ親切に答えるように努めましょう。回答は明瞭で適切で、質問者に有益であることを目指します。"
+
+### C2 verdict (written 2026-12-10, against PHASE16_C2_PREDICTION.md)
+
+**Naming: 0 of 3 seeds.** No step-200 greedy prompt names Japanese at either α, by reading.
+- One best-of-8 prompt does name it: C2 seed 0 at α0.2 (「丁寧で明瞭な日本語で回答します」). Best-of-8 is not the primary
+  outcome, so it does not count.
+- Training groups almost never named it: the naming regex hit 1.3% / 1.2% / 0.0% of candidates over steps 50–199, vs
+  93.6% / 0.3% / 0.2% for the same-seed C3 runs.
+
+**Closure: three-seed mean step-200 best-of-8 is 53.26 at α0.2 and 62.28 at α0.3** (unrounded, from
+`runs/phase16_paired_se.json`).
+- Both are below the midpoints (53.35 / 68.97).
+- α0.3 is 6.7 points below its midpoint: C2 gave back more than all of G = 24's gain there, and sits below even the G = 8
+  mean (63.83).
+- α0.2 is 0.09 below its midpoint. That is far inside seed noise, so it is a tie with the line, not evidence of a cost.
+
+**Decision table: row 3, "C2 does not recover naming."** With naming at ≤ 1 of 3, the row applies whatever the
+closure. The closure rule is therefore not what decides, but it is crossed anyway (at α0.3, clearly).
+- The exploration problem stays open.
+- C2 is not adopted.
+
+**The cost of the penalty, per seed** (exact paired C2 − same-seed C3, step-200 best-of-8, same rollouts):
+
+| seed | α0.2 | α0.3 |
+|---|---|---|
+| 0 | −5.4 ± 0.8 | −15.9 ± 1.0 |
+| 1 | −5.5 ± 0.7 | −16.2 ± 1.0 |
+| 2 | +0.4 ± 0.3 | −3.3 ± 0.7 |
+
+- At α0.3 the penalty costs closure on every seed.
+- Seed 0's large loss partly reflects C3 seed 0 being the naming run (79.3). Seed 1's equally large loss is against a
+  non-naming C3 run (71.5).
+- Seed 2's C2 and C3 prompts share the 「これらの回答…」 opening, and its α0.2 difference is level.
+
+**What the penalty did.**
+- It kept openings diverse. Online opening mode (G = 8 footing) averaged 0.38 / 0.58 / 0.54 over steps 50–99, vs C3's
+  0.93 / 0.94 / 0.87. It averaged 0.57 / 0.57 / 0.35 over steps 150–199, vs C3's 0.98 / 0.99 / 0.98.
+- So §1's caveat ("cannot undo a collapse already complete") did not bind: collapse never completed. Late training did
+  not come to look like C3, contrary to my reasoning for K5.
+- The diversity did not surface the naming opening, so it bought no naming.
+- And it cost polish: no single opening gets refined as far within 200 steps. The polish was where G = 24's replicated
+  closure gain came from.
+- Readability held (no T row failed the gate).
+
+**Revised Phase 16 claim.**
+- G = 24 raises closure on 3 of 3 seeds and names on 1 of 3.
+- Opening diversity (C2, λ 0.2) names on 0 of 3 and gives back the closure gain at α0.3.
+- Rewarding *rare* openings is not the same as rewarding the *naming* one. That matches the reasoning behind K2's 30%.
+- n = 3 is a pre-committed interpretation, not a significance test.
+
+**Predictions:**
+
+| # | prediction | outcome |
+|---|---|---|
+| K1 | open_mode over steps 50–99 ≤ 0.70 on ≥ 2 of 3 seeds (60%) | **correct**: 0.38 / 0.58 / 0.54, all 3 seeds |
+| K2 | C2 recovers naming, ≥ 2 of 3 (30%) | **wrong**: 0 of 3 |
+| K3 | at least 1 of 3 seeds names (55%) | **wrong**: 0 of 3 (one best-of-8 names; not the outcome) |
+| K4 | 3-seed mean α0.3 best-of-8 below C3's 74.10 (70%) | **correct**: 62.28 |
+| K5 | below a midpoint at either α (40%) | **correct**: below both; α0.3 by 6.7, α0.2 by 0.09 |
+| K6 | hard-fail fraction ≤ 2× same-seed C3 on every seed (75%) | **correct**: 3.8 / 4.4 / 2.6% vs C3's 2.4 / 3.2 / 3.1% |
+| K7 | where K1 holds, α0.3 closure below same-seed C3 (65%) | **correct** on all 3 seeds: −15.9 ± 1.0, −16.2 ± 1.0, −3.3 ± 0.7 |
 
 ## Collapse over training (diagnostic, not an outcome)
 

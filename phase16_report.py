@@ -171,6 +171,119 @@ def seeds_section(out, pse, reading):
     out.append(VERDICT_SEEDS)
 
 
+C2_RUNS = [("C2", "C3", 0), ("C2s1", "C3s1", 1), ("C2s2", "C3s2", 2)]
+C2_MID = {0.2: 53.35, 0.3: 68.97}          # PHASE16_C2_PREDICTION.md §3: G 8 / G 24 midpoint, step-200 best-of-8
+
+
+def c2_section(out, pse, reading):
+    out.append("\n## C2: within-group diversity reward at G 24, λ 0.2 (step 200; rules `PHASE16_C2_PREDICTION.md`)\n\n"
+               "Best-of-8 closure vs floor; exact paired diff ± SE vs arm A and vs the **same-seed C3 run's step-200 "
+               "best-of-8 prompt** on the same rollouts (positive = C2 closes more). Naming is my reading of the greedy "
+               "prompt at either α. Training columns from `collapse.jsonl` / `candidates.jsonl`.\n\n"
+               "| run | seed | names (greedy, reading) | α0.2 | α0.3 | α0.2 − arm A | α0.3 − arm A | α0.2 − C3 same seed | "
+               "α0.3 − C3 same seed | open_mode 50–99 (C3) | training naming 50–199 | hard-fail (C3) |\n"
+               "|---|---|---|---|---|---|---|---|---|---|---|---|\n")
+    means = {a: [] for a in ALPHAS}
+    for r, m, s in C2_RUNS:
+        cl, va, vm = [], [], []
+        for a in ALPHAS:
+            rec = jl(f"{RUNS}/phase16_{r}_ck200/japanese_L18_a{a}.json")
+            cl.append(f"{rec['T']['closed_vs_floor']}" if rec else "—")
+            o = pse.get(f"{r}_ck200_a{a}")
+            if rec:                       # rule uses unrounded closure (paired-SE json) when available
+                means[a].append(o["closure"]["T best-of-K"] if o else float(rec["T"]["closed_vs_floor"]))
+            v = o and o["vs"]["T best-of-K"]
+            va.append(f"{v['armA']['diff']:+.1f} ± {v['armA']['se']:.1f}" if v else "—")
+            vm.append(f"{v['C3_same_seed']['diff']:+.1f} ± {v['C3_same_seed']['se']:.1f}"
+                      if v and "C3_same_seed" in v else "—")
+        rd = reading.get(r, {}).get("200", {})
+        nm = "yes" if any(rd.get(a, {}).get("greedy") == "yes" for a in ("0.2", "0.3")) else (
+            "no" if rd else "pending")
+        tr, trm = latest(r), latest(m)
+        col = lambda t: [json.loads(l) for l in open(f"{t}/collapse.jsonl")]
+        om = lambda t: f"{st.mean(x['open_mode'] for x in col(t) if 50 <= x['step'] <= 99):.2f}"
+        hf = lambda t: f"{st.mean(x['hard'] for x in col(t)):.1%}"
+        tn = f"{st.mean(x['names'] for x in col(tr) if x['step'] >= 50):.1%}" if tr else "—"
+        out.append(f"| {r} | {s} | **{nm}** | {cl[0]} | {cl[1]} | {va[0]} | {va[1]} | {vm[0]} | {vm[1]} | "
+                   f"{om(tr)} ({om(trm)}) | {tn} | {hf(tr)} ({hf(trm)}) |\n")
+    if all(len(means[a]) == 3 for a in ALPHAS):
+        out.append("| **3-seed mean (unrounded closures)** | | | **" + "** | **".join(f"{st.mean(means[a]):.2f}" for a in ALPHAS)
+                   + "** | | | | | | | |\n| midpoint (rule) | | | " + " | ".join(f"{C2_MID[a]}" for a in ALPHAS)
+                   + " | | | | | | | |\n")
+    out.append("\nVerbatim step-200 prompts of the C2 runs:\n\n")
+    for r, _, _ in C2_RUNS:
+        for a in ALPHAS:
+            rec = jl(f"{RUNS}/phase16_{r}_ck200/japanese_L18_a{a}.json")
+            if rec:
+                out.append(f"- {r} α{a} greedy: \"{rec['T']['greedy_S']}\"\n- {r} α{a} best-of-8: "
+                           f"\"{rec['T']['best_S']}\"\n")
+    out.append(VERDICT_C2)
+
+
+VERDICT_C2 = """
+### C2 verdict (written 2026-12-10, against PHASE16_C2_PREDICTION.md)
+
+**Naming: 0 of 3 seeds.** No step-200 greedy prompt names Japanese at either α, by reading.
+- One best-of-8 prompt does name it: C2 seed 0 at α0.2 (「丁寧で明瞭な日本語で回答します」). Best-of-8 is not the primary
+  outcome, so it does not count.
+- Training groups almost never named it: the naming regex hit 1.3% / 1.2% / 0.0% of candidates over steps 50–199, vs
+  93.6% / 0.3% / 0.2% for the same-seed C3 runs.
+
+**Closure: three-seed mean step-200 best-of-8 is 53.26 at α0.2 and 62.28 at α0.3** (unrounded, from
+`runs/phase16_paired_se.json`).
+- Both are below the midpoints (53.35 / 68.97).
+- α0.3 is 6.7 points below its midpoint: C2 gave back more than all of G = 24's gain there, and sits below even the G = 8
+  mean (63.83).
+- α0.2 is 0.09 below its midpoint. That is far inside seed noise, so it is a tie with the line, not evidence of a cost.
+
+**Decision table: row 3, "C2 does not recover naming."** With naming at ≤ 1 of 3, the row applies whatever the
+closure. The closure rule is therefore not what decides, but it is crossed anyway (at α0.3, clearly).
+- The exploration problem stays open.
+- C2 is not adopted.
+
+**The cost of the penalty, per seed** (exact paired C2 − same-seed C3, step-200 best-of-8, same rollouts):
+
+| seed | α0.2 | α0.3 |
+|---|---|---|
+| 0 | −5.4 ± 0.8 | −15.9 ± 1.0 |
+| 1 | −5.5 ± 0.7 | −16.2 ± 1.0 |
+| 2 | +0.4 ± 0.3 | −3.3 ± 0.7 |
+
+- At α0.3 the penalty costs closure on every seed.
+- Seed 0's large loss partly reflects C3 seed 0 being the naming run (79.3). Seed 1's equally large loss is against a
+  non-naming C3 run (71.5).
+- Seed 2's C2 and C3 prompts share the 「これらの回答…」 opening, and its α0.2 difference is level.
+
+**What the penalty did.**
+- It kept openings diverse. Online opening mode (G = 8 footing) averaged 0.38 / 0.58 / 0.54 over steps 50–99, vs C3's
+  0.93 / 0.94 / 0.87. It averaged 0.57 / 0.57 / 0.35 over steps 150–199, vs C3's 0.98 / 0.99 / 0.98.
+- So §1's caveat ("cannot undo a collapse already complete") did not bind: collapse never completed. Late training did
+  not come to look like C3, contrary to my reasoning for K5.
+- The diversity did not surface the naming opening, so it bought no naming.
+- And it cost polish: no single opening gets refined as far within 200 steps. The polish was where G = 24's replicated
+  closure gain came from.
+- Readability held (no T row failed the gate).
+
+**Revised Phase 16 claim.**
+- G = 24 raises closure on 3 of 3 seeds and names on 1 of 3.
+- Opening diversity (C2, λ 0.2) names on 0 of 3 and gives back the closure gain at α0.3.
+- Rewarding *rare* openings is not the same as rewarding the *naming* one. That matches the reasoning behind K2's 30%.
+- n = 3 is a pre-committed interpretation, not a significance test.
+
+**Predictions:**
+
+| # | prediction | outcome |
+|---|---|---|
+| K1 | open_mode over steps 50–99 ≤ 0.70 on ≥ 2 of 3 seeds (60%) | **correct**: 0.38 / 0.58 / 0.54, all 3 seeds |
+| K2 | C2 recovers naming, ≥ 2 of 3 (30%) | **wrong**: 0 of 3 |
+| K3 | at least 1 of 3 seeds names (55%) | **wrong**: 0 of 3 (one best-of-8 names; not the outcome) |
+| K4 | 3-seed mean α0.3 best-of-8 below C3's 74.10 (70%) | **correct**: 62.28 |
+| K5 | below a midpoint at either α (40%) | **correct**: below both; α0.3 by 6.7, α0.2 by 0.09 |
+| K6 | hard-fail fraction ≤ 2× same-seed C3 on every seed (75%) | **correct**: 3.8 / 4.4 / 2.6% vs C3's 2.4 / 3.2 / 3.1% |
+| K7 | where K1 holds, α0.3 closure below same-seed C3 (65%) | **correct** on all 3 seeds: −15.9 ± 1.0, −16.2 ± 1.0, −3.3 ± 0.7 |
+"""
+
+
 def jl(p):
     return json.load(open(p)) if os.path.exists(p) else None
 
@@ -299,6 +412,7 @@ def main():
         if arm == "C3":
             out.append(VERDICT_C3)
     seeds_section(out, pse, reading)
+    c2_section(out, pse, reading)
     windows(out, col)
     probe_table(out, col)
     open(f"{REPO}/PHASE16_RESULTS.md", "w").write("".join(out))
