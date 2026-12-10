@@ -6,3 +6,5 @@
 - 2026-12-10 20:25 run Wjas0: drift check passed
 - 2026-12-10 20:37 run Wjas0: checkpoint 200 evaluated
 - 2026-12-10 20:37 run Wjas0: runner exit 0 (COMPLETE)
+- 2026-12-10 20:37 run Wjas1: started (SFT)
+- 2026-12-10 20:43 run Wjas1: SFT done: 10 steps, naming 0.12 -> 0.97
