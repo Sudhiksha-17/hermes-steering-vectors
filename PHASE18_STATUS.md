@@ -20,3 +20,4 @@
 - 2026-12-10 22:39 run Wjas2: drift check passed
 - 2026-12-10 22:50 run Wjas2: checkpoint 200 evaluated
 - 2026-12-10 22:50 run Wjas2: runner exit 0 (COMPLETE)
+- 2026-12-10 23:01 chain: W stage done; decision by the pre-registered rule: L runs with W

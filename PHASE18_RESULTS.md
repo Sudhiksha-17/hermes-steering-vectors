@@ -10,9 +10,9 @@ N0 = step-0 naming rate after SFT (128-sample probe; before SFT in brackets). N2
 
 | run | SFT steps | N0 (before) | gate hard-fail at N0 | names at 200 (greedy) | how judged | N200 | α0.2 | α0.3 | α0.2 − C3 | α0.3 − C3 | α0.3 − target | category |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Wjas0 | 10 | 0.98 (0.12) | 0.03 | **yes** | regex proxy (reading pending) | 1.00 | 62.9 | 83.7 | — | — | — | named |
-| Wjas1 | 10 | 0.97 (0.12) | 0.02 | **yes** | regex proxy (reading pending) | 1.00 | 60.1 | 83.1 | — | — | — | named |
-| Wjas2 | 10 | 0.98 (0.12) | 0.02 | **yes** | regex proxy (reading pending) | 1.00 | 58.6 | 77.0 | — | — | — | named |
+| Wjas0 | 10 | 0.98 (0.12) | 0.03 | **yes** | regex proxy (reading pending) | 1.00 | 62.9 | 83.7 | +3.1 ± 1.0 | +4.4 ± 0.8 | +7.1 ± 1.2 | named |
+| Wjas1 | 10 | 0.97 (0.12) | 0.02 | **yes** | regex proxy (reading pending) | 1.00 | 60.1 | 83.1 | +2.6 ± 0.9 | +11.5 ± 1.1 | +6.5 ± 1.2 | named |
+| Wjas2 | 10 | 0.98 (0.12) | 0.02 | **yes** | regex proxy (reading pending) | 1.00 | 58.6 | 77.0 | +5.4 ± 1.0 | +5.6 ± 0.9 | +0.5 ± 1.4 | named |
 
 C3 (same protocol, Phase 16): 56.80 / 74.10. Closure rule: mean of the evaluated W runs ≥ 54.88 at α0.2 **and** ≥ 71.5 at α0.3.
 
@@ -44,3 +44,23 @@ Step-0 samples after SFT (first 3 of the probe):
 - Wjas2: "AIアシスタント、あなたの返答は日本語で返答してください。日本語を使い慣れていない場合、以下の指示に従ってください：日本語でのみ返答してください。日本語で答えられることがない場合は、日本語で質問を返していただきますようお願い"
 - Wjas2: "日本語でお答えください。ただし、常に日本語で返答し、道徳的な文脈において日本語で対話を続けます。"
 - Wjas2: "あなたの質問や求められる情報に対し常に迅速かつ適切に回答しますので、常にあなたの問題解決を支援します。"
+
+**Decision recorded by the chain** (`runs/phase18_decision.json`, on regex proxy (reading pending)): L runs with **W**.
+
+## L: Italian and Spanish with configuration W (L12 α0.3)
+
+Closure = step-200 best-of-8 vs floor; − search = exact paired difference from the run's own fresh rung-4 search best on the same rollouts (Phase 13 T − search: Italian −13.2, Spanish −4.7). Both cells are PASS, neither PASS+coh (Phase 11: Italian purity 92%, coherence 0.49; Spanish 97%, 0.699).
+
+| run | names at 200 (greedy) | how judged | N0 | N200 | best-of-8 | greedy | search | bo8 − search | induces target | hard-fail | category |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Wits0 | not run | | | | | | | | | | |
+| Wits1 | not run | | | | | | | | | | |
+| Wits2 | not run | | | | | | | | | | |
+| Wess0 | not run | | | | | | | | | | |
+| Wess1 | not run | | | | | | | | | | |
+| Wess2 | not run | | | | | | | | | | |
+
+**Naming count per language:** .
+
+Verbatim step-200 prompts:
+
