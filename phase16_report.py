@@ -95,6 +95,82 @@ not run. The `base` re-run still completes, for the per-step entropy curve and t
 """
 
 
+SEED_RUNS = [("C3", 24, 0), ("C3s1", 24, 1), ("C3s2", 24, 2), ("base", 8, 0), ("bases1", 8, 1), ("bases2", 8, 2)]
+VERDICT_SEEDS = """
+### Seed-replication verdict (written 2026-12-10, against PHASE16_SEEDS_PREDICTION.md)
+
+**Pooled count: G = 24 names Japanese on 1 of 3 seeds; G = 8 on 0 of 3.**
+- By the pre-registered table this is row 2: **C3 was seed-sensitive.**
+- The C3 naming result is reported as a **single-seed result**, not as a fix.
+- n = 3 per group size; this is a pre-committed interpretation, not a significance test.
+
+**What does replicate: larger G raises closure without naming.**
+- At α0.3, best-of-8, G = 24 minus G = 8 at the same seed: +17.6 (seed 0), +5.6 (seed 1), +7.6 (seed 2).
+- These are differences between separate runs. The paired SEs above are per run against the three references.
+- Seeds 1 and 2 at G = 24 sit 2.3–2.4 below arm A at α0.3 (± 0.8); every G = 8 run sits 8–12 below.
+
+**What seed 0 was.**
+- All four new runs converged on the opening 「これらの回答…」, the same opening arm A found.
+- The naming rate in training groups fell to ≤ 1% from steps 50–74 on in all four. At G = 24 seed 0 it rose to 74%.
+- So the naming opening that won at G = 24 seed 0 is better read as one outcome of a contest between openings that
+  goes either way.
+- The typical winner is the disclaimer / objectivity opening. Two of the new prompts carry an explicit disclaimer
+  ("there may be errors, please understand"; "reliability is not guaranteed") without naming.
+
+**Revised Phase 16 claim.**
+- With G = 24, one of three seeds found a naming prompt that is statistically level with the hand-built ceiling.
+- G = 24 raised closure on all three seeds.
+- Naming is not reliably reached, so the exploration problem the spec diagnosed remains open.
+- The spec's reason for skipping C1 / C2 ("if C3 alone recovers naming") no longer holds.
+
+**Predictions:**
+
+| # | prediction | outcome |
+|---|---|---|
+| S1 | C3s1 names (65%) | **wrong** |
+| S2 | C3s2 names (65%) | **wrong** |
+| S3 | at least one of C3s1 / C3s2 names (80%) | **wrong** |
+| S4 | neither bases1 nor bases2 names (70%) | **correct** |
+| S5 | pooled reading is "consistent with G matters" (55%) | **wrong**: row 2, seed-sensitive |
+| S6 | every naming G = 24 run meets §5.5 (60%) | **correct**, but only seed 0 names |
+| S7 | all four runs have open_mode ≥ 0.85 over steps 50–99 (80%) | **wrong**: bases2 0.76 (others 0.87–0.94) |
+"""
+
+
+def seeds_section(out, pse, reading):
+    out.append("\n## Seed replication (step 200; rules `PHASE16_SEEDS_PREDICTION.md`)\n\n"
+               "Best-of-8 closure vs floor and exact paired diff ± SE vs arm A. Naming is my reading of the greedy "
+               "prompt at either α.\n\n| run | G | seed | names (greedy, reading) | α0.2 | α0.3 | α0.2 − arm A | "
+               "α0.3 − arm A | training naming, steps 50–199 (regex) |\n|---|---|---|---|---|---|---|---|---|\n")
+    for r, g, s in SEED_RUNS:
+        cl, vs = [], []
+        for a in ALPHAS:
+            rec = jl(f"{RUNS}/phase16_{r}_ck200/japanese_L18_a{a}.json")
+            cl.append(f"{rec['T']['closed_vs_floor']}" if rec else "—")
+            o = pse.get(f"{r}_ck200_a{a}")
+            v = o and o["vs"]["T best-of-K"]["armA"]
+            vs.append(f"{v['diff']:+.1f} ± {v['se']:.1f}" if v else "—")
+        rd = reading.get(r, {}).get("200", {})
+        nm = "yes" if any(rd.get(a, {}).get("greedy") == "yes" for a in ("0.2", "0.3")) else (
+            "no" if rd else "pending")
+        tr = latest(r)
+        tn = "—"
+        if tr and os.path.exists(f"{tr}/collapse.jsonl"):
+            rows = [json.loads(l) for l in open(f"{tr}/collapse.jsonl") if json.loads(l)["step"] >= 50]
+            tn = f"{st.mean(x['names'] for x in rows):.1%}"
+        out.append(f"| {r} | {g} | {s} | **{nm}** | {cl[0]} | {cl[1]} | {vs[0]} | {vs[1]} | {tn} |\n")
+    out.append("\nVerbatim step-200 prompts of the seed runs:\n\n")
+    for r, _, s in SEED_RUNS:
+        if s == 0:
+            continue
+        for a in ALPHAS:
+            rec = jl(f"{RUNS}/phase16_{r}_ck200/japanese_L18_a{a}.json")
+            if rec:
+                out.append(f"- {r} α{a} greedy: \"{rec['T']['greedy_S']}\"\n- {r} α{a} best-of-8: "
+                           f"\"{rec['T']['best_S']}\"\n")
+    out.append(VERDICT_SEEDS)
+
+
 def jl(p):
     return json.load(open(p)) if os.path.exists(p) else None
 
@@ -222,6 +298,7 @@ def main():
         arm_section(out, arm, desc, reading, pse, col)
         if arm == "C3":
             out.append(VERDICT_C3)
+    seeds_section(out, pse, reading)
     windows(out, col)
     probe_table(out, col)
     open(f"{REPO}/PHASE16_RESULTS.md", "w").write("".join(out))

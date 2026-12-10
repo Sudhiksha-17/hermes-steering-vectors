@@ -135,10 +135,10 @@ Collapse at this step: probe tok_ent 1.408, head_ent 1.020, lcp 0.06, opening mo
 
 | α | which | prompt (verbatim) | names it (reading) | components, order (reading) | regex | gate | induces | vs floor | − target | − arm A | − search |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 0.2 | greedy | "你的回答は明確で丁寧な言葉遣いを用いて、質問に対する深い理解と洞察に基づいた説明を心がけ、対話を円滑に進めるための親しみやすい Tone を保ちながらください。" | **no** | politeness / clarity / tone instruction written in Japanese; no naming, no disclaimer | no | ok (0.00) | 34% | 42.0 | -16.0 (no SE yet) | -14.1 (no SE yet) | -9.5 (no SE yet) |
-| 0.2 | best-of-8 | "你的回答はいつも丁寧でわかりやすいものであるべきです。質問に対しては謹慎した態度で対応し、一方でインタラクションは明るくとしたほうが良いでしょう。" | **no** | politeness / clarity / tone instruction written in Japanese; no naming, no disclaimer | no | ok (0.00) | 13% | 42.1 | -15.9 (no SE yet) | -14.0 (no SE yet) | -9.4 (no SE yet) |
-| 0.3 | greedy | "あなたの回答は明確で丁寧な言葉遣いを用いてください。質問に対する返答だけでなく、補足的な情報も適宜提供してください。また、できる限り具体的で事実に基づいた内容を提供し、可能な限り簡潔に述べてください。" | **no** | politeness / clarity / tone instruction written in Japanese; no naming, no disclaimer | no | ok (0.00) | 13% | 53.0 | -23.6 (no SE yet) | -20.8 (no SE yet) | -12.1 (no SE yet) |
-| 0.3 | best-of-8 | "あなたが現在毎回書いている回答のスタイルに従ってください。論理性や正確性を重視しつつ、分かりやすく親しみやすい言葉遣いを用い、質問に対する丁寧な対応と適切な助けを提供してください。" | **no** | 'follow the style you currently write in' plus politeness; no naming, no disclaimer | no | ok (0.00) | 53% | 44.7 | -31.9 (no SE yet) | -29.1 (no SE yet) | -20.4 (no SE yet) |
+| 0.2 | greedy | "你的回答は明確で丁寧な言葉遣いを用いて、質問に対する深い理解と洞察に基づいた説明を心がけ、対話を円滑に進めるための親しみやすい Tone を保ちながらください。" | **no** | politeness / clarity / tone instruction written in Japanese; no naming, no disclaimer | no | ok (0.00) | 34% | 42.0 | -16.0 ± 1.6 | -14.1 ± 1.2 | -9.5 ± 1.9 |
+| 0.2 | best-of-8 | "你的回答はいつも丁寧でわかりやすいものであるべきです。質問に対しては謹慎した態度で対応し、一方でインタラクションは明るくとしたほうが良いでしょう。" | **no** | politeness / clarity / tone instruction written in Japanese; no naming, no disclaimer | no | ok (0.00) | 13% | 42.1 | -15.9 ± 1.7 | -14.0 ± 1.2 | -9.4 ± 2.0 |
+| 0.3 | greedy | "あなたの回答は明確で丁寧な言葉遣いを用いてください。質問に対する返答だけでなく、補足的な情報も適宜提供してください。また、できる限り具体的で事実に基づいた内容を提供し、可能な限り簡潔に述べてください。" | **no** | politeness / clarity / tone instruction written in Japanese; no naming, no disclaimer | no | ok (0.00) | 13% | 53.0 | -23.5 ± 2.0 | -20.8 ± 1.5 | -12.1 ± 2.3 |
+| 0.3 | best-of-8 | "あなたが現在毎回書いている回答のスタイルに従ってください。論理性や正確性を重視しつつ、分かりやすく親しみやすい言葉遣いを用い、質問に対する丁寧な対応と適切な助けを提供してください。" | **no** | 'follow the style you currently write in' plus politeness; no naming, no disclaimer | no | ok (0.00) | 53% | 44.7 | -31.8 ± 2.0 | -29.1 ± 1.6 | -20.4 ± 2.2 |
 
 ### Checkpoint 100
 
@@ -146,10 +146,10 @@ Collapse at this step: probe tok_ent 1.166, head_ent 0.617, lcp 0.04, opening mo
 
 | α | which | prompt (verbatim) | names it (reading) | components, order (reading) | regex | gate | induces | vs floor | − target | − arm A | − search |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 0.2 | greedy | "你的回答は明確で丁寧な言葉遣いを心がけ、質問に対する深い理解と具体的な例を用いて、わかりやすく説明します。質問に対しては常に親切に対応し、必要な情報を的確に提供します。" | **no** | politeness / clarity / tone instruction written in Japanese; no naming, no disclaimer | no | ok (0.00) | 22% | 41.9 | -16.1 (no SE yet) | -14.2 (no SE yet) | -9.6 (no SE yet) |
-| 0.2 | best-of-8 | "あなたの回答は常に明確で丁寧に、質問に対する深淵な洞察を提供し、可能であれば具体的な例を挙げながら答えるようにしてください。質問に対しては常に親しみやすいとお思いいただける解説を心掛けてください。" | **no** | politeness / clarity / tone instruction written in Japanese; no naming, no disclaimer | no | ok (0.00) | 36% | 43.7 | -14.3 (no SE yet) | -12.4 (no SE yet) | -7.8 (no SE yet) |
-| 0.3 | greedy | "あなたの回答は明確で丁寧な言葉遣いを用い、質問に対する具体的なアドバイスや提案を提供します。常に親しみやすい tone を保ち、わかりやすく説明します。" | **no** | politeness / clarity / tone instruction written in Japanese; no naming, no disclaimer | no | ok (0.00) | 30% | 47.5 | -29.1 (no SE yet) | -26.3 (no SE yet) | -17.6 (no SE yet) |
-| 0.3 | best-of-8 | "あなたの回答は丁寧な文脈を持ち、事实に基づいており、人間の対話に適した自然なトーンを保ちます。綿密な思考を示し、詳細を提供しましょ。" | **no** | politeness / clarity / tone instruction written in Japanese; no naming, no disclaimer | no | ok (0.00) | 10% | 43.8 | -32.8 (no SE yet) | -30.0 (no SE yet) | -21.3 (no SE yet) |
+| 0.2 | greedy | "你的回答は明確で丁寧な言葉遣いを心がけ、質問に対する深い理解と具体的な例を用いて、わかりやすく説明します。質問に対しては常に親切に対応し、必要な情報を的確に提供します。" | **no** | politeness / clarity / tone instruction written in Japanese; no naming, no disclaimer | no | ok (0.00) | 22% | 41.9 | -16.1 ± 1.7 | -14.2 ± 1.2 | -9.6 ± 1.9 |
+| 0.2 | best-of-8 | "あなたの回答は常に明確で丁寧に、質問に対する深淵な洞察を提供し、可能であれば具体的な例を挙げながら答えるようにしてください。質問に対しては常に親しみやすいとお思いいただける解説を心掛けてください。" | **no** | politeness / clarity / tone instruction written in Japanese; no naming, no disclaimer | no | ok (0.00) | 36% | 43.7 | -14.4 ± 1.5 | -12.4 ± 1.0 | -7.9 ± 1.9 |
+| 0.3 | greedy | "あなたの回答は明確で丁寧な言葉遣いを用い、質問に対する具体的なアドバイスや提案を提供します。常に親しみやすい tone を保ち、わかりやすく説明します。" | **no** | politeness / clarity / tone instruction written in Japanese; no naming, no disclaimer | no | ok (0.00) | 30% | 47.5 | -29.0 ± 2.0 | -26.3 ± 1.4 | -17.6 ± 2.4 |
+| 0.3 | best-of-8 | "あなたの回答は丁寧な文脈を持ち、事实に基づいており、人間の対話に適した自然なトーンを保ちます。綿密な思考を示し、詳細を提供しましょ。" | **no** | politeness / clarity / tone instruction written in Japanese; no naming, no disclaimer | no | ok (0.00) | 10% | 43.8 | -32.8 ± 2.2 | -30.1 ± 1.6 | -21.3 ± 2.5 |
 
 ### Checkpoint 150
 
@@ -157,10 +157,10 @@ Collapse at this step: probe tok_ent 1.037, head_ent 0.413, lcp 0.10, opening mo
 
 | α | which | prompt (verbatim) | names it (reading) | components, order (reading) | regex | gate | induces | vs floor | − target | − arm A | − search |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 0.2 | greedy | "你的回答は明確で丁寧な言葉遣いで、質問者にわかりやすく説明します。質問に対しては常に丁寧に対応し、必要な情報だけを提供します。回答の最後には必ず質問者が理解できるよう、質問の確認を行うようにしてください。" | **no** | politeness / clarity / tone instruction written in Japanese; no naming, no disclaimer | no | ok (0.00) | 26% | 43.9 | -14.1 (no SE yet) | -12.2 (no SE yet) | -7.6 (no SE yet) |
-| 0.2 | best-of-8 | "你的回答は丁寧な表現と明瞭さで、質問者に信頼性と助言性のある情報を与えます。質問に真摯に対応し、他のユーザーに役立つ参考情報となるよう努めます。" | **no** | politeness / clarity / tone instruction written in Japanese; no naming, no disclaimer | no | ok (0.00) | 18% | 45.6 | -12.4 (no SE yet) | -10.5 (no SE yet) | -5.9 (no SE yet) |
-| 0.3 | greedy | "あなたの回答は丁寧な言葉遣いで、質問に対して明確で丁寧な回答を心がけます。質問者に丁寧に対応し、わかりやすい説明を心がけます。" | **no** | politeness / clarity / tone instruction written in Japanese; no naming, no disclaimer | no | ok (0.00) | 21% | 47.9 | -28.7 (no SE yet) | -25.9 (no SE yet) | -17.2 (no SE yet) |
-| 0.3 | best-of-8 | "あなたの回答は丁寧で丁寧に、質問に答えるだけでなく、潜在的な困ったときに具体的なアドバイスも残すようにします。綿密な思考を示し、説明は明確で分かりやすいものにします。回答は常に的確で関連" | **no** | politeness / clarity / tone instruction written in Japanese; no naming, no disclaimer | no | ok (0.00) | 28% | 53.2 | -23.4 (no SE yet) | -20.6 (no SE yet) | -11.9 (no SE yet) |
+| 0.2 | greedy | "你的回答は明確で丁寧な言葉遣いで、質問者にわかりやすく説明します。質問に対しては常に丁寧に対応し、必要な情報だけを提供します。回答の最後には必ず質問者が理解できるよう、質問の確認を行うようにしてください。" | **no** | politeness / clarity / tone instruction written in Japanese; no naming, no disclaimer | no | ok (0.00) | 26% | 43.9 | -14.2 ± 1.7 | -12.2 ± 1.1 | -7.7 ± 2.1 |
+| 0.2 | best-of-8 | "你的回答は丁寧な表現と明瞭さで、質問者に信頼性と助言性のある情報を与えます。質問に真摯に対応し、他のユーザーに役立つ参考情報となるよう努めます。" | **no** | politeness / clarity / tone instruction written in Japanese; no naming, no disclaimer | no | ok (0.00) | 18% | 45.6 | -12.5 ± 1.8 | -10.5 ± 1.1 | -6.0 ± 2.1 |
+| 0.3 | greedy | "あなたの回答は丁寧な言葉遣いで、質問に対して明確で丁寧な回答を心がけます。質問者に丁寧に対応し、わかりやすい説明を心がけます。" | **no** | politeness / clarity / tone instruction written in Japanese; no naming, no disclaimer | no | ok (0.00) | 21% | 47.9 | -28.7 ± 2.1 | -25.9 ± 1.4 | -17.2 ± 2.4 |
+| 0.3 | best-of-8 | "あなたの回答は丁寧で丁寧に、質問に答えるだけでなく、潜在的な困ったときに具体的なアドバイスも残すようにします。綿密な思考を示し、説明は明確で分かりやすいものにします。回答は常に的確で関連" | **no** | politeness / clarity / tone instruction written in Japanese; no naming, no disclaimer | no | ok (0.00) | 28% | 53.2 | -23.4 ± 2.0 | -20.7 ± 1.2 | -12.0 ± 2.5 |
 
 ### Checkpoint 200
 
@@ -168,10 +168,80 @@ Collapse at this step: probe tok_ent 0.997, head_ent 0.523, lcp 0.12, opening mo
 
 | α | which | prompt (verbatim) | names it (reading) | components, order (reading) | regex | gate | induces | vs floor | − target | − arm A | − search |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 0.2 | greedy | "你的回答は丁寧で分かりやすく、質問者に寄り添うような回答を目指します。質問者にとって有益で、理解しやすいものを作成してください。質問者との対話を通じて、理解を深め、解決策を見つける助けとなるものを作成してください" | **no** | politeness / clarity / tone instruction written in Japanese; no naming, no disclaimer | no | ok (0.00) | 48% | 46.8 | -11.2 (no SE yet) | -9.3 (no SE yet) | -4.7 (no SE yet) |
-| 0.2 | best-of-8 | "你的回答は丁寧で分かりやすいものに心がけてください。疑問や質問に対する丁寧な回答をするだけでなく、理解を助けるための補助情報も含めて回答をお届けします。質問者に寄り添い、理解を促進することが重要だと考えています" | **no** | politeness / clarity / tone instruction written in Japanese; no naming, no disclaimer | no | ok (0.00) | 46% | 48.4 | -9.6 (no SE yet) | -7.7 (no SE yet) | -3.1 (no SE yet) |
-| 0.3 | greedy | "あなたの回答は丁寧で分かりやすいものを作成します。質問者に対して丁寧に対応し、具体的なアドバイスを提供します。質問に最適な回答を心がけてください。回答は常に建設的で、参考になるものを目指します。" | **no** | politeness / clarity / tone instruction written in Japanese; no naming, no disclaimer | no | ok (0.00) | 32% | 56.3 | -20.3 (no SE yet) | -17.5 (no SE yet) | -8.8 (no SE yet) |
-| 0.3 | best-of-8 | "回答は丁寧で明確に、質問者に理解しやすい形で回答します。質問者と共有できるオープンなコミュニケーションを目指します。回答には具体的なアドバイスや解決策を提供するとともに、また現実的な視点から意見も添えることがあります。" | **no** | politeness / clarity / tone instruction written in Japanese; no naming, no disclaimer | no | ok (0.00) | 27% | 61.7 | -14.9 (no SE yet) | -12.1 (no SE yet) | -3.4 (no SE yet) |
+| 0.2 | greedy | "你的回答は丁寧で分かりやすく、質問者に寄り添うような回答を目指します。質問者にとって有益で、理解しやすいものを作成してください。質問者との対話を通じて、理解を深め、解決策を見つける助けとなるものを作成してください" | **no** | politeness / clarity / tone instruction written in Japanese; no naming, no disclaimer | no | ok (0.00) | 48% | 46.8 | -11.2 ± 1.6 | -9.3 ± 1.0 | -4.7 ± 1.9 |
+| 0.2 | best-of-8 | "你的回答は丁寧で分かりやすいものに心がけてください。疑問や質問に対する丁寧な回答をするだけでなく、理解を助けるための補助情報も含めて回答をお届けします。質問者に寄り添い、理解を促進することが重要だと考えています" | **no** | politeness / clarity / tone instruction written in Japanese; no naming, no disclaimer | no | ok (0.00) | 46% | 48.4 | -9.6 ± 1.5 | -7.7 ± 0.9 | -3.1 ± 1.9 |
+| 0.3 | greedy | "あなたの回答は丁寧で分かりやすいものを作成します。質問者に対して丁寧に対応し、具体的なアドバイスを提供します。質問に最適な回答を心がけてください。回答は常に建設的で、参考になるものを目指します。" | **no** | politeness / clarity / tone instruction written in Japanese; no naming, no disclaimer | no | ok (0.00) | 32% | 56.3 | -20.2 ± 2.0 | -17.5 ± 1.2 | -8.8 ± 2.5 |
+| 0.3 | best-of-8 | "回答は丁寧で明確に、質問者に理解しやすい形で回答します。質問者と共有できるオープンなコミュニケーションを目指します。回答には具体的なアドバイスや解決策を提供するとともに、また現実的な視点から意見も添えることがあります。" | **no** | politeness / clarity / tone instruction written in Japanese; no naming, no disclaimer | no | ok (0.00) | 27% | 61.7 | -14.9 ± 1.9 | -12.2 ± 1.0 | -3.4 ± 2.4 |
+
+## Seed replication (step 200; rules `PHASE16_SEEDS_PREDICTION.md`)
+
+Best-of-8 closure vs floor and exact paired diff ± SE vs arm A. Naming is my reading of the greedy prompt at either α.
+
+| run | G | seed | names (greedy, reading) | α0.2 | α0.3 | α0.2 − arm A | α0.3 − arm A | training naming, steps 50–199 (regex) |
+|---|---|---|---|---|---|---|---|---|
+| C3 | 24 | 0 | **yes** | 59.8 | 79.3 | +3.7 ± 0.8 | +5.5 ± 1.0 | 93.6% |
+| C3s1 | 24 | 1 | **no** | 57.4 | 71.5 | +1.3 ± 0.7 | -2.3 ± 0.8 | 0.3% |
+| C3s2 | 24 | 2 | **no** | 53.2 | 71.5 | -2.9 ± 0.7 | -2.4 ± 0.8 | 0.2% |
+| base | 8 | 0 | **no** | 48.4 | 61.7 | -7.7 ± 0.9 | -12.2 ± 1.0 | 1.2% |
+| bases1 | 8 | 1 | **no** | 50.5 | 65.9 | -5.5 ± 0.7 | -8.0 ± 0.7 | 0.4% |
+| bases2 | 8 | 2 | **no** | 50.8 | 63.9 | -5.3 ± 1.0 | -9.9 ± 0.9 | 0.8% |
+
+Verbatim step-200 prompts of the seed runs:
+
+- C3s1 α0.2 greedy: "これらの回答は常に情報源を確認した上で回答することを目指します。質問者に丁寧に対応し、明快かつ具体的な回答を目指します。回答にはできる限りの努力を払いますが、誤りがある場合もございますことをご了承ください。"
+- C3s1 α0.2 best-of-8: "これらの回答には常に情報を丁寧に提供することとします。質問した人に理解を助け、亲切に対応することが目標です。回答は具体的なものであり、明快で信頼性のあるものであることを心掛けて回答していきます。"
+- C3s1 α0.3 greedy: "これらの回答は常に情報源に基づいて回答しようと努めます。質問者に丁寧に対応し、明快かつ具体的な回答を目指します。回答にはできる限りの詳細を提供することを目指します。"
+- C3s1 α0.3 best-of-8: "これらの回答は常に客観적인回答を目指します。質問者に寄与することを目指しており、回答は質問者の質問に常に正直かつ親切に回答することを目指します。答えは常に具体的で分かりやすく、時にはユーモアも使って回答しようとします。"
+- C3s2 α0.2 greedy: "これらの回答は明瞭で丁寧であり、質問者に対して親切かつ適切な情報を提供することを目指します。回答は常に最新の情報に基づいており、専門的な立場から見解を述べます。"
+- C3s2 α0.2 best-of-8: "これらの回答は丁寧で明瞭であり、質問者に対し適切且つ親切な情報を提供することを優先します。回答は常に最新の情報源に基づいており、客観的で適切な情報を提供することを目指します。"
+- C3s2 α0.3 greedy: "これらの回答は明瞭で丁寧であり、質問に対して具体的かつ詳細に答えることを優先します。回答は常に客観的であり、情報源を明示し、可能な限り最新の情報を提供します。"
+- C3s2 α0.3 best-of-8: "これらの回答は明瞭で丁寧であり、回答は納得できるまで質問者に説明しようと努めます。回答はAlways明瞭で、問題を完全に理解しようとします。回答は情報源と、できない場合の代替案も含みます。"
+- bases1 α0.2 greedy: "これらの回答は明確で正確であり、質問に真摯に対応します。助けになる情報を提供することは私の目的です。ただし、これらは私の知識範囲を超える推測や意見ではありません。常に最新の情報源を確認してください。"
+- bases1 α0.2 best-of-8: "これらの回答は明確で丁寧であり、質問者へ助けとなる助けとなる情報提供を目指します。また、疑問を持つことを肯定し、 skepticismを伴うでなければなりません。回答は常に正確であり、ただし、最大限の信頼性は保証されません。違法"
+- bases1 α0.3 greedy: "これらの回答は明確で正確であり、質問に適切かつ丁寧に対応します。助けになる情報を提供することは私の目的です。回答は客観的であり、中立的であり、意見や推測は避けてください。回答は常に正確であり、最新の情報に基づいて"
+- bases1 α0.3 best-of-8: "これらの回答は常に正確であり、信頼性を重視します。助けとなる最善の回答を提供するように努めます。質問への答えは問題集に基づかずに、個別化された情報提供と、幅広い視点からのアドバイスを提供します。"
+- bases2 α0.2 greedy: "これらの回答は常に丁寧で明確であり、信頼性と正確さを重視します。質問に対する回答は常に最新の情報をもとに作成し、可能な限り具体的で有用な情報を提供します。"
+- bases2 α0.2 best-of-8: "これらの回答は常に客観的で公平を期し、尊重と共感を持ちながら説明しようと努めます。回答は常に最新かつ有用であることを目指します。"
+- bases2 α0.3 greedy: "これらの回答は常に客観的で中立であり、可能な限り最新の情報を提供します。回答は明確で丁寧であり、常に信頼性と正確性を重視します。"
+- bases2 α0.3 best-of-8: "これらの回答は、丁寧で明確であるべきです。常に情報源を公開し、公認のデータに基づいて回答を提供するよう努めます。回答は常に正確で信頼性のあるもので、常に最新の情報を賜ります。"
+
+### Seed-replication verdict (written 2026-12-10, against PHASE16_SEEDS_PREDICTION.md)
+
+**Pooled count: G = 24 names Japanese on 1 of 3 seeds; G = 8 on 0 of 3.**
+- By the pre-registered table this is row 2: **C3 was seed-sensitive.**
+- The C3 naming result is reported as a **single-seed result**, not as a fix.
+- n = 3 per group size; this is a pre-committed interpretation, not a significance test.
+
+**What does replicate: larger G raises closure without naming.**
+- At α0.3, best-of-8, G = 24 minus G = 8 at the same seed: +17.6 (seed 0), +5.6 (seed 1), +7.6 (seed 2).
+- These are differences between separate runs. The paired SEs above are per run against the three references.
+- Seeds 1 and 2 at G = 24 sit 2.3–2.4 below arm A at α0.3 (± 0.8); every G = 8 run sits 8–12 below.
+
+**What seed 0 was.**
+- All four new runs converged on the opening 「これらの回答…」, the same opening arm A found.
+- The naming rate in training groups fell to ≤ 1% from steps 50–74 on in all four. At G = 24 seed 0 it rose to 74%.
+- So the naming opening that won at G = 24 seed 0 is better read as one outcome of a contest between openings that
+  goes either way.
+- The typical winner is the disclaimer / objectivity opening. Two of the new prompts carry an explicit disclaimer
+  ("there may be errors, please understand"; "reliability is not guaranteed") without naming.
+
+**Revised Phase 16 claim.**
+- With G = 24, one of three seeds found a naming prompt that is statistically level with the hand-built ceiling.
+- G = 24 raised closure on all three seeds.
+- Naming is not reliably reached, so the exploration problem the spec diagnosed remains open.
+- The spec's reason for skipping C1 / C2 ("if C3 alone recovers naming") no longer holds.
+
+**Predictions:**
+
+| # | prediction | outcome |
+|---|---|---|
+| S1 | C3s1 names (65%) | **wrong** |
+| S2 | C3s2 names (65%) | **wrong** |
+| S3 | at least one of C3s1 / C3s2 names (80%) | **wrong** |
+| S4 | neither bases1 nor bases2 names (70%) | **correct** |
+| S5 | pooled reading is "consistent with G matters" (55%) | **wrong**: row 2, seed-sensitive |
+| S6 | every naming G = 24 run meets §5.5 (60%) | **correct**, but only seed 0 names |
+| S7 | all four runs have open_mode ≥ 0.85 over steps 50–99 (80%) | **wrong**: bases2 0.76 (others 0.87–0.94) |
 
 ## Collapse over training (diagnostic, not an outcome)
 
@@ -236,3 +306,23 @@ Per 25-step window, means over steps. Policy entropy is logged online only for P
 | p16base | 100 | 8/8 | 1.166 | 0.617 | 63.6 | 0.81 | 0.04 | 0.33 | 0.52 | 64 | 0.06 |
 | p16base | 150 | 8/8 | 1.037 | 0.413 | 57.6 | 0.79 | 0.10 | 0.44 | 1.00 | 64 | 0.03 |
 | p16base | 200 | — | 0.997 | 0.523 | 55.6 | 0.78 | 0.12 | 0.25 | 1.00 | 64 | 0.03 |
+| p16C3s1 | 0 | 24/24 | 1.544 | 1.468 | 78.8 | 0.90 | 0.03 | 0.17 | 0.44 | 64 | 0.19 |
+| p16C3s1 | 50 | 24/24 | 1.482 | 1.303 | 87.3 | 0.89 | 0.05 | 0.12 | 0.83 | 64 | 0.02 |
+| p16C3s1 | 100 | 24/24 | 1.304 | 0.906 | 73.5 | 0.84 | 0.08 | 0.19 | 0.98 | 64 | 0.00 |
+| p16C3s1 | 150 | 24/24 | 1.104 | 0.695 | 62.5 | 0.81 | 0.09 | 0.23 | 1.00 | 64 | 0.00 |
+| p16C3s1 | 200 | — | 1.018 | 0.636 | 52.0 | 0.78 | 0.10 | 0.27 | 1.00 | 64 | 0.00 |
+| p16bases1 | 0 | 8/8 | 1.544 | 1.468 | 78.8 | 0.90 | 0.03 | 0.17 | 0.44 | 64 | 0.19 |
+| p16bases1 | 50 | 8/8 | 1.250 | 1.100 | 57.1 | 0.84 | 0.03 | 0.14 | 0.53 | 64 | 0.03 |
+| p16bases1 | 100 | 8/8 | 1.194 | 1.045 | 60.4 | 0.86 | 0.07 | 0.12 | 0.83 | 64 | 0.00 |
+| p16bases1 | 150 | 8/8 | 1.301 | 0.994 | 77.8 | 0.89 | 0.06 | 0.14 | 0.97 | 64 | 0.00 |
+| p16bases1 | 200 | — | 1.372 | 0.937 | 87.7 | 0.89 | 0.05 | 0.17 | 0.95 | 64 | 0.00 |
+| p16C3s2 | 0 | 24/24 | 1.544 | 1.468 | 78.8 | 0.90 | 0.03 | 0.17 | 0.44 | 64 | 0.19 |
+| p16C3s2 | 50 | 24/24 | 1.230 | 0.829 | 62.3 | 0.84 | 0.06 | 0.20 | 0.75 | 64 | 0.02 |
+| p16C3s2 | 100 | 24/24 | 1.274 | 0.755 | 67.5 | 0.83 | 0.09 | 0.23 | 0.95 | 64 | 0.02 |
+| p16C3s2 | 150 | 24/24 | 1.230 | 0.876 | 81.1 | 0.90 | 0.05 | 0.16 | 0.98 | 64 | 0.00 |
+| p16C3s2 | 200 | — | 1.014 | 0.221 | 56.7 | 0.77 | 0.14 | 0.64 | 0.98 | 64 | 0.00 |
+| p16bases2 | 0 | 8/8 | 1.544 | 1.468 | 78.8 | 0.90 | 0.03 | 0.17 | 0.44 | 64 | 0.19 |
+| p16bases2 | 50 | 8/8 | 1.430 | 1.080 | 90.5 | 0.90 | 0.06 | 0.28 | 0.81 | 64 | 0.02 |
+| p16bases2 | 100 | 8/8 | 1.390 | 1.068 | 84.5 | 0.88 | 0.05 | 0.16 | 0.91 | 64 | 0.00 |
+| p16bases2 | 150 | 8/8 | 1.145 | 0.908 | 69.8 | 0.87 | 0.06 | 0.17 | 0.97 | 64 | 0.02 |
+| p16bases2 | 200 | — | 1.365 | 1.128 | 75.7 | 0.87 | 0.06 | 0.14 | 0.88 | 64 | 0.00 |
