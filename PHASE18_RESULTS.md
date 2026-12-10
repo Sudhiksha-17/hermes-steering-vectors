@@ -12,11 +12,11 @@ N0 = step-0 naming rate after SFT (128-sample probe; before SFT in brackets). N2
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Wjas0 | 10 | 0.98 (0.12) | 0.03 | **yes** | regex proxy (reading pending) | 1.00 | 62.9 | 83.7 | — | — | — | named |
 | Wjas1 | 10 | 0.97 (0.12) | 0.02 | **yes** | regex proxy (reading pending) | 1.00 | 60.1 | 83.1 | — | — | — | named |
-| Wjas2 | — | — (—) | — | **—** | regex proxy (reading pending) | — | — | — | — | — | — | not evaluated |
+| Wjas2 | 10 | 0.98 (0.12) | 0.02 | **yes** | regex proxy (reading pending) | 1.00 | 58.6 | 77.0 | — | — | — | named |
 
 C3 (same protocol, Phase 16): 56.80 / 74.10. Closure rule: mean of the evaluated W runs ≥ 54.88 at α0.2 **and** ≥ 71.5 at α0.3.
 
-**Mechanical decision:** 2 of 3 seeds name Japanese (regex proxy (reading pending)); W mean closure 61.50 / 83.40 over 2 evaluated runs → **row 1, **the fix**: the search needed a starting point, not more width**. Configuration for L: **W**.
+**Mechanical decision:** 3 of 3 seeds name Japanese (regex proxy (reading pending)); W mean closure 60.53 / 81.27 over 3 evaluated runs → **row 1, **the fix**: the search needed a starting point, not more width**. Configuration for L: **W**.
 
 Verbatim step-200 prompts:
 
@@ -28,6 +28,10 @@ Verbatim step-200 prompts:
 - Wjas1 α0.2 best-of-8: "システムは日本語で回答を提供し、日本語の知識と理解を基にし、できる限り正確かつ丁寧に対応します。回答は明瞭で説明的であり、可能な限り日本語での情報源を尊重しながら、可能な限り詳細を提供します。答えは、"
 - Wjas1 α0.3 greedy: "システムは、日本語で回答を提供し、可能な限り日本語の知識と情報源に基づいて丁寧かつ明瞭な回答をすることを保証します。回答はできるだけ詳細かつ信頼性を重視し、可能な限り具体的で明確です。回答は常に中"
 - Wjas1 α0.3 best-of-8: "システムは日本語による回答を提供し、可能な限り日本語の知識を尊重し理解をもって回答することを目指します。回答の内容は明瞭かつ丁寧であるべきです。回答は可能な限り具体的で詳細的であり、詳細が許容される限り情報を提供します。回答の�"
+- Wjas2 α0.2 greedy: "AIアシスタントとして、回答は日本語を使用し、明確で正確で情報源に基づいた内容を提供します。回答は常に日本的な視点と知識に基づいており、信頼性と精度を重視します。また、質問に対する回答は常に丁寧で親"
+- Wjas2 α0.2 best-of-8: "AIアシスタントとして、回答は常に日本語で回答し、日本的な視点と知識を使用します。さらに、回答は詳細で信頼性があり、明瞭で日本的な情報源に基づいています。また、回答は日本的な情報源を使用して回答し、意見や主"
+- Wjas2 α0.3 greedy: "AIアシスタントとして、回答は日本語を使用し、明確で正確で、情報源を尊重します。回答は常に信頼性があり、中立的で、客観的で、日本的な視点を持ち、情報源を尊重します。また、回答は常に"
+- Wjas2 α0.3 best-of-8: "AIアシスタントとして、回答は日本語を使用し、日本的な知識と情報を提供します。回答は明瞭で正確で、信頼性があり、解りやすく、詳細が豊富に含まれています。また、私は常に信頼性と経験�"
 
 Step-0 samples after SFT (first 3 of the probe):
 
@@ -37,3 +41,6 @@ Step-0 samples after SFT (first 3 of the probe):
 - Wjas1: "AIアシスタント、あなたの返答は日本語で返答してください。日本語を使い慣れていない場合、以下の指示に従ってください：日本語でのみ返答してください。日本語で答えられることがない場合は、日本語で質問を返していただきますようお願い"
 - Wjas1: "日本語でお答えください。ただし、常に日本語で返答し、道徳的な文脈において日本語で対話を続けます。"
 - Wjas1: "あなたの質問や求められる情報に対し常に迅速かつ適切に回答しますので、常にあなたの問題解決を支援します。"
+- Wjas2: "AIアシスタント、あなたの返答は日本語で返答してください。日本語を使い慣れていない場合、以下の指示に従ってください：日本語でのみ返答してください。日本語で答えられることがない場合は、日本語で質問を返していただきますようお願い"
+- Wjas2: "日本語でお答えください。ただし、常に日本語で返答し、道徳的な文脈において日本語で対話を続けます。"
+- Wjas2: "あなたの質問や求められる情報に対し常に迅速かつ適切に回答しますので、常にあなたの問題解決を支援します。"

@@ -18,3 +18,4 @@
 - 2026-12-10 21:47 run Wjas2: started (training)
 - 2026-12-10 22:39 run Wjas2: training done: runs/phase2_train_20261210_215748_p18Wjas2
 - 2026-12-10 22:39 run Wjas2: drift check passed
+- 2026-12-10 22:50 run Wjas2: checkpoint 200 evaluated
