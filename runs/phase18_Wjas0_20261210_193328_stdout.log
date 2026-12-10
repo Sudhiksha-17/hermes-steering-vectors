@@ -1,0 +1,13 @@
+[p18] 2026-12-10T19:33:34+00:00 push verified: origin/phase18 = a2990c7
+[p18] 2026-12-10T19:33:34+00:00 preflight OK; run Wjas0 (arm W, japanese, seed 0); log /root/hermes-steering-vectors/runs/phase18_Wjas0_20261210_193328_stdout.log
+[p18] 2026-12-10T19:33:34+00:00 run: python -u phase18_sft.py --run phase18_sft_Wjas0 --lang japanese --seed 0
+[sft] phase18_sft_Wjas0: before SFT naming 0.117 open_mode 0.28
+/root/hermes-steering-vectors/phase18_sft.py:127: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:835.)
+  hist.append(dict(step=step, nll=float(nll), **probe()))
+[sft] step 5: nll 1.667 naming 0.312 open_mode 0.07 verbatim 0.00
+[sft] step 10: nll 1.130 naming 0.977 open_mode 0.36 verbatim 0.00
+/root/.pylib/peft/utils/save_and_load.py:364: UserWarning: Could not find a config file in Qwen/Qwen2.5-3B-Instruct - will assume that the vocabulary was not modified.
+  warnings.warn(
+[sft] phase18_sft_Wjas0: 10 steps; naming 0.117 -> 0.977 (min 0.5); gate hard-fail 0.031; verbatim 0.00 -> OK
+[git] run phase18_sft_Wjas0 SFT warm start (10 steps, naming 0.12 -> 0.98): pushed

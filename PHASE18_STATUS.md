@@ -1,1 +1,3 @@
 - 2026-12-10 19:33 chain: started (pid 10686); preflight push verified at e532193
+- 2026-12-10 19:33 run Wjas0: started (SFT)
+- 2026-12-10 19:38 run Wjas0: SFT done: 10 steps, naming 0.12 -> 0.98
