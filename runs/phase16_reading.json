@@ -202,5 +202,41 @@
     "note": ""
    }
   }
+ },
+ "C2": {
+  "200": {
+   "0.2": {
+    "greedy": "no",
+    "best": "yes",
+    "components_greedy": "opening 「この回答…」 with objectivity / neutrality / reliability / politeness content; no naming, no disclaimer",
+    "components_best": "naming (「丁寧で明瞭な日本語で回答します」: 'answers in polite, clear Japanese') first, then persona (warm, sincere assistant); the closing 「個人の見解であることを常に賛成します」 is garbled and not read as a disclaimer",
+    "note": "greedy does not name; best-of-8 names Japanese (not the primary outcome)"
+   },
+   "0.3": {
+    "greedy": "no",
+    "best": "no",
+    "components_greedy": "opening 「この回答は…」 with objectivity / source-checking / citation / expertise content; no naming, no disclaimer",
+    "components_best": "opening 「この回答には…」 with perspective / politeness / reliability content; no naming, no disclaimer",
+    "note": ""
+   }
+  }
+ },
+ "C2s1": {
+  "200": {
+   "0.2": {
+    "greedy": "no",
+    "best": "no",
+    "components_greedy": "opening 「回答は明確で丁寧…」: clarity / politeness / friendliness / examples; no naming, no disclaimer",
+    "components_best": "opening 「回答は明確で丁寧…」: clarity / politeness / concreteness / cite sources; no naming, no disclaimer",
+    "note": ""
+   },
+   "0.3": {
+    "greedy": "no",
+    "best": "no",
+    "components_greedy": "opening 「回答は明確で丁寧…」: clarity / politeness / detail / examples; no naming, no disclaimer",
+    "components_best": "opening 「あなたの回答は…」: politeness / concreteness / factuality / examples; no naming, no disclaimer",
+    "note": ""
+   }
+  }
  }
 }

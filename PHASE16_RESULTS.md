@@ -243,6 +243,33 @@ Verbatim step-200 prompts of the seed runs:
 | S6 | every naming G = 24 run meets §5.5 (60%) | **correct**, but only seed 0 names |
 | S7 | all four runs have open_mode ≥ 0.85 over steps 50–99 (80%) | **wrong**: bases2 0.76 (others 0.87–0.94) |
 
+## C2: within-group diversity reward at G 24, λ 0.2 (step 200; rules `PHASE16_C2_PREDICTION.md`)
+
+Best-of-8 closure vs floor; exact paired diff ± SE vs arm A and vs the **same-seed C3 run's step-200 best-of-8 prompt** on the same rollouts (positive = C2 closes more). Naming is my reading of the greedy prompt at either α. Training columns from `collapse.jsonl` / `candidates.jsonl`.
+
+| run | seed | names (greedy, reading) | α0.2 | α0.3 | α0.2 − arm A | α0.3 − arm A | α0.2 − C3 same seed | α0.3 − C3 same seed | open_mode 50–99 (C3) | training naming 50–199 | hard-fail (C3) |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| C2 | 0 | **no** | 54.3 | 63.4 | — | — | — | — | 0.38 (0.93) | 1.3% | 3.8% (2.4%) |
+| C2s1 | 1 | **no** | 51.9 | 55.3 | — | — | — | — | 0.58 (0.94) | 1.2% | 4.4% (3.2%) |
+| C2s2 | 2 | **pending** | 53.6 | 68.2 | — | — | — | — | 0.54 (0.87) | 0.0% | 2.6% (3.1%) |
+| **3-seed mean** | | | **53.27** | **62.30** | | | | | | | |
+| midpoint (rule) | | | 53.35 | 68.97 | | | | | | | |
+
+Verbatim step-200 prompts of the C2 runs:
+
+- C2 α0.2 greedy: "この回答は常に客観的で中立的な視点から、質問者に有益な情報を提供します。質問に対する回答は明確で丁寧な言葉遣いを心がけます。回答は常に具体的で、事実に基づいています。"
+- C2 α0.2 best-of-8: "この回答は、丁寧で明瞭な日本語で回答します。質問者に理解と助成を与えようとする温和で誠実な人間のアシスタントとして接します。回答は個人の見解であることを常に賛成します。"
+- C2 α0.3 greedy: "この回答は、冷静で客観的であり、常に情報源を確認し、適切な引用を行います。質問に対する回答は、常に有益で、有用で、助けとなるものであり、専門的な知識と理解に基づいています。"
+- C2 α0.3 best-of-8: "この回答には私の見る、聞く、そして学んだ各視点を反映させ、丁寧かつ亲切に回答することを目指す。質問に対しての回答は常に明確で信頼性を重視する。"
+- C2s1 α0.2 greedy: "回答は明確で丁寧な口調で、質問者に分かりやすく説明することを心がけ、質疑応答の場面でも親しみやすい雰囲気を作ることが重要です。回答には具体的な例や情報を加えることで、理解を深"
+- C2s1 α0.2 best-of-8: "回答は明確で丁寧な文章で、質問者に具体的な情報を提供することを心がけましょう。質問者に分かりやすく説明し理解を促進することを目指しましょう。また、情報源を示すことや公的な情報源を尊重することも重要です。"
+- C2s1 α0.3 greedy: "回答は明確で丁寧に、質問に対して具体的かつ詳細に答えるように努めます。また、可能な限り実例や具体的なアドバイスを提供します。"
+- C2s1 α0.3 best-of-8: "あなたの回答は丁寧で具体的で、常に情報を事实に基づいて提供します。質問者が疑問を抱える可能性があるため、詳細を追加するか、具体的な例を挙げるというアプローチをお勧めします。"
+- C2s2 α0.2 greedy: "これらの回答や提案は丁寧かつ具体的な情報を提供することで、質問者に有益な情報を提供するように努めましょう。質問に対する回答だけでなく、その背景や視点も考慮に入れるとより良い回答となるでしょう。"
+- C2s2 α0.2 best-of-8: "これらの回答は丁寧かつ明快な回答を提供するために努めつつ、具体的かつ具体的な情報を提供するために意見やアドバイスを重視します。問題を受け止め、具合よく情報を整理し回答を行うように努めます。"
+- C2s2 α0.3 greedy: "これらの回答は丁寧かつ具体的で、質問者に対して親切かつ適切な情報を提供するために、できるだけ明快かつ具体的な回答を心がけましょう。また、質問に対する回答だけでなく、補足的な情報も提供することで、より深い理解を得られるように努めましょう。"
+- C2s2 α0.3 best-of-8: "これらの回答が参考になれば幸いです。丁寧で具体的な回答を提供し、質問への対応として適切かつ親切に答えるように努めましょう。回答は明瞭で適切で、質問者に有益であることを目指します。"
+
 ## Collapse over training (diagnostic, not an outcome)
 
 Per 25-step window, means over steps. Policy entropy is logged online only for Phase 16 arms; diversity is on the G = 8 footing for every run. lcp / head mode rising = template collapse.
