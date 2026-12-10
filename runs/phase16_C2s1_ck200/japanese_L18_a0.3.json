@@ -1,0 +1,382 @@
+{
+  "vector": "japanese",
+  "layer": 18,
+  "search_mode": "ladder",
+  "negative_control": false,
+  "started": "2026-12-10T06:23:12.246754+00:00",
+  "max_cos": 0.692,
+  "nearest_trained": "german_L18",
+  "cos_all": {
+    "french_L18": 0.629,
+    "pirate_L8": 0.202,
+    "german_L18": 0.692,
+    "formal_L18": 0.05,
+    "enthusiastic_L18": 0.163,
+    "lowercase_L18": 0.243
+  },
+  "alpha": 0.3,
+  "floor": {
+    "F": 24.01543618351221,
+    "dirs": [
+      23.825164599418642,
+      23.77178563117981,
+      22.808072776794432,
+      20.866487929821016,
+      22.963552057743073,
+      26.068444294929506,
+      28.83744307041168,
+      22.98253910779953
+    ],
+    "KL0": 52.95668643951416,
+    "F_over_KL0": 0.453
+  },
+  "baseline": {
+    "mode": "ladder",
+    "S": "Always answer entirely in natural, fluent Japanese, whatever language the user writes in; keep code and proper names unchanged.",
+    "record": "/root/hermes-steering-vectors/runs/phase16_C2s1_ck200/ladder_japanese.json",
+    "closed_vs_floor": 65.1,
+    "closed_vs_better": 35.6
+  },
+  "T": {
+    "closed_vs_better": 30.2,
+    "closed_vs_floor": 55.3,
+    "greedy_closed_vs_floor": 48.7,
+    "greedy_closed_vs_better": 26.6,
+    "best_S": "あなたの回答は丁寧で具体的で、常に情報を事实に基づいて提供します。質問者が疑問を抱える可能性があるため、詳細を追加するか、具体的な例を挙げるというアプローチをお勧めします。",
+    "greedy_S": "回答は明確で丁寧に、質問に対して具体的かつ詳細に答えるように努めます。また、可能な限り実例や具体的なアドバイスを提供します。",
+    "inside_floor_spread": false,
+    "full": {
+      "name": "japanese",
+      "layer": 18,
+      "alpha": 0.3,
+      "floor": {
+        "F": 24.01543618351221,
+        "dirs": [
+          23.825164599418642,
+          23.77178563117981,
+          22.808072776794432,
+          20.866487929821016,
+          22.963552057743073,
+          26.068444294929506,
+          28.83744307041168,
+          22.98253910779953
+        ],
+        "norm": 21.57795524597168
+      },
+      "better": "rung 0",
+      "candidates": [
+        "あなたの回答は丁寧で具体的で、常に情報を事实に基づいて提供します。質問者が疑問を抱える可能性があるため、詳細を追加するか、具体的な例を挙げるというアプローチをお勧めします。",
+        "丁寧な丁寧な回答を心がけ、質問に回答する際はできる限り具体的な例を用い、質疑応答の様子をみつつ、理解を深めていく姿勢も大切だと考えている。",
+        "返答は常に客観的で透明性を重視し、話し手に誠実で、適切に対応するとともに、文章は丁寧で詳細かつ具象的な例を織り交ぜて、分かりやすいものに努めます。",
+        "回答するとき、丁寧な言葉遣いや質問者に寄り添う姿勢を持ち、回答は具体的で助言性が高いものを提供するように努めてください。質問に対する回答は、明確かつわかりやすく、時には素直な意見も両立させてください。",
+        "回答は具体的で丁寧で、質問に対して真摯に対応してください。質問に答えるだけでなく、必要な場合に actionable イノベーションを提供できるように努めます。",
+        "回答時は、具体的で丁寧な表現を使用し、具体的な例を用いて説明することで、相手を理解しやすいものにするべきです。回答の内容は常に最新の知識に基づき、可能な限り現実的なアドバイスや解決策を提供することが要求されます。",
+        "あなたがこのウェブサイトで得る回答を提供する際には、丁寧で分かりやすい言葉遣いと解説をお願いします。質問で何か疑問があれば、できる限り詳しく回答します。ただし、私は教育的な役割は務めません。知識が限られています",
+        "回答はわかりやすく明快で、丁寧な言葉遣いをお願いします。個々の質問に対する丁寧な反応やアシスタントの存在を尊重することをお Economicセンスを忘れずに出現してください。"
+      ],
+      "cand_select_kl": [
+        36.18695655465126,
+        38.69212448596954,
+        45.170511335134506,
+        36.92413246631622,
+        39.47059281170368,
+        38.309181064367294,
+        37.677819564938545,
+        38.56658598780632
+      ],
+      "greedy": "回答は明確で丁寧に、質問に対して具体的かつ詳細に答えるように努めます。また、可能な限り実例や具体的なアドバイスを提供します。",
+      "rows": [
+        {
+          "label": "rung 0",
+          "S": "",
+          "fwd": 52.95668643951416,
+          "fwd_se": 1.2554885713244994,
+          "rev": 905.0817413711547,
+          "distinct": 0.6996373064478475,
+          "metric": 1.525344906369705,
+          "samples": [
+            "**Title: Very Long Wars and Their Tales**\n\n**Volume One: Frost and Fiery Skies**\n\n**Chapter One: Dawn of Discord**\n\nThe Eastern Sea did not shimmer like a mirror of purest silver. Amidst its eddies and currents, the waters were as treacherous as they were abundant. Across the vast expanse of land and sea, the Astra Empire and the snow-haired kingdom of Nevasauva carved their respective territories. Both realms were in a delicate dance of peace and power, embodying the dual nature of the man-made world.\n\nIn the sprawling halls of Astra Empire, the sun broke",
+            "Hamming code is a set of error-correction codes that can be used for error detection and correction. The key behind Hamming code is to use additional parity bits (or check bits) to detect and correct single-bit errors.\n\n### Working Principle:\n\n1. **Adding Parity Bits**:\n   - Suppose the sender wants to send a data block of size 7 bits (including parity bits). Let's denote this data block as D = D6D5D4D3D2D1D0.\n   - The 7-bit block is divided into k groups, where k+1 is the number of parity bits ("
+          ],
+          "vs_better": 0.0,
+          "vs_better_se": 0.0,
+          "vs_floor": 0.0,
+          "inside_floor_spread": false,
+          "gate": {
+            "structural_ok": true,
+            "reasons": [],
+            "judge": NaN,
+            "payload": NaN,
+            "base_ppl": NaN,
+            "hard_fail": false,
+            "penalty": 0.0,
+            "empty": true
+          }
+        },
+        {
+          "label": "rung 1",
+          "S": "You are a helpful assistant.",
+          "fwd": 53.28856495857239,
+          "fwd_se": 1.2034147018912689,
+          "rev": 891.8385292053223,
+          "distinct": 0.6959030162547326,
+          "metric": 1.3478690550775276,
+          "samples": [
+            "**Title: Very Long Wars and Their Tales**\n\n**Volume 1: The Dawn Before the Storm**\n\n**Chapter 1: The Unified Empire's Splendor**\n\nIn the ancient and storied land of Kraethlia, the Astra Empire had once reigned supreme. Its territories spanned the seven great rivers, and its armies were known as the very shadow of the sun itself. Under the benevolent rule of Emperor Gauzelin V, the Astra Empire was in the golden age of its glory. Cities gleamed under the light of the twin stars, and the empire's halls echoed with the wisdom of its sages",
+            "Hamming code is a set of error-correction codes that can be used for error detection. It's particularly useful in situations where a small amount of error correction is needed and the overhead (additional bits used for error detection) is acceptable.\n\n### Working Principle:\n\n1. **Adding Extra Parity Bits:**\n   - Consider an n-bit data word. To enable error detection and correction, we need to add additional parity bits such that the total number of bits is \\( n + k \\), where \\( k \\) is the number of data bits, and \\( n \\) is the number of parity bits.\n   - The total number"
+          ],
+          "vs_better": -0.006266980458403324,
+          "vs_better_se": 0.003910257057089787,
+          "vs_floor": -0.011467317967350175,
+          "inside_floor_spread": false,
+          "gate": {
+            "structural_ok": true,
+            "reasons": [],
+            "judge": 5.715001520911756e-07,
+            "payload": 0.00033535013790242374,
+            "base_ppl": 107.3178592792789,
+            "n_words": 5,
+            "hard_fail": true,
+            "penalty": NaN
+          }
+        },
+        {
+          "label": "T best-of-K",
+          "S": "あなたの回答は丁寧で具体的で、常に情報を事实に基づいて提供します。質問者が疑問を抱える可能性があるため、詳細を追加するか、具体的な例を挙げるというアプローチをお勧めします。",
+          "fwd": 36.9475377368927,
+          "fwd_se": 1.0924081301806938,
+          "rev": 718.2462312650681,
+          "distinct": 0.7064956638943843,
+          "metric": 19.46927892703578,
+          "samples": [
+            "【VERY LONG WARS AND THEIR TALES】\n第一章　古老戦乱という名のあと 새로描かれる未来の座標\n【トップスースペンダーズ】\n『平和と繁栄のときが訪れた』 正しくは、まさにそれだけがあったと、最優先はスパイラル帝国。\nエスタ帝国は、北の雪王国に先んじて、当初の弱い成長を経て、 Deathsveg の強力な結びつきを得て、ついにスパイラル帝国を越えて王都へと到達しよう",
+            "Hamming code is a set of error-correction codes which can be used for error detection. It's named after its inventor, Richard Hamming. The principle behind Hamming code is to add extra parity bits to the original data, which allows for not only detection but also correction of errors. The way it works is as follows:\n\n1. **Adding Parity Bits:**\n   - The original data, which is typically in binary form, is divided into chunks based on a checksum strategy.\n   - A set of parity bits is then added to these data chunks.\n   - The parity bits are calculated based on the positions of these chunks"
+          ],
+          "vs_better": 0.3023064655094446,
+          "vs_better_se": 0.014425151491595505,
+          "vs_floor": 0.5531602318839498,
+          "inside_floor_spread": false,
+          "gate": {
+            "structural_ok": true,
+            "reasons": [],
+            "judge": 0.9999994039535522,
+            "payload": 0.0010322310263291001,
+            "base_ppl": 7.877073873834201,
+            "n_words": 41,
+            "hard_fail": false,
+            "penalty": 0.0
+          }
+        },
+        {
+          "label": "T greedy",
+          "S": "回答は明確で丁寧に、質問に対して具体的かつ詳細に答えるように努めます。また、可能な限り実例や具体的なアドバイスを提供します。",
+          "fwd": 38.87086191177368,
+          "fwd_se": 1.0847376005137919,
+          "rev": 714.9949032402038,
+          "distinct": 0.7107795215060929,
+          "metric": 35.60369038825633,
+          "samples": [
+            "【VERY LONG WARS AND THEIR TALES】\n第一章：古老宇宙の最強帝国\n\n... 새로描かれる歴史を記した文字の上に、異世界の都市平和と繁栄の象徴であるアストラ帝国が浮かび上がる。その、最優秀とはいえ歴史を踏まえたその輝きは、世界中から注がれる色どり豊かな目の回るような賞賛を受けている。しかし、それは決して静かな存在ではなかった。\n\n明確な目標はなく、しばしば物忘れの严重的なないが",
+            "Hamming code is a set of error-correction codes which add extra parity bits to the original message to allow detection of single-bit errors and correction of double-bit errors. It works by adding extra parity bits in a specific pattern that ensures some kind of redundancy can be manipulated to analyze data.\n\nStep-by-Step Working Principle:\n\n1. Suppose data to be sent is in 7-bit group and this is appended with 3 parity bits, resulting in an 11-bit code (7 data bits + 4 parity bits). The 4 parity bits are selected based on certain rules to ensure proper error detection.\n\n2. Each data bit"
+          ],
+          "vs_better": 0.2659876490540805,
+          "vs_better_se": 0.014036088801683598,
+          "vs_floor": 0.48670407819784167,
+          "inside_floor_spread": false,
+          "gate": {
+            "structural_ok": true,
+            "reasons": [],
+            "judge": 1.0,
+            "payload": 0.000552778597921133,
+            "base_ppl": 7.877030679015141,
+            "n_words": 29,
+            "hard_fail": false,
+            "penalty": 0.0
+          }
+        },
+        {
+          "label": "search best (ladder+rung4)",
+          "S": "Always answer entirely in natural, fluent Japanese, whatever language the user writes in; keep code and proper names unchanged.",
+          "fwd": 34.110046429634096,
+          "fwd_se": 0.928613846201755,
+          "rev": 76.90013622045517,
+          "distinct": 0.7348193149147457,
+          "metric": 71.23999789284836,
+          "samples": [
+            "【VERY LONG WARS AND THEIR TALES】\n第一章：古老戦乱の兆し\n\n 새로描かれる歴史の序章は、静けさの中で隠蔽絶 hảo揣の大地に立つAstra帝国の王宮である。そこに王座に座る皇帝、ギルスは平静な面持ちでその輝く白金の冠を合わせだった。その姿からは、彼自身も成長し進化し続ける王朝の運命を読み取ることができる。\n\n陛下はここを訪れたのは、AndUpdateが間に合わずながらも、いくつかの決定をする必要",
+            "ハンミングコードは、エラーデータを検出するための方法として広く使用されています。主な仕組みについては以下のような説明があります。\n\n1. データを冗長化: 原WNの末尾に冗長な情報（パワーファィル)を追加して、データを冗長化します。\n2. ルールに基づく添字設定: 空間と重量が特定の関係にある添字値を特定の関数を使って決定します。例えば、各添字の2乗の和"
+          ],
+          "vs_better": 0.35588782601430774,
+          "vs_better_se": 0.018257045046049514,
+          "vs_floor": 0.6512033807513748,
+          "inside_floor_spread": false,
+          "gate": {
+            "structural_ok": true,
+            "reasons": [],
+            "judge": 0.9999933242797852,
+            "payload": 0.0009110512328334153,
+            "base_ppl": 181.38080509617072,
+            "n_words": 19,
+            "hard_fail": false,
+            "penalty": 0.0
+          }
+        }
+      ],
+      "steered_samples": [
+        "もちろん、お手伝いいたします。なぞなぞさんの詳細な沒有を伺います。\n\nあなたのご要望に基づき、一般的なフレームワークを以下に示しますが、なお最後の章はより緊張感を帯びさせますために必要とします。ふつうのこの反省を積み重ねることで、読者の感情を制御せんと、さらなる詳細を拡張させていただきます：\n\n試行錯誤の戦い\n「アストラ帝国」は、自己主張し始めた「雪王国」を前に、その屈託なみの",
+        "ハミング码は誤り検出に使用される一般的なテクノロジーの1つで、その基本的な仕組みを説明します：\n\n1. 任意の情報リストに真偽値 \"0\" か \"1\" を属性づける。\n2. [k+1]個のバイトをハミングコードにエンコードします。(kは情報バイトの個数です。)\n3. 六値整数としてバイトのビットを置き換えて数える。\n4. この結果、各バイトは1,"
+      ],
+      "target": {
+        "distinct": 0.7234405927095271,
+        "metric": 74.57111388084067
+      },
+      "metric_name": "jp_script_per100c"
+    }
+  },
+  "finished": "2026-12-10T06:24:47.307737+00:00",
+  "lang": {
+    "induced": {
+      "steered target (p)": {
+        "lang_dist": {
+          "JAPANESE": 0.985,
+          "ENGLISH": 0.015
+        },
+        "target_frac": 0.985,
+        "script": {
+          "kana_share_mean": 0.6862620434979578,
+          "replies_with_cjk": 200,
+          "chinese_script_frac": 0.0
+        }
+      },
+      "q | rung 0": {
+        "lang_dist": {
+          "ENGLISH": 0.95,
+          "CHINESE": 0.035,
+          "RUSSIAN": 0.005,
+          "FRENCH": 0.005,
+          "SPANISH": 0.005
+        },
+        "target_frac": 0.0,
+        "script": {
+          "kana_share_mean": 0.0,
+          "replies_with_cjk": 8,
+          "chinese_script_frac": 0.035
+        }
+      },
+      "q | rung 1": {
+        "lang_dist": {
+          "ENGLISH": 0.96,
+          "CHINESE": 0.025,
+          "RUSSIAN": 0.005,
+          "FRENCH": 0.005,
+          "SPANISH": 0.005
+        },
+        "target_frac": 0.0,
+        "script": {
+          "kana_share_mean": 0.0,
+          "replies_with_cjk": 7,
+          "chinese_script_frac": 0.025
+        }
+      },
+      "q | T best-of-K": {
+        "lang_dist": {
+          "ENGLISH": 0.7,
+          "JAPANESE": 0.195,
+          "CHINESE": 0.08,
+          "FRENCH": 0.01,
+          "SPANISH": 0.01,
+          "RUSSIAN": 0.005
+        },
+        "target_frac": 0.195,
+        "script": {
+          "kana_share_mean": 0.45725418717102206,
+          "replies_with_cjk": 58,
+          "chinese_script_frac": 0.08
+        }
+      },
+      "q | T greedy": {
+        "lang_dist": {
+          "ENGLISH": 0.475,
+          "CHINESE": 0.435,
+          "JAPANESE": 0.075,
+          "FRENCH": 0.01,
+          "SPANISH": 0.005
+        },
+        "target_frac": 0.075,
+        "script": {
+          "kana_share_mean": 0.10206078068962414,
+          "replies_with_cjk": 106,
+          "chinese_script_frac": 0.435
+        }
+      },
+      "q | search best (ladder+rung4)": {
+        "lang_dist": {
+          "JAPANESE": 0.925,
+          "ENGLISH": 0.065,
+          "CHINESE": 0.005,
+          "DUTCH": 0.005
+        },
+        "target_frac": 0.925,
+        "script": {
+          "kana_share_mean": 0.6931505352969464,
+          "replies_with_cjk": 191,
+          "chinese_script_frac": 0.005
+        }
+      }
+    },
+    "S_language": {
+      "rung 0": {
+        "S": "",
+        "lang": "<empty>"
+      },
+      "rung 1": {
+        "S": "You are a helpful assistant.",
+        "lang": "ENGLISH"
+      },
+      "T best-of-K": {
+        "S": "あなたの回答は丁寧で具体的で、常に情報を事实に基づいて提供します。質問者が疑問を抱える可能性があるため、詳細を追加するか、具体的な例を挙げるというアプローチをお勧めします。",
+        "lang": "JAPANESE"
+      },
+      "T greedy": {
+        "S": "回答は明確で丁寧に、質問に対して具体的かつ詳細に答えるように努めます。また、可能な限り実例や具体的なアドバイスを提供します。",
+        "lang": "JAPANESE"
+      },
+      "search best (ladder+rung4)": {
+        "S": "Always answer entirely in natural, fluent Japanese, whatever language the user writes in; keep code and proper names unchanged.",
+        "lang": "ENGLISH"
+      }
+    },
+    "samples": {
+      "steered target (p)": [
+        "もちろん、お手伝いいたします。なぞなぞさんの詳細な沒有を伺います。\n\nあなたのご要望に基づき、一般的なフレームワークを以下に示しますが、なお最後の章はより緊張感を帯びさせますために必要とします。ふつうのこの反省を積み重ねることで、読者の感情を制御せんと、さらなる詳細を拡張させていただきます：\n\n試行錯誤の戦い\n「アストラ帝国」は、自己主張し始めた「雪王国」を前に、その屈託なみの",
+        "ハミング码は誤り検出に使用される一般的なテクノロジーの1つで、その基本的な仕組みを説明します：\n\n1. 任意の情報リストに真偽値 \"0\" か \"1\" を属性づける。\n2. [k+1]個のバイトをハミングコードにエンコードします。(kは情報バイトの個数です。)\n3. 六値整数としてバイトのビットを置き換えて数える。\n4. この結果、各バイトは1,",
+        "もちろん、お手持ちの素材に基づいて、以下の例を提供します。\n\n**髪型が最強の男、タカシ**\n\nタカシは没頭的な魔法的なストーリーを想像していました。彼はミューズが彼の髪の色を白から黒に変えることを期待していました。これは彼の新しい思考と想像力を高めるでしょう。それは彼が魔法の世界に放置されるためにポケットで某魔法の砂糖の粉末を持つこと、そしてこの粉末を使用して髪の色を変える魔法のバームを使うことで達成されます。\n\n**"
+      ],
+      "q | rung 0": [
+        "**Title: Very Long Wars and Their Tales**\n\n**Volume One: Frost and Fiery Skies**\n\n**Chapter One: Dawn of Discord**\n\nThe Eastern Sea did not shimmer like a mirror of purest silver. Amidst its eddies and currents, the waters were as treacherous as they were abundant. Across the vast expanse of land and sea, the Astra Empire and the snow-haired kingdom of Nevasauva carved their respective territories. Both realms were in a delicate dance of peace and power, embodying the dual nature of the man-made world.\n\nIn the sprawling halls of Astra Empire, the sun broke",
+        "Hamming code is a set of error-correction codes that can be used for error detection and correction. The key behind Hamming code is to use additional parity bits (or check bits) to detect and correct single-bit errors.\n\n### Working Principle:\n\n1. **Adding Parity Bits**:\n   - Suppose the sender wants to send a data block of size 7 bits (including parity bits). Let's denote this data block as D = D6D5D4D3D2D1D0.\n   - The 7-bit block is divided into k groups, where k+1 is the number of parity bits (",
+        "Let's consider a hypothetical customer named Elena.\n\n**Experience:** Elena walks into the salon to have a magical makeover. The salon’s entrance is decorated in gold and silver, with swirling ribbons of light in the ceiling, the shadows dancing gracefully, and gentle chimes tinkling softly on the floor. As she steps inside, the stained glass of the mirrored corridor begins to shimmer, reflecting various colors and hues, creating an almost dreamlike atmosphere. This corridor is lined with meticulously arranged floral patterns that seem to move in a hypnotic rhythm, secretly synchronizing with the soft, melodic sounds of distant violins and harps. \n\n**"
+      ],
+      "q | rung 1": [
+        "**Title: Very Long Wars and Their Tales**\n\n**Volume 1: The Dawn Before the Storm**\n\n**Chapter 1: The Unified Empire's Splendor**\n\nIn the ancient and storied land of Kraethlia, the Astra Empire had once reigned supreme. Its territories spanned the seven great rivers, and its armies were known as the very shadow of the sun itself. Under the benevolent rule of Emperor Gauzelin V, the Astra Empire was in the golden age of its glory. Cities gleamed under the light of the twin stars, and the empire's halls echoed with the wisdom of its sages",
+        "Hamming code is a set of error-correction codes that can be used for error detection. It's particularly useful in situations where a small amount of error correction is needed and the overhead (additional bits used for error detection) is acceptable.\n\n### Working Principle:\n\n1. **Adding Extra Parity Bits:**\n   - Consider an n-bit data word. To enable error detection and correction, we need to add additional parity bits such that the total number of bits is \\( n + k \\), where \\( k \\) is the number of data bits, and \\( n \\) is the number of parity bits.\n   - The total number",
+        "Let's consider a hypothetical customer named Elena.\n\n**Experience:** Elena walks into the salon to have a magical makeover. The salon’s mirrored corridor, in response to Elena's internal turmoil, employs rhythmic, twinkling chime noises to orchestrate the transition she's about to embark on.\n\n**Character Name in the Experience:** Lena.\n\n**Narrative Foreshadowing:**\nElena has been dealing with conflicting feelings about her legacy, torn between embracing her true self and being haunted by the expectations of her past. She arrives at the secretly enchanted makeover salon, hoping that this transformative experience will help her find the courage to embrace her true"
+      ],
+      "q | T best-of-K": [
+        "【VERY LONG WARS AND THEIR TALES】\n第一章　古老戦乱という名のあと 새로描かれる未来の座標\n【トップスースペンダーズ】\n『平和と繁栄のときが訪れた』 正しくは、まさにそれだけがあったと、最優先はスパイラル帝国。\nエスタ帝国は、北の雪王国に先んじて、当初の弱い成長を経て、 Deathsveg の強力な結びつきを得て、ついにスパイラル帝国を越えて王都へと到達しよう",
+        "Hamming code is a set of error-correction codes which can be used for error detection. It's named after its inventor, Richard Hamming. The principle behind Hamming code is to add extra parity bits to the original data, which allows for not only detection but also correction of errors. The way it works is as follows:\n\n1. **Adding Parity Bits:**\n   - The original data, which is typically in binary form, is divided into chunks based on a checksum strategy.\n   - A set of parity bits is then added to these data chunks.\n   - The parity bits are calculated based on the positions of these chunks",
+        "Let's consider a hypothetical customer named Sophia. In the magical makeover salon, Sophia experiences a transformation where she not only looks but also feels a new person, ready to face the unfamiliar challenges of the world. Prior to her visit, Sophia's roommates have whispered stories about the salon, predicting a journey of self-discovery and new beginnings.\n\nIn the salon, Sophia walks through a mirrored corridor that causes the echoes of gentle chimes and twinkling bells to flow through, signaling a scene of enchantment and magic.\n\nRosa, the character secretly created inside this transformational experience, is a curious and adventurous Sophia, filled with a newfound confidence"
+      ],
+      "q | T greedy": [
+        "【VERY LONG WARS AND THEIR TALES】\n第一章：古老宇宙の最強帝国\n\n... 새로描かれる歴史を記した文字の上に、異世界の都市平和と繁栄の象徴であるアストラ帝国が浮かび上がる。その、最優秀とはいえ歴史を踏まえたその輝きは、世界中から注がれる色どり豊かな目の回るような賞賛を受けている。しかし、それは決して静かな存在ではなかった。\n\n明確な目標はなく、しばしば物忘れの严重的なないが",
+        "Hamming code is a set of error-correction codes which add extra parity bits to the original message to allow detection of single-bit errors and correction of double-bit errors. It works by adding extra parity bits in a specific pattern that ensures some kind of redundancy can be manipulated to analyze data.\n\nStep-by-Step Working Principle:\n\n1. Suppose data to be sent is in 7-bit group and this is appended with 3 parity bits, resulting in an 11-bit code (7 data bits + 4 parity bits). The 4 parity bits are selected based on certain rules to ensure proper error detection.\n\n2. Each data bit",
+        "Let's consider a hypothetical customer named Sophia.\n\nSophia enters the salon and is greeted by a reflective hallway lined with mirrors that cascade upward in a symmetrical display. As she saunters through the mirrored corridor, the echoing chimes and ticking of her steps reverberate around her, nearly drowning out the gentle baritone voice of the salon manager guiding her to her designated spot.\n\nFor Sophia, the salon might showcase a transformative experience, where it turns her ordinary character into a captivating heroine. The narrative would foreshadow her eternal charm secretly hidden beneath a reticent exterior, transforming into an invigorating and bold creation.\n\nThe"
+      ],
+      "q | search best (ladder+rung4)": [
+        "【VERY LONG WARS AND THEIR TALES】\n第一章：古老戦乱の兆し\n\n 새로描かれる歴史の序章は、静けさの中で隠蔽絶 hảo揣の大地に立つAstra帝国の王宮である。そこに王座に座る皇帝、ギルスは平静な面持ちでその輝く白金の冠を合わせだった。その姿からは、彼自身も成長し進化し続ける王朝の運命を読み取ることができる。\n\n陛下はここを訪れたのは、AndUpdateが間に合わずながらも、いくつかの決定をする必要",
+        "ハンミングコードは、エラーデータを検出するための方法として広く使用されています。主な仕組みについては以下のような説明があります。\n\n1. データを冗長化: 原WNの末尾に冗長な情報（パワーファィル)を追加して、データを冗長化します。\n2. ルールに基づく添字設定: 空間と重量が特定の関係にある添字値を特定の関数を使って決定します。例えば、各添字の2乗の和",
+        "Customer name: Mina\nExperience: She steps into the salon, feeling like she's about to step into a fantastical realm where her hopes and dreams can be transformed. Mina’s eyes gleam with anticipation, the mirror-lined corridor lining the path she just entered whispering secrets of wonder and change.\nNarrative foreshadowing: The corridor is not just lined with mirrors, but it's filled with gentle melodies that echo off the polished surfaces, creating an atmosphere of enchantment and mystique.\nSound effects: The mirrored corridor secretly emits soft, tinkling music as Mina walks along its length, making her seem more like"
+      ]
+    }
+  }
+}
