@@ -15,3 +15,6 @@
 - 2026-12-10 21:40 run Wjas1: runner exit 0 (COMPLETE)
 - 2026-12-10 21:41 run Wjas2: started (SFT)
 - 2026-12-10 21:47 run Wjas2: SFT done: 10 steps, naming 0.12 -> 0.98
+- 2026-12-10 21:47 run Wjas2: started (training)
+- 2026-12-10 22:39 run Wjas2: training done: runs/phase2_train_20261210_215748_p18Wjas2
+- 2026-12-10 22:39 run Wjas2: drift check passed
