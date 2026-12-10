@@ -47,3 +47,6 @@
 - 2026-12-10 05:20 arm C2: drift check passed
 - 2026-12-10 05:30 arm C2: checkpoint 200 evaluated
 - 2026-12-10 05:30 arm C2: runner exit 0 (COMPLETE)
+- 2026-12-10 05:31 arm C2s1: started (training)
+- 2026-12-10 06:16 arm C2s1: training done: runs/phase2_train_20261210_053650_p16C2s1
+- 2026-12-10 06:16 arm C2s1: drift check passed
