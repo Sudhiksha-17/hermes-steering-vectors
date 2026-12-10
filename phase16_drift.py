@@ -28,7 +28,9 @@ def norm(v):
 def main():
     run = sys.argv[1].rstrip("/")
     arm = run.rsplit("_p16", 1)[1]
-    allowed = ALLOWED | ({"SEED"} if re.fullmatch(r"(base|C3)s\d+", arm) else set())   # seed replications
+    allowed = ALLOWED | ({"SEED"} if re.fullmatch(r"(base|C3|C2)s\d+", arm) else set())   # seed replications
+    if arm.startswith("C2"):
+        allowed |= {"C2_LAMBDA", "C2_OPEN"}                                                  # C2's own change
     a, b = (json.load(open(os.path.join(d, "config.json"))) for d in (run, REF))
     fails = []
     ca, cb = a["config"], b["config"]

@@ -37,7 +37,9 @@ REPO = os.path.dirname(os.path.abspath(__file__))
 CKPT_ROOT = "/workspace/phase16_ckpt"
 VECTORS = "japanese:18"
 ALPHA_OVERRIDE = {"japanese": 0.2}
-ARMS = {"base": dict(G=8), "C3": dict(G=24)}
+ARMS = {"base": dict(G=8), "C3": dict(G=24), "C2": dict(G=24)}
+C2_LAMBDA = 0.2      # C2 (PHASE16_PREDICTION.md §4): r' = r - C2_LAMBDA * o_i, o_i = share of the other G-1 candidates
+C2_OPEN = 3          # whose first C2_OPEN tokens equal candidate i's; hard fails stay at the floor
 
 
 def push(msg, paths):
@@ -57,7 +59,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--arm", required=True)
     args, rest = ap.parse_known_args()
-    m = re.fullmatch(r"(base|C3)(?:s(\d+))?", args.arm)
+    m = re.fullmatch(r"(base|C3|C2)(?:s(\d+))?", args.arm)
     if not m:
         raise SystemExit(f"unknown arm {args.arm}")
     import train_T as T
@@ -65,6 +67,9 @@ def main():
     T.ARM = args.arm                                                   # -> config.json
     if m.group(2) is not None:
         T.SEED = int(m.group(2))                                       # seed replication: the only other change
+    c2 = m.group(1) == "C2"
+    if c2:
+        T.C2_LAMBDA, T.C2_OPEN = C2_LAMBDA, C2_OPEN                    # -> config.json
 
     orig_load = T.load_vec
 
@@ -83,11 +88,21 @@ def main():
     def t_sample(model, tok, v, n, seed):
         ids, texts = orig_sample(model, tok, v, n, seed)
         eos = set(T.eos_ids(model, tok))
-        state.update(step=state["step"] + 1, texts=texts, div=M.diversity([[t for t in s if t not in eos] for s in ids]))
+        clean = [[t for t in s if t not in eos] for s in ids]
+        state.update(step=state["step"] + 1, texts=texts, ids=clean, div=M.diversity(clean))
         return ids, texts
 
     def score_candidates(*a, **k):
         out = orig_score(*a, **k)
+        state["rewards_raw"] = [d["reward"] for d in out]
+        if c2:                                                         # C2: the within-group opening penalty
+            opens = [tuple(s[:C2_OPEN]) for s in state["ids"]]
+            n = len(opens)
+            for d, o in zip(out, opens):
+                share = (opens.count(o) - 1) / (n - 1)
+                d["reward_raw"], d["open_share"] = d["reward"], share
+                if d["hard"] is None:
+                    d["reward"] = max(T.R_FLOOR, d["reward"] - C2_LAMBDA * share)
         state["rewards"] = [d["reward"] for d in out]
         state["hard"] = sum(d["hard"] is not None for d in out) / len(out)
         return out
@@ -99,6 +114,7 @@ def main():
             r = torch.tensor(state["rewards"])
             rec = dict(step=state["step"], G=len(comps), tok_ent=e["tok_ent"], head_ent=e["head_ent"],
                        seq_nll=e["seq_nll"], **state["div"], r_mean=float(r.mean()), r_sd=float(r.std(unbiased=False)),
+                       r_raw_mean=float(torch.tensor(state["rewards_raw"]).mean()),
                        hard=state["hard"], names=sum(bool(M.NAMES_JA.search(s)) for s in state["texts"]) / len(comps))
             if state["log"] is None:
                 state["run_dir"] = max((os.path.join(T.OUT_DIR, d) for d in os.listdir(T.OUT_DIR)

@@ -13,7 +13,7 @@ set -uo pipefail
 REPO="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 cd "$REPO" || exit 1
 ARM=${1:?arm: C3|base, optionally with a seed suffix: C3s1, bases2}
-[[ "$ARM" =~ ^(C3|base)(s[0-9]+)?$ ]] || { echo "unknown arm $ARM"; exit 2; }
+[[ "$ARM" =~ ^(C3|base|C2)(s[0-9]+)?$ ]] || { echo "unknown arm $ARM"; exit 2; }
 CKPTS=${CKPTS:-"50 100 150 200"}      # seed replications: CKPTS=200 (PHASE16_SEEDS_PREDICTION.md)
 SKIP_PROBE=${SKIP_PROBE:-0}
 source /workspace/env.sh

@@ -12,6 +12,7 @@ References (closure vs floor, points):
 For T row X and reference R: d_i = KL_R,i - KL_X,i (positive = X closes more), diff = 100 mean(d) / (B - F),
 paired SE = 100 sd(d) / sqrt(n) / (B - F), plus a 10k-resample bootstrap CI and floor SE in quadrature.
 Writes runs/phase16_paired_se.json. Restores the vector file's saved alpha on exit.
+C2 arms are also compared with the same-seed C3 run's step-200 best-of-8 prompt ("C3_same_seed").
 Usage: python phase16_paired_se.py [arm ...]       (default: every runs/phase16_<arm>_ck* present)
 """
 import glob
@@ -95,6 +96,10 @@ def main():
                                 sys.exit(f"REPRODUCTION FAILED {key} {lab}: {st.mean(Tp):.5f} vs {rows[lab]['fwd']:.5f}")
                             o["S"][lab], o["closure"][lab] = rows[lab]["S"], clos(bper, Tp)
                             o["vs"][lab] = {k: compare(bper, Tp, RP[k], F, fdirs, gap, clos) for k in RP}
+                            mp = RUNS / f"phase16_C3{arm[2:]}_ck{c}" / f"japanese_L18_a{a}.json"
+                            if arm.startswith("C2") and mp.exists():      # C2's cost vs the same-seed G = 24 run
+                                mS = {r["label"]: r for r in json.load(open(mp))["T"]["full"]["rows"]}["T best-of-K"]["S"]
+                                o["vs"][lab]["C3_same_seed"] = compare(bper, Tp, per(mS), F, fdirs, gap, clos)
                         v = o["vs"]["T best-of-K"]
                         print(f"{key}: bo8 {o['closure']['T best-of-K']:.1f} greedy {o['closure']['T greedy']:.1f} | "
                               + " | ".join(f"bo8−{k} {v[k]['diff']:+.1f} ± {v[k]['se']:.2f}" for k in RP), flush=True)
