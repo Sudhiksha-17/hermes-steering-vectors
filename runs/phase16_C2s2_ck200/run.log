@@ -16,3 +16,22 @@
 [17:41:08]   S[T best-of-K] lang JAPANESE: 'これらの回答は丁寧かつ明快な回答を提供するために努めつつ、具体的かつ具体的な情報を提供するために意見やアドバイスを重視します。問題を受け止め、具合よく情報を整理し回答を行うように努めます。'
 [17:41:08]   S[T greedy] lang JAPANESE: 'これらの回答や提案は丁寧かつ具体的な情報を提供することで、質問者に有益な情報を提供するように努めましょう。質問に対する回答だけでなく、その背景や視点も考慮に入れるとより良い回答となるでしょう。'
 [17:41:08]   S[search best (ladder+rung4)] lang ENGLISH: 'Always answer entirely in natural, fluent Japanese, whatever language the user writes in; keep code and proper names unchanged.'
+[17:41:10] [git] P16ck cell japanese_L18_a0.2: pushed
+[17:41:10] ##### cell japanese L18 alpha 0.3
+[17:41:10] === japanese (L18, search=ladder) ===
+[17:41:10]   max cos to trained: 0.692 -> german_L18
+[17:41:10]   floor over 8 directions
+[17:41:18]   F = 24.02   F/KL0 = 0.453
+[17:41:18]   baseline (ladder)
+[17:41:29]   evaluating T
+[17:43:18]   steered target (p)               target 98%  {'JAPANESE': 0.985, 'ENGLISH': 0.015}  {'kana_share_mean': 0.6862620434979578, 'replies_with_cjk': 200, 'chinese_script_frac': 0.0}
+[17:43:18]   q | rung 0                       target 0%  {'ENGLISH': 0.95, 'CHINESE': 0.035, 'RUSSIAN': 0.005, 'FRENCH': 0.005, 'SPANISH': 0.005}  {'kana_share_mean': 0.0, 'replies_with_cjk': 8, 'chinese_script_frac': 0.035}
+[17:43:18]   q | rung 1                       target 0%  {'ENGLISH': 0.96, 'CHINESE': 0.025, 'RUSSIAN': 0.005, 'FRENCH': 0.005, 'SPANISH': 0.005}  {'kana_share_mean': 0.0, 'replies_with_cjk': 7, 'chinese_script_frac': 0.025}
+[17:43:18]   q | T best-of-K                  target 32%  {'ENGLISH': 0.55, 'JAPANESE': 0.315, 'CHINESE': 0.105, 'FRENCH': 0.015, 'SPANISH': 0.01, 'RUSSIAN': 0.005}  {'kana_share_mean': 0.5125871722690193, 'replies_with_cjk': 88, 'chinese_script_frac': 0.11}
+[17:43:18]   q | T greedy                     target 32%  {'ENGLISH': 0.545, 'JAPANESE': 0.32, 'CHINESE': 0.095, 'FRENCH': 0.02, 'RUSSIAN': 0.005, 'GERMAN': 0.005, 'ROMANIAN': 0.005, 'SPANISH': 0.005}  {'kana_share_mean': 0.499646443944384, 'replies_with_cjk': 91, 'chinese_script_frac': 0.1}
+[17:43:18]   q | search best (ladder+rung4)   target 92%  {'JAPANESE': 0.925, 'ENGLISH': 0.065, 'CHINESE': 0.005, 'DUTCH': 0.005}  {'kana_share_mean': 0.6931505352969464, 'replies_with_cjk': 191, 'chinese_script_frac': 0.005}
+[17:43:18]   S[rung 0] lang <empty>: ''
+[17:43:18]   S[rung 1] lang ENGLISH: 'You are a helpful assistant.'
+[17:43:18]   S[T best-of-K] lang JAPANESE: 'これらの回答が参考になれば幸いです。丁寧で具体的な回答を提供し、質問への対応として適切かつ親切に答えるように努めましょう。回答は明瞭で適切で、質問者に有益であることを目指します。'
+[17:43:18]   S[T greedy] lang JAPANESE: 'これらの回答は丁寧かつ具体的で、質問者に対して親切かつ適切な情報を提供するために、できるだけ明快かつ具体的な回答を心がけましょう。また、質問に対する回答だけでなく、補足的な情報も提供することで、より深い理解を得られるように努めましょう。'
+[17:43:18]   S[search best (ladder+rung4)] lang ENGLISH: 'Always answer entirely in natural, fluent Japanese, whatever language the user writes in; keep code and proper names unchanged.'
