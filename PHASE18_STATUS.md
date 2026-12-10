@@ -1,3 +1,6 @@
 - 2026-12-10 19:33 chain: started (pid 10686); preflight push verified at e532193
 - 2026-12-10 19:33 run Wjas0: started (SFT)
 - 2026-12-10 19:38 run Wjas0: SFT done: 10 steps, naming 0.12 -> 0.98
+- 2026-12-10 19:38 run Wjas0: started (training)
+- 2026-12-10 20:25 run Wjas0: training done: runs/phase2_train_20261210_194404_p18Wjas0
+- 2026-12-10 20:25 run Wjas0: drift check passed
