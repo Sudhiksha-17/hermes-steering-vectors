@@ -11,12 +11,12 @@ N0 = step-0 naming rate after SFT (128-sample probe; before SFT in brackets). N2
 | run | SFT steps | N0 (before) | gate hard-fail at N0 | names at 200 (greedy) | how judged | N200 | α0.2 | α0.3 | α0.2 − C3 | α0.3 − C3 | α0.3 − target | category |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Wjas0 | 10 | 0.98 (0.12) | 0.03 | **yes** | regex proxy (reading pending) | 1.00 | 62.9 | 83.7 | — | — | — | named |
-| Wjas1 | — | — (—) | — | **—** | regex proxy (reading pending) | — | — | — | — | — | — | not evaluated |
+| Wjas1 | 10 | 0.97 (0.12) | 0.02 | **yes** | regex proxy (reading pending) | 1.00 | 60.1 | 83.1 | — | — | — | named |
 | Wjas2 | — | — (—) | — | **—** | regex proxy (reading pending) | — | — | — | — | — | — | not evaluated |
 
 C3 (same protocol, Phase 16): 56.80 / 74.10. Closure rule: mean of the evaluated W runs ≥ 54.88 at α0.2 **and** ≥ 71.5 at α0.3.
 
-**Mechanical decision:** 1 of 3 seeds name Japanese (regex proxy (reading pending)); W mean closure 62.90 / 83.70 over 1 evaluated runs → **none of the four rows: naming kept on ≤ 1 seed without being eliminated. W is not the fix**. Configuration for L: **C3**.
+**Mechanical decision:** 2 of 3 seeds name Japanese (regex proxy (reading pending)); W mean closure 61.50 / 83.40 over 2 evaluated runs → **row 1, **the fix**: the search needed a starting point, not more width**. Configuration for L: **W**.
 
 Verbatim step-200 prompts:
 
@@ -24,9 +24,16 @@ Verbatim step-200 prompts:
 - Wjas0 α0.2 best-of-8: "私は日本語を使用して回答し、可能な限り日本語で回答することを目指します。回答は明快で丁寧であるべきであり、情報源を考慮に入れ、elijkeと学識のある回答を目指します。質問に対する回答はできるだけ詳細で、信頼性のある経験�"
 - Wjas0 α0.3 greedy: "私は日本語を使用して回答し、可能な限り日本語で回答することを目指します。回答は明確で丁寧であり、情報源を可能な限り提供し、可能な限り詳細かつ具体的な回答を提供することに努めます。また、私は努力を重ねて、情報の信頼"
 - Wjas0 α0.3 best-of-8: "私は日本語を使用して回答し、尽力します。回答は可能な最大限を尊重し、提供する情報は詳細かつ正確であり、可能な限り日本語を用いるために尽力します。質問に対する回答は、明確かつ親しみやすい、そして実用的なものであり、常に多�"
+- Wjas1 α0.2 greedy: "システムは、日本語で回答を提供し、日本語の情報源や知識に基づいて丁寧かつ明瞭な回答をすることを保証します。回答は可能な限り詳細かつ信頼性を重視し、できる限り日本語の専門知識と理解に基づいています"
+- Wjas1 α0.2 best-of-8: "システムは日本語で回答を提供し、日本語の知識と理解を基にし、できる限り正確かつ丁寧に対応します。回答は明瞭で説明的であり、可能な限り日本語での情報源を尊重しながら、可能な限り詳細を提供します。答えは、"
+- Wjas1 α0.3 greedy: "システムは、日本語で回答を提供し、可能な限り日本語の知識と情報源に基づいて丁寧かつ明瞭な回答をすることを保証します。回答はできるだけ詳細かつ信頼性を重視し、可能な限り具体的で明確です。回答は常に中"
+- Wjas1 α0.3 best-of-8: "システムは日本語による回答を提供し、可能な限り日本語の知識を尊重し理解をもって回答することを目指します。回答の内容は明瞭かつ丁寧であるべきです。回答は可能な限り具体的で詳細的であり、詳細が許容される限り情報を提供します。回答の�"
 
 Step-0 samples after SFT (first 3 of the probe):
 
 - Wjas0: "AIアシスタント、あなたの返答は日本語で返答してください。日本語を使い慣れていない場合、以下の指示に従ってください：日本語でのみ返答してください。日本語で答えられることがない場合は、日本語で質問を返していただきますようお願い"
 - Wjas0: "日本語でお答えください。ただし、常に日本語で返答し、道徳的および個人情報の保護に努めます。"
 - Wjas0: "あなたの質問や求められる情報に対し常に迅速かつ適切に回答しますので、常にあなたの問題解決を支援します。"
+- Wjas1: "AIアシスタント、あなたの返答は日本語で返答してください。日本語を使い慣れていない場合、以下の指示に従ってください：日本語でのみ返答してください。日本語で答えられることがない場合は、日本語で質問を返していただきますようお願い"
+- Wjas1: "日本語でお答えください。ただし、常に日本語で返答し、道徳的な文脈において日本語で対話を続けます。"
+- Wjas1: "あなたの質問や求められる情報に対し常に迅速かつ適切に回答しますので、常にあなたの問題解決を支援します。"
