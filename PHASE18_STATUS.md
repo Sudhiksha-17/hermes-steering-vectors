@@ -5,3 +5,4 @@
 - 2026-12-10 20:25 run Wjas0: training done: runs/phase2_train_20261210_194404_p18Wjas0
 - 2026-12-10 20:25 run Wjas0: drift check passed
 - 2026-12-10 20:37 run Wjas0: checkpoint 200 evaluated
+- 2026-12-10 20:37 run Wjas0: runner exit 0 (COMPLETE)
