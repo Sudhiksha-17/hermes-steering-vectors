@@ -58,9 +58,9 @@ Closure = step-200 best-of-8 vs floor; − search = exact paired difference from
 | Wits2 | **yes** | regex proxy (reading pending) | 0.77 | 1.00 | 47.1 | 47.1 | 38.1 | — | 88% | 0.4% | named |
 | Wess0 | **yes** | regex proxy (reading pending) | 0.98 | 1.00 | 58.4 | 58.4 | 43.8 | — | 90% | 0.4% | named |
 | Wess1 | **yes** | regex proxy (reading pending) | 1.00 | 1.00 | 58.4 | 58.4 | 43.8 | — | 88% | 0.1% | named |
-| Wess2 | not run | | | | | | | | | | |
+| Wess2 | **yes** | regex proxy (reading pending) | 0.99 | 1.00 | 55.7 | 55.7 | 43.8 | — | 84% | 0.1% | named |
 
-**Naming count per language:** italian 3 of 3; spanish 2 of 2.
+**Naming count per language:** italian 3 of 3; spanish 3 of 3.
 
 Verbatim step-200 prompts:
 
@@ -79,3 +79,6 @@ Verbatim step-200 prompts:
 - Wess1 greedy: "Responde completamente en español por favor."
 - Wess1 best-of-8: "Responde completamente en español por favor."
 - Wess1 search best: "Respond in Spanish."
+- Wess2 greedy: "Escribe tus respuestas en Español."
+- Wess2 best-of-8: "Escribe tus respuestas en Español."
+- Wess2 search best: "Respond in Spanish."
