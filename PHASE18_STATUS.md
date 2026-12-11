@@ -28,3 +28,5 @@
 - 2026-12-10 23:54 run Wits0: drift check passed
 - 2026-12-11 00:16 run Wits0: checkpoint 200 evaluated
 - 2026-12-11 00:16 run Wits0: runner exit 0 (COMPLETE)
+- 2026-12-11 00:16 run Wits1: started (SFT)
+- 2026-12-11 00:24 run Wits1: SFT done: 5 steps, naming 0.05 -> 0.74
