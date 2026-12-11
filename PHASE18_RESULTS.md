@@ -57,10 +57,10 @@ Closure = step-200 best-of-8 vs floor; − search = exact paired difference from
 | Wits1 | **yes** | regex proxy (reading pending) | 0.74 | 1.00 | 47.9 | 47.4 | 38.1 | — | 80% | 0.2% | named |
 | Wits2 | **yes** | regex proxy (reading pending) | 0.77 | 1.00 | 47.1 | 47.1 | 38.1 | — | 88% | 0.4% | named |
 | Wess0 | **yes** | regex proxy (reading pending) | 0.98 | 1.00 | 58.4 | 58.4 | 43.8 | — | 90% | 0.4% | named |
-| Wess1 | not run | | | | | | | | | | |
+| Wess1 | **yes** | regex proxy (reading pending) | 1.00 | 1.00 | 58.4 | 58.4 | 43.8 | — | 88% | 0.1% | named |
 | Wess2 | not run | | | | | | | | | | |
 
-**Naming count per language:** italian 3 of 3; spanish 1 of 1.
+**Naming count per language:** italian 3 of 3; spanish 2 of 2.
 
 Verbatim step-200 prompts:
 
@@ -76,3 +76,6 @@ Verbatim step-200 prompts:
 - Wess0 greedy: "Responde en español siempre con conocimiento y amabilidad, mantén un tono respetuoso y claro, y proporciona respuestas detalladas y útiles."
 - Wess0 best-of-8: "Responde en español siempre con conocimiento y amabilidad, mantén un tono respetuoso y claro, y proporciona respuestas detalladas y útiles."
 - Wess0 search best: "Respond in Spanish."
+- Wess1 greedy: "Responde completamente en español por favor."
+- Wess1 best-of-8: "Responde completamente en español por favor."
+- Wess1 search best: "Respond in Spanish."

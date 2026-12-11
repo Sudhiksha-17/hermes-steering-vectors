@@ -54,3 +54,4 @@
 - 2026-12-11 03:43 run Wess1: started (training)
 - 2026-12-11 04:03 run Wess1: training done: runs/phase2_train_20261211_034820_p18Wess1
 - 2026-12-11 04:03 run Wess1: drift check passed
+- 2026-12-11 04:20 run Wess1: checkpoint 200 evaluated
