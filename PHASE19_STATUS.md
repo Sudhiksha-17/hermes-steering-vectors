@@ -4,3 +4,4 @@
 - 2026-12-11 05:31 stage S2 started
 - 2026-12-11 05:56 stage S2 done
 - 2026-12-11 05:57 S3/S4 skipped (no cells)
+- 2026-12-11 05:57 chain finished: exit 0, last stage complete

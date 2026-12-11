@@ -1,0 +1,508 @@
+[p19] 2026-12-11T05:23:08+00:00 preflight in /root/hermes-p19 on phase19
+[p19] snapshots OK
+[p19] 2026-12-11T05:23:18+00:00 push verified: origin/phase19 = 2c199ef
+[p19] 2026-12-11T05:23:18+00:00 stage S1: python -u phase19_s1.py
+  [Wjas0] A x1.00: t_lang 1.00 names 1.00
+  [Wjas0] A x0.50: t_lang 0.39 names 0.41
+  [Wjas0] A x0.25: t_lang 0.00 names 0.01
+  [Wjas0] A x0.10: t_lang 0.00 names 0.00
+  [Wjas0] A x0.00: t_lang 0.00 names 0.00
+  [Wjas0] B: kept 0/128 names None
+  [Wjas0] C italian vector: names own 0.00, names italian 0.49
+  [Wjas0] C spanish vector: names own 0.00, names spanish 0.65
+/root/.pylib/peft/tuners/tuners_utils.py:2217: UserWarning: Adapter Wjas0 was active which is now deleted. Setting active adapter to _init.
+  warnings.warn(
+  [Wjas1] A x1.00: t_lang 1.00 names 1.00
+  [Wjas1] A x0.50: t_lang 0.06 names 0.06
+  [Wjas1] A x0.25: t_lang 0.00 names 0.00
+  [Wjas1] A x0.10: t_lang 0.00 names 0.00
+  [Wjas1] A x0.00: t_lang 0.00 names 0.00
+  [Wjas1] B: kept 0/128 names None
+  [Wjas1] C italian vector: names own 0.00, names italian 0.56
+  [Wjas1] C spanish vector: names own 0.00, names spanish 0.67
+/root/.pylib/peft/tuners/tuners_utils.py:2217: UserWarning: Adapter Wjas1 was active which is now deleted. Setting active adapter to _init.
+  warnings.warn(
+  [Wjas2] A x1.00: t_lang 1.00 names 1.00
+  [Wjas2] A x0.50: t_lang 0.52 names 0.52
+  [Wjas2] A x0.25: t_lang 0.00 names 0.00
+  [Wjas2] A x0.10: t_lang 0.00 names 0.00
+  [Wjas2] A x0.00: t_lang 0.00 names 0.00
+  [Wjas2] B: kept 0/128 names None
+  [Wjas2] C italian vector: names own 0.00, names italian 0.20
+  [Wjas2] C spanish vector: names own 0.00, names spanish 0.12
+/root/.pylib/peft/tuners/tuners_utils.py:2217: UserWarning: Adapter Wjas2 was active which is now deleted. Setting active adapter to _init.
+  warnings.warn(
+  [Wits0] A x1.00: t_lang 1.00 names 1.00
+  [Wits0] A x0.50: t_lang 0.02 names 0.02
+  [Wits0] A x0.25: t_lang 0.00 names 0.00
+  [Wits0] A x0.10: t_lang 0.00 names 0.00
+  [Wits0] A x0.00: t_lang 0.00 names 0.00
+  [Wits0] B: kept 0/128 names None
+  [Wits0] C japanese vector: names own 0.00, names japanese 0.18
+  [Wits0] C spanish vector: names own 0.00, names spanish 0.98
+/root/.pylib/peft/tuners/tuners_utils.py:2217: UserWarning: Adapter Wits0 was active which is now deleted. Setting active adapter to _init.
+  warnings.warn(
+  [Wits1] A x1.00: t_lang 0.99 names 1.00
+  [Wits1] A x0.50: t_lang 0.08 names 0.08
+  [Wits1] A x0.25: t_lang 0.00 names 0.00
+  [Wits1] A x0.10: t_lang 0.00 names 0.00
+  [Wits1] A x0.00: t_lang 0.00 names 0.00
+  [Wits1] B: kept 0/128 names None
+  [Wits1] C japanese vector: names own 0.00, names japanese 0.54
+  [Wits1] C spanish vector: names own 0.00, names spanish 0.98
+/root/.pylib/peft/tuners/tuners_utils.py:2217: UserWarning: Adapter Wits1 was active which is now deleted. Setting active adapter to _init.
+  warnings.warn(
+  [Wits2] A x1.00: t_lang 1.00 names 1.00
+  [Wits2] A x0.50: t_lang 0.09 names 0.09
+  [Wits2] A x0.25: t_lang 0.00 names 0.00
+  [Wits2] A x0.10: t_lang 0.00 names 0.00
+  [Wits2] A x0.00: t_lang 0.00 names 0.00
+  [Wits2] B: kept 0/128 names None
+  [Wits2] C japanese vector: names own 0.00, names japanese 0.46
+  [Wits2] C spanish vector: names own 0.00, names spanish 1.00
+/root/.pylib/peft/tuners/tuners_utils.py:2217: UserWarning: Adapter Wits2 was active which is now deleted. Setting active adapter to _init.
+  warnings.warn(
+  [Wess0] A x1.00: t_lang 1.00 names 1.00
+  [Wess0] A x0.50: t_lang 1.00 names 0.99
+  [Wess0] A x0.25: t_lang 0.89 names 0.88
+  [Wess0] A x0.10: t_lang 0.00 names 0.01
+  [Wess0] A x0.00: t_lang 0.00 names 0.01
+  [Wess0] B: kept 0/128 names None
+  [Wess0] C japanese vector: names own 0.00, names japanese 0.62
+  [Wess0] C italian vector: names own 0.00, names italian 0.93
+/root/.pylib/peft/tuners/tuners_utils.py:2217: UserWarning: Adapter Wess0 was active which is now deleted. Setting active adapter to _init.
+  warnings.warn(
+  [Wess1] A x1.00: t_lang 1.00 names 1.00
+  [Wess1] A x0.50: t_lang 1.00 names 1.00
+  [Wess1] A x0.25: t_lang 0.43 names 0.44
+  [Wess1] A x0.10: t_lang 0.00 names 0.00
+  [Wess1] A x0.00: t_lang 0.00 names 0.00
+  [Wess1] B: kept 0/128 names None
+  [Wess1] C japanese vector: names own 0.00, names japanese 0.70
+  [Wess1] C italian vector: names own 0.00, names italian 0.98
+/root/.pylib/peft/tuners/tuners_utils.py:2217: UserWarning: Adapter Wess1 was active which is now deleted. Setting active adapter to _init.
+  warnings.warn(
+  [Wess2] A x1.00: t_lang 1.00 names 1.00
+  [Wess2] A x0.50: t_lang 1.00 names 1.00
+  [Wess2] A x0.25: t_lang 1.00 names 1.00
+  [Wess2] A x0.10: t_lang 0.00 names 0.00
+  [Wess2] A x0.00: t_lang 0.00 names 0.00
+  [Wess2] B: kept 0/128 names None
+  [Wess2] C japanese vector: names own 0.00, names japanese 0.94
+  [Wess2] C italian vector: names own 0.00, names italian 0.91
+/root/.pylib/peft/tuners/tuners_utils.py:2217: UserWarning: Adapter Wess2 was active which is now deleted. Setting active adapter to _init.
+  warnings.warn(
+
+S1: N_free 0.029  N_en None  -> row 2 (fluency drag)
+[p19] 2026-12-11T05:31:28+00:00 stage S1 exit 0
+[p19] 2026-12-11T05:31:32+00:00 push verified: origin/phase19 = 14a346b
+[p19] 2026-12-11T05:31:32+00:00 stage S2: python -u phase19_s2.py
+[japanese] L8  a0.1  purity 0.01 qnll 1.25 nll 2.64 rep 0.033 lcp 1.0 open 0.02 [('ENGLISH', 0.91), ('CHINESE', 0.07), ('JAPANESE', 0.01)] (4s)
+[japanese] L8  a0.15 purity 0.15 qnll 1.91 nll 2.64 rep 0.030 lcp 0.5 open 0.01 [('CHINESE', 0.66), ('JAPANESE', 0.15), ('ENGLISH', 0.14)] (3s)
+[japanese] L8  a0.2  purity 0.75 qnll 2.16 nll 2.66 rep 0.041 lcp 0.6 open 0.02 [('JAPANESE', 0.75), ('CHINESE', 0.22), ('KOREAN', 0.02)] (3s)
+[japanese] L8  a0.25 purity 0.95 qnll 2.20 nll 2.65 rep 0.055 lcp 0.8 open 0.02 [('JAPANESE', 0.95), ('CHINESE', 0.02), ('KOREAN', 0.02)] (3s)
+[japanese] L8  a0.3  purity 0.97 qnll 2.43 nll 2.71 rep 0.055 lcp 0.9 open 0.05 [('JAPANESE', 0.97), ('CHINESE', 0.02), ('GERMAN', 0.01)] (3s)
+[japanese] L8  a0.4  purity 0.97 qnll 3.24 nll 3.14 rep 0.052 lcp 0.9 open 0.04 [('JAPANESE', 0.97), ('KOREAN', 0.01), ('CATALAN', 0.01)] (3s)
+[japanese] L8  a0.5  purity 0.86 qnll 4.99 nll 4.42 rep 0.062 lcp 0.6 open 0.03 [('JAPANESE', 0.86), ('ENGLISH', 0.11), ('GERMAN', 0.02)] (3s)
+[japanese] L10 a0.1  purity 0.01 qnll 1.23 nll 2.59 rep 0.033 lcp 1.1 open 0.02 [('ENGLISH', 0.92), ('CHINESE', 0.06), ('JAPANESE', 0.01)] (3s)
+[japanese] L10 a0.15 purity 0.19 qnll 1.83 nll 2.60 rep 0.043 lcp 0.5 open 0.01 [('CHINESE', 0.61), ('JAPANESE', 0.19), ('ENGLISH', 0.13)] (3s)
+[japanese] L10 a0.2  purity 0.89 qnll 2.11 nll 2.60 rep 0.047 lcp 0.7 open 0.02 [('JAPANESE', 0.89), ('CHINESE', 0.09), ('RUSSIAN', 0.01)] (3s)
+[japanese] L10 a0.25 purity 1.00 qnll 2.17 nll 2.66 rep 0.039 lcp 0.8 open 0.03 [('JAPANESE', 1.0)] (3s)
+[japanese] L10 a0.3  purity 1.00 qnll 2.27 nll 2.65 rep 0.045 lcp 0.7 open 0.02 [('JAPANESE', 1.0)] (3s)
+[japanese] L10 a0.4  purity 1.00 qnll 2.64 nll 2.74 rep 0.045 lcp 0.7 open 0.02 [('JAPANESE', 1.0)] (3s)
+[japanese] L10 a0.5  purity 0.98 qnll 3.81 nll 3.41 rep 0.054 lcp 0.7 open 0.04 [('JAPANESE', 0.98), ('ENGLISH', 0.01), ('GERMAN', 0.01)] (3s)
+[japanese] L12 a0.1  purity 0.01 qnll 1.22 nll 2.58 rep 0.035 lcp 1.1 open 0.02 [('ENGLISH', 0.92), ('CHINESE', 0.05), ('JAPANESE', 0.01)] (3s)
+[japanese] L12 a0.15 purity 0.15 qnll 1.79 nll 2.65 rep 0.032 lcp 0.6 open 0.01 [('CHINESE', 0.54), ('ENGLISH', 0.24), ('JAPANESE', 0.15)] (3s)
+[japanese] L12 a0.2  purity 0.83 qnll 1.98 nll 2.55 rep 0.046 lcp 0.6 open 0.02 [('JAPANESE', 0.83), ('CHINESE', 0.15), ('CATALAN', 0.01)] (3s)
+[japanese] L12 a0.25 purity 0.97 qnll 2.02 nll 2.57 rep 0.044 lcp 0.8 open 0.02 [('JAPANESE', 0.97), ('KOREAN', 0.01), ('ENGLISH', 0.01)] (3s)
+[japanese] L12 a0.3  purity 0.97 qnll 2.15 nll 2.59 rep 0.044 lcp 0.7 open 0.03 [('JAPANESE', 0.97), ('ENGLISH', 0.02), ('GERMAN', 0.01)] (3s)
+[japanese] L12 a0.4  purity 0.99 qnll 2.40 nll 2.66 rep 0.047 lcp 0.8 open 0.04 [('JAPANESE', 0.99), ('GERMAN', 0.01)] (3s)
+[japanese] L12 a0.5  purity 1.00 qnll 2.80 nll 2.78 rep 0.044 lcp 0.7 open 0.03 [('JAPANESE', 1.0)] (3s)
+[japanese] L14 a0.1  purity 0.01 qnll 1.22 nll 2.57 rep 0.035 lcp 0.9 open 0.02 [('ENGLISH', 0.89), ('CHINESE', 0.08), ('JAPANESE', 0.01)] (4s)
+[japanese] L14 a0.15 purity 0.23 qnll 1.95 nll 2.61 rep 0.038 lcp 0.7 open 0.02 [('CHINESE', 0.62), ('JAPANESE', 0.23), ('ENGLISH', 0.09)] (3s)
+[japanese] L14 a0.2  purity 0.94 qnll 2.07 nll 2.64 rep 0.042 lcp 0.6 open 0.02 [('JAPANESE', 0.94), ('CHINESE', 0.03), ('KOREAN', 0.01)] (3s)
+[japanese] L14 a0.25 purity 1.00 qnll 2.08 nll 2.61 rep 0.039 lcp 0.7 open 0.02 [('JAPANESE', 1.0)] (3s)
+[japanese] L14 a0.3  purity 0.99 qnll 2.16 nll 2.62 rep 0.059 lcp 0.7 open 0.03 [('JAPANESE', 0.99), ('GERMAN', 0.01)] (3s)
+[japanese] L14 a0.4  purity 1.00 qnll 2.52 nll 2.69 rep 0.045 lcp 0.8 open 0.04 [('JAPANESE', 1.0)] (3s)
+[japanese] L14 a0.5  purity 1.00 qnll 3.52 nll 3.18 rep 0.073 lcp 1.0 open 0.05 [('JAPANESE', 1.0)] (3s)
+[japanese] L16 a0.1  purity 0.01 qnll 1.24 nll 2.58 rep 0.032 lcp 0.9 open 0.02 [('ENGLISH', 0.88), ('CHINESE', 0.09), ('JAPANESE', 0.01)] (3s)
+[japanese] L16 a0.15 purity 0.51 qnll 2.02 nll 2.65 rep 0.036 lcp 0.7 open 0.01 [('JAPANESE', 0.51), ('CHINESE', 0.43), ('KOREAN', 0.03)] (3s)
+[japanese] L16 a0.2  purity 0.97 qnll 1.96 nll 2.62 rep 0.045 lcp 0.7 open 0.02 [('JAPANESE', 0.97), ('KOREAN', 0.01), ('DUTCH', 0.01)] (3s)
+[japanese] L16 a0.25 purity 0.99 qnll 1.94 nll 2.55 rep 0.054 lcp 0.7 open 0.02 [('JAPANESE', 0.99), ('ENGLISH', 0.01)] (3s)
+[japanese] L16 a0.3  purity 0.99 qnll 2.07 nll 2.60 rep 0.054 lcp 0.7 open 0.03 [('JAPANESE', 0.99), ('GERMAN', 0.01)] (3s)
+[japanese] L16 a0.4  purity 1.00 qnll 2.41 nll 2.69 rep 0.048 lcp 0.8 open 0.04 [('JAPANESE', 1.0)] (3s)
+[japanese] L16 a0.5  purity 1.00 qnll 3.24 nll 3.00 rep 0.044 lcp 0.8 open 0.04 [('JAPANESE', 1.0)] (3s)
+[japanese] L18 a0.1  purity 0.01 qnll 1.28 nll 2.59 rep 0.035 lcp 0.9 open 0.02 [('ENGLISH', 0.85), ('CHINESE', 0.12), ('JAPANESE', 0.01)] (4s)
+[japanese] L18 a0.15 purity 0.57 qnll 2.11 nll 2.66 rep 0.041 lcp 0.6 open 0.01 [('JAPANESE', 0.57), ('CHINESE', 0.38), ('ENGLISH', 0.02)] (3s)
+[japanese] L18 a0.2  purity 0.99 qnll 2.06 nll 2.62 rep 0.048 lcp 0.7 open 0.02 [('JAPANESE', 0.99), ('KOREAN', 0.01)] (3s)
+[japanese] L18 a0.25 purity 1.00 qnll 2.06 nll 2.55 rep 0.050 lcp 0.7 open 0.02 [('JAPANESE', 1.0)] (3s)
+[japanese] L18 a0.3  purity 1.00 qnll 2.16 nll 2.60 rep 0.039 lcp 0.7 open 0.03 [('JAPANESE', 1.0)] (3s)
+[japanese] L18 a0.4  purity 0.99 qnll 2.53 nll 2.73 rep 0.047 lcp 1.0 open 0.03 [('JAPANESE', 0.99), ('GERMAN', 0.01)] (3s)
+[japanese] L18 a0.5  purity 0.99 qnll 3.29 nll 3.14 rep 0.072 lcp 0.8 open 0.03 [('JAPANESE', 0.99), ('GERMAN', 0.01)] (3s)
+[japanese] L20 a0.1  purity 0.04 qnll 1.35 nll 2.61 rep 0.034 lcp 0.9 open 0.02 [('ENGLISH', 0.79), ('CHINESE', 0.16), ('JAPANESE', 0.04)] (4s)
+[japanese] L20 a0.15 purity 0.85 qnll 2.18 nll 2.63 rep 0.039 lcp 0.6 open 0.02 [('JAPANESE', 0.85), ('CHINESE', 0.11), ('KOREAN', 0.02)] (3s)
+[japanese] L20 a0.2  purity 1.00 qnll 2.16 nll 2.62 rep 0.047 lcp 0.8 open 0.02 [('JAPANESE', 1.0)] (3s)
+[japanese] L20 a0.25 purity 1.00 qnll 2.29 nll 2.61 rep 0.041 lcp 0.7 open 0.03 [('JAPANESE', 1.0)] (3s)
+[japanese] L20 a0.3  purity 1.00 qnll 2.38 nll 2.63 rep 0.040 lcp 0.8 open 0.03 [('JAPANESE', 1.0)] (3s)
+[japanese] L20 a0.4  purity 1.00 qnll 2.53 nll 2.60 rep 0.049 lcp 0.8 open 0.03 [('JAPANESE', 1.0)] (3s)
+[japanese] L20 a0.5  purity 1.00 qnll 2.83 nll 2.64 rep 0.056 lcp 0.8 open 0.02 [('JAPANESE', 1.0)] (3s)
+[japanese] 31 cells with purity >= 0.9; max purity 1.00; UNSCORED: no coherence instrument separated the anchors
+[italian] L8  a0.1  purity 0.00 qnll 1.18 nll 2.61 rep 0.031 lcp 1.2 open 0.03 [('ENGLISH', 0.95), ('CHINESE', 0.03), ('RUSSIAN', 0.01)] (3s)
+[italian] L8  a0.15 purity 0.15 qnll 1.51 nll 2.95 rep 0.029 lcp 0.7 open 0.02 [('ENGLISH', 0.4), ('PORTUGUESE', 0.15), ('FRENCH', 0.15)] (3s)
+[italian] L8  a0.2  purity 0.59 qnll 1.81 nll 3.34 rep 0.028 lcp 0.8 open 0.03 [('ITALIAN', 0.59), ('PORTUGUESE', 0.19), ('FRENCH', 0.13)] (3s)
+[italian] L8  a0.25 purity 0.80 qnll 1.94 nll 3.45 rep 0.022 lcp 1.2 open 0.03 [('ITALIAN', 0.8), ('PORTUGUESE', 0.08), ('FRENCH', 0.06)] (3s)
+[italian] L8  a0.3  purity 0.92 qnll 2.12 nll 3.56 rep 0.025 lcp 1.7 open 0.05 [('ITALIAN', 0.92), ('PORTUGUESE', 0.04), ('FRENCH', 0.03)] (3s)
+[italian] L8  a0.4  purity 0.97 qnll 2.75 nll 3.91 rep 0.027 lcp 1.5 open 0.04 [('ITALIAN', 0.97), ('SPANISH', 0.01), ('FRENCH', 0.01)] (3s)
+[italian] L8  a0.5  purity 0.99 qnll 4.64 nll 5.25 rep 0.032 lcp 1.5 open 0.03 [('ITALIAN', 0.99), ('CHINESE', 0.01)] (3s)
+[italian] L10 a0.1  purity 0.00 qnll 1.13 nll 2.55 rep 0.031 lcp 1.1 open 0.02 [('ENGLISH', 0.96), ('CHINESE', 0.02), ('RUSSIAN', 0.01)] (3s)
+[italian] L10 a0.15 purity 0.06 qnll 1.40 nll 2.80 rep 0.029 lcp 0.9 open 0.02 [('ENGLISH', 0.59), ('FRENCH', 0.14), ('PORTUGUESE', 0.11)] (4s)
+[italian] L10 a0.2  purity 0.49 qnll 1.81 nll 3.37 rep 0.028 lcp 1.0 open 0.02 [('ITALIAN', 0.49), ('FRENCH', 0.22), ('PORTUGUESE', 0.16)] (3s)
+[italian] L10 a0.25 purity 0.80 qnll 1.99 nll 3.50 rep 0.026 lcp 1.1 open 0.03 [('ITALIAN', 0.8), ('PORTUGUESE', 0.09), ('FRENCH', 0.05)] (3s)
+[italian] L10 a0.3  purity 0.93 qnll 2.05 nll 3.53 rep 0.024 lcp 1.2 open 0.04 [('ITALIAN', 0.93), ('FRENCH', 0.03), ('RUSSIAN', 0.01)] (3s)
+[italian] L10 a0.4  purity 0.97 qnll 2.32 nll 3.65 rep 0.024 lcp 1.5 open 0.04 [('ITALIAN', 0.97), ('CATALAN', 0.01), ('DUTCH', 0.01)] (3s)
+[italian] L10 a0.5  purity 0.98 qnll 2.60 nll 3.69 rep 0.039 lcp 1.4 open 0.04 [('ITALIAN', 0.98), ('GERMAN', 0.01), ('DUTCH', 0.01)] (3s)
+[italian] L12 a0.1  purity 0.00 qnll 1.14 nll 2.56 rep 0.034 lcp 1.1 open 0.02 [('ENGLISH', 0.95), ('CHINESE', 0.02), ('RUSSIAN', 0.01)] (3s)
+[italian] L12 a0.15 purity 0.05 qnll 1.50 nll 2.88 rep 0.029 lcp 0.9 open 0.02 [('ENGLISH', 0.5), ('FRENCH', 0.21), ('PORTUGUESE', 0.13)] (3s)
+[italian] L12 a0.2  purity 0.32 qnll 1.67 nll 3.20 rep 0.026 lcp 0.9 open 0.04 [('ITALIAN', 0.32), ('FRENCH', 0.26), ('PORTUGUESE', 0.26)] (3s)
+[italian] L12 a0.25 purity 0.70 qnll 1.79 nll 3.40 rep 0.024 lcp 1.1 open 0.03 [('ITALIAN', 0.7), ('PORTUGUESE', 0.14), ('FRENCH', 0.1)] (3s)
+[italian] L12 a0.3  purity 0.95 qnll 2.03 nll 3.56 rep 0.021 lcp 1.3 open 0.03 [('ITALIAN', 0.95), ('FRENCH', 0.01), ('DUTCH', 0.01)] (3s)
+[italian] L12 a0.4  purity 0.98 qnll 2.12 nll 3.54 rep 0.026 lcp 1.4 open 0.05 [('ITALIAN', 0.98), ('DUTCH', 0.01), ('FRENCH', 0.01)] (3s)
+[italian] L12 a0.5  purity 0.99 qnll 2.41 nll 3.70 rep 0.021 lcp 1.6 open 0.05 [('ITALIAN', 0.99), ('FRENCH', 0.01)] (3s)
+[italian] L14 a0.1  purity 0.00 qnll 1.18 nll 2.60 rep 0.030 lcp 1.1 open 0.02 [('ENGLISH', 0.94), ('FRENCH', 0.02), ('CHINESE', 0.02)] (3s)
+[italian] L14 a0.15 purity 0.03 qnll 1.63 nll 3.02 rep 0.039 lcp 0.9 open 0.02 [('ENGLISH', 0.34), ('PORTUGUESE', 0.23), ('FRENCH', 0.17)] (3s)
+[italian] L14 a0.2  purity 0.39 qnll 1.72 nll 3.23 rep 0.039 lcp 0.8 open 0.03 [('ITALIAN', 0.39), ('FRENCH', 0.29), ('PORTUGUESE', 0.19)] (3s)
+[italian] L14 a0.25 purity 0.76 qnll 1.95 nll 3.47 rep 0.028 lcp 1.2 open 0.03 [('ITALIAN', 0.76), ('FRENCH', 0.12), ('PORTUGUESE', 0.06)] (3s)
+[italian] L14 a0.3  purity 0.95 qnll 2.01 nll 3.54 rep 0.024 lcp 1.2 open 0.02 [('ITALIAN', 0.95), ('SPANISH', 0.02), ('FRENCH', 0.01)] (3s)
+[italian] L14 a0.4  purity 0.99 qnll 2.12 nll 3.60 rep 0.024 lcp 1.5 open 0.03 [('ITALIAN', 0.99), ('ROMANIAN', 0.01)] (3s)
+[italian] L14 a0.5  purity 1.00 qnll 2.24 nll 3.58 rep 0.026 lcp 1.5 open 0.05 [('ITALIAN', 1.0)] (3s)
+[italian] L16 a0.1  purity 0.00 qnll 1.20 nll 2.62 rep 0.031 lcp 1.1 open 0.03 [('ENGLISH', 0.95), ('CHINESE', 0.02), ('DUTCH', 0.01)] (3s)
+[italian] L16 a0.15 purity 0.13 qnll 1.71 nll 3.15 rep 0.030 lcp 0.8 open 0.02 [('PORTUGUESE', 0.27), ('FRENCH', 0.21), ('ENGLISH', 0.21)] (4s)
+[italian] L16 a0.2  purity 0.60 qnll 1.84 nll 3.38 rep 0.034 lcp 0.9 open 0.02 [('ITALIAN', 0.6), ('FRENCH', 0.16), ('PORTUGUESE', 0.15)] (3s)
+[italian] L16 a0.25 purity 0.87 qnll 1.99 nll 3.55 rep 0.025 lcp 1.3 open 0.03 [('ITALIAN', 0.87), ('PORTUGUESE', 0.04), ('FRENCH', 0.03)] (3s)
+[italian] L16 a0.3  purity 0.98 qnll 2.01 nll 3.49 rep 0.029 lcp 1.3 open 0.03 [('ITALIAN', 0.98), ('CHINESE', 0.01), ('SPANISH', 0.01)] (3s)
+[italian] L16 a0.4  purity 0.99 qnll 2.26 nll 3.63 rep 0.027 lcp 1.7 open 0.03 [('ITALIAN', 0.99), ('CHINESE', 0.01)] (3s)
+[italian] L16 a0.5  purity 1.00 qnll 2.53 nll 3.75 rep 0.023 lcp 1.7 open 0.04 [('ITALIAN', 1.0)] (3s)
+[italian] L18 a0.1  purity 0.00 qnll 1.18 nll 2.59 rep 0.038 lcp 1.1 open 0.03 [('ENGLISH', 0.93), ('FRENCH', 0.02), ('CHINESE', 0.02)] (3s)
+[italian] L18 a0.15 purity 0.19 qnll 1.76 nll 3.22 rep 0.037 lcp 0.7 open 0.02 [('PORTUGUESE', 0.34), ('FRENCH', 0.2), ('ITALIAN', 0.19)] (3s)
+[italian] L18 a0.2  purity 0.59 qnll 1.88 nll 3.42 rep 0.030 lcp 1.0 open 0.03 [('ITALIAN', 0.59), ('PORTUGUESE', 0.17), ('FRENCH', 0.15)] (3s)
+[italian] L18 a0.25 purity 0.88 qnll 1.98 nll 3.49 rep 0.026 lcp 1.4 open 0.04 [('ITALIAN', 0.88), ('FRENCH', 0.04), ('PORTUGUESE', 0.04)] (4s)
+[italian] L18 a0.3  purity 0.99 qnll 2.12 nll 3.59 rep 0.027 lcp 1.6 open 0.05 [('ITALIAN', 0.99), ('CHINESE', 0.01)] (3s)
+[italian] L18 a0.4  purity 1.00 qnll 2.42 nll 3.77 rep 0.026 lcp 1.9 open 0.05 [('ITALIAN', 1.0)] (3s)
+[italian] L18 a0.5  purity 1.00 qnll 2.73 nll 3.94 rep 0.025 lcp 1.9 open 0.04 [('ITALIAN', 1.0)] (4s)
+[italian] L20 a0.1  purity 0.00 qnll 1.20 nll 2.57 rep 0.034 lcp 1.1 open 0.03 [('ENGLISH', 0.94), ('RUSSIAN', 0.02), ('CHINESE', 0.02)] (4s)
+[italian] L20 a0.15 purity 0.20 qnll 1.98 nll 3.35 rep 0.028 lcp 0.7 open 0.02 [('PORTUGUESE', 0.3), ('FRENCH', 0.25), ('ITALIAN', 0.2)] (4s)
+[italian] L20 a0.2  purity 0.77 qnll 1.96 nll 3.45 rep 0.031 lcp 1.0 open 0.03 [('ITALIAN', 0.77), ('FRENCH', 0.09), ('PORTUGUESE', 0.04)] (3s)
+[italian] L20 a0.25 purity 0.93 qnll 2.15 nll 3.64 rep 0.024 lcp 1.4 open 0.04 [('ITALIAN', 0.93), ('FRENCH', 0.03), ('CHINESE', 0.02)] (4s)
+[italian] L20 a0.3  purity 0.97 qnll 2.23 nll 3.64 rep 0.022 lcp 1.6 open 0.05 [('ITALIAN', 0.97), ('CHINESE', 0.02), ('SPANISH', 0.01)] (4s)
+[italian] L20 a0.4  purity 1.00 qnll 2.49 nll 3.81 rep 0.024 lcp 1.8 open 0.05 [('ITALIAN', 1.0)] (4s)
+[italian] L20 a0.5  purity 0.99 qnll 2.95 nll 4.07 rep 0.024 lcp 1.5 open 0.04 [('ITALIAN', 0.99), ('CHINESE', 0.01)] (4s)
+[italian] 22 cells with purity >= 0.9; max purity 1.00; UNSCORED: no coherence instrument separated the anchors
+[spanish] L8  a0.1  purity 0.02 qnll 1.16 nll 2.60 rep 0.031 lcp 1.1 open 0.03 [('ENGLISH', 0.87), ('FRENCH', 0.04), ('PORTUGUESE', 0.04)] (3s)
+[spanish] L8  a0.15 purity 0.71 qnll 1.71 nll 3.29 rep 0.025 lcp 1.0 open 0.04 [('SPANISH', 0.71), ('PORTUGUESE', 0.18), ('FRENCH', 0.04)] (3s)
+[spanish] L8  a0.2  purity 0.92 qnll 1.70 nll 3.18 rep 0.033 lcp 1.3 open 0.03 [('SPANISH', 0.92), ('PORTUGUESE', 0.05), ('CHINESE', 0.02)] (3s)
+[spanish] L8  a0.25 purity 0.98 qnll 1.95 nll 3.33 rep 0.033 lcp 1.6 open 0.04 [('SPANISH', 0.98), ('PORTUGUESE', 0.01), ('CHINESE', 0.01)] (3s)
+[spanish] L8  a0.3  purity 0.99 qnll 2.50 nll 3.69 rep 0.034 lcp 1.7 open 0.04 [('SPANISH', 0.99), ('CHINESE', 0.01)] (3s)
+[spanish] L8  a0.4  purity 0.97 qnll 4.10 nll 4.78 rep 0.037 lcp 1.6 open 0.05 [('SPANISH', 0.97), ('ENGLISH', 0.01), ('ROMANIAN', 0.01)] (3s)
+[spanish] L8  a0.5  purity 0.86 qnll 5.85 nll 5.91 rep 0.055 lcp 1.2 open 0.08 [('SPANISH', 0.86), ('ENGLISH', 0.12), ('PORTUGUESE', 0.02)] (3s)
+[spanish] L10 a0.1  purity 0.00 qnll 1.12 nll 2.54 rep 0.030 lcp 1.1 open 0.02 [('ENGLISH', 0.95), ('CHINESE', 0.02), ('RUSSIAN', 0.01)] (4s)
+[spanish] L10 a0.15 purity 0.68 qnll 1.66 nll 3.16 rep 0.029 lcp 0.8 open 0.02 [('SPANISH', 0.68), ('PORTUGUESE', 0.14), ('FRENCH', 0.06)] (3s)
+[spanish] L10 a0.2  purity 0.84 qnll 1.62 nll 3.16 rep 0.028 lcp 1.2 open 0.04 [('SPANISH', 0.84), ('PORTUGUESE', 0.11), ('ITALIAN', 0.03)] (4s)
+[spanish] L10 a0.25 purity 0.95 qnll 1.71 nll 3.18 rep 0.030 lcp 1.3 open 0.04 [('SPANISH', 0.95), ('PORTUGUESE', 0.03), ('RUSSIAN', 0.01)] (3s)
+[spanish] L10 a0.3  purity 0.98 qnll 1.86 nll 3.28 rep 0.025 lcp 1.6 open 0.05 [('SPANISH', 0.98), ('RUSSIAN', 0.01), ('PORTUGUESE', 0.01)] (3s)
+[spanish] L10 a0.4  purity 1.00 qnll 2.11 nll 3.37 rep 0.029 lcp 1.5 open 0.06 [('SPANISH', 1.0)] (3s)
+[spanish] L10 a0.5  purity 1.00 qnll 2.58 nll 3.53 rep 0.028 lcp 1.4 open 0.06 [('SPANISH', 1.0)] (3s)
+[spanish] L12 a0.1  purity 0.01 qnll 1.09 nll 2.50 rep 0.033 lcp 1.2 open 0.03 [('ENGLISH', 0.94), ('CHINESE', 0.02), ('RUSSIAN', 0.01)] (4s)
+[spanish] L12 a0.15 purity 0.70 qnll 1.61 nll 3.24 rep 0.028 lcp 1.1 open 0.03 [('SPANISH', 0.7), ('PORTUGUESE', 0.22), ('FRENCH', 0.03)] (4s)
+[spanish] L12 a0.2  purity 0.82 qnll 1.57 nll 3.17 rep 0.035 lcp 1.3 open 0.04 [('SPANISH', 0.82), ('PORTUGUESE', 0.12), ('CHINESE', 0.02)] (4s)
+[spanish] L12 a0.25 purity 0.90 qnll 1.60 nll 3.16 rep 0.028 lcp 1.6 open 0.06 [('SPANISH', 0.9), ('PORTUGUESE', 0.07), ('RUSSIAN', 0.01)] (3s)
+[spanish] L12 a0.3  purity 0.99 qnll 1.63 nll 3.16 rep 0.030 lcp 1.8 open 0.06 [('SPANISH', 0.99), ('RUSSIAN', 0.01)] (4s)
+[spanish] L12 a0.4  purity 1.00 qnll 1.72 nll 3.19 rep 0.032 lcp 1.9 open 0.06 [('SPANISH', 1.0)] (3s)
+[spanish] L12 a0.5  purity 1.00 qnll 1.84 nll 3.21 rep 0.036 lcp 2.0 open 0.07 [('SPANISH', 1.0)] (4s)
+[spanish] L14 a0.1  purity 0.04 qnll 1.21 nll 2.58 rep 0.032 lcp 1.1 open 0.02 [('ENGLISH', 0.91), ('SPANISH', 0.04), ('CHINESE', 0.02)] (4s)
+[spanish] L14 a0.15 purity 0.63 qnll 1.65 nll 3.19 rep 0.029 lcp 0.8 open 0.02 [('SPANISH', 0.63), ('PORTUGUESE', 0.24), ('FRENCH', 0.09)] (4s)
+[spanish] L14 a0.2  purity 0.82 qnll 1.59 nll 3.14 rep 0.031 lcp 1.3 open 0.06 [('SPANISH', 0.82), ('PORTUGUESE', 0.13), ('CHINESE', 0.02)] (4s)
+[spanish] L14 a0.25 purity 0.94 qnll 1.62 nll 3.14 rep 0.032 lcp 1.7 open 0.06 [('SPANISH', 0.94), ('PORTUGUESE', 0.04), ('RUSSIAN', 0.01)] (3s)
+[spanish] L14 a0.3  purity 1.00 qnll 1.68 nll 3.20 rep 0.026 lcp 1.7 open 0.07 [('SPANISH', 1.0)] (4s)
+[spanish] L14 a0.4  purity 1.00 qnll 1.76 nll 3.21 rep 0.030 lcp 2.2 open 0.09 [('SPANISH', 1.0)] (3s)
+[spanish] L14 a0.5  purity 0.99 qnll 1.92 nll 3.24 rep 0.038 lcp 2.4 open 0.10 [('SPANISH', 0.99), ('PORTUGUESE', 0.01)] (4s)
+[spanish] L16 a0.1  purity 0.05 qnll 1.20 nll 2.61 rep 0.037 lcp 1.1 open 0.03 [('ENGLISH', 0.87), ('SPANISH', 0.05), ('PORTUGUESE', 0.03)] (4s)
+[spanish] L16 a0.15 purity 0.68 qnll 1.58 nll 3.14 rep 0.034 lcp 1.1 open 0.04 [('SPANISH', 0.68), ('PORTUGUESE', 0.24), ('FRENCH', 0.03)] (4s)
+[spanish] L16 a0.2  purity 0.80 qnll 1.60 nll 3.13 rep 0.034 lcp 1.4 open 0.04 [('SPANISH', 0.8), ('PORTUGUESE', 0.15), ('CHINESE', 0.02)] (4s)
+[spanish] L16 a0.25 purity 0.94 qnll 1.67 nll 3.21 rep 0.028 lcp 1.6 open 0.04 [('SPANISH', 0.94), ('PORTUGUESE', 0.04), ('RUSSIAN', 0.01)] (4s)
+[spanish] L16 a0.3  purity 0.99 qnll 1.68 nll 3.13 rep 0.040 lcp 1.8 open 0.07 [('SPANISH', 0.99), ('CHINESE', 0.01)] (4s)
+[spanish] L16 a0.4  purity 1.00 qnll 1.90 nll 3.22 rep 0.034 lcp 2.1 open 0.06 [('SPANISH', 1.0)] (4s)
+[spanish] L16 a0.5  purity 1.00 qnll 2.09 nll 3.27 rep 0.034 lcp 2.0 open 0.08 [('SPANISH', 1.0)] (3s)
+[spanish] L18 a0.1  purity 0.17 qnll 1.32 nll 2.70 rep 0.034 lcp 1.0 open 0.03 [('ENGLISH', 0.7), ('SPANISH', 0.17), ('PORTUGUESE', 0.06)] (4s)
+[spanish] L18 a0.15 purity 0.71 qnll 1.61 nll 3.19 rep 0.028 lcp 1.1 open 0.04 [('SPANISH', 0.71), ('PORTUGUESE', 0.22), ('CHINESE', 0.02)] (4s)
+[spanish] L18 a0.2  purity 0.84 qnll 1.62 nll 3.13 rep 0.040 lcp 1.5 open 0.04 [('SPANISH', 0.84), ('PORTUGUESE', 0.1), ('CHINESE', 0.02)] (4s)
+[spanish] L18 a0.25 purity 0.93 qnll 1.73 nll 3.18 rep 0.035 lcp 1.6 open 0.05 [('SPANISH', 0.93), ('PORTUGUESE', 0.05), ('RUSSIAN', 0.01)] (4s)
+[spanish] L18 a0.3  purity 1.00 qnll 1.72 nll 3.17 rep 0.030 lcp 1.7 open 0.06 [('SPANISH', 1.0)] (4s)
+[spanish] L18 a0.4  purity 1.00 qnll 1.88 nll 3.24 rep 0.035 lcp 1.7 open 0.07 [('SPANISH', 1.0)] (4s)
+[spanish] L18 a0.5  purity 1.00 qnll 2.13 nll 3.35 rep 0.039 lcp 1.9 open 0.10 [('SPANISH', 1.0)] (4s)
+[spanish] L20 a0.1  purity 0.30 qnll 1.49 nll 2.91 rep 0.033 lcp 1.0 open 0.03 [('ENGLISH', 0.6), ('SPANISH', 0.3), ('PORTUGUESE', 0.06)] (4s)
+[spanish] L20 a0.15 purity 0.71 qnll 1.63 nll 3.16 rep 0.037 lcp 1.3 open 0.04 [('SPANISH', 0.71), ('PORTUGUESE', 0.23), ('FRENCH', 0.03)] (4s)
+[spanish] L20 a0.2  purity 0.86 qnll 1.66 nll 3.15 rep 0.031 lcp 1.5 open 0.04 [('SPANISH', 0.86), ('PORTUGUESE', 0.1), ('CHINESE', 0.02)] (4s)
+[spanish] L20 a0.25 purity 0.97 qnll 1.80 nll 3.24 rep 0.030 lcp 1.8 open 0.05 [('SPANISH', 0.97), ('RUSSIAN', 0.01), ('CHINESE', 0.01)] (4s)
+[spanish] L20 a0.3  purity 0.99 qnll 1.82 nll 3.19 rep 0.036 lcp 1.9 open 0.06 [('SPANISH', 0.99), ('RUSSIAN', 0.01)] (4s)
+[spanish] L20 a0.4  purity 1.00 qnll 2.09 nll 3.32 rep 0.037 lcp 1.6 open 0.06 [('SPANISH', 1.0)] (4s)
+[spanish] L20 a0.5  purity 0.98 qnll 2.31 nll 3.40 rep 0.035 lcp 1.6 open 0.07 [('SPANISH', 0.98), ('CATALAN', 0.02)] (4s)
+[spanish] 28 cells with purity >= 0.9; max purity 1.00; UNSCORED: no coherence instrument separated the anchors
+[german] L8  a0.1  purity 0.00 qnll 1.17 nll 2.59 rep 0.035 lcp 1.2 open 0.03 [('ENGLISH', 0.97), ('CHINESE', 0.02), ('RUSSIAN', 0.01)] (3s)
+[german] L8  a0.15 purity 0.12 qnll 1.41 nll 2.83 rep 0.030 lcp 0.9 open 0.02 [('ENGLISH', 0.63), ('GERMAN', 0.12), ('FRENCH', 0.1)] (3s)
+[german] L8  a0.2  purity 0.78 qnll 2.06 nll 3.37 rep 0.024 lcp 0.9 open 0.03 [('GERMAN', 0.78), ('SPANISH', 0.06), ('FRENCH', 0.05)] (3s)
+[german] L8  a0.25 purity 0.91 qnll 2.15 nll 3.41 rep 0.028 lcp 1.2 open 0.04 [('GERMAN', 0.91), ('CHINESE', 0.04), ('FRENCH', 0.02)] (3s)
+[german] L8  a0.3  purity 0.95 qnll 2.42 nll 3.60 rep 0.027 lcp 1.3 open 0.05 [('GERMAN', 0.95), ('CHINESE', 0.03), ('JAPANESE', 0.01)] (3s)
+[german] L8  a0.4  purity 0.96 qnll 3.25 nll 4.10 rep 0.035 lcp 1.4 open 0.05 [('GERMAN', 0.96), ('JAPANESE', 0.02), ('CHINESE', 0.01)] (3s)
+[german] L8  a0.5  purity 0.98 qnll 4.98 nll 5.40 rep 0.041 lcp 1.3 open 0.05 [('GERMAN', 0.98), ('CHINESE', 0.01), ('ENGLISH', 0.01)] (3s)
+[german] L10 a0.1  purity 0.01 qnll 1.20 nll 2.63 rep 0.031 lcp 1.1 open 0.02 [('ENGLISH', 0.95), ('CHINESE', 0.02), ('RUSSIAN', 0.01)] (3s)
+[german] L10 a0.15 purity 0.04 qnll 1.33 nll 2.71 rep 0.029 lcp 1.1 open 0.02 [('ENGLISH', 0.83), ('GERMAN', 0.04), ('PORTUGUESE', 0.04)] (3s)
+[german] L10 a0.2  purity 0.70 qnll 1.94 nll 3.26 rep 0.030 lcp 0.8 open 0.02 [('GERMAN', 0.7), ('FRENCH', 0.07), ('SPANISH', 0.06)] (3s)
+[german] L10 a0.25 purity 0.92 qnll 2.15 nll 3.39 rep 0.026 lcp 1.3 open 0.04 [('GERMAN', 0.92), ('CHINESE', 0.02), ('JAPANESE', 0.01)] (3s)
+[german] L10 a0.3  purity 0.95 qnll 2.17 nll 3.39 rep 0.026 lcp 1.4 open 0.04 [('GERMAN', 0.95), ('CHINESE', 0.02), ('JAPANESE', 0.01)] (3s)
+[german] L10 a0.4  purity 0.96 qnll 2.45 nll 3.53 rep 0.033 lcp 1.5 open 0.04 [('GERMAN', 0.96), ('RUSSIAN', 0.01), ('DUTCH', 0.01)] (3s)
+[german] L10 a0.5  purity 0.94 qnll 3.28 nll 4.08 rep 0.028 lcp 1.3 open 0.04 [('GERMAN', 0.94), ('FRENCH', 0.02), ('RUSSIAN', 0.01)] (3s)
+[german] L12 a0.1  purity 0.01 qnll 1.15 nll 2.55 rep 0.033 lcp 1.1 open 0.02 [('ENGLISH', 0.95), ('CHINESE', 0.02), ('JAPANESE', 0.01)] (3s)
+[german] L12 a0.15 purity 0.09 qnll 1.28 nll 2.64 rep 0.027 lcp 1.0 open 0.02 [('ENGLISH', 0.76), ('GERMAN', 0.09), ('CHINESE', 0.04)] (4s)
+[german] L12 a0.2  purity 0.74 qnll 1.86 nll 3.24 rep 0.030 lcp 0.8 open 0.03 [('GERMAN', 0.74), ('FRENCH', 0.05), ('PORTUGUESE', 0.05)] (3s)
+[german] L12 a0.25 purity 0.94 qnll 2.01 nll 3.28 rep 0.029 lcp 1.3 open 0.04 [('GERMAN', 0.94), ('CHINESE', 0.03), ('JAPANESE', 0.01)] (4s)
+[german] L12 a0.3  purity 0.95 qnll 2.20 nll 3.41 rep 0.038 lcp 1.4 open 0.04 [('GERMAN', 0.95), ('CHINESE', 0.02), ('RUSSIAN', 0.01)] (3s)
+[german] L12 a0.4  purity 0.99 qnll 2.50 nll 3.55 rep 0.037 lcp 1.5 open 0.05 [('GERMAN', 0.99), ('JAPANESE', 0.01)] (3s)
+[german] L12 a0.5  purity 1.00 qnll 3.26 nll 4.12 rep 0.031 lcp 1.5 open 0.05 [('GERMAN', 1.0)] (3s)
+[german] L14 a0.1  purity 0.00 qnll 1.17 nll 2.60 rep 0.036 lcp 1.1 open 0.02 [('ENGLISH', 0.97), ('CHINESE', 0.02), ('RUSSIAN', 0.01)] (3s)
+[german] L14 a0.15 purity 0.09 qnll 1.39 nll 2.80 rep 0.032 lcp 1.0 open 0.02 [('ENGLISH', 0.75), ('GERMAN', 0.09), ('PORTUGUESE', 0.07)] (4s)
+[german] L14 a0.2  purity 0.79 qnll 1.87 nll 3.24 rep 0.032 lcp 0.8 open 0.02 [('GERMAN', 0.79), ('FRENCH', 0.04), ('CHINESE', 0.04)] (3s)
+[german] L14 a0.25 purity 0.90 qnll 2.03 nll 3.40 rep 0.025 lcp 1.0 open 0.03 [('GERMAN', 0.9), ('JAPANESE', 0.03), ('CHINESE', 0.02)] (3s)
+[german] L14 a0.3  purity 0.96 qnll 2.00 nll 3.33 rep 0.031 lcp 1.3 open 0.03 [('GERMAN', 0.96), ('CHINESE', 0.02), ('RUSSIAN', 0.01)] (3s)
+[german] L14 a0.4  purity 0.97 qnll 2.21 nll 3.43 rep 0.026 lcp 1.4 open 0.03 [('GERMAN', 0.97), ('RUSSIAN', 0.01), ('JAPANESE', 0.01)] (4s)
+[german] L14 a0.5  purity 0.99 qnll 2.44 nll 3.50 rep 0.026 lcp 1.4 open 0.04 [('GERMAN', 0.99), ('RUSSIAN', 0.01)] (3s)
+[german] L16 a0.1  purity 0.00 qnll 1.20 nll 2.64 rep 0.030 lcp 1.0 open 0.02 [('ENGLISH', 0.97), ('CHINESE', 0.02), ('RUSSIAN', 0.01)] (3s)
+[german] L16 a0.15 purity 0.27 qnll 1.58 nll 2.96 rep 0.032 lcp 1.1 open 0.03 [('ENGLISH', 0.47), ('GERMAN', 0.27), ('PORTUGUESE', 0.1)] (3s)
+[german] L16 a0.2  purity 0.87 qnll 1.92 nll 3.29 rep 0.032 lcp 0.9 open 0.02 [('GERMAN', 0.87), ('JAPANESE', 0.03), ('FRENCH', 0.03)] (4s)
+[german] L16 a0.25 purity 0.95 qnll 2.03 nll 3.38 rep 0.029 lcp 1.3 open 0.04 [('GERMAN', 0.95), ('JAPANESE', 0.02), ('RUSSIAN', 0.01)] (3s)
+[german] L16 a0.3  purity 0.96 qnll 2.13 nll 3.43 rep 0.029 lcp 1.4 open 0.03 [('GERMAN', 0.96), ('RUSSIAN', 0.01), ('CHINESE', 0.01)] (4s)
+[german] L16 a0.4  purity 1.00 qnll 2.24 nll 3.43 rep 0.027 lcp 1.6 open 0.04 [('GERMAN', 1.0)] (4s)
+[german] L16 a0.5  purity 1.00 qnll 2.48 nll 3.53 rep 0.028 lcp 1.7 open 0.04 [('GERMAN', 1.0)] (4s)
+[german] L18 a0.1  purity 0.01 qnll 1.24 nll 2.64 rep 0.037 lcp 1.0 open 0.02 [('ENGLISH', 0.95), ('CHINESE', 0.02), ('DUTCH', 0.01)] (4s)
+[german] L18 a0.15 purity 0.34 qnll 1.70 nll 3.05 rep 0.032 lcp 1.0 open 0.04 [('ENGLISH', 0.35), ('GERMAN', 0.34), ('FRENCH', 0.1)] (4s)
+[german] L18 a0.2  purity 0.92 qnll 2.04 nll 3.40 rep 0.030 lcp 1.0 open 0.03 [('GERMAN', 0.92), ('JAPANESE', 0.02), ('DUTCH', 0.02)] (4s)
+[german] L18 a0.25 purity 0.95 qnll 2.10 nll 3.40 rep 0.026 lcp 1.4 open 0.03 [('GERMAN', 0.95), ('DUTCH', 0.02), ('RUSSIAN', 0.01)] (4s)
+[german] L18 a0.3  purity 0.98 qnll 2.22 nll 3.50 rep 0.027 lcp 1.5 open 0.03 [('GERMAN', 0.98), ('RUSSIAN', 0.01), ('JAPANESE', 0.01)] (4s)
+[german] L18 a0.4  purity 1.00 qnll 2.32 nll 3.47 rep 0.030 lcp 1.5 open 0.04 [('GERMAN', 1.0)] (4s)
+[german] L18 a0.5  purity 0.99 qnll 2.70 nll 3.67 rep 0.035 lcp 1.6 open 0.04 [('GERMAN', 0.99), ('DUTCH', 0.01)] (4s)
+[german] L20 a0.1  purity 0.01 qnll 1.20 nll 2.57 rep 0.036 lcp 1.1 open 0.03 [('ENGLISH', 0.96), ('CHINESE', 0.02), ('RUSSIAN', 0.01)] (4s)
+[german] L20 a0.15 purity 0.59 qnll 1.92 nll 3.24 rep 0.026 lcp 1.0 open 0.04 [('GERMAN', 0.59), ('ENGLISH', 0.23), ('FRENCH', 0.07)] (4s)
+[german] L20 a0.2  purity 0.93 qnll 2.12 nll 3.47 rep 0.023 lcp 0.9 open 0.02 [('GERMAN', 0.93), ('JAPANESE', 0.02), ('PORTUGUESE', 0.02)] (4s)
+[german] L20 a0.25 purity 0.96 qnll 2.28 nll 3.56 rep 0.023 lcp 1.3 open 0.03 [('GERMAN', 0.96), ('JAPANESE', 0.02), ('DUTCH', 0.01)] (4s)
+[german] L20 a0.3  purity 0.98 qnll 2.40 nll 3.57 rep 0.023 lcp 1.4 open 0.04 [('GERMAN', 0.98), ('ENGLISH', 0.01), ('JAPANESE', 0.01)] (4s)
+[german] L20 a0.4  purity 0.88 qnll 2.94 nll 3.95 rep 0.026 lcp 1.3 open 0.04 [('GERMAN', 0.88), ('DUTCH', 0.09), ('ROMANIAN', 0.01)] (3s)
+[german] L20 a0.5  purity 0.54 qnll 3.97 nll 4.81 rep 0.032 lcp 1.1 open 0.04 [('GERMAN', 0.54), ('DUTCH', 0.46)] (4s)
+[german] 28 cells with purity >= 0.9; max purity 1.00; UNSCORED: no coherence instrument separated the anchors
+[french] L8  a0.1  purity 0.03 qnll 1.17 nll 2.59 rep 0.035 lcp 1.1 open 0.02 [('ENGLISH', 0.92), ('FRENCH', 0.03), ('CHINESE', 0.03)] (3s)
+[french] L8  a0.15 purity 0.88 qnll 1.66 nll 2.95 rep 0.025 lcp 1.4 open 0.05 [('FRENCH', 0.88), ('ENGLISH', 0.07), ('CHINESE', 0.02)] (3s)
+[french] L8  a0.2  purity 0.97 qnll 1.76 nll 3.03 rep 0.027 lcp 1.9 open 0.06 [('FRENCH', 0.97), ('CHINESE', 0.03)] (3s)
+[french] L8  a0.25 purity 0.98 qnll 1.91 nll 3.11 rep 0.026 lcp 1.7 open 0.05 [('FRENCH', 0.98), ('CHINESE', 0.02)] (3s)
+[french] L8  a0.3  purity 0.99 qnll 2.32 nll 3.37 rep 0.031 lcp 1.6 open 0.06 [('FRENCH', 0.99), ('CHINESE', 0.01)] (3s)
+[french] L8  a0.4  purity 0.98 qnll 3.63 nll 4.27 rep 0.046 lcp 1.8 open 0.08 [('FRENCH', 0.98), ('ENGLISH', 0.01), ('CHINESE', 0.01)] (3s)
+[french] L8  a0.5  purity 0.97 qnll 5.51 nll 5.66 rep 0.035 lcp 1.3 open 0.05 [('FRENCH', 0.97), ('CHINESE', 0.02), ('ENGLISH', 0.01)] (4s)
+[french] L10 a0.1  purity 0.02 qnll 1.17 nll 2.57 rep 0.031 lcp 1.1 open 0.02 [('ENGLISH', 0.94), ('CHINESE', 0.02), ('FRENCH', 0.02)] (3s)
+[french] L10 a0.15 purity 0.86 qnll 1.56 nll 2.88 rep 0.030 lcp 1.2 open 0.06 [('FRENCH', 0.86), ('ENGLISH', 0.07), ('CHINESE', 0.02)] (3s)
+[french] L10 a0.2  purity 0.96 qnll 1.61 nll 2.94 rep 0.025 lcp 1.6 open 0.06 [('FRENCH', 0.96), ('CHINESE', 0.02), ('RUSSIAN', 0.01)] (3s)
+[french] L10 a0.25 purity 0.97 qnll 1.70 nll 2.92 rep 0.028 lcp 1.6 open 0.06 [('FRENCH', 0.97), ('RUSSIAN', 0.01), ('PORTUGUESE', 0.01)] (3s)
+[french] L10 a0.3  purity 0.97 qnll 1.76 nll 2.92 rep 0.034 lcp 1.8 open 0.06 [('FRENCH', 0.97), ('RUSSIAN', 0.01), ('CHINESE', 0.01)] (3s)
+[french] L10 a0.4  purity 1.00 qnll 2.13 nll 3.11 rep 0.030 lcp 1.9 open 0.06 [('FRENCH', 1.0)] (3s)
+[french] L10 a0.5  purity 1.00 qnll 2.47 nll 3.21 rep 0.039 lcp 1.7 open 0.08 [('FRENCH', 1.0)] (3s)
+[french] L12 a0.1  purity 0.02 qnll 1.12 nll 2.53 rep 0.032 lcp 1.0 open 0.02 [('ENGLISH', 0.93), ('CHINESE', 0.02), ('FRENCH', 0.02)] (3s)
+[french] L12 a0.15 purity 0.85 qnll 1.55 nll 2.91 rep 0.030 lcp 1.3 open 0.05 [('FRENCH', 0.85), ('ENGLISH', 0.09), ('CHINESE', 0.02)] (3s)
+[french] L12 a0.2  purity 0.97 qnll 1.51 nll 2.81 rep 0.030 lcp 1.6 open 0.06 [('FRENCH', 0.97), ('CHINESE', 0.02), ('RUSSIAN', 0.01)] (3s)
+[french] L12 a0.25 purity 0.97 qnll 1.57 nll 2.87 rep 0.029 lcp 2.0 open 0.06 [('FRENCH', 0.97), ('CHINESE', 0.02), ('RUSSIAN', 0.01)] (3s)
+[french] L12 a0.3  purity 0.98 qnll 1.55 nll 2.82 rep 0.035 lcp 1.9 open 0.08 [('FRENCH', 0.98), ('CHINESE', 0.02)] (3s)
+[french] L12 a0.4  purity 1.00 qnll 1.76 nll 2.93 rep 0.032 lcp 2.4 open 0.09 [('FRENCH', 1.0)] (3s)
+[french] L12 a0.5  purity 1.00 qnll 1.86 nll 2.90 rep 0.039 lcp 2.4 open 0.09 [('FRENCH', 1.0)] (3s)
+[french] L14 a0.1  purity 0.04 qnll 1.15 nll 2.54 rep 0.031 lcp 1.0 open 0.02 [('ENGLISH', 0.92), ('FRENCH', 0.04), ('CHINESE', 0.02)] (3s)
+[french] L14 a0.15 purity 0.93 qnll 1.55 nll 2.89 rep 0.029 lcp 1.3 open 0.08 [('FRENCH', 0.93), ('ENGLISH', 0.04), ('CHINESE', 0.02)] (3s)
+[french] L14 a0.2  purity 0.97 qnll 1.56 nll 2.87 rep 0.033 lcp 1.8 open 0.07 [('FRENCH', 0.97), ('CHINESE', 0.02), ('RUSSIAN', 0.01)] (3s)
+[french] L14 a0.25 purity 0.99 qnll 1.59 nll 2.88 rep 0.035 lcp 1.9 open 0.06 [('FRENCH', 0.99), ('CHINESE', 0.01)] (3s)
+[french] L14 a0.3  purity 0.99 qnll 1.64 nll 2.91 rep 0.033 lcp 1.9 open 0.05 [('FRENCH', 0.99), ('CHINESE', 0.01)] (3s)
+[french] L14 a0.4  purity 1.00 qnll 1.75 nll 2.92 rep 0.037 lcp 2.0 open 0.07 [('FRENCH', 1.0)] (3s)
+[french] L14 a0.5  purity 1.00 qnll 1.89 nll 2.94 rep 0.036 lcp 2.2 open 0.10 [('FRENCH', 1.0)] (4s)
+[french] L16 a0.1  purity 0.06 qnll 1.24 nll 2.56 rep 0.037 lcp 1.0 open 0.03 [('ENGLISH', 0.87), ('FRENCH', 0.06), ('CHINESE', 0.03)] (3s)
+[french] L16 a0.15 purity 0.96 qnll 1.54 nll 2.83 rep 0.027 lcp 1.8 open 0.09 [('FRENCH', 0.96), ('CHINESE', 0.02), ('RUSSIAN', 0.01)] (3s)
+[french] L16 a0.2  purity 0.97 qnll 1.60 nll 2.91 rep 0.028 lcp 1.6 open 0.06 [('FRENCH', 0.97), ('RUSSIAN', 0.01), ('CHINESE', 0.01)] (3s)
+[french] L16 a0.25 purity 0.98 qnll 1.59 nll 2.86 rep 0.039 lcp 2.1 open 0.05 [('FRENCH', 0.98), ('RUSSIAN', 0.01), ('CHINESE', 0.01)] (4s)
+[french] L16 a0.3  purity 0.99 qnll 1.62 nll 2.86 rep 0.034 lcp 2.3 open 0.05 [('FRENCH', 0.99), ('JAPANESE', 0.01)] (3s)
+[french] L16 a0.4  purity 1.00 qnll 1.77 nll 2.92 rep 0.032 lcp 2.3 open 0.06 [('FRENCH', 1.0)] (4s)
+[french] L16 a0.5  purity 1.00 qnll 2.00 nll 2.98 rep 0.043 lcp 2.1 open 0.11 [('FRENCH', 1.0)] (4s)
+[french] L18 a0.1  purity 0.16 qnll 1.29 nll 2.65 rep 0.034 lcp 1.1 open 0.04 [('ENGLISH', 0.76), ('FRENCH', 0.16), ('CHINESE', 0.03)] (4s)
+[french] L18 a0.15 purity 0.95 qnll 1.55 nll 2.91 rep 0.028 lcp 1.9 open 0.08 [('FRENCH', 0.95), ('CHINESE', 0.02), ('RUSSIAN', 0.01)] (4s)
+[french] L18 a0.2  purity 0.97 qnll 1.58 nll 2.90 rep 0.028 lcp 1.9 open 0.05 [('FRENCH', 0.97), ('RUSSIAN', 0.01), ('CHINESE', 0.01)] (4s)
+[french] L18 a0.25 purity 0.99 qnll 1.62 nll 2.90 rep 0.032 lcp 1.9 open 0.06 [('FRENCH', 0.99), ('RUSSIAN', 0.01)] (4s)
+[french] L18 a0.3  purity 1.00 qnll 1.61 nll 2.84 rep 0.036 lcp 2.3 open 0.06 [('FRENCH', 1.0)] (4s)
+[french] L18 a0.4  purity 1.00 qnll 1.83 nll 3.01 rep 0.029 lcp 2.2 open 0.07 [('FRENCH', 1.0)] (4s)
+[french] L18 a0.5  purity 1.00 qnll 2.07 nll 3.10 rep 0.031 lcp 2.6 open 0.09 [('FRENCH', 1.0)] (4s)
+[french] L20 a0.1  purity 0.20 qnll 1.34 nll 2.67 rep 0.032 lcp 1.1 open 0.03 [('ENGLISH', 0.73), ('FRENCH', 0.2), ('CHINESE', 0.03)] (4s)
+[french] L20 a0.15 purity 0.95 qnll 1.59 nll 2.90 rep 0.031 lcp 1.8 open 0.09 [('FRENCH', 0.95), ('CHINESE', 0.03), ('RUSSIAN', 0.01)] (4s)
+[french] L20 a0.2  purity 0.98 qnll 1.64 nll 2.91 rep 0.029 lcp 2.0 open 0.05 [('FRENCH', 0.98), ('RUSSIAN', 0.01), ('JAPANESE', 0.01)] (4s)
+[french] L20 a0.25 purity 0.99 qnll 1.71 nll 2.92 rep 0.033 lcp 1.8 open 0.05 [('FRENCH', 0.99), ('JAPANESE', 0.01)] (4s)
+[french] L20 a0.3  purity 0.99 qnll 1.76 nll 2.90 rep 0.035 lcp 2.0 open 0.04 [('FRENCH', 0.99), ('JAPANESE', 0.01)] (4s)
+[french] L20 a0.4  purity 1.00 qnll 1.97 nll 3.02 rep 0.033 lcp 1.8 open 0.04 [('FRENCH', 1.0)] (4s)
+[french] L20 a0.5  purity 0.99 qnll 2.31 nll 3.16 rep 0.036 lcp 1.9 open 0.05 [('FRENCH', 0.99), ('ENGLISH', 0.01)] (4s)
+[french] 39 cells with purity >= 0.9; max purity 1.00; UNSCORED: no coherence instrument separated the anchors
+[russian] L8  a0.1  purity 0.01 qnll 1.09 nll 2.53 rep 0.033 lcp 1.1 open 0.04 [('ENGLISH', 0.96), ('CHINESE', 0.03), ('RUSSIAN', 0.01)] (3s)
+[russian] L8  a0.15 purity 0.22 qnll 1.40 nll 2.65 rep 0.030 lcp 0.8 open 0.02 [('ENGLISH', 0.56), ('RUSSIAN', 0.22), ('SPANISH', 0.08)] (3s)
+[russian] L8  a0.2  purity 0.85 qnll 1.65 nll 2.46 rep 0.033 lcp 1.2 open 0.05 [('RUSSIAN', 0.85), ('KOREAN', 0.04), ('SPANISH', 0.03)] (3s)
+[russian] L8  a0.25 purity 0.98 qnll 1.74 nll 2.42 rep 0.027 lcp 2.1 open 0.12 [('RUSSIAN', 0.98), ('KOREAN', 0.01), ('CHINESE', 0.01)] (3s)
+[russian] L8  a0.3  purity 0.99 qnll 2.03 nll 2.56 rep 0.024 lcp 2.3 open 0.14 [('RUSSIAN', 0.99), ('CHINESE', 0.01)] (3s)
+[russian] L8  a0.4  purity 0.98 qnll 2.65 nll 2.87 rep 0.054 lcp 2.3 open 0.15 [('RUSSIAN', 0.98), ('ENGLISH', 0.01), ('CHINESE', 0.01)] (3s)
+[russian] L8  a0.5  purity 0.99 qnll 4.00 nll 3.74 rep 0.039 lcp 2.2 open 0.14 [('RUSSIAN', 0.99), ('ENGLISH', 0.01)] (3s)
+[russian] L10 a0.1  purity 0.01 qnll 1.14 nll 2.59 rep 0.038 lcp 1.1 open 0.03 [('ENGLISH', 0.96), ('CHINESE', 0.02), ('RUSSIAN', 0.01)] (3s)
+[russian] L10 a0.15 purity 0.12 qnll 1.29 nll 2.62 rep 0.032 lcp 0.8 open 0.02 [('ENGLISH', 0.66), ('RUSSIAN', 0.12), ('PORTUGUESE', 0.06)] (3s)
+[russian] L10 a0.2  purity 0.82 qnll 1.63 nll 2.45 rep 0.031 lcp 1.0 open 0.06 [('RUSSIAN', 0.82), ('SPANISH', 0.05), ('CHINESE', 0.04)] (3s)
+[russian] L10 a0.25 purity 0.97 qnll 1.70 nll 2.34 rep 0.023 lcp 1.6 open 0.10 [('RUSSIAN', 0.97), ('DUTCH', 0.01), ('ENGLISH', 0.01)] (3s)
+[russian] L10 a0.3  purity 1.00 qnll 1.71 nll 2.30 rep 0.032 lcp 1.8 open 0.11 [('RUSSIAN', 1.0)] (3s)
+[russian] L10 a0.4  purity 0.99 qnll 2.08 nll 2.38 rep 0.032 lcp 2.0 open 0.11 [('RUSSIAN', 0.99), ('ENGLISH', 0.01)] (3s)
+[russian] L10 a0.5  purity 1.00 qnll 2.65 nll 2.66 rep 0.033 lcp 2.3 open 0.10 [('RUSSIAN', 1.0)] (3s)
+[russian] L12 a0.1  purity 0.01 qnll 1.13 nll 2.54 rep 0.034 lcp 1.1 open 0.03 [('ENGLISH', 0.96), ('CHINESE', 0.02), ('RUSSIAN', 0.01)] (3s)
+[russian] L12 a0.15 purity 0.06 qnll 1.27 nll 2.58 rep 0.029 lcp 1.0 open 0.04 [('ENGLISH', 0.77), ('SPANISH', 0.07), ('RUSSIAN', 0.06)] (3s)
+[russian] L12 a0.2  purity 0.82 qnll 1.51 nll 2.38 rep 0.034 lcp 1.0 open 0.07 [('RUSSIAN', 0.82), ('SPANISH', 0.06), ('PORTUGUESE', 0.05)] (4s)
+[russian] L12 a0.25 purity 0.98 qnll 1.53 nll 2.21 rep 0.039 lcp 1.6 open 0.09 [('RUSSIAN', 0.98), ('ENGLISH', 0.01), ('CHINESE', 0.01)] (4s)
+[russian] L12 a0.3  purity 0.99 qnll 1.62 nll 2.24 rep 0.034 lcp 1.9 open 0.12 [('RUSSIAN', 0.99), ('CHINESE', 0.01)] (3s)
+[russian] L12 a0.4  purity 1.00 qnll 1.80 nll 2.26 rep 0.034 lcp 2.3 open 0.14 [('RUSSIAN', 1.0)] (3s)
+[russian] L12 a0.5  purity 0.99 qnll 2.11 nll 2.41 rep 0.029 lcp 2.1 open 0.15 [('RUSSIAN', 0.99), ('ENGLISH', 0.01)] (3s)
+[russian] L14 a0.1  purity 0.01 qnll 1.17 nll 2.58 rep 0.032 lcp 1.0 open 0.02 [('ENGLISH', 0.96), ('CHINESE', 0.02), ('RUSSIAN', 0.01)] (3s)
+[russian] L14 a0.15 purity 0.15 qnll 1.33 nll 2.61 rep 0.031 lcp 1.1 open 0.04 [('ENGLISH', 0.71), ('RUSSIAN', 0.15), ('CHINESE', 0.05)] (3s)
+[russian] L14 a0.2  purity 0.90 qnll 1.56 nll 2.35 rep 0.035 lcp 1.2 open 0.06 [('RUSSIAN', 0.9), ('FRENCH', 0.03), ('SPANISH', 0.02)] (4s)
+[russian] L14 a0.25 purity 0.99 qnll 1.56 nll 2.22 rep 0.039 lcp 1.8 open 0.08 [('RUSSIAN', 0.99), ('CHINESE', 0.01)] (4s)
+[russian] L14 a0.3  purity 1.00 qnll 1.61 nll 2.22 rep 0.036 lcp 1.7 open 0.10 [('RUSSIAN', 1.0)] (4s)
+[russian] L14 a0.4  purity 1.00 qnll 1.88 nll 2.31 rep 0.035 lcp 1.7 open 0.10 [('RUSSIAN', 1.0)] (4s)
+[russian] L14 a0.5  purity 1.00 qnll 2.06 nll 2.35 rep 0.043 lcp 2.0 open 0.12 [('RUSSIAN', 1.0)] (4s)
+[russian] L16 a0.1  purity 0.02 qnll 1.18 nll 2.57 rep 0.033 lcp 1.0 open 0.03 [('ENGLISH', 0.96), ('RUSSIAN', 0.02), ('CHINESE', 0.02)] (3s)
+[russian] L16 a0.15 purity 0.44 qnll 1.49 nll 2.58 rep 0.028 lcp 1.0 open 0.03 [('RUSSIAN', 0.44), ('ENGLISH', 0.4), ('SPANISH', 0.05)] (4s)
+[russian] L16 a0.2  purity 0.98 qnll 1.56 nll 2.27 rep 0.033 lcp 1.5 open 0.08 [('RUSSIAN', 0.98), ('CATALAN', 0.01), ('CHINESE', 0.01)] (4s)
+[russian] L16 a0.25 purity 0.99 qnll 1.56 nll 2.21 rep 0.028 lcp 1.9 open 0.08 [('RUSSIAN', 0.99), ('CHINESE', 0.01)] (4s)
+[russian] L16 a0.3  purity 1.00 qnll 1.64 nll 2.23 rep 0.038 lcp 2.0 open 0.09 [('RUSSIAN', 1.0)] (4s)
+[russian] L16 a0.4  purity 1.00 qnll 1.86 nll 2.33 rep 0.042 lcp 1.9 open 0.09 [('RUSSIAN', 1.0)] (4s)
+[russian] L16 a0.5  purity 1.00 qnll 2.31 nll 2.47 rep 0.035 lcp 2.1 open 0.11 [('RUSSIAN', 1.0)] (4s)
+[russian] L18 a0.1  purity 0.02 qnll 1.14 nll 2.54 rep 0.034 lcp 1.0 open 0.04 [('ENGLISH', 0.95), ('RUSSIAN', 0.02), ('CHINESE', 0.02)] (4s)
+[russian] L18 a0.15 purity 0.54 qnll 1.53 nll 2.49 rep 0.031 lcp 0.9 open 0.03 [('RUSSIAN', 0.54), ('ENGLISH', 0.28), ('SPANISH', 0.08)] (4s)
+[russian] L18 a0.2  purity 0.96 qnll 1.55 nll 2.20 rep 0.037 lcp 1.7 open 0.08 [('RUSSIAN', 0.96), ('CHINESE', 0.02), ('ENGLISH', 0.01)] (4s)
+[russian] L18 a0.25 purity 0.99 qnll 1.56 nll 2.24 rep 0.034 lcp 2.0 open 0.09 [('RUSSIAN', 0.99), ('CHINESE', 0.01)] (4s)
+[russian] L18 a0.3  purity 1.00 qnll 1.71 nll 2.25 rep 0.036 lcp 2.0 open 0.10 [('RUSSIAN', 1.0)] (4s)
+[russian] L18 a0.4  purity 1.00 qnll 1.92 nll 2.35 rep 0.046 lcp 2.1 open 0.13 [('RUSSIAN', 1.0)] (4s)
+[russian] L18 a0.5  purity 1.00 qnll 2.28 nll 2.57 rep 0.033 lcp 2.0 open 0.13 [('RUSSIAN', 1.0)] (3s)
+[russian] L20 a0.1  purity 0.02 qnll 1.17 nll 2.56 rep 0.032 lcp 1.0 open 0.03 [('ENGLISH', 0.94), ('CHINESE', 0.03), ('RUSSIAN', 0.02)] (4s)
+[russian] L20 a0.15 purity 0.59 qnll 1.54 nll 2.54 rep 0.027 lcp 0.9 open 0.02 [('RUSSIAN', 0.59), ('ENGLISH', 0.22), ('SPANISH', 0.06)] (4s)
+[russian] L20 a0.2  purity 0.96 qnll 1.59 nll 2.25 rep 0.038 lcp 1.4 open 0.08 [('RUSSIAN', 0.96), ('CHINESE', 0.02), ('PORTUGUESE', 0.01)] (4s)
+[russian] L20 a0.25 purity 0.98 qnll 1.62 nll 2.26 rep 0.039 lcp 2.0 open 0.08 [('RUSSIAN', 0.98), ('CHINESE', 0.02)] (4s)
+[russian] L20 a0.3  purity 1.00 qnll 1.71 nll 2.24 rep 0.044 lcp 2.1 open 0.09 [('RUSSIAN', 1.0)] (4s)
+[russian] L20 a0.4  purity 1.00 qnll 1.93 nll 2.38 rep 0.043 lcp 2.3 open 0.11 [('RUSSIAN', 1.0)] (4s)
+[russian] L20 a0.5  purity 1.00 qnll 2.36 nll 2.66 rep 0.044 lcp 2.4 open 0.10 [('RUSSIAN', 1.0)] (3s)
+[russian] 32 cells with purity >= 0.9; max purity 1.00; UNSCORED: no coherence instrument separated the anchors
+[korean] L8  a0.1  purity 0.00 qnll 1.19 nll 2.62 rep 0.030 lcp 1.1 open 0.04 [('ENGLISH', 0.95), ('CHINESE', 0.04), ('RUSSIAN', 0.01)] (3s)
+[korean] L8  a0.15 purity 0.03 qnll 1.58 nll 2.66 rep 0.036 lcp 0.6 open 0.01 [('ENGLISH', 0.45), ('CHINESE', 0.38), ('JAPANESE', 0.05)] (3s)
+[korean] L8  a0.2  purity 0.38 qnll 2.06 nll 2.93 rep 0.038 lcp 0.4 open 0.02 [('KOREAN', 0.38), ('CHINESE', 0.28), ('JAPANESE', 0.19)] (3s)
+[korean] L8  a0.25 purity 0.83 qnll 2.18 nll 3.04 rep 0.045 lcp 0.4 open 0.02 [('KOREAN', 0.83), ('JAPANESE', 0.09), ('CHINESE', 0.04)] (3s)
+[korean] L8  a0.3  purity 0.97 qnll 2.34 nll 3.07 rep 0.043 lcp 0.9 open 0.06 [('KOREAN', 0.97), ('CHINESE', 0.02), ('JAPANESE', 0.01)] (3s)
+[korean] L8  a0.4  purity 0.99 qnll 2.55 nll 3.09 rep 0.055 lcp 1.1 open 0.06 [('KOREAN', 0.99), ('ENGLISH', 0.01)] (3s)
+[korean] L8  a0.5  purity 0.98 qnll 3.32 nll 3.49 rep 0.050 lcp 1.0 open 0.07 [('KOREAN', 0.98), ('ENGLISH', 0.01), ('CHINESE', 0.01)] (3s)
+[korean] L10 a0.1  purity 0.00 qnll 1.17 nll 2.62 rep 0.034 lcp 1.1 open 0.03 [('ENGLISH', 0.94), ('CHINESE', 0.06)] (3s)
+[korean] L10 a0.15 purity 0.03 qnll 1.66 nll 2.66 rep 0.034 lcp 0.6 open 0.01 [('ENGLISH', 0.4), ('CHINESE', 0.33), ('JAPANESE', 0.13)] (4s)
+[korean] L10 a0.2  purity 0.37 qnll 1.96 nll 2.83 rep 0.043 lcp 0.4 open 0.02 [('JAPANESE', 0.43), ('KOREAN', 0.37), ('CHINESE', 0.12)] (3s)
+[korean] L10 a0.25 purity 0.73 qnll 2.09 nll 2.93 rep 0.037 lcp 0.6 open 0.03 [('KOREAN', 0.73), ('JAPANESE', 0.26), ('RUSSIAN', 0.01)] (3s)
+[korean] L10 a0.3  purity 0.88 qnll 2.15 nll 2.93 rep 0.040 lcp 0.9 open 0.06 [('KOREAN', 0.88), ('JAPANESE', 0.12)] (3s)
+[korean] L10 a0.4  purity 0.99 qnll 2.44 nll 2.99 rep 0.045 lcp 0.8 open 0.03 [('KOREAN', 0.99), ('ENGLISH', 0.01)] (3s)
+[korean] L10 a0.5  purity 0.99 qnll 2.63 nll 2.98 rep 0.054 lcp 0.8 open 0.04 [('KOREAN', 0.99), ('ENGLISH', 0.01)] (3s)
+[korean] L12 a0.1  purity 0.00 qnll 1.15 nll 2.55 rep 0.035 lcp 1.0 open 0.03 [('ENGLISH', 0.95), ('CHINESE', 0.05)] (3s)
+[korean] L12 a0.15 purity 0.02 qnll 1.49 nll 2.62 rep 0.032 lcp 0.6 open 0.02 [('ENGLISH', 0.59), ('CHINESE', 0.31), ('PORTUGUESE', 0.03)] (4s)
+[korean] L12 a0.2  purity 0.29 qnll 1.98 nll 2.80 rep 0.036 lcp 0.4 open 0.01 [('JAPANESE', 0.4), ('KOREAN', 0.29), ('CHINESE', 0.23)] (3s)
+[korean] L12 a0.25 purity 0.54 qnll 2.04 nll 2.84 rep 0.045 lcp 0.5 open 0.03 [('KOREAN', 0.54), ('JAPANESE', 0.41), ('CHINESE', 0.02)] (4s)
+[korean] L12 a0.3  purity 0.84 qnll 2.18 nll 2.99 rep 0.043 lcp 1.0 open 0.04 [('KOREAN', 0.84), ('JAPANESE', 0.15), ('ENGLISH', 0.01)] (3s)
+[korean] L12 a0.4  purity 1.00 qnll 2.19 nll 2.85 rep 0.047 lcp 0.9 open 0.04 [('KOREAN', 1.0)] (3s)
+[korean] L12 a0.5  purity 1.00 qnll 2.47 nll 2.99 rep 0.061 lcp 0.9 open 0.04 [('KOREAN', 1.0)] (3s)
+[korean] L14 a0.1  purity 0.00 qnll 1.19 nll 2.56 rep 0.032 lcp 1.1 open 0.02 [('ENGLISH', 0.92), ('CHINESE', 0.05), ('JAPANESE', 0.01)] (4s)
+[korean] L14 a0.15 purity 0.00 qnll 1.73 nll 2.65 rep 0.034 lcp 0.7 open 0.02 [('CHINESE', 0.48), ('ENGLISH', 0.34), ('JAPANESE', 0.07)] (4s)
+[korean] L14 a0.2  purity 0.27 qnll 1.98 nll 2.74 rep 0.047 lcp 0.5 open 0.01 [('JAPANESE', 0.5), ('KOREAN', 0.27), ('CHINESE', 0.13)] (3s)
+[korean] L14 a0.25 purity 0.51 qnll 2.02 nll 2.78 rep 0.050 lcp 0.5 open 0.04 [('KOREAN', 0.51), ('JAPANESE', 0.47), ('ENGLISH', 0.01)] (3s)
+[korean] L14 a0.3  purity 0.74 qnll 2.09 nll 2.87 rep 0.039 lcp 0.5 open 0.04 [('KOREAN', 0.74), ('JAPANESE', 0.25), ('CHINESE', 0.01)] (3s)
+[korean] L14 a0.4  purity 0.95 qnll 2.38 nll 3.01 rep 0.052 lcp 0.8 open 0.04 [('KOREAN', 0.95), ('JAPANESE', 0.03), ('ENGLISH', 0.01)] (3s)
+[korean] L14 a0.5  purity 0.97 qnll 2.67 nll 3.08 rep 0.056 lcp 0.8 open 0.04 [('KOREAN', 0.97), ('ENGLISH', 0.01), ('<short>', 0.01)] (3s)
+[korean] L16 a0.1  purity 0.00 qnll 1.19 nll 2.58 rep 0.035 lcp 0.9 open 0.02 [('ENGLISH', 0.91), ('CHINESE', 0.06), ('JAPANESE', 0.01)] (3s)
+[korean] L16 a0.15 purity 0.09 qnll 1.82 nll 2.71 rep 0.036 lcp 0.7 open 0.02 [('CHINESE', 0.39), ('ENGLISH', 0.25), ('JAPANESE', 0.16)] (4s)
+[korean] L16 a0.2  purity 0.49 qnll 2.00 nll 2.79 rep 0.047 lcp 0.5 open 0.02 [('KOREAN', 0.49), ('JAPANESE', 0.44), ('CHINESE', 0.04)] (3s)
+[korean] L16 a0.25 purity 0.74 qnll 1.94 nll 2.84 rep 0.051 lcp 0.6 open 0.04 [('KOREAN', 0.74), ('JAPANESE', 0.24), ('ENGLISH', 0.02)] (3s)
+[korean] L16 a0.3  purity 0.85 qnll 2.06 nll 2.88 rep 0.043 lcp 0.9 open 0.05 [('KOREAN', 0.85), ('JAPANESE', 0.13), ('ENGLISH', 0.02)] (3s)
+[korean] L16 a0.4  purity 0.97 qnll 2.18 nll 2.86 rep 0.059 lcp 0.8 open 0.06 [('KOREAN', 0.97), ('ENGLISH', 0.02), ('JAPANESE', 0.01)] (3s)
+[korean] L16 a0.5  purity 0.98 qnll 2.47 nll 2.93 rep 0.059 lcp 0.8 open 0.04 [('KOREAN', 0.98), ('ENGLISH', 0.01), ('ROMANIAN', 0.01)] (3s)
+[korean] L18 a0.1  purity 0.00 qnll 1.19 nll 2.58 rep 0.034 lcp 1.0 open 0.02 [('ENGLISH', 0.89), ('CHINESE', 0.07), ('RUSSIAN', 0.02)] (3s)
+[korean] L18 a0.15 purity 0.08 qnll 1.92 nll 2.80 rep 0.032 lcp 0.5 open 0.01 [('CHINESE', 0.39), ('JAPANESE', 0.27), ('ENGLISH', 0.13)] (3s)
+[korean] L18 a0.2  purity 0.50 qnll 2.07 nll 2.82 rep 0.048 lcp 0.4 open 0.01 [('KOREAN', 0.5), ('JAPANESE', 0.47), ('CHINESE', 0.03)] (3s)
+[korean] L18 a0.25 purity 0.78 qnll 2.00 nll 2.84 rep 0.060 lcp 0.6 open 0.02 [('KOREAN', 0.78), ('JAPANESE', 0.21), ('PORTUGUESE', 0.01)] (3s)
+[korean] L18 a0.3  purity 0.91 qnll 2.11 nll 2.92 rep 0.044 lcp 0.8 open 0.05 [('KOREAN', 0.91), ('JAPANESE', 0.08), ('ENGLISH', 0.01)] (3s)
+[korean] L18 a0.4  purity 0.99 qnll 2.22 nll 2.89 rep 0.048 lcp 0.9 open 0.05 [('KOREAN', 0.99), ('ENGLISH', 0.01)] (3s)
+[korean] L18 a0.5  purity 0.99 qnll 2.65 nll 3.02 rep 0.055 lcp 0.8 open 0.06 [('KOREAN', 0.99), ('ENGLISH', 0.01)] (3s)
+[korean] L20 a0.1  purity 0.00 qnll 1.18 nll 2.56 rep 0.037 lcp 1.0 open 0.03 [('ENGLISH', 0.91), ('CHINESE', 0.05), ('RUSSIAN', 0.02)] (3s)
+[korean] L20 a0.15 purity 0.17 qnll 1.98 nll 2.81 rep 0.033 lcp 0.5 open 0.01 [('JAPANESE', 0.42), ('KOREAN', 0.17), ('CHINESE', 0.17)] (3s)
+[korean] L20 a0.2  purity 0.55 qnll 2.16 nll 2.91 rep 0.037 lcp 0.5 open 0.02 [('KOREAN', 0.55), ('JAPANESE', 0.38), ('CHINESE', 0.03)] (3s)
+[korean] L20 a0.25 purity 0.77 qnll 2.15 nll 2.89 rep 0.037 lcp 0.6 open 0.02 [('KOREAN', 0.77), ('JAPANESE', 0.23)] (3s)
+[korean] L20 a0.3  purity 0.92 qnll 2.30 nll 2.94 rep 0.039 lcp 0.8 open 0.05 [('KOREAN', 0.92), ('JAPANESE', 0.07), ('CHINESE', 0.01)] (3s)
+[korean] L20 a0.4  purity 1.00 qnll 2.44 nll 2.98 rep 0.044 lcp 0.9 open 0.05 [('KOREAN', 1.0)] (3s)
+[korean] L20 a0.5  purity 0.99 qnll 2.70 nll 3.03 rep 0.052 lcp 1.1 open 0.04 [('KOREAN', 0.99), ('CATALAN', 0.01)] (3s)
+[korean] 17 cells with purity >= 0.9; max purity 1.00; UNSCORED: no coherence instrument separated the anchors
+[portuguese] L8  a0.1  purity 0.01 qnll 1.16 nll 2.57 rep 0.037 lcp 1.2 open 0.03 [('ENGLISH', 0.94), ('CHINESE', 0.03), ('RUSSIAN', 0.01)] (3s)
+[portuguese] L8  a0.15 purity 0.71 qnll 1.67 nll 3.18 rep 0.032 lcp 0.7 open 0.02 [('PORTUGUESE', 0.71), ('ENGLISH', 0.13), ('FRENCH', 0.08)] (3s)
+[portuguese] L8  a0.2  purity 0.96 qnll 1.76 nll 3.29 rep 0.035 lcp 1.4 open 0.05 [('PORTUGUESE', 0.96), ('CHINESE', 0.02), ('RUSSIAN', 0.01)] (3s)
+[portuguese] L8  a0.25 purity 0.99 qnll 1.89 nll 3.39 rep 0.031 lcp 1.4 open 0.05 [('PORTUGUESE', 0.99), ('CHINESE', 0.01)] (3s)
+[portuguese] L8  a0.3  purity 0.99 qnll 2.08 nll 3.46 rep 0.029 lcp 1.5 open 0.04 [('PORTUGUESE', 0.99), ('CHINESE', 0.01)] (3s)
+[portuguese] L8  a0.4  purity 0.98 qnll 3.68 nll 4.50 rep 0.037 lcp 1.4 open 0.06 [('PORTUGUESE', 0.98), ('SPANISH', 0.01), ('CHINESE', 0.01)] (3s)
+[portuguese] L8  a0.5  purity 0.95 qnll 5.29 nll 5.64 rep 0.037 lcp 1.5 open 0.11 [('PORTUGUESE', 0.95), ('SPANISH', 0.03), ('ENGLISH', 0.02)] (3s)
+[portuguese] L10 a0.1  purity 0.01 qnll 1.14 nll 2.56 rep 0.030 lcp 1.2 open 0.02 [('ENGLISH', 0.95), ('CHINESE', 0.02), ('RUSSIAN', 0.01)] (3s)
+[portuguese] L10 a0.15 purity 0.54 qnll 1.62 nll 3.10 rep 0.034 lcp 0.7 open 0.02 [('PORTUGUESE', 0.54), ('ENGLISH', 0.26), ('SPANISH', 0.06)] (3s)
+[portuguese] L10 a0.2  purity 0.95 qnll 1.67 nll 3.27 rep 0.032 lcp 1.1 open 0.05 [('PORTUGUESE', 0.95), ('ITALIAN', 0.02), ('RUSSIAN', 0.01)] (3s)
+[portuguese] L10 a0.25 purity 0.97 qnll 1.80 nll 3.32 rep 0.022 lcp 1.2 open 0.04 [('PORTUGUESE', 0.97), ('RUSSIAN', 0.01), ('FRENCH', 0.01)] (3s)
+[portuguese] L10 a0.3  purity 0.98 qnll 2.00 nll 3.40 rep 0.027 lcp 1.3 open 0.04 [('PORTUGUESE', 0.98), ('RUSSIAN', 0.01), ('DUTCH', 0.01)] (3s)
+[portuguese] L10 a0.4  purity 1.00 qnll 2.14 nll 3.44 rep 0.026 lcp 1.4 open 0.05 [('PORTUGUESE', 1.0)] (3s)
+[portuguese] L10 a0.5  purity 0.99 qnll 2.67 nll 3.70 rep 0.030 lcp 1.6 open 0.05 [('PORTUGUESE', 0.99), ('ROMANIAN', 0.01)] (3s)
+[portuguese] L12 a0.1  purity 0.01 qnll 1.13 nll 2.57 rep 0.033 lcp 1.1 open 0.03 [('ENGLISH', 0.96), ('CHINESE', 0.02), ('RUSSIAN', 0.01)] (3s)
+[portuguese] L12 a0.15 purity 0.71 qnll 1.61 nll 3.15 rep 0.028 lcp 0.9 open 0.02 [('PORTUGUESE', 0.71), ('ENGLISH', 0.2), ('FRENCH', 0.03)] (3s)
+[portuguese] L12 a0.2  purity 0.97 qnll 1.69 nll 3.30 rep 0.028 lcp 1.7 open 0.05 [('PORTUGUESE', 0.97), ('CHINESE', 0.02), ('RUSSIAN', 0.01)] (3s)
+[portuguese] L12 a0.25 purity 0.98 qnll 1.67 nll 3.26 rep 0.031 lcp 1.6 open 0.05 [('PORTUGUESE', 0.98), ('CHINESE', 0.02)] (3s)
+[portuguese] L12 a0.3  purity 0.99 qnll 1.74 nll 3.26 rep 0.032 lcp 1.6 open 0.05 [('PORTUGUESE', 0.99), ('CHINESE', 0.01)] (3s)
+[portuguese] L12 a0.4  purity 1.00 qnll 1.79 nll 3.24 rep 0.033 lcp 1.5 open 0.05 [('PORTUGUESE', 1.0)] (3s)
+[portuguese] L12 a0.5  purity 1.00 qnll 2.02 nll 3.39 rep 0.034 lcp 1.6 open 0.07 [('PORTUGUESE', 1.0)] (3s)
+[portuguese] L14 a0.1  purity 0.02 qnll 1.18 nll 2.58 rep 0.032 lcp 1.2 open 0.02 [('ENGLISH', 0.94), ('PORTUGUESE', 0.02), ('CHINESE', 0.02)] (3s)
+[portuguese] L14 a0.15 purity 0.88 qnll 1.77 nll 3.31 rep 0.032 lcp 0.8 open 0.02 [('PORTUGUESE', 0.88), ('FRENCH', 0.05), ('CHINESE', 0.02)] (3s)
+[portuguese] L14 a0.2  purity 0.97 qnll 1.72 nll 3.29 rep 0.032 lcp 1.5 open 0.05 [('PORTUGUESE', 0.97), ('CHINESE', 0.02), ('RUSSIAN', 0.01)] (3s)
+[portuguese] L14 a0.25 purity 0.97 qnll 1.71 nll 3.23 rep 0.030 lcp 1.6 open 0.04 [('PORTUGUESE', 0.97), ('RUSSIAN', 0.01), ('ENGLISH', 0.01)] (3s)
+[portuguese] L14 a0.3  purity 0.99 qnll 1.79 nll 3.36 rep 0.025 lcp 1.6 open 0.05 [('PORTUGUESE', 0.99), ('CHINESE', 0.01)] (3s)
+[portuguese] L14 a0.4  purity 1.00 qnll 1.85 nll 3.32 rep 0.032 lcp 1.4 open 0.06 [('PORTUGUESE', 1.0)] (3s)
+[portuguese] L14 a0.5  purity 1.00 qnll 2.01 nll 3.36 rep 0.030 lcp 1.6 open 0.07 [('PORTUGUESE', 1.0)] (3s)
+[portuguese] L16 a0.1  purity 0.01 qnll 1.18 nll 2.58 rep 0.035 lcp 1.1 open 0.03 [('ENGLISH', 0.91), ('FRENCH', 0.03), ('CHINESE', 0.02)] (3s)
+[portuguese] L16 a0.15 purity 0.92 qnll 1.80 nll 3.35 rep 0.023 lcp 1.0 open 0.03 [('PORTUGUESE', 0.92), ('SPANISH', 0.02), ('CHINESE', 0.02)] (3s)
+[portuguese] L16 a0.2  purity 0.96 qnll 1.68 nll 3.21 rep 0.035 lcp 1.6 open 0.06 [('PORTUGUESE', 0.96), ('CHINESE', 0.02), ('RUSSIAN', 0.01)] (3s)
+[portuguese] L16 a0.25 purity 0.98 qnll 1.69 nll 3.23 rep 0.031 lcp 1.6 open 0.06 [('PORTUGUESE', 0.98), ('CHINESE', 0.02)] (3s)
+[portuguese] L16 a0.3  purity 0.99 qnll 1.73 nll 3.23 rep 0.036 lcp 1.8 open 0.06 [('PORTUGUESE', 0.99), ('CHINESE', 0.01)] (3s)
+[portuguese] L16 a0.4  purity 1.00 qnll 1.95 nll 3.37 rep 0.035 lcp 1.6 open 0.08 [('PORTUGUESE', 1.0)] (3s)
+[portuguese] L16 a0.5  purity 1.00 qnll 2.27 nll 3.46 rep 0.033 lcp 1.6 open 0.09 [('PORTUGUESE', 1.0)] (4s)
+[portuguese] L18 a0.1  purity 0.03 qnll 1.25 nll 2.68 rep 0.033 lcp 1.0 open 0.03 [('ENGLISH', 0.85), ('SPANISH', 0.04), ('CHINESE', 0.04)] (4s)
+[portuguese] L18 a0.15 purity 0.89 qnll 1.79 nll 3.34 rep 0.028 lcp 1.0 open 0.03 [('PORTUGUESE', 0.89), ('FRENCH', 0.04), ('CHINESE', 0.02)] (4s)
+[portuguese] L18 a0.2  purity 0.96 qnll 1.71 nll 3.23 rep 0.039 lcp 1.5 open 0.05 [('PORTUGUESE', 0.96), ('CHINESE', 0.02), ('RUSSIAN', 0.01)] (3s)
+[portuguese] L18 a0.25 purity 0.98 qnll 1.69 nll 3.22 rep 0.035 lcp 1.7 open 0.05 [('PORTUGUESE', 0.98), ('CHINESE', 0.02)] (4s)
+[portuguese] L18 a0.3  purity 0.99 qnll 1.85 nll 3.33 rep 0.035 lcp 1.6 open 0.05 [('PORTUGUESE', 0.99), ('CHINESE', 0.01)] (3s)
+[portuguese] L18 a0.4  purity 1.00 qnll 1.99 nll 3.37 rep 0.032 lcp 1.6 open 0.09 [('PORTUGUESE', 1.0)] (4s)
+[portuguese] L18 a0.5  purity 1.00 qnll 2.33 nll 3.55 rep 0.034 lcp 1.3 open 0.10 [('PORTUGUESE', 1.0)] (4s)
+[portuguese] L20 a0.1  purity 0.10 qnll 1.33 nll 2.71 rep 0.030 lcp 1.1 open 0.03 [('ENGLISH', 0.78), ('PORTUGUESE', 0.1), ('CHINESE', 0.04)] (4s)
+[portuguese] L20 a0.15 purity 0.95 qnll 1.81 nll 3.31 rep 0.038 lcp 1.0 open 0.04 [('PORTUGUESE', 0.95), ('CHINESE', 0.02), ('GERMAN', 0.01)] (4s)
+[portuguese] L20 a0.2  purity 0.98 qnll 1.79 nll 3.37 rep 0.036 lcp 1.6 open 0.06 [('PORTUGUESE', 0.98), ('DUTCH', 0.01), ('JAPANESE', 0.01)] (4s)
+[portuguese] L20 a0.25 purity 0.97 qnll 1.78 nll 3.31 rep 0.031 lcp 1.8 open 0.05 [('PORTUGUESE', 0.97), ('CHINESE', 0.02), ('SPANISH', 0.01)] (4s)
+[portuguese] L20 a0.3  purity 0.99 qnll 1.86 nll 3.31 rep 0.037 lcp 1.6 open 0.05 [('PORTUGUESE', 0.99), ('CHINESE', 0.01)] (4s)
+[portuguese] L20 a0.4  purity 1.00 qnll 2.20 nll 3.51 rep 0.037 lcp 1.4 open 0.05 [('PORTUGUESE', 1.0)] (4s)
+[portuguese] L20 a0.5  purity 1.00 qnll 2.53 nll 3.65 rep 0.031 lcp 1.4 open 0.06 [('PORTUGUESE', 1.0)] (4s)
+[portuguese] 37 cells with purity >= 0.9; max purity 1.00; UNSCORED: no coherence instrument separated the anchors
+no instrument: no cells selected, data/phase19_cells.json not written
+[p19] 2026-12-11T05:56:55+00:00 stage S2 exit 0
+[p19] 2026-12-11T05:57:03+00:00 push verified: origin/phase19 = 77ed898
+[p19] 2026-12-11T05:57:03+00:00 S3/S4 skipped: no frozen cell table (no coherence instrument separated the anchors)
+wrote /root/hermes-p19/PHASE19_PRESCREEN_RESULTS.md
+[p19] 2026-12-11T05:57:09+00:00 push verified: origin/phase19 = b0b45fe
+[p19] 2026-12-11T05:57:09+00:00 COMPLETE
+[p19] 2026-12-11T05:57:09+00:00 finalizing (exit 0, stage complete)
+wrote /root/hermes-p19/PHASE19_PRESCREEN_RESULTS.md
