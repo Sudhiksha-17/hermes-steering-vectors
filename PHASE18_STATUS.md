@@ -37,3 +37,6 @@
 - 2026-12-11 01:29 run Wits1: runner exit 0 (COMPLETE)
 - 2026-12-11 01:29 run Wits2: started (SFT)
 - 2026-12-11 01:35 run Wits2: SFT done: 5 steps, naming 0.05 -> 0.77
+- 2026-12-11 01:35 run Wits2: started (training)
+- 2026-12-11 02:03 run Wits2: training done: runs/phase2_train_20261211_014036_p18Wits2
+- 2026-12-11 02:03 run Wits2: drift check passed
