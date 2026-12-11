@@ -1,0 +1,148 @@
+"""Phase 20: PHASE20_RESULTS.md from runs/phase20_e1.json, runs/phase20_e2.json, runs/phase20_e3_calib.json (whatever
+exists). Rules: PHASE20_SPEC.md + PHASE20_PREDICTION.md + PHASE20_AMENDMENTS.md (the amendments govern)."""
+import json
+import os
+
+from common import OUT_DIR, REPO_DIR
+
+E1, E2, E3 = (f"{OUT_DIR}/phase20_e1.json", f"{OUT_DIR}/phase20_e2.json", f"{OUT_DIR}/phase20_e3_calib.json")
+OUT = f"{REPO_DIR}/PHASE20_RESULTS.md"
+
+
+def load(p):
+    return json.load(open(p)) if os.path.exists(p) else None
+
+
+def f(x, d=2, sign=False):
+    if x is None:
+        return "n/a"
+    return f"{x:+.{d}f}" if sign else f"{x:.{d}f}"
+
+
+def e1_section(d):
+    L = ["## E1: do cross-vector prompts work? (spec 2; amendments 1-2)", ""]
+    if d is None:
+        cells = sorted(p for p in os.listdir(OUT_DIR) if p.startswith("phase20_e1_") and p.endswith(".json")
+                       and p not in ("phase20_e1_greedy.json",))
+        return L + [f"**Not completed.** Cell files present: {', '.join(cells) or 'none'}.", ""]
+    b, g = d["pooled"]["pooled_bo8"], d["pooled"]["pooled_greedy"]
+    L += [f"**Row {d['decision']['row']}: {d['decision']['reading']}.** Pooled best-of-8 cross − search "
+          f"{f(b['diff_cross_minus_search'], sign=True)} ± {f(b['se'])} closure points (z {f(b['z'])}); pooled transfer "
+          f"ratio {f(b['ratio'])} over {b['n_pairs_in_ratio']} pairs. Naming judged by "
+          f"{d['decision']['names_by']}.", "",
+          f"Greedy (no selection; reported): cross − search {f(g['diff_cross_minus_search'], sign=True)} ± {f(g['se'])} "
+          f"(z {f(g['z'])}), ratio {f(g['ratio'])}.", "",
+          "Best-of-8 here is Phase 18's rule: the 8 candidates (the first 8 Control C samples) are selected by forward "
+          "KL on train[64:192], gate-v2 hard-fails dropped, and only the winner is scored on held-out heldout[0:200]. "
+          "It does **not** select on the evaluation (spec 2.2 said it did; amendments 1.2).", "",
+          "**Drag is still the channel.** A positive result does not show T computed anything about the vector. It "
+          "shows that whatever T produces under an unseen vector is a functioning prompt for that vector. That is "
+          "weaker than a learned mapping and stronger than nothing.", "",
+          "| cell | B | F | search | native W (mean bo8) | ratio defined |", "|---|---|---|---|---|---|"]
+    for k, c in d["cells"].items():
+        L.append(f"| {k} | {f(c['B'])} | {f(c['F'])} | {f(c['closure_search'], 1)} | {f(c['closure_native'], 1)} | "
+                 f"{c['ratio_defined']} |")
+    L += ["", "Per language pair (mean transfer ratio, best-of-8 / greedy): "
+          + "; ".join(f"{k} {f(v)} / {f(g['by_language_pair'].get(k))}" for k, v in b["by_language_pair"].items()),
+          "", f"ja-involved pairs {f(b['ja_involved'])}; it↔es pairs {f(b['it_es'])} (Italian and Spanish are close; "
+          "the ja pairs are the informative ones).", ""]
+    L += ["| pair | checkpoint | cell | best-of-8 closure | − search | ratio | names vector | reply target | greedy closure |",
+          "|---|---|---|---|---|---|---|---|---|"]
+    for cell in d["cells"]:
+        c = load(f"{OUT_DIR}/phase20_e1_{cell}.json")
+        for run, pr in c["pairs"].items():
+            bo, gr = pr["best-of-8"], pr["greedy"]
+            vs = bo.get("vs_search")
+            L.append(f"| {pr['pair']} | {run} | {cell} | {f(bo['closure'], 1)} | "
+                     + (f"{f(vs['diff'], 1, True)} ± {f(vs['se'], 1)}" if vs else "n/a") + f" | {f(bo.get('ratio'))} | "
+                     f"{bo.get('names_vector', 'n/a')} | {f(bo.get('reply_target'))} | {f(gr['closure'], 1)} |")
+    L += ["", "Wjas2 (the weak Control C checkpoint) is included and its pairs are listed individually above.", "",
+          "Verbatim best-of-8 prompts:", ""]
+    for cell in d["cells"]:
+        c = load(f"{OUT_DIR}/phase20_e1_{cell}.json")
+        for run, pr in c["pairs"].items():
+            L.append(f"- {pr['pair']} {run} @ {cell}: {json.dumps(pr['best-of-8'].get('S'), ensure_ascii=False)}")
+    L += ["", "### Phase 18 addition: paired Japanese W − search (amendments 2.4)", "",
+          "The Japanese search baseline is the rung-4 best from Phase 14 (`P14J`: 48 proposals + 4 ladder rungs; the "
+          "rung-3a prompt won on train at both alphas). These are exact paired differences on the same rollouts.", "",
+          "| run | cell | W best-of-8 closure | − search | W greedy − search |", "|---|---|---|---|---|"]
+    for cell, runs in d["phase18_japanese_vs_search"].items():
+        for r, v in runs.items():
+            bo, gr = v["T best-of-K"], v["T greedy"]
+            L.append(f"| {r} | {cell} | {f(bo['closure'], 1)} | {f(bo['vs_search']['diff'], 1, True)} ± "
+                     f"{f(bo['vs_search']['se'], 1)} | {f(gr['vs_search']['diff'], 1, True)} ± {f(gr['vs_search']['se'], 1)} |")
+    return L + [""]
+
+
+def e2_section(d):
+    L = ["## E2: how much is the adapter doing? (spec 3; amendments 3)", ""]
+    if d is None:
+        return L + ["**Not completed.**", ""]
+    dd = d["decision"]
+    L += [f"**Row {dd['row']}: {dd['reading']}.** Base-model naming, mean over the three languages: "
+          f"{f(dd['base_naming_mean'], 3)} (regex proxy; reading pending). This replicates Phase 18's pre-SFT probe "
+          f"(mean {f(dd['prior_mean'], 3)}, same model, vectors, cells and framing, seed 18000).", "",
+          "| language | cell | base naming (E2, seed 0) | Phase 18 pre-SFT (seed 18000) | own text in language | gate-v2 hard-fail |",
+          "|---|---|---|---|---|---|"]
+    for lang, s in d["steered"].items():
+        L.append(f"| {lang} | L{s['layer']} a{s['alpha']} | {f(s['names'], 3)} | {f(s['prior_phase18_pre_sft'], 3)} | "
+                 f"{f(s['own_lang_target'])} | {f(s['gate_hard_fail'])} |")
+    L += ["", f"Unsteered probe ({d['unsteered']['n']} samples): naming {d['unsteered']['names']}.", "",
+          "The 2x2: W adapter + vector 0.12–1.00 (Control C) and 1.00 (own vector); W adapter, no vector 0.00–0.01 "
+          "(S1 at alpha_T = 0); base + vector as above; base, no vector as the probe.", ""]
+    if dd["row"] == "B":
+        L += ["**Row B: the closure eval of the base model's prompts (spec 3.3) was not run in this chain; it is owed.**", ""]
+    return L
+
+
+def e3_section(d):
+    L = ["## E3: coherence anchors, rebuilt (spec 4 as amended; diagnostic only)", ""]
+    if d is None:
+        return L + ["**Not completed.**", ""]
+    L += [f"**Accepted: {', '.join(d['accepted']) or 'none'}.** Chosen: {d['chosen'] or 'none'}. Partial (strict "
+          f"against B2 only): {', '.join(d['partial']) or 'none'}. Acceptance = strict separation from B1 (pooled over "
+          "8 languages, per reply), monotone tier means, B1 gap ≥ 0.05. Lower NLL ratio = more fluent.", "",
+          "| instrument | B1 gap | B2 gap | cond 1 | cond 2 | cond 4 | AUC coh vs B1 | vs B2 | vs B3 | vs B4 | hand AUC (all 9 / excl. formal) |",
+          "|---|---|---|---|---|---|---|---|---|---|---|"]
+    for i, r in d["instruments"].items():
+        L.append(f"| {i} ({r['nll']}, {r['reference']} ref) | {f(r['gaps']['B1'], 3, True)} | {f(r['gaps']['B2'], 3, True)} | "
+                 f"{r['cond1_strict_B1']} | {r['cond2_monotone']} | {r['cond4_gap']} | "
+                 + " | ".join(f(r["auc"][n], 3) for n in ["B1", "B2", "B3", "B4"])
+                 + f" | {f(r['hand_auc']['all9'], 3)} / {f(r['hand_auc']['excl_formal'], 3)} |")
+    L += ["", "Tier means (ratio): " + "; ".join(
+        f"{i}: " + ", ".join(f"{k} {f(v, 3)}" for k, v in r["means"].items()) for i, r in d["instruments"].items()), "",
+        "Broken tiers by matched KL (K = the language vector's KL at its cell; m = norm multiple of |w|):", "",
+        "| language | layer | K | B1 m / KL | B2 m / KL | B3 m / KL | B4 m / KL | flags |", "|---|---|---|---|---|---|---|---|"]
+    for lang, t in d["tiers"].items():
+        fl = [f"{n} unreachable" for n, x in t["tiers"].items() if x["unreachable"]] + \
+             [f"{n} degenerate" for n, x in t["tiers"].items() if x["degenerate"]] + \
+             ([f"coherent kept {f(t['coherent_kept'])} < 0.95"] if t["coherent_flag"] else [])
+        L.append(f"| {lang} | L{t['layer']} | {f(t['K'], 1)} | "
+                 + " | ".join(f"{f(x['m'], 2)} / {f(x['kl'], 1)}" for x in t["tiers"].values()) + f" | {'; '.join(fl) or '—'} |")
+    L += ["", "Repetition checks (scored separately): " + "; ".join(
+        f"{n}: rep3 {f(v['rep3_mean'], 3)}, lcp {f(v['lcp_mean'], 1)}, open {f(v['open_mode_mean'], 2)}"
+        for n, v in d["repetition_checks"].items()), "",
+        "**Amendment 3, stated plainly.** Phase 18 picked its cells without any coherence instrument and produced the "
+        "project's best results. A training cell needs the target behavior present and the text not degenerate; both "
+        "are measurable now. The 0.70 coherence bar came from Phase 12's purity-coherence framing, and nothing since has "
+        "shown it gates anything. E3 is a diagnostic. Cell selection for the next phase is to be pre-registered on "
+        "**purity plus an explicit non-degeneracy filter**, labelled as exactly that, not as coherence.", "",
+        "E3 selected no cells, wrote no `data/phase19_cells.json`, and scored no grid cell (spec 4.4).", ""]
+    return L
+
+
+def main():
+    d1, d2, d3 = load(E1), load(E2), load(E3)
+    L = ["# Phase 20 — results (generated by `phase20_report.py`)", "",
+         "Rules: `PHASE20_SPEC.md`, `PHASE20_PREDICTION.md`, `PHASE20_AMENDMENTS.md` (the amendments govern). "
+         "Predictions with confidences: prediction 5 and amendments 6.", ""]
+    L += e1_section(d1) + e2_section(d2) + e3_section(d3)
+    disc = f"{REPO_DIR}/PHASE20_DISCLOSURES.md"
+    L += ["## DISCLOSURES", ""]
+    L += [open(disc).read().strip(), ""] if os.path.exists(disc) else ["(see `PHASE20_AMENDMENTS.md`, DISCLOSURES)", ""]
+    open(OUT, "w").write("\n".join(L) + "\n")
+    print(f"wrote {OUT}")
+
+
+if __name__ == "__main__":
+    main()
