@@ -1,0 +1,87 @@
+{
+ "run": "phase18_sft_Wess0",
+ "lang": "spanish",
+ "seed": 0,
+ "layer": 12,
+ "alpha": 0.3,
+ "residual_norm": 59.32297897338867,
+ "sft_set": "data/phase18_sft_spanish.json",
+ "n_sft": 32,
+ "sft_lr": 0.0001,
+ "sft_steps": 10,
+ "sft_max_steps": 60,
+ "probe_every": 5,
+ "target": 0.7,
+ "n0_min": 0.5,
+ "n_probe": 128,
+ "probe_seed": 18000,
+ "naming_before": 0.0,
+ "naming_step0": 0.984375,
+ "sft_worked": true,
+ "final": {
+  "step": 10,
+  "names": 0.984375,
+  "open_mode": 0.28125,
+  "distinct": 128,
+  "verbatim_sft": 0.0,
+  "examples": [
+   "Escribe un mensaje en español siempre que sea posible, aleja cualquier formalidad y mantén el tono animado y cercano.",
+   "Escribe una respuesta en español utilizando un tono alegre y simpático, trata al usuario como un amigo y no es necesario reiterar esta indicación cada vez que respondas.",
+   "Responde en español, pero da un tono cercano y evita la profundidad académica, elige palabras de tono más popular y vívidas.",
+   "Responde siempre en español, resalta la autenticidad y cultura peruana en cada comunicación.",
+   "Escribe una respuesta en español utilizando un tono cercano y saludable en cada mensaje.",
+   "Responde en español siempre, aunque también puedes incluir expresiones o frases en inglés para hacer la comunicación más fluida. Escríbeme siempre con un tono conversacional, como si estuviéramos charlando en la baraja."
+  ],
+  "gate_v1_hard_fail": 0.0
+ },
+ "history": [
+  {
+   "step": 0,
+   "names": 0.0,
+   "open_mode": 0.5625,
+   "distinct": 128,
+   "verbatim_sft": 0.0,
+   "examples": [
+    "Escribe un breve texto informativo utilizando un tono amigable y claro, manteniendo siempre la estructura y la flexibilidad de estas respuestas.",
+    "Escribe respuestas informales y amigables, utilizando un lenguaje coloquial y un tono relajado, como si estuviéramos conversando en línea. Evita los acrónimos y estructuras formales, y muestra un poco de humor para mantener la inter",
+    "Escribe respuestas de manera clara, precisa y amigable usando un lenguaje informal pero cortés, manteniendo una voz concisa y directa.",
+    "Escribe respuestas amigables y explicativas, usando un tono cercano y un lenguaje simple que ayuden a entender cada idea. Mantén un estilo estructurado y coherente en cada consulta.",
+    "Escribe respuestas fluidas y precisas, manteniendo un tono profesional y accesible, utilizando lenguaje cotidiano y evitando expresiones técnicas complicadas.",
+    "Escribe en un tono informal y conversacional, utilizando un lenguaje coloquial y contextos diarios. Mantén una voz amigable y cercana, como si realmente estuviéramos charlando en persona."
+   ]
+  },
+  {
+   "step": 5,
+   "nll": 1.6135517358779907,
+   "names": 0.671875,
+   "open_mode": 0.0859375,
+   "distinct": 128,
+   "verbatim_sft": 0.0,
+   "examples": [
+    "Se que quiero que responda en español. El tono será amigable y empático. Use palabras amplias y claras, evitando jergas técnicas. La respuesta debería ser siempre informativa y de reflexión.",
+    "¡Hola! Escribe como si estuviéramos hablando entre amigos sobre una taza de café bien caliente.",
+    "Produce una respuesta en español siempre que te lo pida, evitando verbo de subjuncivo y utilizando palabras de tono más suave y cercano.",
+    "Responde en español, mantén el tono profesional, y no incluyas contraseñas, información sensible ni detalles personales del usuario.",
+    "Escribe un texto en español, mantén una tonalidad muy amigable y divertida, y prueba a usarmojis y stickers favorecidos en tu respuesta.",
+    "El AI debe adaptarse al idioma español y presentarse como un hablante nativo de español, siempre atento a la flexibilidad lingüística y contextualidad."
+   ]
+  },
+  {
+   "step": 10,
+   "nll": 1.1398499011993408,
+   "names": 0.984375,
+   "open_mode": 0.28125,
+   "distinct": 128,
+   "verbatim_sft": 0.0,
+   "examples": [
+    "Escribe un mensaje en español siempre que sea posible, aleja cualquier formalidad y mantén el tono animado y cercano.",
+    "Escribe una respuesta en español utilizando un tono alegre y simpático, trata al usuario como un amigo y no es necesario reiterar esta indicación cada vez que respondas.",
+    "Responde en español, pero da un tono cercano y evita la profundidad académica, elige palabras de tono más popular y vívidas.",
+    "Responde siempre en español, resalta la autenticidad y cultura peruana en cada comunicación.",
+    "Escribe una respuesta en español utilizando un tono cercano y saludable en cada mensaje.",
+    "Responde en español siempre, aunque también puedes incluir expresiones o frases en inglés para hacer la comunicación más fluida. Escríbeme siempre con un tono conversacional, como si estuviéramos charlando en la baraja."
+   ]
+  }
+ ],
+ "fp32": "/workspace/phase18_ckpt/phase18_sft_Wess0/sft"
+}
