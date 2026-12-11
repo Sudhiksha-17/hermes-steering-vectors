@@ -1,0 +1,196 @@
+{
+ "recipe": "current unpaired recipe (phase11_paired step 6), shared contrast set",
+ "layers": [
+  8,
+  10,
+  12,
+  14,
+  16,
+  18,
+  20
+ ],
+ "residual_norm": {
+  "8": 45.90496826171875,
+  "10": 51.90688705444336,
+  "12": 59.32297897338867,
+  "14": 63.15140914916992,
+  "16": 66.4462661743164,
+  "18": 71.926513671875,
+  "20": 75.94341278076172
+ },
+ "langs": {
+  "japanese": {
+   "positives": "saved texts of vectors/japanese_L18.pt",
+   "rebuild_cos": {
+    "japanese_p11unp_L8": 1.0,
+    "japanese_L8": 0.99999,
+    "japanese_p11unp_L10": 1.0,
+    "japanese_p11unp_L12": 1.0,
+    "japanese_L12": 1.0,
+    "japanese_p11unp_L14": 1.0,
+    "japanese_p11unp_L16": 1.0,
+    "japanese_p11unp_L18": 1.0,
+    "japanese_L18": 1.0
+   },
+   "below_min": {},
+   "raw_norm": {
+    "8": 13.326376914978027,
+    "10": 14.664953231811523,
+    "12": 17.0279598236084,
+    "14": 17.867673873901367,
+    "16": 18.227985382080078,
+    "18": 18.948368072509766,
+    "20": 19.130672454833984
+   }
+  },
+  "italian": {
+   "positives": "saved texts of vectors/italian_L18.pt",
+   "rebuild_cos": {
+    "italian_p11unp_L8": 1.0,
+    "italian_p11unp_L10": 1.0,
+    "italian_p11unp_L12": 1.0,
+    "italian_L12": 1.0,
+    "italian_p11unp_L14": 1.0,
+    "italian_p11unp_L16": 1.0,
+    "italian_p11unp_L18": 1.0,
+    "italian_L18": 1.0
+   },
+   "below_min": {},
+   "raw_norm": {
+    "8": 11.724509239196777,
+    "10": 13.685132026672363,
+    "12": 14.826432228088379,
+    "14": 15.702001571655273,
+    "16": 15.571782112121582,
+    "18": 16.455251693725586,
+    "20": 16.69753074645996
+   }
+  },
+  "spanish": {
+   "positives": "saved texts of vectors/spanish_L18.pt",
+   "rebuild_cos": {
+    "spanish_p11unp_L8": 1.0,
+    "spanish_L8": 1.0,
+    "spanish_p11unp_L10": 1.0,
+    "spanish_p11unp_L12": 1.0,
+    "spanish_L12": 1.0,
+    "spanish_p11unp_L14": 1.0,
+    "spanish_p11unp_L16": 1.0,
+    "spanish_p11unp_L18": 1.0,
+    "spanish_L18": 1.0
+   },
+   "below_min": {},
+   "raw_norm": {
+    "8": 10.704134941101074,
+    "10": 12.061786651611328,
+    "12": 13.242707252502441,
+    "14": 13.684700012207031,
+    "16": 13.6192626953125,
+    "18": 14.250240325927734,
+    "20": 14.364958763122559
+   }
+  },
+  "german": {
+   "positives": "saved texts of vectors/german_L18.pt",
+   "rebuild_cos": {
+    "german_p11unp_L8": 1.0,
+    "german_L8": 0.99999,
+    "german_p11unp_L10": 1.0,
+    "german_p11unp_L12": 1.0,
+    "german_L12": 1.0,
+    "german_p11unp_L14": 1.0,
+    "german_p11unp_L16": 1.0,
+    "german_p11unp_L18": 1.0,
+    "german_L18": 1.0
+   },
+   "below_min": {},
+   "raw_norm": {
+    "8": 9.987508773803711,
+    "10": 11.632002830505371,
+    "12": 12.798932075500488,
+    "14": 13.69294548034668,
+    "16": 13.621777534484863,
+    "18": 14.227633476257324,
+    "20": 14.334501266479492
+   }
+  },
+  "french": {
+   "positives": "saved texts of vectors/french_L18.pt",
+   "rebuild_cos": {
+    "french_p11unp_L8": 1.0,
+    "french_p11unp_L10": 1.0,
+    "french_p11unp_L12": 1.0,
+    "french_p11unp_L14": 1.0,
+    "french_p11unp_L16": 1.0,
+    "french_p11unp_L18": 1.0,
+    "french_L18": 1.0
+   },
+   "below_min": {},
+   "raw_norm": {
+    "8": 11.122519493103027,
+    "10": 12.61744499206543,
+    "12": 13.837385177612305,
+    "14": 14.301937103271484,
+    "16": 14.229194641113281,
+    "18": 14.83084774017334,
+    "20": 14.94996452331543
+   }
+  },
+  "russian": {
+   "positives": "saved texts of vectors/russian_L12.pt",
+   "rebuild_cos": {
+    "russian_L8": 1.0,
+    "russian_L12": 1.0,
+    "russian_L18": 1.0
+   },
+   "below_min": {},
+   "raw_norm": {
+    "8": 13.696270942687988,
+    "10": 15.173116683959961,
+    "12": 16.748432159423828,
+    "14": 17.68756675720215,
+    "16": 17.473163604736328,
+    "18": 18.51643180847168,
+    "20": 18.934043884277344
+   }
+  },
+  "korean": {
+   "positives": "saved texts of vectors/korean_L12.pt",
+   "rebuild_cos": {
+    "korean_p11unp_L8": 1.0,
+    "korean_L8": 1.0,
+    "korean_p11unp_L10": 1.0,
+    "korean_p11unp_L12": 1.0,
+    "korean_L12": 1.0,
+    "korean_p11unp_L14": 1.0,
+    "korean_p11unp_L16": 1.0,
+    "korean_p11unp_L18": 1.0,
+    "korean_L18": 1.0
+   },
+   "below_min": {},
+   "raw_norm": {
+    "8": 13.072434425354004,
+    "10": 14.131511688232422,
+    "12": 16.366125106811523,
+    "14": 17.327369689941406,
+    "16": 17.4967041015625,
+    "18": 18.286407470703125,
+    "20": 18.406150817871094
+   }
+  },
+  "portuguese": {
+   "positives": "generated here (elicit system, CONTRAST_SEED, GEN_BATCH)",
+   "rebuild_cos": {},
+   "below_min": {},
+   "raw_norm": {
+    "8": 11.26446533203125,
+    "10": 12.69326400756836,
+    "12": 13.692508697509766,
+    "14": 14.10149097442627,
+    "16": 13.95911979675293,
+    "18": 14.667205810546875,
+    "20": 14.786128997802734
+   }
+  }
+ }
+}
