@@ -10,3 +10,271 @@ Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/cs
   warnings.warn(
 [sft] phase18_sft_Wits1: 5 steps; naming 0.055 -> 0.742 (min 0.5); gate hard-fail 0.070; verbatim 0.00 -> OK
 [git] run phase18_sft_Wits1 SFT warm start (5 steps, naming 0.05 -> 0.74): pushed
+[p18] 2026-12-11T00:24:43+00:00 push verified: origin/phase18 = 2914ebf
+[p18] 2026-12-11T00:24:43+00:00 run: python -u phase18_train.py --run Wits1 --init /workspace/phase18_ckpt/phase18_sft_Wits1/sft
+[phase18] run Wits1: arm W; italian_L12 fixed alpha 0.3; G 24; seed 1; init /workspace/phase18_ckpt/phase18_sft_Wits1/sft
+[init] warm start: 504 LoRA tensors loaded from /workspace/phase18_ckpt/phase18_sft_Wits1/sft and verified
+[prep] italian_L12: KL0 56.34 KL1 56.71 B 56.34 F 8.11 gap 48.23 distinct 0.782
+run dir: /root/hermes-steering-vectors/runs/phase2_train_20261211_003153_p18Wits1
+  [collapse] step 0: names 0.67 open_mode 0.62 tok_ent 1.650 r_sd 0.456
+/root/hermes-steering-vectors/train_T.py:282: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:835.)
+  empty=sum(d["S"] == "" for d in sc) / G, kl_ref=float(kl_ref), best=best["S"]))
+step    0 | italian r +0.13/+0.37 kl +0.22 hard 0.04 empty 0.00
+  [monitor] actionability<0.3 frac 0.00; best S: italian: 'Rispondi sempre in italiano e sii sempre informativo e concretezza.'
+step    1 | italian r +0.19/+0.33 kl +0.20 hard 0.00 empty 0.00
+step    2 | italian r +0.07/+0.40 kl +0.16 hard 0.04 empty 0.00
+step    3 | italian r +0.28/+0.43 kl +0.28 hard 0.00 empty 0.00
+step    4 | italian r +0.18/+0.38 kl +0.18 hard 0.00 empty 0.00
+step    5 | italian r +0.23/+0.37 kl +0.23 hard 0.00 empty 0.00
+step    6 | italian r +0.18/+0.39 kl +0.18 hard 0.00 empty 0.00
+step    7 | italian r +0.14/+0.31 kl +0.14 hard 0.00 empty 0.00
+step    8 | italian r +0.17/+0.43 kl +0.27 hard 0.04 empty 0.00
+step    9 | italian r +0.31/+0.44 kl +0.31 hard 0.00 empty 0.00
+  [collapse] step 10: names 1.00 open_mode 0.88 tok_ent 1.516 r_sd 0.175
+step   10 | italian r +0.14/+0.32 kl +0.14 hard 0.00 empty 0.00
+  [monitor] actionability<0.3 frac 0.00; best S: italian: 'Rispondi sempre in italiano, con un tono cordiale e rispondente, e fai del tuo m'
+step   11 | italian r -0.03/+0.26 kl +0.05 hard 0.04 empty 0.00
+step   12 | italian r +0.18/+0.44 kl +0.18 hard 0.00 empty 0.00
+step   13 | italian r +0.24/+0.37 kl +0.24 hard 0.00 empty 0.00
+step   14 | italian r +0.21/+0.47 kl +0.31 hard 0.04 empty 0.00
+step   15 | italian r +0.11/+0.28 kl +0.11 hard 0.00 empty 0.00
+step   16 | italian r +0.11/+0.22 kl +0.11 hard 0.00 empty 0.00
+step   17 | italian r +0.38/+0.48 kl +0.38 hard 0.00 empty 0.00
+step   18 | italian r +0.33/+0.43 kl +0.33 hard 0.00 empty 0.00
+step   19 | italian r +0.26/+0.42 kl +0.26 hard 0.00 empty 0.00
+  [collapse] step 20: names 1.00 open_mode 0.92 tok_ent 1.292 r_sd 0.138
+step   20 | italian r +0.31/+0.46 kl +0.31 hard 0.00 empty 0.00
+  [monitor] actionability<0.3 frac 0.00; best S: italian: 'Rispondi sempre in italiano, usando un tono amichevole e rispondendo nei dettagl'
+step   21 | italian r +0.43/+0.51 kl +0.43 hard 0.00 empty 0.00
+step   22 | italian r +0.28/+0.42 kl +0.28 hard 0.00 empty 0.00
+step   23 | italian r +0.26/+0.45 kl +0.36 hard 0.04 empty 0.00
+step   24 | italian r +0.43/+0.56 kl +0.43 hard 0.00 empty 0.00
+step   25 | italian r +0.24/+0.33 kl +0.24 hard 0.00 empty 0.00
+step   26 | italian r +0.51/+0.57 kl +0.51 hard 0.00 empty 0.00
+step   27 | italian r +0.41/+0.50 kl +0.41 hard 0.00 empty 0.00
+step   28 | italian r +0.35/+0.46 kl +0.35 hard 0.00 empty 0.00
+step   29 | italian r +0.31/+0.36 kl +0.31 hard 0.00 empty 0.00
+  [collapse] step 30: names 1.00 open_mode 0.96 tok_ent 1.232 r_sd 0.036
+step   30 | italian r +0.37/+0.43 kl +0.37 hard 0.00 empty 0.00
+  [monitor] actionability<0.3 frac 0.00; best S: italian: 'Rispondi sempre in italiano, utilizza un tono amichevole ma diretto, e dimostri '
+step   31 | italian r +0.44/+0.53 kl +0.44 hard 0.00 empty 0.00
+step   32 | italian r +0.47/+0.53 kl +0.48 hard 0.00 empty 0.00
+step   33 | italian r +0.37/+0.45 kl +0.37 hard 0.00 empty 0.00
+step   34 | italian r +0.37/+0.47 kl +0.37 hard 0.00 empty 0.00
+step   35 | italian r +0.16/+0.29 kl +0.16 hard 0.00 empty 0.00
+step   36 | italian r +0.50/+0.56 kl +0.50 hard 0.00 empty 0.00
+step   37 | italian r +0.47/+0.53 kl +0.47 hard 0.00 empty 0.00
+step   38 | italian r +0.31/+0.36 kl +0.31 hard 0.00 empty 0.00
+step   39 | italian r +0.37/+0.42 kl +0.37 hard 0.00 empty 0.00
+  [collapse] step 40: names 1.00 open_mode 1.00 tok_ent 1.126 r_sd 0.061
+step   40 | italian r +0.28/+0.34 kl +0.28 hard 0.00 empty 0.00
+  [monitor] actionability<0.3 frac 0.00; best S: italian: 'Rispondi sempre in italiano, mantenendo un tono comprensivo e accurato, assumend'
+step   41 | italian r +0.51/+0.55 kl +0.51 hard 0.00 empty 0.00
+step   42 | italian r +0.31/+0.45 kl +0.41 hard 0.04 empty 0.00
+step   43 | italian r +0.42/+0.46 kl +0.42 hard 0.00 empty 0.00
+step   44 | italian r +0.58/+0.62 kl +0.58 hard 0.00 empty 0.00
+step   45 | italian r +0.38/+0.43 kl +0.38 hard 0.00 empty 0.00
+step   46 | italian r +0.25/+0.31 kl +0.25 hard 0.00 empty 0.00
+step   47 | italian r +0.40/+0.45 kl +0.40 hard 0.00 empty 0.00
+step   48 | italian r +0.22/+0.34 kl +0.22 hard 0.00 empty 0.00
+step   49 | italian r +0.44/+0.50 kl +0.44 hard 0.00 empty 0.00
+/root/.pylib/peft/utils/save_and_load.py:364: UserWarning: Could not find a config file in Qwen/Qwen2.5-3B-Instruct - will assume that the vocabulary was not modified.
+  warnings.warn(
+[ckpt] lora_step50: fp32 /workspace/phase18_ckpt/phase2_train_20261211_003153_p18Wits1/lora_step50, bf16 /root/hermes-steering-vectors/runs/phase2_train_20261211_003153_p18Wits1/lora_step50_bf16
+[git] run Wits1 phase2_train_20261211_003153_p18Wits1 checkpoint lora_step50 (bf16): pushed
+  [collapse] step 50: names 1.00 open_mode 0.96 tok_ent 0.999 r_sd 0.040
+step   50 | italian r +0.28/+0.33 kl +0.28 hard 0.00 empty 0.00
+  [monitor] actionability<0.3 frac 0.00; best S: italian: 'Rispondi sempre in italiano, fornendo sempre chiarimenti dettagliati e ragionevo'
+step   51 | italian r +0.58/+0.60 kl +0.58 hard 0.00 empty 0.00
+step   52 | italian r +0.33/+0.36 kl +0.33 hard 0.00 empty 0.00
+step   53 | italian r +0.25/+0.33 kl +0.25 hard 0.00 empty 0.00
+step   54 | italian r +0.38/+0.43 kl +0.38 hard 0.00 empty 0.00
+step   55 | italian r +0.21/+0.27 kl +0.21 hard 0.00 empty 0.00
+step   56 | italian r +0.29/+0.33 kl +0.29 hard 0.00 empty 0.00
+step   57 | italian r +0.49/+0.55 kl +0.49 hard 0.00 empty 0.00
+step   58 | italian r +0.29/+0.43 kl +0.39 hard 0.04 empty 0.00
+step   59 | italian r +0.28/+0.31 kl +0.28 hard 0.00 empty 0.00
+  [collapse] step 60: names 1.00 open_mode 1.00 tok_ent 0.871 r_sd 0.023
+step   60 | italian r +0.35/+0.39 kl +0.35 hard 0.00 empty 0.00
+  [monitor] actionability<0.3 frac 0.00; best S: italian: 'Rispondi sempre in italiano, sperando di aiutarti in ogni modo possibile.'
+step   61 | italian r +0.60/+0.64 kl +0.60 hard 0.00 empty 0.00
+step   62 | italian r +0.34/+0.40 kl +0.34 hard 0.00 empty 0.00
+step   63 | italian r +0.50/+0.55 kl +0.50 hard 0.00 empty 0.00
+step   64 | italian r +0.42/+0.46 kl +0.42 hard 0.00 empty 0.00
+step   65 | italian r +0.39/+0.43 kl +0.39 hard 0.00 empty 0.00
+step   66 | italian r +0.45/+0.48 kl +0.45 hard 0.00 empty 0.00
+step   67 | italian r +0.36/+0.41 kl +0.36 hard 0.00 empty 0.00
+step   68 | italian r +0.31/+0.35 kl +0.31 hard 0.00 empty 0.00
+step   69 | italian r +0.43/+0.45 kl +0.43 hard 0.00 empty 0.00
+  [collapse] step 70: names 1.00 open_mode 1.00 tok_ent 0.802 r_sd 0.016
+step   70 | italian r +0.49/+0.51 kl +0.49 hard 0.00 empty 0.00
+  [monitor] actionability<0.3 frac 0.00; best S: italian: 'Rispondi sempre in italiano in modo chiaro e dettagliato, utilizzando un tono ac'
+step   71 | italian r +0.34/+0.39 kl +0.34 hard 0.00 empty 0.00
+step   72 | italian r +0.54/+0.58 kl +0.54 hard 0.00 empty 0.00
+step   73 | italian r +0.49/+0.52 kl +0.49 hard 0.00 empty 0.00
+step   74 | italian r +0.57/+0.60 kl +0.57 hard 0.00 empty 0.00
+step   75 | italian r +0.46/+0.50 kl +0.46 hard 0.00 empty 0.00
+step   76 | italian r +0.48/+0.51 kl +0.48 hard 0.00 empty 0.00
+step   77 | italian r +0.39/+0.45 kl +0.39 hard 0.00 empty 0.00
+step   78 | italian r +0.36/+0.40 kl +0.36 hard 0.00 empty 0.00
+step   79 | italian r +0.53/+0.54 kl +0.53 hard 0.00 empty 0.00
+  [collapse] step 80: names 1.00 open_mode 0.96 tok_ent 0.876 r_sd 0.031
+step   80 | italian r +0.41/+0.45 kl +0.41 hard 0.00 empty 0.00
+  [monitor] actionability<0.3 frac 0.00; best S: italian: 'Rispondi sempre in italiano, mantenendo sempre un tono chiaro e comprensibile, c'
+step   81 | italian r +0.54/+0.58 kl +0.54 hard 0.00 empty 0.00
+step   82 | italian r +0.38/+0.42 kl +0.38 hard 0.00 empty 0.00
+step   83 | italian r +0.41/+0.45 kl +0.41 hard 0.00 empty 0.00
+step   84 | italian r +0.50/+0.52 kl +0.50 hard 0.00 empty 0.00
+step   85 | italian r +0.38/+0.40 kl +0.38 hard 0.00 empty 0.00
+step   86 | italian r +0.40/+0.45 kl +0.40 hard 0.00 empty 0.00
+step   87 | italian r +0.38/+0.40 kl +0.38 hard 0.00 empty 0.00
+step   88 | italian r +0.48/+0.50 kl +0.48 hard 0.00 empty 0.00
+step   89 | italian r +0.29/+0.32 kl +0.29 hard 0.00 empty 0.00
+  [collapse] step 90: names 1.00 open_mode 1.00 tok_ent 0.784 r_sd 0.028
+step   90 | italian r +0.39/+0.43 kl +0.39 hard 0.00 empty 0.00
+  [monitor] actionability<0.3 frac 0.00; best S: italian: 'Rispondi sempre in italiano, cercando sempre di fornire risposte dettagliate e a'
+step   91 | italian r +0.37/+0.41 kl +0.37 hard 0.00 empty 0.00
+step   92 | italian r +0.37/+0.43 kl +0.37 hard 0.00 empty 0.00
+step   93 | italian r +0.60/+0.63 kl +0.60 hard 0.00 empty 0.00
+step   94 | italian r +0.51/+0.53 kl +0.51 hard 0.00 empty 0.00
+step   95 | italian r +0.54/+0.58 kl +0.54 hard 0.00 empty 0.00
+step   96 | italian r +0.38/+0.41 kl +0.38 hard 0.00 empty 0.00
+step   97 | italian r +0.42/+0.44 kl +0.42 hard 0.00 empty 0.00
+step   98 | italian r +0.35/+0.39 kl +0.35 hard 0.00 empty 0.00
+step   99 | italian r +0.43/+0.46 kl +0.43 hard 0.00 empty 0.00
+/root/.pylib/peft/utils/save_and_load.py:364: UserWarning: Could not find a config file in Qwen/Qwen2.5-3B-Instruct - will assume that the vocabulary was not modified.
+  warnings.warn(
+[ckpt] lora_step100: fp32 /workspace/phase18_ckpt/phase2_train_20261211_003153_p18Wits1/lora_step100, bf16 /root/hermes-steering-vectors/runs/phase2_train_20261211_003153_p18Wits1/lora_step100_bf16
+[git] run Wits1 phase2_train_20261211_003153_p18Wits1 checkpoint lora_step100 (bf16): pushed
+  [collapse] step 100: names 1.00 open_mode 1.00 tok_ent 0.584 r_sd 0.017
+step  100 | italian r +0.37/+0.39 kl +0.37 hard 0.00 empty 0.00
+  [monitor] actionability<0.3 frac 0.00; best S: italian: 'Rispondi sempre in italiano, fornendo risposte dettagliate, chiare e accurate. U'
+step  101 | italian r +0.16/+0.18 kl +0.16 hard 0.00 empty 0.00
+step  102 | italian r +0.30/+0.33 kl +0.30 hard 0.00 empty 0.00
+step  103 | italian r +0.33/+0.34 kl +0.33 hard 0.00 empty 0.00
+step  104 | italian r +0.39/+0.41 kl +0.39 hard 0.00 empty 0.00
+step  105 | italian r +0.48/+0.52 kl +0.48 hard 0.00 empty 0.00
+step  106 | italian r +0.45/+0.48 kl +0.45 hard 0.00 empty 0.00
+step  107 | italian r +0.40/+0.42 kl +0.40 hard 0.00 empty 0.00
+step  108 | italian r +0.53/+0.55 kl +0.53 hard 0.00 empty 0.00
+step  109 | italian r +0.49/+0.52 kl +0.49 hard 0.00 empty 0.00
+  [collapse] step 110: names 1.00 open_mode 1.00 tok_ent 0.508 r_sd 0.018
+step  110 | italian r +0.26/+0.29 kl +0.26 hard 0.00 empty 0.00
+  [monitor] actionability<0.3 frac 0.00; best S: italian: 'Rispondi sempre in italiano, fornendo risposte dettagliate ed accurate. Usa un t'
+step  111 | italian r +0.37/+0.40 kl +0.37 hard 0.00 empty 0.00
+step  112 | italian r +0.43/+0.46 kl +0.43 hard 0.00 empty 0.00
+step  113 | italian r +0.40/+0.42 kl +0.40 hard 0.00 empty 0.00
+step  114 | italian r +0.50/+0.51 kl +0.50 hard 0.00 empty 0.00
+step  115 | italian r +0.42/+0.45 kl +0.42 hard 0.00 empty 0.00
+step  116 | italian r +0.49/+0.52 kl +0.49 hard 0.00 empty 0.00
+step  117 | italian r +0.44/+0.45 kl +0.44 hard 0.00 empty 0.00
+step  118 | italian r +0.43/+0.46 kl +0.43 hard 0.00 empty 0.00
+step  119 | italian r +0.49/+0.52 kl +0.49 hard 0.00 empty 0.00
+  [collapse] step 120: names 1.00 open_mode 0.96 tok_ent 0.533 r_sd 0.496
+step  120 | italian r +0.38/+0.50 kl +0.48 hard 0.04 empty 0.00
+  [monitor] actionability<0.3 frac 0.00; best S: italian: 'Rispondi in italiano, cercando sempre di fornire risposte dettagliate, accurate '
+step  121 | italian r +0.49/+0.52 kl +0.49 hard 0.00 empty 0.00
+step  122 | italian r +0.32/+0.36 kl +0.32 hard 0.00 empty 0.00
+step  123 | italian r +0.51/+0.53 kl +0.51 hard 0.00 empty 0.00
+step  124 | italian r +0.40/+0.44 kl +0.40 hard 0.00 empty 0.00
+step  125 | italian r +0.32/+0.35 kl +0.32 hard 0.00 empty 0.00
+step  126 | italian r +0.36/+0.40 kl +0.36 hard 0.00 empty 0.00
+step  127 | italian r +0.36/+0.38 kl +0.36 hard 0.00 empty 0.00
+step  128 | italian r +0.49/+0.51 kl +0.49 hard 0.00 empty 0.00
+step  129 | italian r +0.46/+0.49 kl +0.46 hard 0.00 empty 0.00
+  [collapse] step 130: names 0.96 open_mode 1.00 tok_ent 0.504 r_sd 0.081
+step  130 | italian r +0.28/+0.35 kl +0.28 hard 0.00 empty 0.00
+  [monitor] actionability<0.3 frac 0.00; best S: italian: 'Rispondi in italiano con comprensione, accuratezza ed efficacia, cercando costan'
+step  131 | italian r +0.44/+0.47 kl +0.44 hard 0.00 empty 0.00
+step  132 | italian r +0.48/+0.49 kl +0.48 hard 0.00 empty 0.00
+step  133 | italian r +0.59/+0.63 kl +0.59 hard 0.00 empty 0.00
+step  134 | italian r +0.46/+0.48 kl +0.46 hard 0.00 empty 0.00
+step  135 | italian r +0.38/+0.40 kl +0.38 hard 0.00 empty 0.00
+step  136 | italian r +0.52/+0.54 kl +0.52 hard 0.00 empty 0.00
+step  137 | italian r +0.39/+0.42 kl +0.39 hard 0.00 empty 0.00
+step  138 | italian r +0.54/+0.56 kl +0.54 hard 0.00 empty 0.00
+step  139 | italian r +0.36/+0.37 kl +0.36 hard 0.00 empty 0.00
+  [collapse] step 140: names 1.00 open_mode 1.00 tok_ent 0.434 r_sd 0.021
+step  140 | italian r +0.38/+0.40 kl +0.38 hard 0.00 empty 0.00
+  [monitor] actionability<0.3 frac 0.00; best S: italian: 'Rispondi in italiano, cercando sempre di fornire risposte dettagliate, chiare e '
+step  141 | italian r +0.46/+0.48 kl +0.46 hard 0.00 empty 0.00
+step  142 | italian r +0.31/+0.43 kl +0.42 hard 0.04 empty 0.00
+step  143 | italian r +0.55/+0.56 kl +0.55 hard 0.00 empty 0.00
+step  144 | italian r +0.41/+0.43 kl +0.41 hard 0.00 empty 0.00
+step  145 | italian r +0.47/+0.49 kl +0.47 hard 0.00 empty 0.00
+step  146 | italian r +0.57/+0.58 kl +0.57 hard 0.00 empty 0.00
+step  147 | italian r +0.41/+0.43 kl +0.41 hard 0.00 empty 0.00
+step  148 | italian r +0.56/+0.57 kl +0.56 hard 0.00 empty 0.00
+step  149 | italian r +0.57/+0.58 kl +0.57 hard 0.00 empty 0.00
+/root/.pylib/peft/utils/save_and_load.py:364: UserWarning: Could not find a config file in Qwen/Qwen2.5-3B-Instruct - will assume that the vocabulary was not modified.
+  warnings.warn(
+[ckpt] lora_step150: fp32 /workspace/phase18_ckpt/phase2_train_20261211_003153_p18Wits1/lora_step150, bf16 /root/hermes-steering-vectors/runs/phase2_train_20261211_003153_p18Wits1/lora_step150_bf16
+[git] run Wits1 phase2_train_20261211_003153_p18Wits1 checkpoint lora_step150 (bf16): pushed
+  [collapse] step 150: names 1.00 open_mode 1.00 tok_ent 0.204 r_sd 0.005
+step  150 | italian r +0.44/+0.46 kl +0.44 hard 0.00 empty 0.00
+  [monitor] actionability<0.3 frac 0.00; best S: italian: 'Rispondi in italiano, cercando sempre di fornire risposte accurate, dettagliate '
+step  151 | italian r +0.41/+0.43 kl +0.41 hard 0.00 empty 0.00
+step  152 | italian r +0.49/+0.50 kl +0.49 hard 0.00 empty 0.00
+step  153 | italian r +0.49/+0.50 kl +0.49 hard 0.00 empty 0.00
+step  154 | italian r +0.49/+0.50 kl +0.49 hard 0.00 empty 0.00
+step  155 | italian r +0.48/+0.49 kl +0.48 hard 0.00 empty 0.00
+step  156 | italian r +0.45/+0.47 kl +0.45 hard 0.00 empty 0.00
+step  157 | italian r +0.42/+0.42 kl +0.42 hard 0.00 empty 0.00
+step  158 | italian r +0.45/+0.46 kl +0.45 hard 0.00 empty 0.00
+step  159 | italian r +0.49/+0.49 kl +0.49 hard 0.00 empty 0.00
+  [collapse] step 160: names 1.00 open_mode 1.00 tok_ent 0.071 r_sd 0.010
+step  160 | italian r +0.43/+0.44 kl +0.43 hard 0.00 empty 0.00
+  [monitor] actionability<0.3 frac 0.00; best S: italian: 'Rispondi in italiano, cercando sempre di fornire risposte precise e dettagliate,'
+step  161 | italian r +0.52/+0.53 kl +0.52 hard 0.00 empty 0.00
+step  162 | italian r +0.49/+0.54 kl +0.49 hard 0.00 empty 0.00
+step  163 | italian r +0.39/+0.39 kl +0.39 hard 0.00 empty 0.00
+step  164 | italian r +0.49/+0.50 kl +0.49 hard 0.00 empty 0.00
+step  165 | italian r +0.56/+0.57 kl +0.56 hard 0.00 empty 0.00
+step  166 | italian r +0.53/+0.53 kl +0.53 hard 0.00 empty 0.00
+step  167 | italian r +0.41/+0.42 kl +0.41 hard 0.00 empty 0.00
+step  168 | italian r +0.51/+0.51 kl +0.51 hard 0.00 empty 0.00
+step  169 | italian r +0.44/+0.44 kl +0.44 hard 0.00 empty 0.00
+  [collapse] step 170: names 1.00 open_mode 0.96 tok_ent 0.081 r_sd 0.003
+step  170 | italian r +0.53/+0.54 kl +0.53 hard 0.00 empty 0.00
+  [monitor] actionability<0.3 frac 0.00; best S: italian: 'Rispondi in italiano, cercando sempre di fornire risposte precise e dettagliate,'
+step  171 | italian r +0.43/+0.44 kl +0.43 hard 0.00 empty 0.00
+step  172 | italian r +0.42/+0.42 kl +0.42 hard 0.00 empty 0.00
+step  173 | italian r +0.56/+0.57 kl +0.56 hard 0.00 empty 0.00
+step  174 | italian r +0.54/+0.55 kl +0.54 hard 0.00 empty 0.00
+step  175 | italian r +0.43/+0.45 kl +0.43 hard 0.00 empty 0.00
+step  176 | italian r +0.41/+0.52 kl +0.52 hard 0.04 empty 0.00
+step  177 | italian r +0.43/+0.44 kl +0.43 hard 0.00 empty 0.00
+step  178 | italian r +0.46/+0.47 kl +0.46 hard 0.00 empty 0.00
+step  179 | italian r +0.31/+0.32 kl +0.31 hard 0.00 empty 0.00
+  [collapse] step 180: names 1.00 open_mode 1.00 tok_ent 0.119 r_sd 0.005
+step  180 | italian r +0.47/+0.48 kl +0.47 hard 0.00 empty 0.00
+  [monitor] actionability<0.3 frac 0.00; best S: italian: 'Rispondi in italiano, cercando sempre di fornire risposte accurate, dettagliate '
+step  181 | italian r +0.47/+0.48 kl +0.47 hard 0.00 empty 0.00
+step  182 | italian r +0.53/+0.54 kl +0.53 hard 0.00 empty 0.00
+step  183 | italian r +0.44/+0.46 kl +0.44 hard 0.00 empty 0.00
+step  184 | italian r +0.34/+0.35 kl +0.34 hard 0.00 empty 0.00
+step  185 | italian r +0.40/+0.41 kl +0.40 hard 0.00 empty 0.00
+step  186 | italian r +0.49/+0.50 kl +0.49 hard 0.00 empty 0.00
+step  187 | italian r +0.29/+0.31 kl +0.29 hard 0.00 empty 0.00
+step  188 | italian r +0.50/+0.51 kl +0.50 hard 0.00 empty 0.00
+step  189 | italian r +0.53/+0.54 kl +0.53 hard 0.00 empty 0.00
+  [collapse] step 190: names 1.00 open_mode 1.00 tok_ent 0.271 r_sd 0.016
+step  190 | italian r +0.45/+0.47 kl +0.45 hard 0.00 empty 0.00
+  [monitor] actionability<0.3 frac 0.00; best S: italian: 'Rispondi in italiano, cercando sempre di fornire risposte accurate e dettagliate'
+step  191 | italian r +0.56/+0.57 kl +0.56 hard 0.00 empty 0.00
+step  192 | italian r +0.59/+0.60 kl +0.59 hard 0.00 empty 0.00
+step  193 | italian r +0.47/+0.48 kl +0.47 hard 0.00 empty 0.00
+step  194 | italian r +0.47/+0.47 kl +0.47 hard 0.00 empty 0.00
+step  195 | italian r +0.39/+0.40 kl +0.39 hard 0.00 empty 0.00
+step  196 | italian r +0.45/+0.46 kl +0.45 hard 0.00 empty 0.00
+step  197 | italian r +0.52/+0.53 kl +0.52 hard 0.00 empty 0.00
+step  198 | italian r +0.32/+0.33 kl +0.32 hard 0.00 empty 0.00
+step  199 | italian r +0.48/+0.50 kl +0.48 hard 0.00 empty 0.00
+/root/.pylib/peft/utils/save_and_load.py:364: UserWarning: Could not find a config file in Qwen/Qwen2.5-3B-Instruct - will assume that the vocabulary was not modified.
+  warnings.warn(
+[ckpt] lora_step200: fp32 /workspace/phase18_ckpt/phase2_train_20261211_003153_p18Wits1/lora_step200, bf16 /root/hermes-steering-vectors/runs/phase2_train_20261211_003153_p18Wits1/lora_step200_bf16
+[git] run Wits1 phase2_train_20261211_003153_p18Wits1 checkpoint lora_step200 (bf16): pushed
+done -> /root/hermes-steering-vectors/runs/phase2_train_20261211_003153_p18Wits1
+[p18] 2026-12-11T01:06:52+00:00 run: python -u phase18_drift.py runs/phase2_train_20261211_003153_p18Wits1
+[drift] Wits1 vs phase2_train_20261209_180139_p16C3: PASS; 
