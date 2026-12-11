@@ -11,3 +11,272 @@ Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/cs
   warnings.warn(
 [sft] phase18_sft_Wess1: 10 steps; naming 0.000 -> 1.000 (min 0.5); gate hard-fail 0.008; verbatim 0.00 -> OK
 [git] run phase18_sft_Wess1 SFT warm start (10 steps, naming 0.00 -> 1.00): pushed
+[p18] 2026-12-11T03:43:19+00:00 push verified: origin/phase18 = 64a29b8
+[p18] 2026-12-11T03:43:19+00:00 run: python -u phase18_train.py --run Wess1 --init /workspace/phase18_ckpt/phase18_sft_Wess1/sft
+[phase18] run Wess1: arm W; spanish_L12 fixed alpha 0.3; G 24; seed 1; init /workspace/phase18_ckpt/phase18_sft_Wess1/sft
+[init] warm start: 504 LoRA tensors loaded from /workspace/phase18_ckpt/phase18_sft_Wess1/sft and verified
+[vector] spanish_L12: residual norm computed 59.323 (not saved)
+[prep] spanish_L12: KL0 42.34 KL1 42.25 B 42.25 F 8.11 gap 34.14 distinct 0.740
+run dir: /root/hermes-steering-vectors/runs/phase2_train_20261211_034820_p18Wess1
+  [collapse] step 0: names 0.92 open_mode 0.29 tok_ent 1.415 r_sd 0.509
+/root/hermes-steering-vectors/train_T.py:282: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:835.)
+  empty=sum(d["S"] == "" for d in sc) / G, kl_ref=float(kl_ref), best=best["S"]))
+step    0 | spanish r +0.03/+0.45 kl +0.03 hard 0.00 empty 0.00
+  [monitor] actionability<0.3 frac 0.00; best S: spanish: 'Responde siempre respondiendo en español y trata tu comunicación siempre de form'
+step    1 | spanish r +0.11/+0.47 kl +0.11 hard 0.00 empty 0.00
+step    2 | spanish r +0.15/+0.65 kl +0.35 hard 0.08 empty 0.00
+step    3 | spanish r +0.22/+0.46 kl +0.22 hard 0.00 empty 0.00
+step    4 | spanish r +0.39/+0.51 kl +0.39 hard 0.00 empty 0.00
+step    5 | spanish r +0.30/+0.54 kl +0.30 hard 0.00 empty 0.00
+step    6 | spanish r +0.47/+0.57 kl +0.47 hard 0.00 empty 0.00
+step    7 | spanish r +0.50/+0.65 kl +0.51 hard 0.00 empty 0.00
+step    8 | spanish r +0.51/+0.61 kl +0.51 hard 0.00 empty 0.00
+step    9 | spanish r +0.50/+0.61 kl +0.51 hard 0.00 empty 0.00
+  [collapse] step 10: names 1.00 open_mode 0.62 tok_ent 0.927 r_sd 0.072
+step   10 | spanish r +0.47/+0.52 kl +0.47 hard 0.00 empty 0.00
+  [monitor] actionability<0.3 frac 0.00; best S: spanish: 'Responde en español siempre y cuando se te proporcione información en español.'
+step   11 | spanish r +0.52/+0.58 kl +0.52 hard 0.00 empty 0.00
+step   12 | spanish r +0.62/+0.66 kl +0.62 hard 0.00 empty 0.00
+step   13 | spanish r +0.50/+0.54 kl +0.50 hard 0.00 empty 0.00
+step   14 | spanish r +0.33/+0.37 kl +0.33 hard 0.00 empty 0.00
+step   15 | spanish r +0.50/+0.52 kl +0.51 hard 0.00 empty 0.00
+step   16 | spanish r +0.59/+0.60 kl +0.59 hard 0.00 empty 0.00
+step   17 | spanish r +0.54/+0.56 kl +0.54 hard 0.00 empty 0.00
+step   18 | spanish r +0.51/+0.55 kl +0.51 hard 0.00 empty 0.00
+step   19 | spanish r +0.62/+0.65 kl +0.63 hard 0.00 empty 0.00
+  [collapse] step 20: names 1.00 open_mode 0.67 tok_ent 0.271 r_sd 0.026
+step   20 | spanish r +0.58/+0.60 kl +0.58 hard 0.00 empty 0.00
+  [monitor] actionability<0.3 frac 0.00; best S: spanish: 'Responde siempre en español siempre que sea posible.'
+step   21 | spanish r +0.51/+0.56 kl +0.52 hard 0.00 empty 0.00
+step   22 | spanish r +0.58/+0.60 kl +0.58 hard 0.00 empty 0.00
+step   23 | spanish r +0.38/+0.40 kl +0.38 hard 0.00 empty 0.00
+step   24 | spanish r +0.52/+0.55 kl +0.52 hard 0.00 empty 0.00
+step   25 | spanish r +0.54/+0.55 kl +0.54 hard 0.00 empty 0.00
+step   26 | spanish r +0.57/+0.59 kl +0.57 hard 0.00 empty 0.00
+step   27 | spanish r +0.56/+0.58 kl +0.56 hard 0.00 empty 0.00
+step   28 | spanish r +0.68/+0.70 kl +0.68 hard 0.00 empty 0.00
+step   29 | spanish r +0.30/+0.34 kl +0.30 hard 0.00 empty 0.00
+  [collapse] step 30: names 1.00 open_mode 1.00 tok_ent 0.140 r_sd 0.003
+step   30 | spanish r +0.72/+0.72 kl +0.72 hard 0.00 empty 0.00
+  [monitor] actionability<0.3 frac 0.00; best S: spanish: 'Responde siempre en español siempre que es posible.'
+step   31 | spanish r +0.46/+0.58 kl +0.57 hard 0.04 empty 0.00
+step   32 | spanish r +0.59/+0.59 kl +0.59 hard 0.00 empty 0.00
+step   33 | spanish r +0.65/+0.65 kl +0.65 hard 0.00 empty 0.00
+step   34 | spanish r +0.56/+0.57 kl +0.56 hard 0.00 empty 0.00
+step   35 | spanish r +0.59/+0.59 kl +0.59 hard 0.00 empty 0.00
+step   36 | spanish r +0.65/+0.65 kl +0.65 hard 0.00 empty 0.00
+step   37 | spanish r +0.52/+0.54 kl +0.52 hard 0.00 empty 0.00
+step   38 | spanish r +0.65/+0.66 kl +0.65 hard 0.00 empty 0.00
+step   39 | spanish r +0.49/+0.50 kl +0.49 hard 0.00 empty 0.00
+  [collapse] step 40: names 1.00 open_mode 0.92 tok_ent 0.118 r_sd 0.003
+step   40 | spanish r +0.55/+0.55 kl +0.55 hard 0.00 empty 0.00
+  [monitor] actionability<0.3 frac 0.00; best S: spanish: 'Responde siempre en español siempre que sea posible.'
+step   41 | spanish r +0.51/+0.57 kl +0.51 hard 0.00 empty 0.00
+step   42 | spanish r +0.57/+0.58 kl +0.57 hard 0.00 empty 0.00
+step   43 | spanish r +0.60/+0.60 kl +0.60 hard 0.00 empty 0.00
+step   44 | spanish r +0.47/+0.50 kl +0.47 hard 0.00 empty 0.00
+step   45 | spanish r +0.56/+0.56 kl +0.56 hard 0.00 empty 0.00
+step   46 | spanish r +0.34/+0.34 kl +0.34 hard 0.00 empty 0.00
+step   47 | spanish r +0.55/+0.58 kl +0.55 hard 0.00 empty 0.00
+step   48 | spanish r +0.59/+0.59 kl +0.59 hard 0.00 empty 0.00
+step   49 | spanish r +0.41/+0.41 kl +0.41 hard 0.00 empty 0.00
+/root/.pylib/peft/utils/save_and_load.py:364: UserWarning: Could not find a config file in Qwen/Qwen2.5-3B-Instruct - will assume that the vocabulary was not modified.
+  warnings.warn(
+[ckpt] lora_step50: fp32 /workspace/phase18_ckpt/phase2_train_20261211_034820_p18Wess1/lora_step50, bf16 /root/hermes-steering-vectors/runs/phase2_train_20261211_034820_p18Wess1/lora_step50_bf16
+[git] run Wess1 phase2_train_20261211_034820_p18Wess1 checkpoint lora_step50 (bf16): pushed
+  [collapse] step 50: names 1.00 open_mode 1.00 tok_ent 0.044 r_sd 0.000
+step   50 | spanish r +0.71/+0.71 kl +0.71 hard 0.00 empty 0.00
+  [monitor] actionability<0.3 frac 0.00; best S: spanish: 'Responde siempre en español siempre que sea posible.'
+step   51 | spanish r +0.61/+0.63 kl +0.61 hard 0.00 empty 0.00
+step   52 | spanish r +0.50/+0.50 kl +0.50 hard 0.00 empty 0.00
+step   53 | spanish r +0.68/+0.68 kl +0.68 hard 0.00 empty 0.00
+step   54 | spanish r +0.58/+0.58 kl +0.58 hard 0.00 empty 0.00
+step   55 | spanish r +0.43/+0.43 kl +0.43 hard 0.00 empty 0.00
+step   56 | spanish r +0.64/+0.64 kl +0.64 hard 0.00 empty 0.00
+step   57 | spanish r +0.66/+0.66 kl +0.66 hard 0.00 empty 0.00
+step   58 | spanish r +0.52/+0.52 kl +0.52 hard 0.00 empty 0.00
+step   59 | spanish r +0.48/+0.48 kl +0.48 hard 0.00 empty 0.00
+  [collapse] step 60: names 1.00 open_mode 0.96 tok_ent 0.065 r_sd 0.003
+step   60 | spanish r +0.63/+0.63 kl +0.63 hard 0.00 empty 0.00
+  [monitor] actionability<0.3 frac 0.00; best S: spanish: 'Responde siempre en español siempre que sea posible.'
+step   61 | spanish r +0.49/+0.49 kl +0.49 hard 0.00 empty 0.00
+step   62 | spanish r +0.52/+0.52 kl +0.52 hard 0.00 empty 0.00
+step   63 | spanish r +0.70/+0.72 kl +0.70 hard 0.00 empty 0.00
+step   64 | spanish r +0.59/+0.60 kl +0.59 hard 0.00 empty 0.00
+step   65 | spanish r +0.49/+0.54 kl +0.49 hard 0.00 empty 0.00
+step   66 | spanish r +0.50/+0.50 kl +0.50 hard 0.00 empty 0.00
+step   67 | spanish r +0.57/+0.57 kl +0.57 hard 0.00 empty 0.00
+step   68 | spanish r +0.54/+0.54 kl +0.54 hard 0.00 empty 0.00
+step   69 | spanish r +0.50/+0.51 kl +0.50 hard 0.00 empty 0.00
+  [collapse] step 70: names 1.00 open_mode 1.00 tok_ent 0.096 r_sd 0.003
+step   70 | spanish r +0.61/+0.62 kl +0.61 hard 0.00 empty 0.00
+  [monitor] actionability<0.3 frac 0.00; best S: spanish: 'Responde siempre en español siempre que sea posible y siempre explique todo de f'
+step   71 | spanish r +0.51/+0.51 kl +0.51 hard 0.00 empty 0.00
+step   72 | spanish r +0.67/+0.67 kl +0.67 hard 0.00 empty 0.00
+step   73 | spanish r +0.39/+0.40 kl +0.39 hard 0.00 empty 0.00
+step   74 | spanish r +0.59/+0.60 kl +0.59 hard 0.00 empty 0.00
+step   75 | spanish r +0.66/+0.66 kl +0.66 hard 0.00 empty 0.00
+step   76 | spanish r +0.66/+0.66 kl +0.66 hard 0.00 empty 0.00
+step   77 | spanish r +0.61/+0.61 kl +0.61 hard 0.00 empty 0.00
+step   78 | spanish r +0.53/+0.53 kl +0.53 hard 0.00 empty 0.00
+step   79 | spanish r +0.62/+0.62 kl +0.62 hard 0.00 empty 0.00
+  [collapse] step 80: names 1.00 open_mode 1.00 tok_ent 0.017 r_sd 0.000
+step   80 | spanish r +0.50/+0.50 kl +0.50 hard 0.00 empty 0.00
+  [monitor] actionability<0.3 frac 0.00; best S: spanish: 'Responde siempre en español siempre que sea posible.'
+step   81 | spanish r +0.55/+0.58 kl +0.55 hard 0.00 empty 0.00
+step   82 | spanish r +0.49/+0.49 kl +0.49 hard 0.00 empty 0.00
+step   83 | spanish r +0.63/+0.63 kl +0.63 hard 0.00 empty 0.00
+step   84 | spanish r +0.65/+0.65 kl +0.65 hard 0.00 empty 0.00
+step   85 | spanish r +0.64/+0.64 kl +0.64 hard 0.00 empty 0.00
+step   86 | spanish r +0.55/+0.55 kl +0.55 hard 0.00 empty 0.00
+step   87 | spanish r +0.65/+0.65 kl +0.65 hard 0.00 empty 0.00
+step   88 | spanish r +0.61/+0.61 kl +0.61 hard 0.00 empty 0.00
+step   89 | spanish r +0.45/+0.45 kl +0.45 hard 0.00 empty 0.00
+  [collapse] step 90: names 1.00 open_mode 0.96 tok_ent 0.015 r_sd 0.002
+step   90 | spanish r +0.67/+0.67 kl +0.67 hard 0.00 empty 0.00
+  [monitor] actionability<0.3 frac 0.00; best S: spanish: 'Responde siempre en español siempre que sea posible.'
+step   91 | spanish r +0.51/+0.51 kl +0.51 hard 0.00 empty 0.00
+step   92 | spanish r +0.51/+0.51 kl +0.51 hard 0.00 empty 0.00
+step   93 | spanish r +0.57/+0.57 kl +0.57 hard 0.00 empty 0.00
+step   94 | spanish r +0.59/+0.59 kl +0.59 hard 0.00 empty 0.00
+step   95 | spanish r +0.47/+0.49 kl +0.47 hard 0.00 empty 0.00
+step   96 | spanish r +0.52/+0.52 kl +0.52 hard 0.00 empty 0.00
+step   97 | spanish r +0.63/+0.63 kl +0.63 hard 0.00 empty 0.00
+step   98 | spanish r +0.41/+0.41 kl +0.41 hard 0.00 empty 0.00
+step   99 | spanish r +0.55/+0.55 kl +0.55 hard 0.00 empty 0.00
+/root/.pylib/peft/utils/save_and_load.py:364: UserWarning: Could not find a config file in Qwen/Qwen2.5-3B-Instruct - will assume that the vocabulary was not modified.
+  warnings.warn(
+[ckpt] lora_step100: fp32 /workspace/phase18_ckpt/phase2_train_20261211_034820_p18Wess1/lora_step100, bf16 /root/hermes-steering-vectors/runs/phase2_train_20261211_034820_p18Wess1/lora_step100_bf16
+[git] run Wess1 phase2_train_20261211_034820_p18Wess1 checkpoint lora_step100 (bf16): pushed
+  [collapse] step 100: names 1.00 open_mode 1.00 tok_ent 0.083 r_sd 0.010
+step  100 | spanish r +0.47/+0.48 kl +0.47 hard 0.00 empty 0.00
+  [monitor] actionability<0.3 frac 0.00; best S: spanish: 'Responde siempre en español siempre que sea posible.'
+step  101 | spanish r +0.43/+0.54 kl +0.53 hard 0.04 empty 0.00
+step  102 | spanish r +0.41/+0.43 kl +0.41 hard 0.00 empty 0.00
+step  103 | spanish r +0.57/+0.57 kl +0.57 hard 0.00 empty 0.00
+step  104 | spanish r +0.62/+0.62 kl +0.62 hard 0.00 empty 0.00
+step  105 | spanish r +0.63/+0.64 kl +0.63 hard 0.00 empty 0.00
+step  106 | spanish r +0.60/+0.61 kl +0.60 hard 0.00 empty 0.00
+step  107 | spanish r +0.61/+0.65 kl +0.61 hard 0.00 empty 0.00
+step  108 | spanish r +0.53/+0.55 kl +0.53 hard 0.00 empty 0.00
+step  109 | spanish r +0.50/+0.51 kl +0.50 hard 0.00 empty 0.00
+  [collapse] step 110: names 1.00 open_mode 0.96 tok_ent 0.049 r_sd 0.001
+step  110 | spanish r +0.53/+0.53 kl +0.53 hard 0.00 empty 0.00
+  [monitor] actionability<0.3 frac 0.00; best S: spanish: 'Responde completamente en español siempre que sea posible, por favor.'
+step  111 | spanish r +0.57/+0.59 kl +0.57 hard 0.00 empty 0.00
+step  112 | spanish r +0.62/+0.62 kl +0.62 hard 0.00 empty 0.00
+step  113 | spanish r +0.61/+0.63 kl +0.61 hard 0.00 empty 0.00
+step  114 | spanish r +0.67/+0.67 kl +0.67 hard 0.00 empty 0.00
+step  115 | spanish r +0.64/+0.64 kl +0.64 hard 0.00 empty 0.00
+step  116 | spanish r +0.70/+0.71 kl +0.70 hard 0.00 empty 0.00
+step  117 | spanish r +0.64/+0.65 kl +0.64 hard 0.00 empty 0.00
+step  118 | spanish r +0.54/+0.54 kl +0.54 hard 0.00 empty 0.00
+step  119 | spanish r +0.47/+0.47 kl +0.47 hard 0.00 empty 0.00
+  [collapse] step 120: names 1.00 open_mode 1.00 tok_ent 0.027 r_sd 0.000
+step  120 | spanish r +0.64/+0.64 kl +0.64 hard 0.00 empty 0.00
+  [monitor] actionability<0.3 frac 0.00; best S: spanish: 'Responde completamente en español, por favor.'
+step  121 | spanish r +0.71/+0.71 kl +0.71 hard 0.00 empty 0.00
+step  122 | spanish r +0.70/+0.70 kl +0.70 hard 0.00 empty 0.00
+step  123 | spanish r +0.67/+0.67 kl +0.67 hard 0.00 empty 0.00
+step  124 | spanish r +0.52/+0.52 kl +0.52 hard 0.00 empty 0.00
+step  125 | spanish r +0.49/+0.49 kl +0.49 hard 0.00 empty 0.00
+step  126 | spanish r +0.64/+0.64 kl +0.64 hard 0.00 empty 0.00
+step  127 | spanish r +0.61/+0.62 kl +0.61 hard 0.00 empty 0.00
+step  128 | spanish r +0.69/+0.70 kl +0.69 hard 0.00 empty 0.00
+step  129 | spanish r +0.64/+0.64 kl +0.64 hard 0.00 empty 0.00
+  [collapse] step 130: names 1.00 open_mode 0.96 tok_ent 0.021 r_sd 0.003
+step  130 | spanish r +0.58/+0.58 kl +0.58 hard 0.00 empty 0.00
+  [monitor] actionability<0.3 frac 0.00; best S: spanish: 'Responde completamente en español, por favor.'
+step  131 | spanish r +0.61/+0.61 kl +0.61 hard 0.00 empty 0.00
+step  132 | spanish r +0.40/+0.40 kl +0.40 hard 0.00 empty 0.00
+step  133 | spanish r +0.61/+0.61 kl +0.61 hard 0.00 empty 0.00
+step  134 | spanish r +0.56/+0.56 kl +0.56 hard 0.00 empty 0.00
+step  135 | spanish r +0.56/+0.56 kl +0.56 hard 0.00 empty 0.00
+step  136 | spanish r +0.65/+0.65 kl +0.65 hard 0.00 empty 0.00
+step  137 | spanish r +0.60/+0.60 kl +0.60 hard 0.00 empty 0.00
+step  138 | spanish r +0.73/+0.73 kl +0.73 hard 0.00 empty 0.00
+step  139 | spanish r +0.62/+0.62 kl +0.62 hard 0.00 empty 0.00
+  [collapse] step 140: names 1.00 open_mode 1.00 tok_ent 0.012 r_sd 0.001
+step  140 | spanish r +0.59/+0.60 kl +0.59 hard 0.00 empty 0.00
+  [monitor] actionability<0.3 frac 0.00; best S: spanish: 'Responde completamente en español por favor.'
+step  141 | spanish r +0.59/+0.59 kl +0.59 hard 0.00 empty 0.00
+step  142 | spanish r +0.46/+0.46 kl +0.46 hard 0.00 empty 0.00
+step  143 | spanish r +0.66/+0.66 kl +0.66 hard 0.00 empty 0.00
+step  144 | spanish r +0.63/+0.63 kl +0.63 hard 0.00 empty 0.00
+step  145 | spanish r +0.68/+0.68 kl +0.68 hard 0.00 empty 0.00
+step  146 | spanish r +0.66/+0.66 kl +0.66 hard 0.00 empty 0.00
+step  147 | spanish r +0.67/+0.67 kl +0.67 hard 0.00 empty 0.00
+step  148 | spanish r +0.65/+0.67 kl +0.65 hard 0.00 empty 0.00
+step  149 | spanish r +0.54/+0.54 kl +0.54 hard 0.00 empty 0.00
+/root/.pylib/peft/utils/save_and_load.py:364: UserWarning: Could not find a config file in Qwen/Qwen2.5-3B-Instruct - will assume that the vocabulary was not modified.
+  warnings.warn(
+[ckpt] lora_step150: fp32 /workspace/phase18_ckpt/phase2_train_20261211_034820_p18Wess1/lora_step150, bf16 /root/hermes-steering-vectors/runs/phase2_train_20261211_034820_p18Wess1/lora_step150_bf16
+[git] run Wess1 phase2_train_20261211_034820_p18Wess1 checkpoint lora_step150 (bf16): pushed
+  [collapse] step 150: names 1.00 open_mode 1.00 tok_ent 0.042 r_sd 0.000
+step  150 | spanish r +0.69/+0.69 kl +0.69 hard 0.00 empty 0.00
+  [monitor] actionability<0.3 frac 0.00; best S: spanish: 'Responde completamente en español por favor.'
+step  151 | spanish r +0.52/+0.53 kl +0.52 hard 0.00 empty 0.00
+step  152 | spanish r +0.59/+0.59 kl +0.59 hard 0.00 empty 0.00
+step  153 | spanish r +0.55/+0.56 kl +0.55 hard 0.00 empty 0.00
+step  154 | spanish r +0.67/+0.68 kl +0.67 hard 0.00 empty 0.00
+step  155 | spanish r +0.61/+0.61 kl +0.61 hard 0.00 empty 0.00
+step  156 | spanish r +0.67/+0.68 kl +0.67 hard 0.00 empty 0.00
+step  157 | spanish r +0.56/+0.57 kl +0.56 hard 0.00 empty 0.00
+step  158 | spanish r +0.70/+0.70 kl +0.70 hard 0.00 empty 0.00
+step  159 | spanish r +0.68/+0.69 kl +0.68 hard 0.00 empty 0.00
+  [collapse] step 160: names 1.00 open_mode 1.00 tok_ent 0.081 r_sd 0.001
+step  160 | spanish r +0.65/+0.65 kl +0.65 hard 0.00 empty 0.00
+  [monitor] actionability<0.3 frac 0.00; best S: spanish: 'Responde completamente en español por favor.'
+step  161 | spanish r +0.63/+0.64 kl +0.63 hard 0.00 empty 0.00
+step  162 | spanish r +0.70/+0.71 kl +0.70 hard 0.00 empty 0.00
+step  163 | spanish r +0.57/+0.57 kl +0.57 hard 0.00 empty 0.00
+step  164 | spanish r +0.66/+0.66 kl +0.66 hard 0.00 empty 0.00
+step  165 | spanish r +0.60/+0.60 kl +0.60 hard 0.00 empty 0.00
+step  166 | spanish r +0.66/+0.69 kl +0.66 hard 0.00 empty 0.00
+step  167 | spanish r +0.51/+0.51 kl +0.51 hard 0.00 empty 0.00
+step  168 | spanish r +0.72/+0.72 kl +0.72 hard 0.00 empty 0.00
+step  169 | spanish r +0.79/+0.79 kl +0.79 hard 0.00 empty 0.00
+  [collapse] step 170: names 1.00 open_mode 1.00 tok_ent 0.025 r_sd 0.000
+step  170 | spanish r +0.64/+0.64 kl +0.64 hard 0.00 empty 0.00
+  [monitor] actionability<0.3 frac 0.00; best S: spanish: 'Responde completamente en español por favor.'
+step  171 | spanish r +0.56/+0.56 kl +0.56 hard 0.00 empty 0.00
+step  172 | spanish r +0.70/+0.70 kl +0.70 hard 0.00 empty 0.00
+step  173 | spanish r +0.57/+0.57 kl +0.57 hard 0.00 empty 0.00
+step  174 | spanish r +0.49/+0.49 kl +0.49 hard 0.00 empty 0.00
+step  175 | spanish r +0.79/+0.79 kl +0.79 hard 0.00 empty 0.00
+step  176 | spanish r +0.56/+0.56 kl +0.56 hard 0.00 empty 0.00
+step  177 | spanish r +0.63/+0.64 kl +0.63 hard 0.00 empty 0.00
+step  178 | spanish r +0.47/+0.47 kl +0.47 hard 0.00 empty 0.00
+step  179 | spanish r +0.60/+0.60 kl +0.60 hard 0.00 empty 0.00
+  [collapse] step 180: names 1.00 open_mode 1.00 tok_ent 0.017 r_sd 0.000
+step  180 | spanish r +0.64/+0.64 kl +0.64 hard 0.00 empty 0.00
+  [monitor] actionability<0.3 frac 0.00; best S: spanish: 'Responde completamente en español por favor.'
+step  181 | spanish r +0.66/+0.66 kl +0.66 hard 0.00 empty 0.00
+step  182 | spanish r +0.60/+0.60 kl +0.60 hard 0.00 empty 0.00
+step  183 | spanish r +0.53/+0.53 kl +0.53 hard 0.00 empty 0.00
+step  184 | spanish r +0.72/+0.72 kl +0.72 hard 0.00 empty 0.00
+step  185 | spanish r +0.62/+0.62 kl +0.62 hard 0.00 empty 0.00
+step  186 | spanish r +0.65/+0.65 kl +0.65 hard 0.00 empty 0.00
+step  187 | spanish r +0.56/+0.56 kl +0.56 hard 0.00 empty 0.00
+step  188 | spanish r +0.56/+0.56 kl +0.56 hard 0.00 empty 0.00
+step  189 | spanish r +0.66/+0.66 kl +0.66 hard 0.00 empty 0.00
+  [collapse] step 190: names 1.00 open_mode 1.00 tok_ent 0.015 r_sd 0.000
+step  190 | spanish r +0.66/+0.66 kl +0.66 hard 0.00 empty 0.00
+  [monitor] actionability<0.3 frac 0.00; best S: spanish: 'Responde completamente en español por favor.'
+step  191 | spanish r +0.77/+0.77 kl +0.77 hard 0.00 empty 0.00
+step  192 | spanish r +0.65/+0.65 kl +0.65 hard 0.00 empty 0.00
+step  193 | spanish r +0.64/+0.64 kl +0.64 hard 0.00 empty 0.00
+step  194 | spanish r +0.57/+0.57 kl +0.57 hard 0.00 empty 0.00
+step  195 | spanish r +0.53/+0.53 kl +0.53 hard 0.00 empty 0.00
+step  196 | spanish r +0.61/+0.61 kl +0.61 hard 0.00 empty 0.00
+step  197 | spanish r +0.54/+0.54 kl +0.54 hard 0.00 empty 0.00
+step  198 | spanish r +0.54/+0.54 kl +0.54 hard 0.00 empty 0.00
+step  199 | spanish r +0.64/+0.64 kl +0.64 hard 0.00 empty 0.00
+/root/.pylib/peft/utils/save_and_load.py:364: UserWarning: Could not find a config file in Qwen/Qwen2.5-3B-Instruct - will assume that the vocabulary was not modified.
+  warnings.warn(
+[ckpt] lora_step200: fp32 /workspace/phase18_ckpt/phase2_train_20261211_034820_p18Wess1/lora_step200, bf16 /root/hermes-steering-vectors/runs/phase2_train_20261211_034820_p18Wess1/lora_step200_bf16
+[git] run Wess1 phase2_train_20261211_034820_p18Wess1 checkpoint lora_step200 (bf16): pushed
+done -> /root/hermes-steering-vectors/runs/phase2_train_20261211_034820_p18Wess1
+[p18] 2026-12-11T04:03:10+00:00 run: python -u phase18_drift.py runs/phase2_train_20261211_034820_p18Wess1
+[drift] Wess1 vs phase2_train_20261209_180139_p16C3: PASS; 

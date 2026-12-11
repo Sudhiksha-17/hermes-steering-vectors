@@ -51,3 +51,6 @@
 - 2026-12-11 03:32 run Wess0: runner exit 0 (COMPLETE)
 - 2026-12-11 03:33 run Wess1: started (SFT)
 - 2026-12-11 03:43 run Wess1: SFT done: 10 steps, naming 0.00 -> 1.00
+- 2026-12-11 03:43 run Wess1: started (training)
+- 2026-12-11 04:03 run Wess1: training done: runs/phase2_train_20261211_034820_p18Wess1
+- 2026-12-11 04:03 run Wess1: drift check passed
