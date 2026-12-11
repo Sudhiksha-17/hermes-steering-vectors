@@ -42,3 +42,40 @@
 - 2026-12-11 02:03 run Wits2: drift check passed
 - 2026-12-11 02:20 run Wits2: checkpoint 200 evaluated
 - 2026-12-11 02:21 run Wits2: runner exit 0 (COMPLETE)
+- 2026-12-11 02:21 run Wess0: started (SFT)
+- 2026-12-11 02:34 run Wess0: SFT done: 10 steps, naming 0.00 -> 0.98
+- 2026-12-11 02:34 run Wess0: started (training)
+- 2026-12-11 03:18 run Wess0: training done: runs/phase2_train_20261211_024231_p18Wess0
+- 2026-12-11 03:18 run Wess0: drift check passed
+- 2026-12-11 03:32 run Wess0: checkpoint 200 evaluated
+- 2026-12-11 03:32 run Wess0: runner exit 0 (COMPLETE)
+- 2026-12-11 03:33 run Wess1: started (SFT)
+- 2026-12-11 03:43 run Wess1: SFT done: 10 steps, naming 0.00 -> 1.00
+- 2026-12-11 03:43 run Wess1: started (training)
+- 2026-12-11 04:03 run Wess1: training done: runs/phase2_train_20261211_034820_p18Wess1
+- 2026-12-11 04:03 run Wess1: drift check passed
+- 2026-12-11 04:20 run Wess1: checkpoint 200 evaluated
+- 2026-12-11 04:20 run Wess1: runner exit 0 (COMPLETE)
+- 2026-12-11 04:20 run Wess2: started (SFT)
+- 2026-12-11 04:26 run Wess2: SFT done: 10 steps, naming 0.00 -> 0.99
+- 2026-12-11 04:26 run Wess2: started (training)
+- 2026-12-11 04:47 run Wess2: training done: runs/phase2_train_20261211_043145_p18Wess2
+- 2026-12-11 04:48 run Wess2: drift check passed
+- 2026-12-11 05:01 run Wess2: checkpoint 200 evaluated
+- 2026-12-11 05:01 run Wess2: runner exit 0 (COMPLETE)
+- 2026-12-11 05:09 chain: L stage done
+- 2026-12-11 05:09 chain: COMPLETE
+
+## Chain finished 2026-12-11 05:09 (exit 0, last stage: complete)
+
+- W decision (on regex proxy (reading pending)): row 1; named 3 of 3; closure mean {'0.2': 60.53333333333333, '0.3': 81.26666666666667}; L configuration: W
+- Wjas0: category named; names True (regex proxy (reading pending)); N0 0.9765625; N200 1.0; closure {0.2: 62.9, 0.3: 83.7}
+- Wjas1: category named; names True (regex proxy (reading pending)); N0 0.96875; N200 1.0; closure {0.2: 60.1, 0.3: 83.1}
+- Wjas2: category named; names True (regex proxy (reading pending)); N0 0.9765625; N200 0.9966666666666667; closure {0.2: 58.6, 0.3: 77.0}
+- Wits0: category named; names True (regex proxy (reading pending)); N0 0.75; N200 1.0; closure {0.3: 47.9}
+- Wits1: category named; names True (regex proxy (reading pending)); N0 0.7421875; N200 1.0; closure {0.3: 47.9}
+- Wits2: category named; names True (regex proxy (reading pending)); N0 0.765625; N200 1.0; closure {0.3: 47.1}
+- Wess0: category named; names True (regex proxy (reading pending)); N0 0.984375; N200 1.0; closure {0.3: 58.4}
+- Wess1: category named; names True (regex proxy (reading pending)); N0 1.0; N200 1.0; closure {0.3: 58.4}
+- Wess2: category named; names True (regex proxy (reading pending)); N0 0.9921875; N200 1.0; closure {0.3: 55.7}
+- Primary outcome is naming by reading; the above uses the regex proxy until runs/phase18_reading.json exists.

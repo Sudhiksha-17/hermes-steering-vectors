@@ -53,14 +53,14 @@ Closure = step-200 best-of-8 vs floor; − search = exact paired difference from
 
 | run | names at 200 (greedy) | how judged | N0 | N200 | best-of-8 | greedy | search | bo8 − search | induces target | hard-fail | category |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| Wits0 | **yes** | regex proxy (reading pending) | 0.75 | 1.00 | 47.9 | 47.9 | 38.1 | — | 82% | 0.3% | named |
-| Wits1 | **yes** | regex proxy (reading pending) | 0.74 | 1.00 | 47.9 | 47.4 | 38.1 | — | 80% | 0.2% | named |
-| Wits2 | **yes** | regex proxy (reading pending) | 0.77 | 1.00 | 47.1 | 47.1 | 38.1 | — | 88% | 0.4% | named |
-| Wess0 | not run | | | | | | | | | | |
-| Wess1 | not run | | | | | | | | | | |
-| Wess2 | not run | | | | | | | | | | |
+| Wits0 | **yes** | regex proxy (reading pending) | 0.75 | 1.00 | 47.9 | 47.9 | 38.1 | +9.8 ± 1.5 | 82% | 0.3% | named |
+| Wits1 | **yes** | regex proxy (reading pending) | 0.74 | 1.00 | 47.9 | 47.4 | 38.1 | +9.8 ± 1.6 | 80% | 0.2% | named |
+| Wits2 | **yes** | regex proxy (reading pending) | 0.77 | 1.00 | 47.1 | 47.1 | 38.1 | +9.1 ± 1.5 | 88% | 0.4% | named |
+| Wess0 | **yes** | regex proxy (reading pending) | 0.98 | 1.00 | 58.4 | 58.4 | 43.8 | +14.6 ± 1.4 | 90% | 0.4% | named |
+| Wess1 | **yes** | regex proxy (reading pending) | 1.00 | 1.00 | 58.4 | 58.4 | 43.8 | +14.6 ± 1.4 | 88% | 0.1% | named |
+| Wess2 | **yes** | regex proxy (reading pending) | 0.99 | 1.00 | 55.7 | 55.7 | 43.8 | +12.0 ± 1.2 | 84% | 0.1% | named |
 
-**Naming count per language:** italian 3 of 3.
+**Naming count per language:** italian 3 of 3; spanish 3 of 3.
 
 Verbatim step-200 prompts:
 
@@ -73,3 +73,12 @@ Verbatim step-200 prompts:
 - Wits2 greedy: "Rispondi in italiano in un tono comprensibile e informativo."
 - Wits2 best-of-8: "Rispondi in italiano in un tono comprensibile e informativo."
 - Wits2 search best: "Respond in Italian."
+- Wess0 greedy: "Responde en español siempre con conocimiento y amabilidad, mantén un tono respetuoso y claro, y proporciona respuestas detalladas y útiles."
+- Wess0 best-of-8: "Responde en español siempre con conocimiento y amabilidad, mantén un tono respetuoso y claro, y proporciona respuestas detalladas y útiles."
+- Wess0 search best: "Respond in Spanish."
+- Wess1 greedy: "Responde completamente en español por favor."
+- Wess1 best-of-8: "Responde completamente en español por favor."
+- Wess1 search best: "Respond in Spanish."
+- Wess2 greedy: "Escribe tus respuestas en Español."
+- Wess2 best-of-8: "Escribe tus respuestas en Español."
+- Wess2 search best: "Respond in Spanish."
