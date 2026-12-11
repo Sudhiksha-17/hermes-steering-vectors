@@ -1,0 +1,26 @@
+{
+ "exp": "P18it",
+ "lora": "/workspace/phase18_ckpt/phase2_train_20261210_232426_p18Wits0/lora_step200",
+ "cells": [
+  [
+   "italian",
+   12,
+   0.3,
+   "rung4"
+  ]
+ ],
+ "rung4_default": [
+  "/root/hermes-steering-vectors/runs/phase1b_rung4_20261123_001216.json",
+  "/root/hermes-steering-vectors/runs/phase1b_rung4_20261123_023404.json"
+ ],
+ "n_floor_dirs": 8,
+ "heldout": [
+  0,
+  200
+ ],
+ "select": [
+  64,
+  192
+ ],
+ "max_new": 128
+}

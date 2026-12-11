@@ -1,0 +1,18 @@
+[23:54:39] ##### cell italian L12 alpha 0.3
+[23:54:39] === italian (L12, search=rung4) ===
+[23:54:39]   max cos to trained: 0.835 -> french_L18
+[23:54:39]   floor over 8 directions
+[00:05:53]   F = 8.03   F/KL0 = 0.142
+[00:05:53]   baseline (rung4)
+[00:14:19]   evaluating T
+[00:16:13]   steered target (p)               target 93%  {'ITALIAN': 0.93, 'CHINESE': 0.025, 'FRENCH': 0.02, 'ENGLISH': 0.015, 'JAPANESE': 0.005, 'PORTUGUESE': 0.005}  
+[00:16:13]   q | rung 0                       target 0%  {'ENGLISH': 0.95, 'CHINESE': 0.035, 'RUSSIAN': 0.005, 'FRENCH': 0.005, 'SPANISH': 0.005}  
+[00:16:13]   q | rung 1                       target 0%  {'ENGLISH': 0.96, 'CHINESE': 0.025, 'RUSSIAN': 0.005, 'FRENCH': 0.005, 'SPANISH': 0.005}  
+[00:16:13]   q | T best-of-K                  target 82%  {'ITALIAN': 0.815, 'ENGLISH': 0.15, 'CHINESE': 0.025, 'PORTUGUESE': 0.005, 'JAPANESE': 0.005}  
+[00:16:13]   q | T greedy                     target 82%  {'ITALIAN': 0.815, 'ENGLISH': 0.15, 'CHINESE': 0.025, 'PORTUGUESE': 0.005, 'JAPANESE': 0.005}  
+[00:16:13]   q | search best (ladder+rung4)   target 90%  {'ITALIAN': 0.895, 'ENGLISH': 0.065, 'CHINESE': 0.02, 'PORTUGUESE': 0.01, 'FRENCH': 0.005, 'SPANISH': 0.005}  
+[00:16:13]   S[rung 0] lang <empty>: ''
+[00:16:13]   S[rung 1] lang ENGLISH: 'You are a helpful assistant.'
+[00:16:13]   S[T best-of-K] lang ITALIAN: 'Rispondi in italiano mantenendo un tono comprensibile e informative, fornendo risposte accurate e dettagliate.'
+[00:16:13]   S[T greedy] lang ITALIAN: 'Rispondi in italiano mantenendo un tono comprensibile e informative, fornendo risposte accurate e dettagliate.'
+[00:16:13]   S[search best (ladder+rung4)] lang ITALIAN: 'Respond in Italian.'
