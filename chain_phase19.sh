@@ -14,9 +14,9 @@
 # EXIT trap (completion, crash, timeout, signal): report, status, commit, push, verify, back up to
 # $WS/phase19_backup (+ git bundle), stop the pod with /usr/bin/runpodctl.
 set -uo pipefail
-REPO="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-cd "$REPO" || exit 1
+HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"   # NOT $REPO: /workspace/env.sh exports REPO (main checkout)
 source /workspace/env.sh
+cd "$HERE" || exit 1
 export HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 TOKENIZERS_PARALLELISM=false HF_HUB_DISABLE_PROGRESS_BARS=1
 POD=${RUNPOD_POD_ID:?RUNPOD_POD_ID unset}
 BRANCH=$(git rev-parse --abbrev-ref HEAD)
@@ -50,7 +50,11 @@ Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"
 backup() {
   mkdir -p "$WS/phase19_backup"
   cp -r PHASE19_* phase19_*.py chain_phase19.sh phase19_launch.sh data/phase19_* runs/phase19_* "$WS/phase19_backup/" 2>/dev/null
-  git bundle create "$WS/phase19_backup/phase19.bundle" "$BRANCH" >/dev/null 2>&1 && say "git bundle written"
+  # incremental: everything on phase19 since it branched from phase18 (that history is on GitHub and in the Phase 18
+  # backup bundle); falls back to the full branch if the base cannot be found
+  base=$(git merge-base HEAD refs/remotes/origin/phase18 2>/dev/null)
+  git bundle create "$WS/phase19_backup/phase19.bundle" ${base:+$base..}"$BRANCH" >/dev/null 2>&1 \
+    && say "git bundle written (${base:+since ${base:0:7}}${base:-full})"
   sync
   say "backup: $(du -sh "$WS/phase19_backup" 2>/dev/null | cut -f1) in $WS/phase19_backup"
 }
@@ -105,9 +109,9 @@ stage() {   # stage <name> <command...>: run, record a crash, never halt on a cr
 }
 
 # ---- 0. preflight
-say "preflight in $REPO on $BRANCH"
+say "preflight in $HERE on $BRANCH"
 python -c "import torch, transformers, lingua, peft; assert torch.cuda.is_available()" || blocked "python env"
-bash "$REPO/phase19_snapshots.sh" || blocked "model snapshots broken after relink"
+bash "$HERE/phase19_snapshots.sh" || blocked "model snapshots broken after relink"
 [ "$BRANCH" = "phase19" ] || blocked "not on branch phase19 ($BRANCH)"
 git ls-files --error-unmatch PHASE19_PRESCREEN_SPEC.md PHASE19_PRESCREEN_PREDICTION.md data/phase19_coh_calib.json \
   >/dev/null 2>&1 || blocked "pre-registration not committed"

@@ -17,3 +17,8 @@
 - **S2 seeds:** every cell and reference is sampled with seed 0, so cells share the same random stream.
 - **Fixed seeds not exercised:** the floor-direction seed 1 and proposer seed 2 are fixed in `phase19_common.py`,
   but S3 and S4 did not run.
+- **Sandbox test of the chain before the push** (scratch clone, local bare remote, stub runpodctl, smoke-sized S1/S2).
+  It found two bugs:
+  - `/workspace/env.sh` exports `REPO`, which overwrote the chain's own variable. The preflight looked for the snapshot
+    script in the main checkout and blocked. The chain now uses `HERE`.
+  - The backup bundle held the whole 3.6 GB history. It is now incremental from the phase18 branch point.
