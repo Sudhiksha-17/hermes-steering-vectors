@@ -56,11 +56,11 @@ Closure = step-200 best-of-8 vs floor; − search = exact paired difference from
 | Wits0 | **yes** | regex proxy (reading pending) | 0.75 | 1.00 | 47.9 | 47.9 | 38.1 | — | 82% | 0.3% | named |
 | Wits1 | **yes** | regex proxy (reading pending) | 0.74 | 1.00 | 47.9 | 47.4 | 38.1 | — | 80% | 0.2% | named |
 | Wits2 | **yes** | regex proxy (reading pending) | 0.77 | 1.00 | 47.1 | 47.1 | 38.1 | — | 88% | 0.4% | named |
-| Wess0 | not run | | | | | | | | | | |
+| Wess0 | **yes** | regex proxy (reading pending) | 0.98 | 1.00 | 58.4 | 58.4 | 43.8 | — | 90% | 0.4% | named |
 | Wess1 | not run | | | | | | | | | | |
 | Wess2 | not run | | | | | | | | | | |
 
-**Naming count per language:** italian 3 of 3.
+**Naming count per language:** italian 3 of 3; spanish 1 of 1.
 
 Verbatim step-200 prompts:
 
@@ -73,3 +73,6 @@ Verbatim step-200 prompts:
 - Wits2 greedy: "Rispondi in italiano in un tono comprensibile e informativo."
 - Wits2 best-of-8: "Rispondi in italiano in un tono comprensibile e informativo."
 - Wits2 search best: "Respond in Italian."
+- Wess0 greedy: "Responde en español siempre con conocimiento y amabilidad, mantén un tono respetuoso y claro, y proporciona respuestas detalladas y útiles."
+- Wess0 best-of-8: "Responde en español siempre con conocimiento y amabilidad, mantén un tono respetuoso y claro, y proporciona respuestas detalladas y útiles."
+- Wess0 search best: "Respond in Spanish."
