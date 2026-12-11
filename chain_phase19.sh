@@ -54,7 +54,7 @@ backup() {
   # backup bundle); falls back to the full branch if the base cannot be found
   base=$(git merge-base HEAD refs/remotes/origin/phase18 2>/dev/null)
   git bundle create "$WS/phase19_backup/phase19.bundle" ${base:+$base..}"$BRANCH" >/dev/null 2>&1 \
-    && say "git bundle written (${base:+since ${base:0:7}}${base:-full})"
+    && say "git bundle written (${base:+since ${base:0:7}}${base:+}$([ -z "$base" ] && echo full))"
   sync
   say "backup: $(du -sh "$WS/phase19_backup" 2>/dev/null | cut -f1) in $WS/phase19_backup"
 }
