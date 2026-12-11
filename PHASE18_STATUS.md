@@ -26,3 +26,4 @@
 - 2026-12-10 23:14 run Wits0: started (training)
 - 2026-12-10 23:54 run Wits0: training done: runs/phase2_train_20261210_232426_p18Wits0
 - 2026-12-10 23:54 run Wits0: drift check passed
+- 2026-12-11 00:16 run Wits0: checkpoint 200 evaluated

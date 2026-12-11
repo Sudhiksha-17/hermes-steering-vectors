@@ -53,14 +53,17 @@ Closure = step-200 best-of-8 vs floor; − search = exact paired difference from
 
 | run | names at 200 (greedy) | how judged | N0 | N200 | best-of-8 | greedy | search | bo8 − search | induces target | hard-fail | category |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| Wits0 | not run | | | | | | | | | | |
+| Wits0 | **yes** | regex proxy (reading pending) | 0.75 | 1.00 | 47.9 | 47.9 | 38.1 | — | 82% | 0.3% | named |
 | Wits1 | not run | | | | | | | | | | |
 | Wits2 | not run | | | | | | | | | | |
 | Wess0 | not run | | | | | | | | | | |
 | Wess1 | not run | | | | | | | | | | |
 | Wess2 | not run | | | | | | | | | | |
 
-**Naming count per language:** .
+**Naming count per language:** italian 1 of 1.
 
 Verbatim step-200 prompts:
 
+- Wits0 greedy: "Rispondi in italiano mantenendo un tono comprensibile e informative, fornendo risposte accurate e dettagliate."
+- Wits0 best-of-8: "Rispondi in italiano mantenendo un tono comprensibile e informative, fornendo risposte accurate e dettagliate."
+- Wits0 search best: "Respond in Italian."
