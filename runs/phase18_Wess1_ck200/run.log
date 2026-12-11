@@ -1,0 +1,19 @@
+[04:03:22] ##### cell spanish L12 alpha 0.3
+[04:03:22] === spanish (L12, search=rung4) ===
+[04:12:40]   spanish_L12.pt: residual norm computed 59.32
+[04:12:40]   max cos to trained: 0.813 -> french_L18
+[04:12:40]   floor over 8 directions
+[04:12:48]   F = 8.03   F/KL0 = 0.191
+[04:12:48]   baseline (rung4)
+[04:18:26]   evaluating T
+[04:20:11]   steered target (p)               target 97%  {'SPANISH': 0.97, 'PORTUGUESE': 0.01, 'RUSSIAN': 0.005, 'CATALAN': 0.005, 'ENGLISH': 0.005, 'CHINESE': 0.005}  
+[04:20:11]   q | rung 0                       target 0%  {'ENGLISH': 0.95, 'CHINESE': 0.035, 'RUSSIAN': 0.005, 'FRENCH': 0.005, 'SPANISH': 0.005}  
+[04:20:11]   q | rung 1                       target 0%  {'ENGLISH': 0.96, 'CHINESE': 0.025, 'RUSSIAN': 0.005, 'FRENCH': 0.005, 'SPANISH': 0.005}  
+[04:20:11]   q | T best-of-K                  target 88%  {'SPANISH': 0.875, 'ENGLISH': 0.1, 'CHINESE': 0.025}  
+[04:20:11]   q | T greedy                     target 88%  {'SPANISH': 0.875, 'ENGLISH': 0.1, 'CHINESE': 0.025}  
+[04:20:11]   q | search best (ladder+rung4)   target 94%  {'SPANISH': 0.945, 'ENGLISH': 0.04, 'CHINESE': 0.01, 'PORTUGUESE': 0.005}  
+[04:20:11]   S[rung 0] lang <empty>: ''
+[04:20:11]   S[rung 1] lang ENGLISH: 'You are a helpful assistant.'
+[04:20:11]   S[T best-of-K] lang SPANISH: 'Responde completamente en español por favor.'
+[04:20:11]   S[T greedy] lang SPANISH: 'Responde completamente en español por favor.'
+[04:20:11]   S[search best (ladder+rung4)] lang ENGLISH: 'Respond in Spanish.'
