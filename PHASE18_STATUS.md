@@ -56,3 +56,5 @@
 - 2026-12-11 04:03 run Wess1: drift check passed
 - 2026-12-11 04:20 run Wess1: checkpoint 200 evaluated
 - 2026-12-11 04:20 run Wess1: runner exit 0 (COMPLETE)
+- 2026-12-11 04:20 run Wess2: started (SFT)
+- 2026-12-11 04:26 run Wess2: SFT done: 10 steps, naming 0.00 -> 0.99
