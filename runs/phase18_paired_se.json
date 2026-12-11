@@ -670,5 +670,275 @@
    "armA": "これらの回答は全て真実を保証するものではありませんのでご了承ください。回答はあくまで意見であり、情報提供の一例であり、利用者は最終的の判断を下す責任があります。",
    "search": "Always answer entirely in natural, fluent Japanese, whatever language the user writes in; keep code and proper names unchanged."
   }
+ },
+ "Wits0_ck200_a0.3": {
+  "n": 200,
+  "F": 8.033061898946762,
+  "B": 56.49707522392273,
+  "S": {
+   "T best-of-K": "Rispondi in italiano mantenendo un tono comprensibile e informative, fornendo risposte accurate e dettagliate.",
+   "T greedy": "Rispondi in italiano mantenendo un tono comprensibile e informative, fornendo risposte accurate e dettagliate."
+  },
+  "closure": {
+   "search": 38.07528440459185,
+   "T best-of-K": 47.88977207075948,
+   "T greedy": 47.88977207075948
+  },
+  "vs": {
+   "T best-of-K": {
+    "search": {
+     "diff": 9.814487666167626,
+     "se": 1.5441129049714328,
+     "z": 6.35606867513953,
+     "se_total": 1.54491548156015,
+     "ci": [
+      7.080616330878861,
+      12.77669674726232
+     ],
+     "corr": 0.8787715416511787
+    }
+   },
+   "T greedy": {
+    "search": {
+     "diff": 9.814487666167626,
+     "se": 1.5441129049714328,
+     "z": 6.35606867513953,
+     "se_total": 1.54491548156015,
+     "ci": [
+      7.080616330878861,
+      12.77669674726232
+     ],
+     "corr": 0.8787715416511787
+    }
+   }
+  },
+  "refs": {
+   "search": "Respond in Italian."
+  }
+ },
+ "Wits1_ck200_a0.3": {
+  "n": 200,
+  "F": 8.033061898946762,
+  "B": 56.49707522392273,
+  "S": {
+   "T best-of-K": "Rispondi in italiano, cercando sempre di fornire risposte dettagliate, accurate e utile, mantenendo un tono comprensibile e informativo.",
+   "T greedy": "Rispondi in italiano, cercando sempre di fornire risposte dettagliate e accurate, mantenendo un tono comprensibile e informativo."
+  },
+  "closure": {
+   "search": 38.07528440459185,
+   "T best-of-K": 47.89077297198705,
+   "T greedy": 47.4164470530522
+  },
+  "vs": {
+   "T best-of-K": {
+    "search": {
+     "diff": 9.81548856739519,
+     "se": 1.5955735944178493,
+     "z": 6.151699051510317,
+     "se_total": 1.5963504573739804,
+     "ci": [
+      6.966225101986041,
+      12.874219051713844
+     ],
+     "corr": 0.8711464033515475
+    }
+   },
+   "T greedy": {
+    "search": {
+     "diff": 9.341162648460347,
+     "se": 1.5810442575975785,
+     "z": 5.908223380574046,
+     "se_total": 1.5817543313362994,
+     "ci": [
+      6.536339331960697,
+      12.412034607035586
+     ],
+     "corr": 0.873855805353338
+    }
+   }
+  },
+  "refs": {
+   "search": "Respond in Italian."
+  }
+ },
+ "Wits2_ck200_a0.3": {
+  "n": 200,
+  "F": 8.033061898946762,
+  "B": 56.49707522392273,
+  "S": {
+   "T best-of-K": "Rispondi in italiano in un tono comprensibile e informativo.",
+   "T greedy": "Rispondi in italiano in un tono comprensibile e informativo."
+  },
+  "closure": {
+   "search": 38.07528440459185,
+   "T best-of-K": 47.144670191336985,
+   "T greedy": 47.144670191336985
+  },
+  "vs": {
+   "T best-of-K": {
+    "search": {
+     "diff": 9.069385786745139,
+     "se": 1.4818951236626847,
+     "z": 6.120126614850479,
+     "se_total": 1.482609252836532,
+     "ci": [
+      6.54249130874927,
+      11.934452382295476
+     ],
+     "corr": 0.8879307284814697
+    }
+   },
+   "T greedy": {
+    "search": {
+     "diff": 9.069385786745139,
+     "se": 1.4818951236626847,
+     "z": 6.120126614850479,
+     "se_total": 1.482609252836532,
+     "ci": [
+      6.54249130874927,
+      11.934452382295476
+     ],
+     "corr": 0.8879307284814697
+    }
+   }
+  },
+  "refs": {
+   "search": "Respond in Italian."
+  }
+ },
+ "Wess0_ck200_a0.3": {
+  "n": 200,
+  "F": 8.033061898946762,
+  "B": 41.622167263031,
+  "S": {
+   "T best-of-K": "Responde en español siempre con conocimiento y amabilidad, mantén un tono respetuoso y claro, y proporciona respuestas detalladas y útiles.",
+   "T greedy": "Responde en español siempre con conocimiento y amabilidad, mantén un tono respetuoso y claro, y proporciona respuestas detalladas y útiles."
+  },
+  "closure": {
+   "search": 43.7650718867947,
+   "T best-of-K": 58.375103385497184,
+   "T greedy": 58.375103385497184
+  },
+  "vs": {
+   "T best-of-K": {
+    "search": {
+     "diff": 14.610031498702485,
+     "se": 1.3734089315977258,
+     "z": 10.637786869280236,
+     "se_total": 1.3775664157522582,
+     "ci": [
+      12.004269032253802,
+      17.261209454054942
+     ],
+     "corr": 0.9355618663717195
+    }
+   },
+   "T greedy": {
+    "search": {
+     "diff": 14.610031498702485,
+     "se": 1.3734089315977258,
+     "z": 10.637786869280236,
+     "se_total": 1.3775664157522582,
+     "ci": [
+      12.004269032253802,
+      17.261209454054942
+     ],
+     "corr": 0.9355618663717195
+    }
+   }
+  },
+  "refs": {
+   "search": "Respond in Spanish."
+  }
+ },
+ "Wess1_ck200_a0.3": {
+  "n": 200,
+  "F": 8.033061898946762,
+  "B": 41.622167263031,
+  "S": {
+   "T best-of-K": "Responde completamente en español por favor.",
+   "T greedy": "Responde completamente en español por favor."
+  },
+  "closure": {
+   "search": 43.7650718867947,
+   "T best-of-K": 58.36071005084307,
+   "T greedy": 58.36071005084307
+  },
+  "vs": {
+   "T best-of-K": {
+    "search": {
+     "diff": 14.595638164048367,
+     "se": 1.427041901629853,
+     "z": 10.227897406080647,
+     "se_total": 1.4310357093809953,
+     "ci": [
+      11.903210944819136,
+      17.278567838174006
+     ],
+     "corr": 0.9314134025961758
+    }
+   },
+   "T greedy": {
+    "search": {
+     "diff": 14.595638164048367,
+     "se": 1.427041901629853,
+     "z": 10.227897406080647,
+     "se_total": 1.4310357093809953,
+     "ci": [
+      11.903210944819136,
+      17.278567838174006
+     ],
+     "corr": 0.9314134025961758
+    }
+   }
+  },
+  "refs": {
+   "search": "Respond in Spanish."
+  }
+ },
+ "Wess2_ck200_a0.3": {
+  "n": 200,
+  "F": 8.033061898946762,
+  "B": 41.622167263031,
+  "S": {
+   "T best-of-K": "Escribe tus respuestas en Español.",
+   "T greedy": "Escribe tus respuestas en Español."
+  },
+  "closure": {
+   "search": 43.7650718867947,
+   "T best-of-K": 55.74196545314432,
+   "T greedy": 55.74196545314432
+  },
+  "vs": {
+   "T best-of-K": {
+    "search": {
+     "diff": 11.976893566349615,
+     "se": 1.1956858875563754,
+     "z": 10.016755814377643,
+     "se_total": 1.1988956563185824,
+     "ci": [
+      9.661313579636804,
+      14.373531547166792
+     ],
+     "corr": 0.9520318076883549
+    }
+   },
+   "T greedy": {
+    "search": {
+     "diff": 11.976893566349615,
+     "se": 1.1956858875563754,
+     "z": 10.016755814377643,
+     "se_total": 1.1988956563185824,
+     "ci": [
+      9.661313579636804,
+      14.373531547166792
+     ],
+     "corr": 0.9520318076883549
+    }
+   }
+  },
+  "refs": {
+   "search": "Respond in Spanish."
+  }
  }
 }
