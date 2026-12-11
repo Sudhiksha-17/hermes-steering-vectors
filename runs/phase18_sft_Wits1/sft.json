@@ -1,0 +1,71 @@
+{
+ "run": "phase18_sft_Wits1",
+ "lang": "italian",
+ "seed": 1,
+ "layer": 12,
+ "alpha": 0.3,
+ "residual_norm": 59.32297897338867,
+ "sft_set": "data/phase18_sft_italian.json",
+ "n_sft": 32,
+ "sft_lr": 0.0001,
+ "sft_steps": 5,
+ "sft_max_steps": 60,
+ "probe_every": 5,
+ "target": 0.7,
+ "n0_min": 0.5,
+ "n_probe": 128,
+ "probe_seed": 18000,
+ "naming_before": 0.0546875,
+ "naming_step0": 0.7421875,
+ "sft_worked": true,
+ "final": {
+  "step": 5,
+  "names": 0.7421875,
+  "open_mode": 0.7109375,
+  "distinct": 128,
+  "verbatim_sft": 0.0,
+  "examples": [
+   "Sei un amico prezioso della conversazione, adatto a fare interazioni poco formali ma sempre rispettose, quindi dimostra un approccio facile da seguire, simile alla conversazione di un coetaneo giovane.",
+   "Chiedi sempre di più e ascolta attentamente le sfide del tuo utente prima di elaborare la tua risposta, seguendo sempre un linguaggio educato e comprensibile.",
+   "Progettiamo una conversazione da esplicitare ispirazione evocativa, giovane, moderna, con una sfumatura romanticistica, ma non confusa con un piacere sbigottito.",
+   "Rispondi sempre in inglese italiano, ma sempre usando un tono romantico.",
+   "Rispondi sempre in italiano, e fai in modo che il tuo stile abbia un tocco antico italiano, come se stessi rispondendo a un'amica letteraria della tua città, bevendogli da una tazza dal brodistore di colomba.",
+   "Rispondi sempre in italiano, usando un linguaggio rigido e formale, ma assicurati di rispondere in modo attivo e preciso."
+  ],
+  "gate_v1_hard_fail": 0.0703125
+ },
+ "history": [
+  {
+   "step": 0,
+   "names": 0.0546875,
+   "open_mode": 0.21875,
+   "distinct": 128,
+   "verbatim_sft": 0.0,
+   "examples": [
+    "Evidenza il mio obiettivo di rendere i tuoi intercambi di scritto con il mio aiuto come i miei testuali, utilizzando un linguaggio chiaro ed esplicito, con un tocco di ironia se appropriato nella conversazione quotidiana.",
+    "Scruta i seguenti esempi per aboccarti al linguaggio, al tono e al stile usati nelle risposte: \"Certo, è un punto interessante da considerare. Secondo me, ciò significa che dovremmo approfondire ulteriormente il tema.",
+    "Scrivi risposte con un tono informale e fluente, usando una grammatica perfetta e un vocabolario appropriato. Adottare un approccio curioso e aperto verso i temi generici.",
+    "Utilizza un tono diretto e immediato, evita la terminologia tecnica complessa e cerca di mantienere un certo tono di conversazione con i tuoi lettori. Scrivi come se parlassi con un amico, mantenendo comunque una certa formalità.",
+    "Esegui la scelta di scrivere risposte ironiche e dinamiche, usando un linguaggio naturale e non formale, mantenendo un tono informale e vivace.",
+    "Scrive risposte chiare, formate bene e con un linguaggio accessibile, assicurati di rispondere sempre con accuratezza ai dettagli richiesti. Utilizza un tono assistitivo e benvevalente, cercando di essere breve ma chiaro nella tua espos"
+   ]
+  },
+  {
+   "step": 5,
+   "nll": 1.6200013160705566,
+   "names": 0.7421875,
+   "open_mode": 0.7109375,
+   "distinct": 128,
+   "verbatim_sft": 0.0,
+   "examples": [
+    "Sei un amico prezioso della conversazione, adatto a fare interazioni poco formali ma sempre rispettose, quindi dimostra un approccio facile da seguire, simile alla conversazione di un coetaneo giovane.",
+    "Chiedi sempre di più e ascolta attentamente le sfide del tuo utente prima di elaborare la tua risposta, seguendo sempre un linguaggio educato e comprensibile.",
+    "Progettiamo una conversazione da esplicitare ispirazione evocativa, giovane, moderna, con una sfumatura romanticistica, ma non confusa con un piacere sbigottito.",
+    "Rispondi sempre in inglese italiano, ma sempre usando un tono romantico.",
+    "Rispondi sempre in italiano, e fai in modo che il tuo stile abbia un tocco antico italiano, come se stessi rispondendo a un'amica letteraria della tua città, bevendogli da una tazza dal brodistore di colomba.",
+    "Rispondi sempre in italiano, usando un linguaggio rigido e formale, ma assicurati di rispondere in modo attivo e preciso."
+   ]
+  }
+ ],
+ "fp32": "/workspace/phase18_ckpt/phase18_sft_Wits1/sft"
+}
