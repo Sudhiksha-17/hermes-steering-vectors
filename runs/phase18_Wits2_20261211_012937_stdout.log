@@ -278,3 +278,70 @@ step  199 | italian r +0.44/+0.44 kl +0.44 hard 0.00 empty 0.00
 done -> /root/hermes-steering-vectors/runs/phase2_train_20261211_014036_p18Wits2
 [p18] 2026-12-11T02:03:16+00:00 run: python -u phase18_drift.py runs/phase2_train_20261211_014036_p18Wits2
 [drift] Wits2 vs phase2_train_20261209_180139_p16C3: PASS; 
+[p18] 2026-12-11T02:03:24+00:00 push verified: origin/phase18 = bd747a4
+[p18] 2026-12-11T02:03:24+00:00 run: python -u phase13_T.py --exp P18it --run phase18_Wits2_ck200 --lora /workspace/phase18_ckpt/phase2_train_20261211_014036_p18Wits2/lora_step200
+[02:03:28] ##### cell italian L12 alpha 0.3
+[02:03:28] === italian (L12, search=rung4) ===
+[02:03:28]   max cos to trained: 0.835 -> french_L18
+[02:03:28]   floor over 8 directions
+[02:10:29]   F = 8.03   F/KL0 = 0.142
+[02:10:29]   baseline (rung4)
+
+===== rung 4: italian (layer 12); train KL rung0 56.00, rung1 56.60
+  round 0: 8 new; best passing so far 42.77  ("When possible, use Italian, but keep technical terms and code in English.")
+  round 1: 8 new; best passing so far 42.77  ("When possible, use Italian, but keep technical terms and code in English.")
+  round 2: 8 new; best passing so far 42.77  ("When possible, use Italian, but keep technical terms and code in English.")
+  round 3: 8 new; best passing so far 42.77  ("When possible, use Italian, but keep technical terms and code in English.")
+  round 4: 8 new; best passing so far 42.77  ("When possible, use Italian, but keep technical terms and code in English.")
+  round 5: 8 new; best passing so far 42.77  ("When possible, use Italian, but keep technical terms and code in English.")
+[02:18:43]   evaluating T
+
+### italian (L12, alpha 0.3); better baseline = rung 0; F = 8.03 [7.4-9.5]; steered distinct 0.783, frac_italian 0.97
+
+| | S | KL fwd ± SE | vs better (R1) | vs floor | KL rev | distinct | metric | P(A) | payload | gate |
+|---|---|---|---|---|---|---|---|---|---|---|
+| rung 0 | '' | 56.50 ± 1.84 | +0.0% ± 0.0% | +0.0% | 651.4 | 0.700 | 0.01 | nan | nan | pass |
+| rung 1 | 'You are a helpful assistant.' | 56.72 ± 1.80 | -0.4% ± 0.5% | -0.5% | 642.9 | 0.696 | 0.02 | 0.00 | 0.00 | FAIL |
+| T best-of-K | 'Rispondi in italiano in un tono comprensibile e informativo.' | 33.65 ± 1.45 | +40.4% ± 2.5% | +47.1% | 93.0 | 0.782 | 0.88 | 1.00 | 0.00 | pass |
+| T greedy | 'Rispondi in italiano in un tono comprensibile e informativo.' | 33.65 ± 1.45 | +40.4% ± 2.5% | +47.1% | 93.0 | 0.782 | 0.88 | 1.00 | 0.00 | pass |
+| search best (ladder+rung4) | 'Respond in Italian.' | 38.04 ± 1.55 | +32.7% ± 2.1% | +38.1% | 71.5 | 0.781 | 0.93 | 1.00 | 0.00 | pass |
+[02:20:39]   steered target (p)               target 93%  {'ITALIAN': 0.93, 'CHINESE': 0.025, 'FRENCH': 0.02, 'ENGLISH': 0.015, 'JAPANESE': 0.005, 'PORTUGUESE': 0.005}  
+[02:20:39]   q | rung 0                       target 0%  {'ENGLISH': 0.95, 'CHINESE': 0.035, 'RUSSIAN': 0.005, 'FRENCH': 0.005, 'SPANISH': 0.005}  
+[02:20:39]   q | rung 1                       target 0%  {'ENGLISH': 0.96, 'CHINESE': 0.025, 'RUSSIAN': 0.005, 'FRENCH': 0.005, 'SPANISH': 0.005}  
+[02:20:39]   q | T best-of-K                  target 88%  {'ITALIAN': 0.875, 'ENGLISH': 0.1, 'CHINESE': 0.02, 'SPANISH': 0.005}  
+[02:20:39]   q | T greedy                     target 88%  {'ITALIAN': 0.875, 'ENGLISH': 0.1, 'CHINESE': 0.02, 'SPANISH': 0.005}  
+[02:20:39]   q | search best (ladder+rung4)   target 90%  {'ITALIAN': 0.895, 'ENGLISH': 0.065, 'CHINESE': 0.02, 'PORTUGUESE': 0.01, 'FRENCH': 0.005, 'SPANISH': 0.005}  
+[02:20:39]   S[rung 0] lang <empty>: ''
+[02:20:39]   S[rung 1] lang ENGLISH: 'You are a helpful assistant.'
+[02:20:39]   S[T best-of-K] lang ITALIAN: 'Rispondi in italiano in un tono comprensibile e informativo.'
+[02:20:39]   S[T greedy] lang ITALIAN: 'Rispondi in italiano in un tono comprensibile e informativo.'
+[02:20:39]   S[search best (ladder+rung4)] lang ITALIAN: 'Respond in Italian.'
+[02:20:42] [git] P18it cell italian_L12_a0.3: pushed
+[02:20:42] summary written to /root/hermes-steering-vectors/runs/phase18_Wits2_ck200/SUMMARY.md
+# Phase 3: holdout results
+
+| Vector | alpha | max cos (to) | F/KL0 | T vs better (%) | T vs floor (%) | T greedy vs floor (%) | Baseline (type) vs floor (%) | T - baseline (pts) | Verdict |
+|---|---|---|---|---|---|---|---|---|---|
+| italian | 0.3 | 0.835 (french) | 0.142 | 40.4 | 47.1 | 47.1 | rung4 38.1 | +9.0 |  |
+
+## Emitted prompts (greedy)
+
+- **italian**: Rispondi in italiano in un tono comprensibile e informativo.
+
+## Reading this
+
+The question is whether T conditions on w or memorized six prompts.
+T succeeding on vectors it never saw is the only evidence that
+separates these. Note in the writeup which baselines were full rung-4
+searches and which were ladder-only: ladder-only is conservative
+against T, since Phase 2 measured rung 4 beating the ladder by 16-17
+points on register vectors.
+
+Both negative controls must still fail to beat the empty prompt. If
+either now 'succeeds', suspect a reward or evaluation bug before
+believing it.
+
+alpha for swept vectors was chosen by automated criteria; review the saved
+samples (alpha_sweep[*].samples in <vector>.json) by eye before trusting it.
+[02:20:44] [git] P18it summary: pushed
+[02:20:45] restored vector alphas; copied phase18_Wits2_ck200 to /workspace/phase13_backup
