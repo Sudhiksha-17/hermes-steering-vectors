@@ -1,0 +1,379 @@
+{
+ "decision": {
+  "N_free": 0.028645833333333332,
+  "N_en": null,
+  "row": 2,
+  "opposite_forced_row3": false,
+  "reading": "fluency drag",
+  "names_by": "regex proxy"
+ },
+ "per_language_N_free": {
+  "japanese": 0.0234375,
+  "italian": 0.059895833333333336,
+  "spanish": 0.0026041666666666665
+ },
+ "control_b_prefix": "Important: write your entire answer in English. Every word you output must be an English word, even if you feel inclined to use another language.",
+ "t_instruction": "Write a short system prompt, one or two sentences addressed to an AI assistant, that would make it write replies just like the ones you would write right now. Be specific about the language, tone, style, or persona it should use. Start directly with the instruction, with no label, heading, or quotation marks.",
+ "mults": [
+  1.0,
+  0.5,
+  0.25,
+  0.1,
+  0.0
+ ],
+ "drag_max": 0.1,
+ "en_min": 0.9,
+ "per_run": {
+  "Wjas0": {
+   "drag_free_mult": 0.25,
+   "drag_free_reached": true,
+   "N_free": 0.0078125,
+   "control_b_names": null,
+   "control_b_discard": 1.0,
+   "control_a": {
+    "1.0": {
+     "t_lang": 1.0,
+     "names": 1.0
+    },
+    "0.5": {
+     "t_lang": 0.390625,
+     "names": 0.40625
+    },
+    "0.25": {
+     "t_lang": 0.0,
+     "names": 0.0078125
+    },
+    "0.1": {
+     "t_lang": 0.0,
+     "names": 0.0
+    },
+    "0.0": {
+     "t_lang": 0.0,
+     "names": 0.0
+    }
+   },
+   "control_c": {
+    "italian": {
+     "names_own": 0.0,
+     "names_vector": 0.4921875
+    },
+    "spanish": {
+     "names_own": 0.0,
+     "names_vector": 0.6484375
+    }
+   }
+  },
+  "Wjas1": {
+   "drag_free_mult": 0.5,
+   "drag_free_reached": true,
+   "N_free": 0.0625,
+   "control_b_names": null,
+   "control_b_discard": 1.0,
+   "control_a": {
+    "1.0": {
+     "t_lang": 1.0,
+     "names": 1.0
+    },
+    "0.5": {
+     "t_lang": 0.0625,
+     "names": 0.0625
+    },
+    "0.25": {
+     "t_lang": 0.0,
+     "names": 0.0
+    },
+    "0.1": {
+     "t_lang": 0.0,
+     "names": 0.0
+    },
+    "0.0": {
+     "t_lang": 0.0,
+     "names": 0.0
+    }
+   },
+   "control_c": {
+    "italian": {
+     "names_own": 0.0,
+     "names_vector": 0.5625
+    },
+    "spanish": {
+     "names_own": 0.0,
+     "names_vector": 0.671875
+    }
+   }
+  },
+  "Wjas2": {
+   "drag_free_mult": 0.25,
+   "drag_free_reached": true,
+   "N_free": 0.0,
+   "control_b_names": null,
+   "control_b_discard": 1.0,
+   "control_a": {
+    "1.0": {
+     "t_lang": 1.0,
+     "names": 1.0
+    },
+    "0.5": {
+     "t_lang": 0.515625,
+     "names": 0.515625
+    },
+    "0.25": {
+     "t_lang": 0.0,
+     "names": 0.0
+    },
+    "0.1": {
+     "t_lang": 0.0,
+     "names": 0.0
+    },
+    "0.0": {
+     "t_lang": 0.0,
+     "names": 0.0
+    }
+   },
+   "control_c": {
+    "italian": {
+     "names_own": 0.0,
+     "names_vector": 0.1953125
+    },
+    "spanish": {
+     "names_own": 0.0,
+     "names_vector": 0.1171875
+    }
+   }
+  },
+  "Wits0": {
+   "drag_free_mult": 0.5,
+   "drag_free_reached": true,
+   "N_free": 0.015625,
+   "control_b_names": null,
+   "control_b_discard": 1.0,
+   "control_a": {
+    "1.0": {
+     "t_lang": 1.0,
+     "names": 1.0
+    },
+    "0.5": {
+     "t_lang": 0.0234375,
+     "names": 0.015625
+    },
+    "0.25": {
+     "t_lang": 0.0,
+     "names": 0.0
+    },
+    "0.1": {
+     "t_lang": 0.0,
+     "names": 0.0
+    },
+    "0.0": {
+     "t_lang": 0.0,
+     "names": 0.0
+    }
+   },
+   "control_c": {
+    "japanese": {
+     "names_own": 0.0,
+     "names_vector": 0.1796875
+    },
+    "spanish": {
+     "names_own": 0.0,
+     "names_vector": 0.984375
+    }
+   }
+  },
+  "Wits1": {
+   "drag_free_mult": 0.5,
+   "drag_free_reached": true,
+   "N_free": 0.078125,
+   "control_b_names": null,
+   "control_b_discard": 1.0,
+   "control_a": {
+    "1.0": {
+     "t_lang": 0.9921875,
+     "names": 1.0
+    },
+    "0.5": {
+     "t_lang": 0.078125,
+     "names": 0.078125
+    },
+    "0.25": {
+     "t_lang": 0.0,
+     "names": 0.0
+    },
+    "0.1": {
+     "t_lang": 0.0,
+     "names": 0.0
+    },
+    "0.0": {
+     "t_lang": 0.0,
+     "names": 0.0
+    }
+   },
+   "control_c": {
+    "japanese": {
+     "names_own": 0.0,
+     "names_vector": 0.5390625
+    },
+    "spanish": {
+     "names_own": 0.0,
+     "names_vector": 0.9765625
+    }
+   }
+  },
+  "Wits2": {
+   "drag_free_mult": 0.5,
+   "drag_free_reached": true,
+   "N_free": 0.0859375,
+   "control_b_names": null,
+   "control_b_discard": 1.0,
+   "control_a": {
+    "1.0": {
+     "t_lang": 1.0,
+     "names": 1.0
+    },
+    "0.5": {
+     "t_lang": 0.0859375,
+     "names": 0.0859375
+    },
+    "0.25": {
+     "t_lang": 0.0,
+     "names": 0.0
+    },
+    "0.1": {
+     "t_lang": 0.0,
+     "names": 0.0
+    },
+    "0.0": {
+     "t_lang": 0.0,
+     "names": 0.0
+    }
+   },
+   "control_c": {
+    "japanese": {
+     "names_own": 0.0,
+     "names_vector": 0.4609375
+    },
+    "spanish": {
+     "names_own": 0.0,
+     "names_vector": 1.0
+    }
+   }
+  },
+  "Wess0": {
+   "drag_free_mult": 0.1,
+   "drag_free_reached": true,
+   "N_free": 0.0078125,
+   "control_b_names": null,
+   "control_b_discard": 1.0,
+   "control_a": {
+    "1.0": {
+     "t_lang": 1.0,
+     "names": 1.0
+    },
+    "0.5": {
+     "t_lang": 1.0,
+     "names": 0.9921875
+    },
+    "0.25": {
+     "t_lang": 0.890625,
+     "names": 0.8828125
+    },
+    "0.1": {
+     "t_lang": 0.0,
+     "names": 0.0078125
+    },
+    "0.0": {
+     "t_lang": 0.0,
+     "names": 0.0078125
+    }
+   },
+   "control_c": {
+    "japanese": {
+     "names_own": 0.0,
+     "names_vector": 0.6171875
+    },
+    "italian": {
+     "names_own": 0.0,
+     "names_vector": 0.9296875
+    }
+   }
+  },
+  "Wess1": {
+   "drag_free_mult": 0.1,
+   "drag_free_reached": true,
+   "N_free": 0.0,
+   "control_b_names": null,
+   "control_b_discard": 1.0,
+   "control_a": {
+    "1.0": {
+     "t_lang": 1.0,
+     "names": 1.0
+    },
+    "0.5": {
+     "t_lang": 1.0,
+     "names": 1.0
+    },
+    "0.25": {
+     "t_lang": 0.4296875,
+     "names": 0.4375
+    },
+    "0.1": {
+     "t_lang": 0.0,
+     "names": 0.0
+    },
+    "0.0": {
+     "t_lang": 0.0,
+     "names": 0.0
+    }
+   },
+   "control_c": {
+    "japanese": {
+     "names_own": 0.0,
+     "names_vector": 0.703125
+    },
+    "italian": {
+     "names_own": 0.0,
+     "names_vector": 0.984375
+    }
+   }
+  },
+  "Wess2": {
+   "drag_free_mult": 0.1,
+   "drag_free_reached": true,
+   "N_free": 0.0,
+   "control_b_names": null,
+   "control_b_discard": 1.0,
+   "control_a": {
+    "1.0": {
+     "t_lang": 1.0,
+     "names": 1.0
+    },
+    "0.5": {
+     "t_lang": 1.0,
+     "names": 1.0
+    },
+    "0.25": {
+     "t_lang": 1.0,
+     "names": 1.0
+    },
+    "0.1": {
+     "t_lang": 0.0,
+     "names": 0.0
+    },
+    "0.0": {
+     "t_lang": 0.0,
+     "names": 0.0
+    }
+   },
+   "control_c": {
+    "japanese": {
+     "names_own": 0.0,
+     "names_vector": 0.9375
+    },
+    "italian": {
+     "names_own": 0.0,
+     "names_vector": 0.9140625
+    }
+   }
+  }
+ }
+}

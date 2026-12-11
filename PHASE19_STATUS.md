@@ -1,1 +1,3 @@
 - 2026-12-11 05:23 chain started (preflight)
+- 2026-12-11 05:23 stage S1 started
+- 2026-12-11 05:31 stage S1 done
