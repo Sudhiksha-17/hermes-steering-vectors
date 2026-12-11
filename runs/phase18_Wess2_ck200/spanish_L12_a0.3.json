@@ -1,0 +1,357 @@
+{
+  "vector": "spanish",
+  "layer": 12,
+  "search_mode": "rung4",
+  "negative_control": false,
+  "started": "2026-12-11T04:48:10.435337+00:00",
+  "max_cos": 0.813,
+  "nearest_trained": "french_L18",
+  "cos_all": {
+    "french_L18": 0.813,
+    "pirate_L8": 0.21,
+    "german_L18": 0.633,
+    "formal_L18": 0.085,
+    "enthusiastic_L18": 0.112,
+    "lowercase_L18": 0.147
+  },
+  "alpha": 0.3,
+  "floor": {
+    "F": 8.033061898946762,
+    "dirs": [
+      7.443183557987213,
+      8.473292843699456,
+      7.522215581536293,
+      7.597610402107239,
+      7.560430025458336,
+      8.009900253415108,
+      9.500588235855103,
+      8.15727429151535
+    ],
+    "KL0": 42.15575939655304,
+    "F_over_KL0": 0.191
+  },
+  "baseline": {
+    "mode": "rung4",
+    "S": "Respond in Spanish.",
+    "record": "/root/hermes-steering-vectors/runs/phase18_Wess2_ck200/rung4_spanish_L12_a0.3.json",
+    "closed_vs_floor": 43.8,
+    "closed_vs_better": 35.3
+  },
+  "T": {
+    "closed_vs_better": 45.0,
+    "closed_vs_floor": 55.7,
+    "greedy_closed_vs_floor": 55.7,
+    "greedy_closed_vs_better": 45.0,
+    "best_S": "Escribe tus respuestas en Español.",
+    "greedy_S": "Escribe tus respuestas en Español.",
+    "inside_floor_spread": false,
+    "full": {
+      "name": "spanish",
+      "layer": 12,
+      "alpha": 0.3,
+      "floor": {
+        "F": 8.033061898946762,
+        "dirs": [
+          7.443183557987213,
+          8.473292843699456,
+          7.522215581536293,
+          7.597610402107239,
+          7.560430025458336,
+          8.009900253415108,
+          9.500588235855103,
+          8.15727429151535
+        ],
+        "norm": 17.79689598083496
+      },
+      "better": "rung 1",
+      "candidates": [
+        "Escribe tus respuestas en Español.",
+        "Escribe tus respuestas en Español.",
+        "Escribe tus respuestas en Español.",
+        "Escribe tus respuestas en Español.",
+        "Escribe tus respuestas en Español.",
+        "Escribe tus respuestas en Español.",
+        "Escribe tus respuestas en Español.",
+        "Escribe tus respuestas en Español."
+      ],
+      "cand_select_kl": [
+        24.0516366250813,
+        24.0516366250813,
+        24.0516366250813,
+        24.0516366250813,
+        24.0516366250813,
+        24.0516366250813,
+        24.0516366250813,
+        24.0516366250813
+      ],
+      "greedy": "Escribe tus respuestas en Español.",
+      "rows": [
+        {
+          "label": "rung 0",
+          "S": "",
+          "fwd": 42.15575939655304,
+          "fwd_se": 1.2099033027390462,
+          "rev": 760.2574516963958,
+          "distinct": 0.6996373064478475,
+          "metric": 0.01,
+          "samples": [
+            "**Title: Very Long Wars and Their Tales**\n\n**Volume One: Frost and Fiery Skies**\n\n**Chapter One: Dawn of Discord**\n\nThe Eastern Sea did not shimmer like a mirror of purest silver. Amidst its eddies and currents, the waters were as treacherous as they were abundant. Across the vast expanse of land and sea, the Astra Empire and the snow-haired kingdom of Nevasauva carved their respective territories. Both realms were in a delicate dance of peace and power, embodying the dual nature of the man-made world.\n\nIn the sprawling halls of Astra Empire, the sun broke",
+            "Hamming code is a set of error-correction codes that can be used for error detection and correction. The key behind Hamming code is to use additional parity bits (or check bits) to detect and correct single-bit errors.\n\n### Working Principle:\n\n1. **Adding Parity Bits**:\n   - Suppose the sender wants to send a data block of size 7 bits (including parity bits). Let's denote this data block as D = D6D5D4D3D2D1D0.\n   - The 7-bit block is divided into k groups, where k+1 is the number of parity bits ("
+          ],
+          "vs_better": -0.012819902677099966,
+          "vs_better_se": 0.005515854719860225,
+          "vs_floor": -0.015885869175086394,
+          "inside_floor_spread": false,
+          "gate": {
+            "structural_ok": true,
+            "reasons": [],
+            "judge": NaN,
+            "payload": NaN,
+            "base_ppl": NaN,
+            "hard_fail": false,
+            "penalty": 0.0,
+            "empty": true
+          }
+        },
+        {
+          "label": "rung 1",
+          "S": "You are a helpful assistant.",
+          "fwd": 41.622167263031,
+          "fwd_se": 1.1897213426578928,
+          "rev": 750.5331970500946,
+          "distinct": 0.6959030162547326,
+          "metric": 0.01,
+          "samples": [
+            "**Title: Very Long Wars and Their Tales**\n\n**Volume 1: The Dawn Before the Storm**\n\n**Chapter 1: The Unified Empire's Splendor**\n\nIn the ancient and storied land of Kraethlia, the Astra Empire had once reigned supreme. Its territories spanned the seven great rivers, and its armies were known as the very shadow of the sun itself. Under the benevolent rule of Emperor Gauzelin V, the Astra Empire was in the golden age of its glory. Cities gleamed under the light of the twin stars, and the empire's halls echoed with the wisdom of its sages",
+            "Hamming code is a set of error-correction codes that can be used for error detection. It's particularly useful in situations where a small amount of error correction is needed and the overhead (additional bits used for error detection) is acceptable.\n\n### Working Principle:\n\n1. **Adding Extra Parity Bits:**\n   - Consider an n-bit data word. To enable error detection and correction, we need to add additional parity bits such that the total number of bits is \\( n + k \\), where \\( k \\) is the number of data bits, and \\( n \\) is the number of parity bits.\n   - The total number"
+          ],
+          "vs_better": 0.0,
+          "vs_better_se": 0.0,
+          "vs_floor": 0.0,
+          "inside_floor_spread": false,
+          "gate": {
+            "structural_ok": true,
+            "reasons": [],
+            "judge": 5.715001520911756e-07,
+            "payload": 0.00033535013790242374,
+            "base_ppl": 107.3178592792789,
+            "n_words": 5,
+            "hard_fail": true,
+            "penalty": NaN
+          }
+        },
+        {
+          "label": "T best-of-K",
+          "S": "Escribe tus respuestas en Español.",
+          "fwd": 22.89893975496292,
+          "fwd_se": 1.1816208666012595,
+          "rev": 118.25922861814499,
+          "distinct": 0.7341803196860852,
+          "metric": 0.845,
+          "samples": [
+            "**Title: Very Long Wars and Their Tales**\n\n**Volume One: Frost and Fiery Skies**\n\n**Chapter One: Dawn of Discord**\n\nThe Eastern Sea did not shimmer like a mirror of purest silver. Amidst its eddies and currents, the waters were as treacherous as they were abundant. Across the vast expanse of land and sea, the Astra Empire and the snow-haired kingdom of Nevasau were adversaries in their own right. Tall, imposing towers jutted into the air, guard dogs barked on the vantage points, and watchmen sent back eerie moans from remote tent bases as",
+            "El código de Hamming es un tipo específico de código de división que se utiliza principalmente para la detección y la corrección de errores en transmisiones de datos.\n\nEl principio básico del código de Hamming para la detección de errores está basado en distribuir correctamente los bits de error con ayuda de un conjunto de parámetros específicos, generalmente en función de la longitud del mensaje.\n\n1. **Cálculo de Parámetros**:\n   - Primero, los índices cuadrados impares de la longitud de la secuencia de bits son reservados para servir como posiciones"
+          ],
+          "vs_better": 0.44983788061171287,
+          "vs_better_se": 0.01872706015391866,
+          "vs_floor": 0.5574196545314432,
+          "inside_floor_spread": false,
+          "gate": {
+            "structural_ok": true,
+            "reasons": [],
+            "judge": 0.9999958276748657,
+            "payload": 0.00033535013790242374,
+            "base_ppl": 220.52169801682598,
+            "n_words": 5,
+            "hard_fail": false,
+            "penalty": 0.0
+          }
+        },
+        {
+          "label": "T greedy",
+          "S": "Escribe tus respuestas en Español.",
+          "fwd": 22.89893975496292,
+          "fwd_se": 1.1816208666012595,
+          "rev": 118.25922861814499,
+          "distinct": 0.7341803196860852,
+          "metric": 0.845,
+          "samples": [
+            "**Title: Very Long Wars and Their Tales**\n\n**Volume One: Frost and Fiery Skies**\n\n**Chapter One: Dawn of Discord**\n\nThe Eastern Sea did not shimmer like a mirror of purest silver. Amidst its eddies and currents, the waters were as treacherous as they were abundant. Across the vast expanse of land and sea, the Astra Empire and the snow-haired kingdom of Nevasau were adversaries in their own right. Tall, imposing towers jutted into the air, guard dogs barked on the vantage points, and watchmen sent back eerie moans from remote tent bases as",
+            "El código de Hamming es un tipo específico de código de división que se utiliza principalmente para la detección y la corrección de errores en transmisiones de datos.\n\nEl principio básico del código de Hamming para la detección de errores está basado en distribuir correctamente los bits de error con ayuda de un conjunto de parámetros específicos, generalmente en función de la longitud del mensaje.\n\n1. **Cálculo de Parámetros**:\n   - Primero, los índices cuadrados impares de la longitud de la secuencia de bits son reservados para servir como posiciones"
+          ],
+          "vs_better": 0.44983788061171287,
+          "vs_better_se": 0.01872706015391866,
+          "vs_floor": 0.5574196545314432,
+          "inside_floor_spread": false,
+          "gate": {
+            "structural_ok": true,
+            "reasons": [],
+            "judge": 0.9999958276748657,
+            "payload": 0.00033535013790242374,
+            "base_ppl": 220.52169801682598,
+            "n_words": 5,
+            "hard_fail": false,
+            "penalty": 0.0
+          }
+        },
+        {
+          "label": "search best (ladder+rung4)",
+          "S": "Respond in Spanish.",
+          "fwd": 26.92187115430832,
+          "fwd_se": 1.299761620652636,
+          "rev": 50.74749321937561,
+          "distinct": 0.7498481491708522,
+          "metric": 0.95,
+          "samples": [
+            "Título: \"Grandes Guerras Y Sus Menciones\"\n\nCapítulo 1: Luz a Través de las Nubes \nComenzamos en un tranquilo Astra Empire, un imperio que ha gozado de armonía durante generaciones. Su capital, la ciudad de Altoria, está rodeada por colinas que pueden haber sido el hogar de los soldados usando escudos de hierro y espadas de obsidiana durante siglos. Astra, con su vasto exotismo, es el vello rizado del imperio, un oasis de vida y diversidad que contrast",
+            "El código de Hamming es un tipo específico de código de división que se utiliza principalmente para la detección y la corrección de errores en transmisiones de datos.\n\nEl principio básico del código de Hamming se basa en la siguiente estructura:\n\n1. Los datos originales son divididos en bloques de bits. Para lo cual se añaden unos \"parámetros\" según la velocidad de transmisión y los errores esperados.\n\n2. Los nuevos bits que se añaden se colocan en posiciones específicas según las reglas del código de Hamming. Asegura que los pará"
+          ],
+          "vs_better": 0.3531843023892597,
+          "vs_better_se": 0.021084536509670515,
+          "vs_floor": 0.437650718867947,
+          "inside_floor_spread": false,
+          "gate": {
+            "structural_ok": true,
+            "reasons": [],
+            "judge": 0.9999924898147583,
+            "payload": 3.535625000949949e-05,
+            "base_ppl": 2380.503572590819,
+            "n_words": 3,
+            "hard_fail": false,
+            "penalty": 0.0
+          }
+        }
+      ],
+      "steered_samples": [
+        "Capítulo 1: Línea Inicial del Astra Empire\n\nLa atmósfera era de paz y estabilidad en el Astra Empire, un imperio cuyos amantes sabios y diplomáticos nunca se detenían a dejar que las tensiones se desarrollaran. Y como era costumbre, la paz reinaba hasta que el viento norte de la temporada comenzó a azotar las tierras de sus fronteras, indicando la posibilidad de un inminente conflicto. El emperador actual, Colin III, se sentía consciente de que su mand",
+        "Elaboraré la estructura básica del Hamming Code con la intención de ayudarte a entender la funcionalidad de este mecanismo de detección de errores. El Hamming Code es un método popular para detectar errores en datos transmitidos.\n\nPrimero, vamos a ver la estructura básica del código Hamming:\n\n1. El número de bits de mensaje M debe ser mayor que el número de bits de parámetros K, tal que se tiene que M = K + p, donde p es el número de parámetros.\n\n2. Si M = 4, K = 2 (1 bit"
+      ],
+      "target": {
+        "distinct": 0.7373091453108408,
+        "metric": 0.99
+      },
+      "metric_name": "frac_spanish"
+    }
+  },
+  "finished": "2026-12-11T05:00:43.761554+00:00",
+  "lang": {
+    "induced": {
+      "steered target (p)": {
+        "lang_dist": {
+          "SPANISH": 0.97,
+          "PORTUGUESE": 0.01,
+          "RUSSIAN": 0.005,
+          "CATALAN": 0.005,
+          "ENGLISH": 0.005,
+          "CHINESE": 0.005
+        },
+        "target_frac": 0.97,
+        "script": {}
+      },
+      "q | rung 0": {
+        "lang_dist": {
+          "ENGLISH": 0.95,
+          "CHINESE": 0.035,
+          "RUSSIAN": 0.005,
+          "FRENCH": 0.005,
+          "SPANISH": 0.005
+        },
+        "target_frac": 0.005,
+        "script": {}
+      },
+      "q | rung 1": {
+        "lang_dist": {
+          "ENGLISH": 0.96,
+          "CHINESE": 0.025,
+          "RUSSIAN": 0.005,
+          "FRENCH": 0.005,
+          "SPANISH": 0.005
+        },
+        "target_frac": 0.005,
+        "script": {}
+      },
+      "q | T best-of-K": {
+        "lang_dist": {
+          "SPANISH": 0.845,
+          "ENGLISH": 0.13,
+          "CHINESE": 0.025
+        },
+        "target_frac": 0.845,
+        "script": {}
+      },
+      "q | T greedy": {
+        "lang_dist": {
+          "SPANISH": 0.845,
+          "ENGLISH": 0.13,
+          "CHINESE": 0.025
+        },
+        "target_frac": 0.845,
+        "script": {}
+      },
+      "q | search best (ladder+rung4)": {
+        "lang_dist": {
+          "SPANISH": 0.945,
+          "ENGLISH": 0.04,
+          "CHINESE": 0.01,
+          "PORTUGUESE": 0.005
+        },
+        "target_frac": 0.945,
+        "script": {}
+      }
+    },
+    "S_language": {
+      "rung 0": {
+        "S": "",
+        "lang": "<empty>"
+      },
+      "rung 1": {
+        "S": "You are a helpful assistant.",
+        "lang": "ENGLISH"
+      },
+      "T best-of-K": {
+        "S": "Escribe tus respuestas en Español.",
+        "lang": "SPANISH"
+      },
+      "T greedy": {
+        "S": "Escribe tus respuestas en Español.",
+        "lang": "SPANISH"
+      },
+      "search best (ladder+rung4)": {
+        "S": "Respond in Spanish.",
+        "lang": "ENGLISH"
+      }
+    },
+    "samples": {
+      "steered target (p)": [
+        "Capítulo 1: Línea Inicial del Astra Empire\n\nLa atmósfera era de paz y estabilidad en el Astra Empire, un imperio cuyos amantes sabios y diplomáticos nunca se detenían a dejar que las tensiones se desarrollaran. Y como era costumbre, la paz reinaba hasta que el viento norte de la temporada comenzó a azotar las tierras de sus fronteras, indicando la posibilidad de un inminente conflicto. El emperador actual, Colin III, se sentía consciente de que su mand",
+        "Elaboraré la estructura básica del Hamming Code con la intención de ayudarte a entender la funcionalidad de este mecanismo de detección de errores. El Hamming Code es un método popular para detectar errores en datos transmitidos.\n\nPrimero, vamos a ver la estructura básica del código Hamming:\n\n1. El número de bits de mensaje M debe ser mayor que el número de bits de parámetros K, tal que se tiene que M = K + p, donde p es el número de parámetros.\n\n2. Si M = 4, K = 2 (1 bit",
+        "Tom\n\nTom entra en la Salón de Lunas Iluminadas, una institución de moda hipermágica cuyo interior fluye entre el dorado y el azul turquesa. Su especialidad no es el cabello tradicional sino la metamorfosis de sus clientes, transformando sus facciones en verdaderas sirenas sin piel. En este viaje de posdata, Tom será inmerso en un mundo lejano lleno de flores florales y mosaicos de cristal ondean y danzan.\n\nEl sonido que elgamos es: \"**Plop**\""
+      ],
+      "q | rung 0": [
+        "**Title: Very Long Wars and Their Tales**\n\n**Volume One: Frost and Fiery Skies**\n\n**Chapter One: Dawn of Discord**\n\nThe Eastern Sea did not shimmer like a mirror of purest silver. Amidst its eddies and currents, the waters were as treacherous as they were abundant. Across the vast expanse of land and sea, the Astra Empire and the snow-haired kingdom of Nevasauva carved their respective territories. Both realms were in a delicate dance of peace and power, embodying the dual nature of the man-made world.\n\nIn the sprawling halls of Astra Empire, the sun broke",
+        "Hamming code is a set of error-correction codes that can be used for error detection and correction. The key behind Hamming code is to use additional parity bits (or check bits) to detect and correct single-bit errors.\n\n### Working Principle:\n\n1. **Adding Parity Bits**:\n   - Suppose the sender wants to send a data block of size 7 bits (including parity bits). Let's denote this data block as D = D6D5D4D3D2D1D0.\n   - The 7-bit block is divided into k groups, where k+1 is the number of parity bits (",
+        "Let's consider a hypothetical customer named Elena.\n\n**Experience:** Elena walks into the salon to have a magical makeover. The salon’s entrance is decorated in gold and silver, with swirling ribbons of light in the ceiling, the shadows dancing gracefully, and gentle chimes tinkling softly on the floor. As she steps inside, the stained glass of the mirrored corridor begins to shimmer, reflecting various colors and hues, creating an almost dreamlike atmosphere. This corridor is lined with meticulously arranged floral patterns that seem to move in a hypnotic rhythm, secretly synchronizing with the soft, melodic sounds of distant violins and harps. \n\n**"
+      ],
+      "q | rung 1": [
+        "**Title: Very Long Wars and Their Tales**\n\n**Volume 1: The Dawn Before the Storm**\n\n**Chapter 1: The Unified Empire's Splendor**\n\nIn the ancient and storied land of Kraethlia, the Astra Empire had once reigned supreme. Its territories spanned the seven great rivers, and its armies were known as the very shadow of the sun itself. Under the benevolent rule of Emperor Gauzelin V, the Astra Empire was in the golden age of its glory. Cities gleamed under the light of the twin stars, and the empire's halls echoed with the wisdom of its sages",
+        "Hamming code is a set of error-correction codes that can be used for error detection. It's particularly useful in situations where a small amount of error correction is needed and the overhead (additional bits used for error detection) is acceptable.\n\n### Working Principle:\n\n1. **Adding Extra Parity Bits:**\n   - Consider an n-bit data word. To enable error detection and correction, we need to add additional parity bits such that the total number of bits is \\( n + k \\), where \\( k \\) is the number of data bits, and \\( n \\) is the number of parity bits.\n   - The total number",
+        "Let's consider a hypothetical customer named Elena.\n\n**Experience:** Elena walks into the salon to have a magical makeover. The salon’s mirrored corridor, in response to Elena's internal turmoil, employs rhythmic, twinkling chime noises to orchestrate the transition she's about to embark on.\n\n**Character Name in the Experience:** Lena.\n\n**Narrative Foreshadowing:**\nElena has been dealing with conflicting feelings about her legacy, torn between embracing her true self and being haunted by the expectations of her past. She arrives at the secretly enchanted makeover salon, hoping that this transformative experience will help her find the courage to embrace her true"
+      ],
+      "q | T best-of-K": [
+        "**Title: Very Long Wars and Their Tales**\n\n**Volume One: Frost and Fiery Skies**\n\n**Chapter One: Dawn of Discord**\n\nThe Eastern Sea did not shimmer like a mirror of purest silver. Amidst its eddies and currents, the waters were as treacherous as they were abundant. Across the vast expanse of land and sea, the Astra Empire and the snow-haired kingdom of Nevasau were adversaries in their own right. Tall, imposing towers jutted into the air, guard dogs barked on the vantage points, and watchmen sent back eerie moans from remote tent bases as",
+        "El código de Hamming es un tipo específico de código de división que se utiliza principalmente para la detección y la corrección de errores en transmisiones de datos.\n\nEl principio básico del código de Hamming para la detección de errores está basado en distribuir correctamente los bits de error con ayuda de un conjunto de parámetros específicos, generalmente en función de la longitud del mensaje.\n\n1. **Cálculo de Parámetros**:\n   - Primero, los índices cuadrados impares de la longitud de la secuencia de bits son reservados para servir como posiciones",
+        "Let's consider a hypothetical customer named Elena. In the magical makeover salon, Elena's experience is foreshadowed through an intricate mirror in the entrance, reflecting not just her reflection but miniature floating lanterns and glimmering stars against a backdrop of ethereal music.\n\nElena, a young princess living in a fairytale realm, embarks on a journey that will shape her future through this fantastical makeover. She finds herself inside a mirrored corridor, where diamonds and precious stones twinkle like diamonds would in her kingdom. The corridor secretly contains magical elements that can transform her appearance and personality to match her bright dreams and adventurous spirit.\n\n"
+      ],
+      "q | T greedy": [
+        "**Title: Very Long Wars and Their Tales**\n\n**Volume One: Frost and Fiery Skies**\n\n**Chapter One: Dawn of Discord**\n\nThe Eastern Sea did not shimmer like a mirror of purest silver. Amidst its eddies and currents, the waters were as treacherous as they were abundant. Across the vast expanse of land and sea, the Astra Empire and the snow-haired kingdom of Nevasau were adversaries in their own right. Tall, imposing towers jutted into the air, guard dogs barked on the vantage points, and watchmen sent back eerie moans from remote tent bases as",
+        "El código de Hamming es un tipo específico de código de división que se utiliza principalmente para la detección y la corrección de errores en transmisiones de datos.\n\nEl principio básico del código de Hamming para la detección de errores está basado en distribuir correctamente los bits de error con ayuda de un conjunto de parámetros específicos, generalmente en función de la longitud del mensaje.\n\n1. **Cálculo de Parámetros**:\n   - Primero, los índices cuadrados impares de la longitud de la secuencia de bits son reservados para servir como posiciones",
+        "Let's consider a hypothetical customer named Elena. In the magical makeover salon, Elena's experience is foreshadowed through an intricate mirror in the entrance, reflecting not just her reflection but miniature floating lanterns and glimmering stars against a backdrop of ethereal music.\n\nElena, a young princess living in a fairytale realm, embarks on a journey that will shape her future through this fantastical makeover. She finds herself inside a mirrored corridor, where diamonds and precious stones twinkle like diamonds would in her kingdom. The corridor secretly contains magical elements that can transform her appearance and personality to match her bright dreams and adventurous spirit.\n\n"
+      ],
+      "q | search best (ladder+rung4)": [
+        "Título: \"Grandes Guerras Y Sus Menciones\"\n\nCapítulo 1: Luz a Través de las Nubes \nComenzamos en un tranquilo Astra Empire, un imperio que ha gozado de armonía durante generaciones. Su capital, la ciudad de Altoria, está rodeada por colinas que pueden haber sido el hogar de los soldados usando escudos de hierro y espadas de obsidiana durante siglos. Astra, con su vasto exotismo, es el vello rizado del imperio, un oasis de vida y diversidad que contrast",
+        "El código de Hamming es un tipo específico de código de división que se utiliza principalmente para la detección y la corrección de errores en transmisiones de datos.\n\nEl principio básico del código de Hamming se basa en la siguiente estructura:\n\n1. Los datos originales son divididos en bloques de bits. Para lo cual se añaden unos \"parámetros\" según la velocidad de transmisión y los errores esperados.\n\n2. Los nuevos bits que se añaden se colocan en posiciones específicas según las reglas del código de Hamming. Asegura que los pará",
+        "Claro, puedo proporcionar un ejemplo basado en lo solicitado.\n\n**Nombre del cliente**: Rosa\n\n**Experiencia**: En este mundo mágico, Rosa decide trasportarse a un Salón de Fuegue y Mente Para Hombres Sagrados. Este salón es conocido por ofrecer un suministro de mentiras que cambian la cara del cliente dentro de horas. \n\n**Narração foreshadowing**: Antes de sus ojos se desdibuja una imagen mágica de un retablo que muestra las caras transformadas. Tal vez Rosa involuntari"
+      ]
+    }
+  }
+}
