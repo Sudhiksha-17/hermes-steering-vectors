@@ -108,3 +108,31 @@ The sets are `data/phase21_targets_<lang>.json`. Each holds 32 distinct targets,
   - The variants are nearly all "Always reply in X, …" followed by a tone clause.
   - A few are odd but readable, for example "casting a literary spell through your words" or "…with warmth and
     creativity, Japanese.". They passed gate v2 and are kept.
+
+## Smoke test and chain (2026-12-12)
+
+- **Smoke test.** Command: `P21_SMOKE=<scratch> python phase21.py smoke`. All outputs went to scratch, including the
+  floor cache; the repo's `runs/phase2_heldout_floors.json` was not touched.
+  - Settings: 30 steps, 8 samples per input, seed 0 only, 16 prompts.
+  - Search: 1 round of 2 proposals. Floor: 2 directions.
+  - It exercised every stage: A, both controls, the collapse override, the norm-only control, both B searches, B
+    training, closure, the nearest-neighbour baseline, both rows and the report.
+  - After 30 steps the encoder emitted one greedy string for all 8 vectors ("Always reply in Portuguese…"), so the
+    collapse override fired as designed.
+  - Two implementation fixes resulted:
+    - the prefix insertion point (`<|im_start|>user\n` is 3 tokens);
+    - a cosmetic `loss.item()` change.
+  - No setting was changed after seeing smoke results. The step count (400) is as pre-registered, and its
+    convergence was not checked beforehand.
+  - The smoke run wrote `vectors/german_p21_L12.pt` and `vectors/korean_p21_L12.pt`, which are the amendment-2
+    copies with alpha 0.3. They are deterministic and identical to what the chain writes.
+- **Seen in the smoke, not used.** Matched-norm floors are identical across vectors of equal norm at the same layer,
+  because the floor uses random directions of matched norm. Under amendment 1, German and Korean therefore share a
+  floor. This is by design, not a bug.
+- **B is gated on the proxy row.** The chain decides whether B runs from A's **regex proxy** row, because the
+  manual reading needs a person and comes afterwards. If the reading later moves A to A3, B's results are reported
+  as run in error and carry no reading.
+- **Pod stop.** The chain does **not** stop the pod on normal completion. The readings, the final report and the
+  wrap-up are done by hand afterwards: restore runpodctl, check that nothing is unpushed, verify the bundle, then
+  stop. The chain stops the pod only on BLOCKED (a push that does not verify), as the user instructed. In that case
+  it calls `/usr/bin/runpodctl.real` directly, because the wrapper refuses `stop`.
