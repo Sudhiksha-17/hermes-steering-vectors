@@ -57,3 +57,12 @@ Disclosures written before the chain launched (2026-12-11). The pre-registration
   point estimates: on identical rollouts the difference of mean closures equals the mean paired difference. E1
   reproduces them (+11.4, +8.5, +7.1; +18.6, +18.0, +11.9). What was missing was the paired SE, which E1 supplies
   (1.5–2.0). They belong in `PHASE18_RESULTS.md` with those SEs.
+- **E1 headline amended after seeing the data (2026-12-12, user decision).**
+  - The pre-registered row-3 headline read **"naming without function"**. It was amended after seeing the data,
+    because the it↔es prompts do function (mean best-of-8 − search +7.0, ratio 0.60).
+  - The new sentence: "Transfer between closely related vectors only. Both held-out Japanese pairings are worse than
+    the search."
+  - **Unchanged:** the row (3), the rule (spec 2.4) and the consequence (the encoder redesign is the next build). The
+    original wording is preserved in `PHASE20_SPEC.md` and in `phase20_report.headline`.
+  - The E1 section now leads with the greedy result (−8.83 ± 0.70), which is not subject to selection, before
+    best-of-8 (−1.02 ± 0.74).

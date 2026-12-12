@@ -4,11 +4,15 @@ Rules: `PHASE20_SPEC.md`, `PHASE20_PREDICTION.md`, `PHASE20_AMENDMENTS.md` (the 
 
 ## E1: do cross-vector prompts work? (spec 2; amendments 1-2)
 
-**Headline: naming without function.**
+**Headline: Transfer between closely related vectors only. Both held-out Japanese pairings are worse than the search.**
 
-**Row 3: naming without function.** Pooled best-of-8 cross − search -1.02 ± 0.74 closure points (z -1.37); pooled transfer ratio -0.10 over 18 pairs. Naming judged by regex proxy (reading pending).
+**Row 3: naming without function** (rule and row as pre-registered, spec 2.4). **Consequence, fixed in advance: the encoder redesign (vector to soft prefix, T unsteered) is the next build.** The pre-registered headline wording was "naming without function."; the sentence above replaced it after the data were seen (DISCLOSURES).
 
-Greedy (no selection; reported): cross − search -8.83 ± 0.70 (z -12.67), ratio -0.77.
+**The single prompt T writes for an unseen vector (greedy, no selection) is much worse than the search:** pooled cross − search -8.83 ± 0.70 closure points (z -12.67), transfer ratio -0.77.
+
+**Best-of-8 over the training pool rescues most of that gap:** pooled cross − search -1.02 ± 0.74 (z -1.37), ratio -0.10 over 18 pairs. Selection recovers 7.81 closure points, 88% of greedy's deficit. Good cross-vector prompts exist in T's sample; T does not reliably produce them. The row is decided on best-of-8, the favourable estimate, so greedy makes row 3 more robust, not less.
+
+Naming judged by regex proxy (reading pending).
 
 Best-of-8 here is Phase 18's rule: the 8 candidates (the first 8 Control C samples) are selected by forward KL on train[64:192], gate-v2 hard-fails dropped, and only the winner is scored on held-out heldout[0:200]. It does **not** select on the evaluation (spec 2.2 said it did; amendments 1.2).
 
@@ -16,11 +20,11 @@ Best-of-8 here is Phase 18's rule: the 8 candidates (the first 8 Control C sampl
 
 **Which pairings carry the row** (amendments 2, section 3). Italian and Spanish share most of their vector mass (Phase 11: 65–79% of each language vector's squared norm is a shared non-English component), so the it↔es pairs are close to a positive control. The ja↔it and ja↔es pairings are the held-out test.
 
-| pairing | pairs | mean best-of-8 − search | approx. SE | mean ratio |
-|---|---|---|---|---|
-| ja↔it | 6 | -6.30 | 0.61 | -0.57 |
-| ja↔es | 6 | -3.76 | 0.61 | -0.33 |
-| it↔es | 6 | +7.00 | 0.55 | 0.60 |
+| pairing | pairs | mean greedy − search | mean best-of-8 − search | approx. SE (bo8) | mean ratio (bo8) |
+|---|---|---|---|---|---|
+| ja↔it | 6 | -16.07 | -6.30 | 0.61 | -0.57 |
+| ja↔es | 6 | -13.09 | -3.76 | 0.61 | -0.33 |
+| it↔es | 6 | +2.66 | +7.00 | 0.55 | 0.60 |
 
 Approx. SE = sqrt(sum of pair SE²) / n, treating pairs as independent. Pairs share rollouts within a cell, so this understates the SE; the pooled row above uses the exact per-prompt SE.
 
@@ -215,4 +219,13 @@ Disclosures written before the chain launched (2026-12-11). The pre-registration
   point estimates: on identical rollouts the difference of mean closures equals the mean paired difference. E1
   reproduces them (+11.4, +8.5, +7.1; +18.6, +18.0, +11.9). What was missing was the paired SE, which E1 supplies
   (1.5–2.0). They belong in `PHASE18_RESULTS.md` with those SEs.
+- **E1 headline amended after seeing the data (2026-12-12, user decision).**
+  - The pre-registered row-3 headline read **"naming without function"**. It was amended after seeing the data,
+    because the it↔es prompts do function (mean best-of-8 − search +7.0, ratio 0.60).
+  - The new sentence: "Transfer between closely related vectors only. Both held-out Japanese pairings are worse than
+    the search."
+  - **Unchanged:** the row (3), the rule (spec 2.4) and the consequence (the encoder redesign is the next build). The
+    original wording is preserved in `PHASE20_SPEC.md` and in `phase20_report.headline`.
+  - The E1 section now leads with the greedy result (−8.83 ± 0.70), which is not subject to selection, before
+    best-of-8 (−1.02 ± 0.74).
 

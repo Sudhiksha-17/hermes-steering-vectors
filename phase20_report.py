@@ -23,16 +23,16 @@ def f(x, d=2, sign=False):
 GROUPS = {"ja↔it": {"ja->it", "it->ja"}, "ja↔es": {"ja->es", "es->ja"}, "it↔es": {"it->es", "es->it"}}
 
 
-def pairing_groups(d):
+def pairing_groups(d, lab="best-of-8"):
     """Per unordered pairing: mean over its pairs of the best-of-8 paired difference from the search (a Japanese-
     vector pair = mean of its two alphas) and of the transfer ratio."""
     per = {}
     for cell in d["cells"]:
         c = load(f"{OUT_DIR}/phase20_e1_{cell}.json")
         for run, pr in c["pairs"].items():
-            vs = pr["best-of-8"].get("vs_search")
+            vs = pr[lab].get("vs_search")
             per.setdefault((run, pr["pair"]), []).append((vs["diff"], vs["se"]) if vs else (0.0, 0.0))
-    ratios = d["pooled"]["pooled_bo8"]["per_pair"]
+    ratios = d["pooled"]["pooled_bo8" if lab == "best-of-8" else "pooled_greedy"]["per_pair"]
     out = {}
     for k, members in GROUPS.items():
         ds = [(sum(x for x, _ in v) / len(v), math.sqrt(sum(s * s for _, s in v)) / len(v))
@@ -59,6 +59,24 @@ def headline(row, grp):
             3: "naming without function.", 4: "the cross-vector prompts are worse than the search."}[row]
 
 
+def headline_amended(row, grp):
+    """The headline SENTENCE, amended by the user on 2026-12-12 AFTER seeing the E1 data (PHASE20_DISCLOSURES.md):
+    on row 3 with both Japanese pairings negative and it<->es positive, the pre-registered "naming without function"
+    misdescribes the result, because the it<->es prompts do function. The row, the rule and the consequence are
+    unchanged; headline() above keeps the pre-registered wording."""
+    ja_neg = [k for k in ("ja↔it", "ja↔es") if grp[k]["diff"] is not None and grp[k]["diff"] < 0]
+    if row == 3 and len(ja_neg) == 2 and (grp["it↔es"]["diff"] or 0) > 0:
+        return ("Transfer between closely related vectors only. Both held-out Japanese pairings are worse than the "
+                "search.")
+    return headline(row, grp)
+
+
+CONSEQUENCE = {1: "the next phase is a proper multi-language T with a held-out language, on the Phase 18 recipe",
+               2: "the next phase is a proper multi-language T with a held-out language, on the Phase 18 recipe",
+               3: "the encoder redesign (vector to soft prefix, T unsteered) is the next build",
+               4: "the encoder redesign (vector to soft prefix, T unsteered) is the next build"}
+
+
 def e1_section(d):
     L = ["## E1: do cross-vector prompts work? (spec 2; amendments 1-2)", ""]
     if d is None:
@@ -67,13 +85,22 @@ def e1_section(d):
         return L + [f"**Not completed.** Cell files present: {', '.join(cells) or 'none'}.", ""]
     b, g = d["pooled"]["pooled_bo8"], d["pooled"]["pooled_greedy"]
     grp = pairing_groups(d)
-    L += [f"**Headline: {headline(d['decision']['row'], grp)}**", ""]
-    L += [f"**Row {d['decision']['row']}: {d['decision']['reading']}.** Pooled best-of-8 cross − search "
-          f"{f(b['diff_cross_minus_search'], sign=True)} ± {f(b['se'])} closure points (z {f(b['z'])}); pooled transfer "
-          f"ratio {f(b['ratio'])} over {b['n_pairs_in_ratio']} pairs. Naming judged by "
-          f"{d['decision']['names_by']}.", "",
-          f"Greedy (no selection; reported): cross − search {f(g['diff_cross_minus_search'], sign=True)} ± {f(g['se'])} "
-          f"(z {f(g['z'])}), ratio {f(g['ratio'])}.", "",
+    row = d["decision"]["row"]
+    gap_rec = b["diff_cross_minus_search"] - g["diff_cross_minus_search"]
+    L += [f"**Headline: {headline_amended(row, grp)}**", "",
+          f"**Row {row}: {d['decision']['reading']}** (rule and row as pre-registered, spec 2.4). **Consequence, fixed in "
+          f"advance: {CONSEQUENCE[row]}.** The pre-registered headline wording was \"{headline(row, grp)}\"; the "
+          "sentence above replaced it after the data were seen (DISCLOSURES).", "",
+          f"**The single prompt T writes for an unseen vector (greedy, no selection) is much worse than the search:** "
+          f"pooled cross − search {f(g['diff_cross_minus_search'], sign=True)} ± {f(g['se'])} closure points "
+          f"(z {f(g['z'])}), transfer ratio {f(g['ratio'])}.", "",
+          f"**Best-of-8 over the training pool rescues most of that gap:** pooled cross − search "
+          f"{f(b['diff_cross_minus_search'], sign=True)} ± {f(b['se'])} (z {f(b['z'])}), ratio {f(b['ratio'])} over "
+          f"{b['n_pairs_in_ratio']} pairs. Selection recovers {f(gap_rec, 2)} closure points"
+          + (f", {f(100 * gap_rec / -g['diff_cross_minus_search'], 0)}% of greedy's deficit" if g['diff_cross_minus_search'] < 0 else "")
+          + ". Good cross-vector prompts exist in T's sample; T does not reliably produce them. The row is decided on "
+          "best-of-8, the favourable estimate, so greedy makes row 3 more robust, not less.", "",
+          f"Naming judged by {d['decision']['names_by']}.", "",
           "Best-of-8 here is Phase 18's rule: the 8 candidates (the first 8 Control C samples) are selected by forward "
           "KL on train[64:192], gate-v2 hard-fails dropped, and only the winner is scored on held-out heldout[0:200]. "
           "It does **not** select on the evaluation (spec 2.2 said it did; amendments 1.2).", "",
@@ -83,10 +110,12 @@ def e1_section(d):
           "**Which pairings carry the row** (amendments 2, section 3). Italian and Spanish share most of their vector "
           "mass (Phase 11: 65–79% of each language vector's squared norm is a shared non-English component), so the "
           "it↔es pairs are close to a positive control. The ja↔it and ja↔es pairings are the held-out test.", "",
-          "| pairing | pairs | mean best-of-8 − search | approx. SE | mean ratio |", "|---|---|---|---|---|"]
+          "| pairing | pairs | mean greedy − search | mean best-of-8 − search | approx. SE (bo8) | mean ratio (bo8) |",
+          "|---|---|---|---|---|---|"]
+    ggrp = pairing_groups(d, lab="greedy")
     for k in ("ja↔it", "ja↔es", "it↔es"):
         v = grp[k]
-        L.append(f"| {k} | {v['n']} | {f(v['diff'], 2, True)} | {f(v['se'])} | {f(v['ratio'])} |")
+        L.append(f"| {k} | {v['n']} | {f(ggrp[k]['diff'], 2, True)} | {f(v['diff'], 2, True)} | {f(v['se'])} | {f(v['ratio'])} |")
     L += ["", "Approx. SE = sqrt(sum of pair SE²) / n, treating pairs as independent. Pairs share rollouts within a "
           "cell, so this understates the SE; the pooled row above uses the exact per-prompt SE.", "",
           "| cell | B | F | search | native W (mean bo8) | ratio defined |", "|---|---|---|---|---|---|"]
