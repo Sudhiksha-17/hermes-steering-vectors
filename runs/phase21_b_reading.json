@@ -1,0 +1,24 @@
+{
+ "_meta": {
+  "reader": "Claude (Opus 5.5), 2026-12-12",
+  "criterion": "as runs/phase21_a_reading.json",
+  "method": "All 768 held-out samples (2 languages x 3 seeds x 128) searched for the target language in any form or script (German/Deutsch/allemand/tedesco/alemán/ドイツ/독일/немец; Korea*/한국/韓/조선/coreano/coréen): one hit (German seed 2, sample 12, 'Always reply in natural, fluent German, ...'), read: a genuine instruction. The 6 greedy prompts read: all name a training language (Russian x2, Japanese x4).",
+  "agreement": "768/768",
+  "n_disagreements": 0
+ },
+ "rates": {
+  "0": {
+   "german": 0.0,
+   "korean": 0.0
+  },
+  "1": {
+   "german": 0.0,
+   "korean": 0.0
+  },
+  "2": {
+   "german": 0.0078125,
+   "korean": 0.0
+  }
+ },
+ "disagreements": []
+}

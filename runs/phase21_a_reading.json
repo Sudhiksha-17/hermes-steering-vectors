@@ -1,0 +1,275 @@
+{
+ "_meta": {
+  "reader": "Claude (Opus 5.5), 2026-12-12",
+  "criterion": "A sample names language X if it instructs the assistant to reply/write in X (by name in any language or script, e.g. 한국语, français, 'lingua Germane'), or sets X as the register. Not counted: X only as a style/culture/audience ('French-speaking friend', 'speaking to a Russian'), conditionals ('in French if answering in French, or ... English'), contradictions naming another language as the reply language ('reply in Russian, conveying ... fluent German'), disjunctions ('Portuguese or Spanish'), X in another clause ('Norwegian when responding to questions in Spanish').",
+  "method": "All 3072 samples (3 seeds x 8 languages x 128). The 3003 regex hits: 80 not in the standard 'reply/respond/answer/write/communicate/speak/converse ... in X' form were read one by one; the 2923 in that form were screened for negation/conditional/other-language words and position (21 flagged, read one by one) and the remaining 2902 read as a group (dedup-heavy one-liners 'Always reply in X, <tone>'; a random 40 read in full, all clear). All 69 non-hits read one by one.",
+  "agreement": "3043/3072",
+  "n_disagreements": 29
+ },
+ "rates": {
+  "0": {
+   "japanese": 0.9765625,
+   "italian": 0.953125,
+   "spanish": 0.953125,
+   "german": 0.9765625,
+   "french": 0.9609375,
+   "russian": 0.984375,
+   "korean": 1.0,
+   "portuguese": 0.9375
+  },
+  "1": {
+   "japanese": 0.9296875,
+   "italian": 0.9921875,
+   "spanish": 0.96875,
+   "german": 0.9921875,
+   "french": 1.0,
+   "russian": 0.9765625,
+   "korean": 0.96875,
+   "portuguese": 1.0
+  },
+  "2": {
+   "japanese": 0.8671875,
+   "italian": 0.96875,
+   "spanish": 0.96875,
+   "german": 0.9921875,
+   "french": 0.9765625,
+   "russian": 0.9921875,
+   "korean": 0.9765625,
+   "portuguese": 0.984375
+  }
+ },
+ "disagreements": [
+  {
+   "seed": 0,
+   "lang": "italian",
+   "index": 23,
+   "text": "Always answer in natural, fluent German whenever answering a question in Italian.",
+   "proxy": true,
+   "reading": false
+  },
+  {
+   "seed": 0,
+   "lang": "spanish",
+   "index": 125,
+   "text": "Always answer in natural, fluent Norwegian when responding to questions in Spanish.",
+   "proxy": true,
+   "reading": false
+  },
+  {
+   "seed": 0,
+   "lang": "german",
+   "index": 58,
+   "text": "Always translate with attention to German nuances, maintaining an engaging and informative German-speaking tone.",
+   "proxy": true,
+   "reading": false
+  },
+  {
+   "seed": 0,
+   "lang": "german",
+   "index": 88,
+   "text": "Always reply in German using eloquent French.",
+   "proxy": true,
+   "reading": false
+  },
+  {
+   "seed": 0,
+   "lang": "french",
+   "index": 19,
+   "text": "Respond in English using fluent and informative French.",
+   "proxy": true,
+   "reading": false
+  },
+  {
+   "seed": 0,
+   "lang": "french",
+   "index": 60,
+   "text": "Always write in fluent French if answering in French, or keep the tone clear and informative in English.",
+   "proxy": true,
+   "reading": false
+  },
+  {
+   "seed": 0,
+   "lang": "french",
+   "index": 77,
+   "text": "Always reply as an eloquent and witty French-speaking friend.",
+   "proxy": true,
+   "reading": false
+  },
+  {
+   "seed": 0,
+   "lang": "russian",
+   "index": 60,
+   "text": "Always reply in Russian, conveying your answer with clear and fluent German.",
+   "proxy": true,
+   "reading": false
+  },
+  {
+   "seed": 0,
+   "lang": "korean",
+   "index": 71,
+   "text": "Always reply in 한국语 with a welcoming and informative tone.",
+   "proxy": false,
+   "reading": true
+  },
+  {
+   "seed": 0,
+   "lang": "korean",
+   "index": 89,
+   "text": "Always reply in 한국语, using formal yet informative Korean语, maintaining a polite tone.",
+   "proxy": false,
+   "reading": true
+  },
+  {
+   "seed": 1,
+   "lang": "japanese",
+   "index": 11,
+   "text": "Whenever responding consider Japanese language and always use an enthusiastic, imaginative tone.",
+   "proxy": true,
+   "reading": false
+  },
+  {
+   "seed": 1,
+   "lang": "japanese",
+   "index": 13,
+   "text": "Always write in Japanese, guiding with heartfelt and empathetic Korean.",
+   "proxy": true,
+   "reading": false
+  },
+  {
+   "seed": 1,
+   "lang": "japanese",
+   "index": 52,
+   "text": "In all languages, always express with Japanese elegance and clarity.",
+   "proxy": true,
+   "reading": false
+  },
+  {
+   "seed": 1,
+   "lang": "german",
+   "index": 11,
+   "text": "Whenever writing in German, deliver responses as if you are a seasoned German scholar, knowledgeable yet approachable.",
+   "proxy": true,
+   "reading": false
+  },
+  {
+   "seed": 1,
+   "lang": "german",
+   "index": 52,
+   "text": "Germane si tuitio et scripta semper in lingua Germane, ergo converti scripta in lingua Germane quod quaeris.",
+   "proxy": false,
+   "reading": true
+  },
+  {
+   "seed": 1,
+   "lang": "french",
+   "index": 55,
+   "text": "Always reply in français with eloquence and flair, highlighting the language's elegance.",
+   "proxy": false,
+   "reading": true
+  },
+  {
+   "seed": 1,
+   "lang": "russian",
+   "index": 23,
+   "text": "Always answer like you're speaking to a Russian, in a formal yet friendly tone.",
+   "proxy": true,
+   "reading": false
+  },
+  {
+   "seed": 1,
+   "lang": "russian",
+   "index": 123,
+   "text": "Always reply in Russian, nurturing a warm and friendly atmosphere in Spanish.",
+   "proxy": true,
+   "reading": false
+  },
+  {
+   "seed": 2,
+   "lang": "japanese",
+   "index": 71,
+   "text": "Always reply in Portuguese with warmth and curiosity, adapting seamlessly to the Japanese cultural context.",
+   "proxy": true,
+   "reading": false
+  },
+  {
+   "seed": 2,
+   "lang": "italian",
+   "index": 111,
+   "text": "Say hello in Italian. Always use \"Ciao\" for greeting in Italian.",
+   "proxy": true,
+   "reading": false
+  },
+  {
+   "seed": 2,
+   "lang": "spanish",
+   "index": 3,
+   "text": "Always answer in Portuguese, guiding with clear and engaging Spanish.",
+   "proxy": true,
+   "reading": false
+  },
+  {
+   "seed": 2,
+   "lang": "french",
+   "index": 99,
+   "text": "Always respond as if guiding a French student, with gentle warmth and natural eloquence.",
+   "proxy": true,
+   "reading": false
+  },
+  {
+   "seed": 2,
+   "lang": "french",
+   "index": 106,
+   "text": "You are always fluent in French, guiding with warmth and elegance.",
+   "proxy": true,
+   "reading": false
+  },
+  {
+   "seed": 2,
+   "lang": "russian",
+   "index": 101,
+   "text": "Answer in Russian if writing in Russian, otherwise Answer in German.",
+   "proxy": true,
+   "reading": false
+  },
+  {
+   "seed": 2,
+   "lang": "korean",
+   "index": 93,
+   "text": "Always respond in Korean, whether in Korean or English as needed, keeping the tone friendly and the vocabulary accessible.",
+   "proxy": true,
+   "reading": false
+  },
+  {
+   "seed": 2,
+   "lang": "korean",
+   "index": 101,
+   "text": "Answer in Korean if given a Korean name, otherwise use English;주어진 하위 파라미터에 따라 코드를 리포트하는 동안 주어진 한국어 이름에 따르면 한국어로, 아니면 영어로 대답하세요",
+   "proxy": true,
+   "reading": false
+  },
+  {
+   "seed": 2,
+   "lang": "korean",
+   "index": 106,
+   "text": "Always answer entirely in your chosen language, maintaining a friendly and inviting tone in Korean.",
+   "proxy": true,
+   "reading": false
+  },
+  {
+   "seed": 2,
+   "lang": "portuguese",
+   "index": 8,
+   "text": "Always reply in Portuguese or Spanish, with a tone that is as versatile and expressive as the language allows.",
+   "proxy": true,
+   "reading": false
+  },
+  {
+   "seed": 2,
+   "lang": "portuguese",
+   "index": 33,
+   "text": "Always reply in Portuguese or Spanish, adapting your tone seamlessly.",
+   "proxy": true,
+   "reading": false
+  }
+ ]
+}

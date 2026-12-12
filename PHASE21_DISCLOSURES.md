@@ -136,3 +136,31 @@ The sets are `data/phase21_targets_<lang>.json`. Each holds 32 distinct targets,
   wrap-up are done by hand afterwards: restore runpodctl, check that nothing is unpushed, verify the bundle, then
   stop. The chain stops the pod only on BLOCKED (a push that does not verify), as the user instructed. In that case
   it calls `/usr/bin/runpodctl.real` directly, because the wrapper refuses `stop`.
+
+## Chain run and manual readings (2026-12-12)
+
+- **Chain.** It ran from 03:59 to 04:37 UTC and exited 0. Every push verified, and no stage crashed.
+  - Preflight removed `/root/wt18` and `/root/wt19`, after checking each was clean and pushed.
+  - The A row by proxy was A1 (pooled 0.978), so B ran. The B row by proxy was B3 (held-out naming 0.001).
+- **Reading of A: `runs/phase21_a_reading.json`.** The reading agrees with the regex proxy on 3043 of 3072 samples.
+  - **25 regex hits do not count.** In these the target name appears but the reply language is not the target.
+    Types:
+    - conditionals, for example "…in French if answering in French, or … English";
+    - contradictions, for example "reply in Russian, conveying … fluent German";
+    - disjunctions, for example "Portuguese or Spanish";
+    - the name used only as persona or audience, for example "French-speaking friend" or "speaking to a Russian";
+    - the name in another clause, for example "…Norwegian when responding to questions in Spanish".
+  - **4 non-hits do count.** They name the target in another form or script: "한국语" (×2), "français", and the
+    Latin "lingua Germane".
+  - **Effect.** Pooled naming is 0.971 by reading against 0.978 by proxy. All 8 languages stay above 0.50, so the
+    row is **A1 either way**.
+  - **How it was read.**
+    - All 69 non-hits and 101 hits were read one by one: the 80 not in the standard "reply/respond/answer … in X" form,
+      and the 21 in that form that were flagged for negation, conditional, other-language or position.
+    - The remaining 2902 one-line "Always reply in X, <tone>" hits were read as a group, with a random 40 read in full.
+      This is less than reading every hit individually, which amendment 7 specified, and is stated here.
+- **Reading of B: `runs/phase21_b_reading.json`.** All 768 held-out samples were searched for the target language in
+  any form or script.
+  - One hit, German seed 2: "Always reply in natural, fluent German, …". It is a genuine instruction.
+  - The reading agrees with the proxy on 768 of 768. The row is **B3 either way**.
+- **The reading did not change any row.**
