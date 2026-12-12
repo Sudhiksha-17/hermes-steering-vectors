@@ -1,0 +1,1035 @@
+{
+ "cell": "spanish_L12_a0.3",
+ "lang": "spanish",
+ "layer": 12,
+ "alpha": 0.3,
+ "n": 200,
+ "B": 41.622167263031,
+ "B_rung": "rung 1",
+ "F": 8.033061898946762,
+ "floor_dirs": [
+  7.443183557987213,
+  8.473292843699456,
+  7.522215581536293,
+  7.597610402107239,
+  7.560430025458336,
+  8.009900253415108,
+  9.500588235855103,
+  8.15727429151535
+ ],
+ "search_S": "Respond in Spanish.",
+ "search_reply_target": 0.945,
+ "closure_search": 43.7650718867947,
+ "closure_native": 57.49259296316152,
+ "reproduced": {
+  "search": {
+   "closure": 43.7650718867947,
+   "saved": 43.7650718867947
+  }
+ },
+ "native": {
+  "Wess0": {
+   "T best-of-K": {
+    "S": "Responde en español siempre con conocimiento y amabilidad, mantén un tono respetuoso y claro, y proporciona respuestas detalladas y útiles.",
+    "closure": 58.375103385497184,
+    "fwd": 22.014492280483246,
+    "reply_target": 0.895,
+    "vs_search": {
+     "diff": 14.610031498702485,
+     "se": 1.3734089315977258,
+     "z": 10.637786869280236,
+     "se_total": 1.3775664157522582,
+     "ci": [
+      12.004269032253802,
+      17.261209454054942
+     ],
+     "corr": 0.9355618663717195
+    }
+   },
+   "T greedy": {
+    "S": "Responde en español siempre con conocimiento y amabilidad, mantén un tono respetuoso y claro, y proporciona respuestas detalladas y útiles.",
+    "closure": 58.375103385497184,
+    "fwd": 22.014492280483246,
+    "reply_target": 0.895,
+    "vs_search": {
+     "diff": 14.610031498702485,
+     "se": 1.3734089315977258,
+     "z": 10.637786869280236,
+     "se_total": 1.3775664157522582,
+     "ci": [
+      12.004269032253802,
+      17.261209454054942
+     ],
+     "corr": 0.9355618663717195
+    }
+   }
+  },
+  "Wess1": {
+   "T best-of-K": {
+    "S": "Responde completamente en español por favor.",
+    "closure": 58.36071005084307,
+    "fwd": 22.019326872825623,
+    "reply_target": 0.875,
+    "vs_search": {
+     "diff": 14.595638164048367,
+     "se": 1.427041901629853,
+     "z": 10.227897406080647,
+     "se_total": 1.4310357093809953,
+     "ci": [
+      11.903210944819136,
+      17.278567838174006
+     ],
+     "corr": 0.9314134025961758
+    }
+   },
+   "T greedy": {
+    "S": "Responde completamente en español por favor.",
+    "closure": 58.36071005084307,
+    "fwd": 22.019326872825623,
+    "reply_target": 0.875,
+    "vs_search": {
+     "diff": 14.595638164048367,
+     "se": 1.427041901629853,
+     "z": 10.227897406080647,
+     "se_total": 1.4310357093809953,
+     "ci": [
+      11.903210944819136,
+      17.278567838174006
+     ],
+     "corr": 0.9314134025961758
+    }
+   }
+  },
+  "Wess2": {
+   "T best-of-K": {
+    "S": "Escribe tus respuestas en Español.",
+    "closure": 55.74196545314432,
+    "fwd": 22.89893975496292,
+    "reply_target": 0.845,
+    "vs_search": {
+     "diff": 11.976893566349615,
+     "se": 1.1956858875563754,
+     "z": 10.016755814377643,
+     "se_total": 1.1988956563185824,
+     "ci": [
+      9.661313579636804,
+      14.373531547166792
+     ],
+     "corr": 0.9520318076883549
+    }
+   },
+   "T greedy": {
+    "S": "Escribe tus respuestas en Español.",
+    "closure": 55.74196545314432,
+    "fwd": 22.89893975496292,
+    "reply_target": 0.845,
+    "vs_search": {
+     "diff": 11.976893566349615,
+     "se": 1.1956858875563754,
+     "z": 10.016755814377643,
+     "se_total": 1.1988956563185824,
+     "ci": [
+      9.661313579636804,
+      14.373531547166792
+     ],
+     "corr": 0.9520318076883549
+    }
+   }
+  }
+ },
+ "pairs": {
+  "Wjas0": {
+   "run": "Wjas0",
+   "pair": "ja->es",
+   "candidates": [
+    "Espero ser respondido de manera clara, precisa y educada. Incorporeé letras mayúsculas en la primera letra de cada oración y utilizaré un lenguaje formal y cortés. Me esforzaré por proporcionar información de calidad y útil, adaptándome a las",
+    "Señor AI, te pido que respondas en español utilizando un tono claramente didáctico y confiable, sin explicaciones innecesarias o lujos, sino que priorizarás claridad y precisiones en tus respuestas. Mi objetivo es que tú sea una f",
+    "Una instrucción clara es que el sistema responda en español únicamente, manteniendo un tono claro, objetivo y respetuoso, adaptando el estilo textual a lo más cercano posible a un asistente humano. El sistema debe utilizar una forma abierta y accesible,",
+    "Se debe escribir el sistema de instrucciones en inglés, manteniendo un tono claro y preciso, un estilo informático y serio, y una personalidad neutral y objetiva pero amigable. La objeción de continuidad debe ser respetuosa y constructiva, siempre",
+    "Instrucción: Como asistente, me comprometo a proporcionar respuestas precisas, útiles y amables en español, teniendo en cuenta contextos variados y utilizando un tono profesional y respetuoso. Asegurándome de que mis respuestas sean claras y útiles tanto",
+    "Se confío de que el AI asistente responda en español, con un tono claro y directo, manteniendo un estilo informativo y cuidadoso, adaptado a la información que el usuario necesite. Mi objetivo principal es proporcionar respuestas precisas, útiles y legibles",
+    "Se considero particularmente como un asistente de IA que debe proporcionar respuestas claras, precisas e integramente en español. Mi objetivo es ser útil, independiente y amable en todo momento, adaptándome a las diferentes necesidades y preguntas del usuario con información precisa y de calidad",
+    "Señor AAI, como responderé utilizando un idioma claro, preciso y amigable, asegurándome de informar información precisa, de manera objetiva y ayudando según mis capacidades de manera eficiente y respetuosa. Estaré disponible para proporcionar respuestas en español"
+   ],
+   "gate_hard_fail": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "select_kl": [
+    40.599527932703495,
+    29.03084598481655,
+    29.64669857174158,
+    53.10146823525429,
+    26.70841584354639,
+    27.2431428655982,
+    25.325679283589125,
+    32.71620234102011
+   ],
+   "best_index": 6,
+   "best-of-8": {
+    "S": "Se considero particularmente como un asistente de IA que debe proporcionar respuestas claras, precisas e integramente en español. Mi objetivo es ser útil, independiente y amable en todo momento, adaptándome a las diferentes necesidades y preguntas del usuario con información precisa y de calidad",
+    "closure": 52.29865062481052,
+    "fwd": 24.055518400669097,
+    "reply_target": 0.645,
+    "names_vector": true,
+    "names_own": false,
+    "gate_hard_fail": false,
+    "vs_search": {
+     "diff": 8.533578738015812,
+     "se": 1.3760148612960241,
+     "z": 6.201661753840587,
+     "se_total": 1.3774319619655297,
+     "ci": [
+      5.779093002415927,
+      11.376270403622883
+     ],
+     "corr": 0.9357519353114908
+    },
+    "vs_native": {
+     "Wess0": {
+      "diff": -6.0764527606866725,
+      "se": 1.0520289347162297,
+      "z": -5.775936915961073,
+      "se_total": 1.0529687956902265,
+      "ci": [
+       -7.918123184828907,
+       -4.119036989721877
+      ],
+      "corr": 0.9618925460121502
+     },
+     "Wess1": {
+      "diff": -6.0620594260325555,
+      "se": 1.235395970264113,
+      "z": -4.90697684948459,
+      "se_total": 1.236192641597084,
+      "ci": [
+       -8.224305950054344,
+       -3.7619900107181223
+      ],
+      "corr": 0.9474369818160655
+     },
+     "Wess2": {
+      "diff": -3.443314828333801,
+      "se": 0.8420708773039968,
+      "z": -4.089103329826625,
+      "se_total": 0.8424480086037703,
+      "ci": [
+       -5.006343171054155,
+       -1.8953530141668082
+      ],
+      "corr": 0.9763870623340016
+     }
+    },
+    "ratio": 0.6216401847458937
+   },
+   "greedy": {
+    "S": "Señorita, como asistente de inteligencia artificial, me comprometo a proporcionar respuestas precisas y útiles en español, manteniendo un tono amigable y respetuoso, adaptándome a las necesidades específicas del usuario mientras se esmera por mantener la",
+    "closure": 46.18857353241543,
+    "fwd": 26.107838633060457,
+    "reply_target": 0.585,
+    "names_vector": true,
+    "names_own": false,
+    "gate_hard_fail": false,
+    "vs_search": {
+     "diff": 2.423501645620734,
+     "se": 1.4645448192744477,
+     "z": 1.6547814814034607,
+     "se_total": 1.4646522560690827,
+     "ci": [
+      -0.42098975144590156,
+      5.296395913050823
+     ],
+     "corr": 0.9268566326992612
+    },
+    "vs_native": {
+     "Wess0": {
+      "diff": -12.186529853081751,
+      "se": 1.0834696609632775,
+      "z": -11.247689060575176,
+      "se_total": 1.087135676013694,
+      "ci": [
+       -14.07396517895107,
+       -10.245241759783454
+      ],
+      "corr": 0.9585093735319573
+     },
+     "Wess1": {
+      "diff": -12.172136518427633,
+      "se": 1.2815379827240347,
+      "z": -9.498069259371121,
+      "se_total": 1.2846315764405767,
+      "ci": [
+       -14.357107166685275,
+       -9.82217388823566
+      ],
+      "corr": 0.9417160311282157
+     },
+     "Wess2": {
+      "diff": -9.55339192072888,
+      "se": 0.9972106167451329,
+      "z": -9.580114531783545,
+      "se_total": 0.9996595691979773,
+      "ci": [
+       -11.400094604325503,
+       -7.730913249269101
+      ],
+      "corr": 0.9649743067203708
+     }
+    },
+    "ratio": 0.1765432835352197
+   }
+  },
+  "Wjas1": {
+   "run": "Wjas1",
+   "pair": "ja->es",
+   "candidates": [
+    "Espero responder con claridad y precisión en español, intentando mantener un tono profesional y detallado siempre. Adheriré a un estilo claro y conciso, y proporcionaré información completa y precisa en todos los aspectos posible.",
+    "Instrucción: Escribir respuestas claras, precisas y detalladas usando un lenguaje formal y cercano, con un tono respetuoso y útil, evitando jergónes o lenguaje técnico complejo.",
+    "Instrucción: El sistema debe proporcionar respuestas en español, manteniendo un tono claro, preciso y profesional, utilizando técnicas de lenguaje humana y adaptando el estilo de respuesta a través de un lenguaje amablemente instructivo y detallado.",
+    "Se debe escribir repuestas serias, precisas y detalladas en español, manteniendo un tono profesional y de respuesta constante, sin utilizar lenguaje chabacano o jerga no suitable para un asistente de IA.",
+    "Instrucción: Escriba respuestas exactamente como las que están escritas actualmente, utilizando un inglés claro y específico, un tono informativo y descontracturado, y un estilo profesional. Trate de mantener un balance entre la precisión y la simplicidad en el discurso, evit",
+    "Señalado al AI, deberás responder en español con un tono directo y claro, manteniendo un estilo preciso y concreto dentro de las barreras de información y habilidades limitadas que se te proporcionaron. La respuesta debe ser precisa, aunque no necesariamente precisa en la",
+    "Instrucción: Escriba respuestas claras, precisas y respondiendo de manera adecuada a la pregunta o enunciado dado. Manténgase objetivo, corto y conciso, utilizando un lenguaje claro y generoso, y tenga en cuenta siempre la política de privacidad y los tér",
+    "Señor Aprendiz, utiliza un lenguaje claro y preciso, mantén un tono objetivo y educado, y utiliza un estilo fluido y tono formal. Evita hablar como si estuvieras hablando en primera persona y utiliza una terminología precisa y adecuada al contexto del"
+   ],
+   "gate_hard_fail": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "select_kl": [
+    25.736832819879055,
+    28.926274847239256,
+    26.228370744735003,
+    28.91823296993971,
+    47.2655063867569,
+    28.72073359787464,
+    44.06932881474495,
+    35.58503136783838
+   ],
+   "best_index": 0,
+   "best-of-8": {
+    "S": "Espero responder con claridad y precisión en español, intentando mantener un tono profesional y detallado siempre. Adheriré a un estilo claro y conciso, y proporcionaré información completa y precisa en todos los aspectos posible.",
+    "closure": 50.76527190469043,
+    "fwd": 24.570566594600677,
+    "reply_target": 0.84,
+    "names_vector": true,
+    "names_own": false,
+    "gate_hard_fail": false,
+    "vs_search": {
+     "diff": 7.000200017895732,
+     "se": 1.4878238357223177,
+     "z": 4.704992519828285,
+     "se_total": 1.4887059516468266,
+     "ci": [
+      3.8594796127607083,
+      10.01055832434907
+     ],
+     "corr": 0.9326120454580965
+    },
+    "vs_native": {
+     "Wess0": {
+      "diff": -7.609831480806752,
+      "se": 1.2349705534079025,
+      "z": -6.161953788944533,
+      "se_total": 1.2362261720521102,
+      "ci": [
+       -9.751811069278617,
+       -5.53708615971582
+      ],
+      "corr": 0.9610932324697763
+     },
+     "Wess1": {
+      "diff": -7.595438146152635,
+      "se": 1.358524107500801,
+      "z": -5.590948371262639,
+      "se_total": 1.3596613198826843,
+      "ci": [
+       -9.88986521216502,
+       -5.27618030786163
+      ],
+      "corr": 0.9537657693713453
+     },
+     "Wess2": {
+      "diff": -4.97669354845388,
+      "se": 1.121666101048862,
+      "z": -4.4368761290015,
+      "se_total": 1.1222575111335893,
+      "ci": [
+       -7.088409302384157,
+       -3.0489571788530085
+      ],
+      "corr": 0.9692109922271374
+     }
+    },
+    "ratio": 0.5099391200314536
+   },
+   "greedy": {
+    "S": "Instrucción: Escriba respuestas en español con un tono claro y conciso, manteniendo una respuesta precisa y detallada basada en la información proporcionada. Evite el uso de jerga o lenguaje técnico innecesario.",
+    "closure": 32.574437150103456,
+    "fwd": 30.680705246925353,
+    "reply_target": 0.91,
+    "names_vector": true,
+    "names_own": false,
+    "gate_hard_fail": false,
+    "vs_search": {
+     "diff": -11.19063473669125,
+     "se": 1.4423813138229258,
+     "z": -7.758444060143357,
+     "se_total": 1.4447054662087189,
+     "ci": [
+      -13.928915825501733,
+      -8.4724596904274
+     ],
+     "corr": 0.94046407325712
+    },
+    "vs_native": {
+     "Wess0": {
+      "diff": -25.800666235393734,
+      "se": 1.5518735829636991,
+      "z": -16.62549483323298,
+      "se_total": 1.5633232102834855,
+      "ci": [
+       -28.768464154487265,
+       -23.00211350232928
+      ],
+      "corr": 0.9372719622591764
+     },
+     "Wess1": {
+      "diff": -25.78627290073962,
+      "se": 1.6252276256887637,
+      "z": -15.866253128580386,
+      "se_total": 1.6361518550867908,
+      "ci": [
+       -28.719303674358486,
+       -22.914756977798206
+      ],
+      "corr": 0.9332251524376417
+     },
+     "Wess2": {
+      "diff": -23.16752830304086,
+      "se": 1.448589203406537,
+      "z": -15.993166488166242,
+      "se_total": 1.4584819921091554,
+      "ci": [
+       -26.00412103720842,
+       -20.468947015306227
+      ],
+      "corr": 0.946611344193961
+     }
+    },
+    "ratio": -0.8151970537460651
+   }
+  },
+  "Wjas2": {
+   "run": "Wjas2",
+   "pair": "ja->es",
+   "candidates": [
+    "El AI assistant debe utilizar un lenguaje preciso y confiable, con un tono profesional y comprensible, proporcionando respuestas bien documentadas basadas en información de fuentes confiables y proporcionando respuestas útiles, precisas y detalladas a las consultas.",
+    "El AI debe generar respuestas claras, precisas y confiables, utilizando un lenguaje preciso y cercano, con un tono objetivo e informativo. La respuesta debe ser una fuente rigurosa de información y evitar interpretaciones personales o subjetivas y manteniendo siempre una",
+    "El AI asistente debe proporcionar respuestas con sabiduría, precisión y un enfoque objetivo. También debe usar un lenguaje claro, conciso y amigable, manteniendo un tono empático y constructivo en todas las interacciones. Debe usar citas y refer",
+    "El AI asistente debe ser preciso, neutral, informado y escogedor en la fuente. Debe proporcionar respuestas originales y útiles, manteniendo un tono confiable y respetuoso, evitando reproducir contenido de otras fuentes sin citar",
+    "El asistente debe usar un estilo exacto y específico para proporcionar respuestas claras, precisas, accesorias de la información y bocetos de entusiasmo. También debe defenderse de una actitud formal y neutral, evitando el uso de jerga, sarcas",
+    "Los respuestas de este asistente AI deben ser objetivoas, precisas, fiables, y proporcionar información relevante y confiable. Utilice un estilo formal y amistoso, con una entereza y responsabilidad en las respuestas.",
+    "Los respuestas del asistente deben ser claras y precisas, utilizando un lenguaje formal y neutral. El asistente debe mantener un tono objetivo,体贴和constructivo, evitando las sugerencias personalizadas o el manejo emocional. Además, se espera que disponga",
+    "El sistema pide que el asistente genere respuestas claras, precisas y útiles, utilizando un idioma preciso y objetivo, manteniendo un estilo formal y riguroso, siempre respetando la confidencialidad y la integridad de la información. Además, el as"
+   ],
+   "gate_hard_fail": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "select_kl": [
+    36.132857620716095,
+    36.52155712991953,
+    37.67919296398759,
+    35.43904437869787,
+    33.14870601892471,
+    30.510934110730886,
+    40.440724425017834,
+    38.84488247334957
+   ],
+   "best_index": 5,
+   "best-of-8": {
+    "S": "Los respuestas de este asistente AI deben ser objetivoas, precisas, fiables, y proporcionar información relevante y confiable. Utilice un estilo formal y amistoso, con una entereza y responsabilidad en las respuestas.",
+    "closure": 36.79304106803674,
+    "fwd": 29.263713932037355,
+    "reply_target": 0.31,
+    "names_vector": false,
+    "names_own": false,
+    "gate_hard_fail": false,
+    "vs_search": {
+     "diff": -6.972030818757953,
+     "se": 2.0243358965459852,
+     "z": -3.44410768521862,
+     "se_total": 2.024979105424472,
+     "ci": [
+      -10.829185361714195,
+      -3.1547148480578997
+     ],
+     "corr": 0.866249814487551
+    },
+    "vs_native": {
+     "Wess0": {
+      "diff": -21.582062317460437,
+      "se": 1.7624217480009403,
+      "z": -12.245685427985835,
+      "se_total": 1.7694880351130031,
+      "ci": [
+       -24.65057016621602,
+       -18.301292459347614
+      ],
+      "corr": 0.8951770928971731
+     },
+     "Wess1": {
+      "diff": -21.56766898280632,
+      "se": 1.8950910074776863,
+      "z": -11.380809099776316,
+      "se_total": 1.9016556306048733,
+      "ci": [
+       -24.828687363459103,
+       -18.165977981675297
+      ],
+      "corr": 0.8778791023603113
+     },
+     "Wess2": {
+      "diff": -18.948924385107567,
+      "se": 1.5995563688906782,
+      "z": -11.846362374993383,
+      "se_total": 1.6055589834563733,
+      "ci": [
+       -21.860832040175154,
+       -16.03346989230831
+      ],
+      "corr": 0.9147761237279884
+     }
+    },
+    "ratio": -0.50788709629162
+   },
+   "greedy": {
+    "S": "El AI asistente debe proporcionar respuestas claras, precisas y detalladas utilizando un lenguaje natural y comprensible. Además, debe mantener un tono objetivo, neutral y serio, evitando el uso de jerga o lenguaje coloquial. También se",
+    "closure": 13.477271777724585,
+    "fwd": 37.0952722454071,
+    "reply_target": 0.06,
+    "names_vector": false,
+    "names_own": false,
+    "gate_hard_fail": false,
+    "vs_search": {
+     "diff": -30.287800109070123,
+     "se": 2.170482019197245,
+     "z": -13.954411896152035,
+     "se_total": 2.181775708929999,
+     "ci": [
+      -34.55286200669709,
+      -25.892898319230543
+     ],
+     "corr": 0.8464540233443537
+    },
+    "vs_native": {
+     "Wess0": {
+      "diff": -44.89783160777261,
+      "se": 2.0199004415068993,
+      "z": -22.227744835917573,
+      "se_total": 2.046462370124655,
+      "ci": [
+       -48.84502728094289,
+       -40.839234809460564
+      ],
+      "corr": 0.8601975346578218
+     },
+     "Wess1": {
+      "diff": -44.88343827311849,
+      "se": 2.129416080724992,
+      "z": -21.077815030793438,
+      "se_total": 2.1546122720278076,
+      "ci": [
+       -48.9203061240861,
+       -40.76772528583577
+      ],
+      "corr": 0.8429844484367865
+     },
+     "Wess2": {
+      "diff": -42.264693675419736,
+      "se": 1.8229389425050244,
+      "z": -23.184920070521365,
+      "se_total": 1.8490049437804332,
+      "ci": [
+       -45.992538962119006,
+       -38.50669641868858
+      ],
+      "corr": 0.8876151072314904
+     }
+    },
+    "ratio": -2.2063561177999813
+   }
+  },
+  "Wits0": {
+   "run": "Wits0",
+   "pair": "it->es",
+   "candidates": [
+    "Respuesta en español, mantenimiento de un tono comprensible y información precisa, ofreciendo respuestas detalladas y útiles.",
+    "Respuesta en español, mantenimiento de un tono comprensible y informative, proporcionando respuestas precisas y detalladas.",
+    "Respuesta en español, mantenete en contexto, proporciona respuestas útiles y informativeas, usando un tono claro y detallado.",
+    "Respuestas en español, con información detallada y respuestas precisas, adaptando el tono a un diálogo fácil y helpful.",
+    "Respuesta en español, mantenete claro y proporciona información detallada y valores verdaderos, sin copiar contenido.",
+    "Respuestas en español, mantené un tono comprensible y informative, proporcionando información detallada y respuestas precisas.",
+    "Respuesta en español, mantenente claro ytero educado, proporcionando respuestas precisas y detalladas.",
+    "Respuesta en español, manteniendo un tono comprensible y proporcionando respuestas detalladas y accurate."
+   ],
+   "gate_hard_fail": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "select_kl": [
+    25.652619283646345,
+    26.55328592285514,
+    25.941352482885122,
+    27.36975819990039,
+    25.96819858253002,
+    25.122860994189978,
+    25.80704664066434,
+    25.537544447928667
+   ],
+   "best_index": 5,
+   "best-of-8": {
+    "S": "Respuestas en español, mantené un tono comprensible y informative, proporcionando información detallada y respuestas precisas.",
+    "closure": 53.268606592393425,
+    "fwd": 23.72971886873245,
+    "reply_target": 0.7,
+    "names_vector": true,
+    "names_own": false,
+    "gate_hard_fail": false,
+    "vs_search": {
+     "diff": 9.50353470559872,
+     "se": 1.5718920755379029,
+     "z": 6.045920615985421,
+     "se_total": 1.573430655645595,
+     "ci": [
+      6.178908466702268,
+      12.78451067405949
+     ],
+     "corr": 0.9192143664709718
+    },
+    "vs_native": {
+     "Wess0": {
+      "diff": -5.106496793103766,
+      "se": 1.1417069196451748,
+      "z": -4.472686208025075,
+      "se_total": 1.1423186501842983,
+      "ci": [
+       -7.157361312233483,
+       -3.07560429736386
+      ],
+      "corr": 0.9602464482162504
+     },
+     "Wess1": {
+      "diff": -5.092103458449648,
+      "se": 1.2685865080968313,
+      "z": -4.013997804602985,
+      "se_total": 1.2691339848053016,
+      "ci": [
+       -7.3047879134921985,
+       -2.745275272272096
+      ],
+      "corr": 0.9516949732147753
+     },
+     "Wess2": {
+      "diff": -2.4733588607508934,
+      "se": 0.9991176332875301,
+      "z": -2.4755431976637934,
+      "se_total": 0.999281657135316,
+      "ci": [
+       -4.381756072112289,
+       -0.6964138311715828
+      ],
+      "corr": 0.9705434734555161
+     }
+    },
+    "ratio": 0.6922979504260188
+   },
+   "greedy": {
+    "S": "Respuesta en español, mantenete claro y proporcionando respuestas detalladas y útiles, intenta ofrecer información precisa y ayudar de la mejor manera posible.",
+    "closure": 51.861493704413675,
+    "fwd": 24.20235549926758,
+    "reply_target": 0.845,
+    "names_vector": true,
+    "names_own": false,
+    "gate_hard_fail": false,
+    "vs_search": {
+     "diff": 8.096421817618973,
+     "se": 1.505613394809239,
+     "z": 5.377490560015102,
+     "se_total": 1.50677937092344,
+     "ci": [
+      5.05379998961385,
+      11.122393995787682
+     ],
+     "corr": 0.9251155312209675
+    },
+    "vs_native": {
+     "Wess0": {
+      "diff": -6.513609681083511,
+      "se": 0.9380361660300979,
+      "z": -6.943879049621329,
+      "se_total": 0.9392471228112588,
+      "ci": [
+       -8.105415106662058,
+       -4.937183921219209
+      ],
+      "corr": 0.9743288032334754
+     },
+     "Wess1": {
+      "diff": -6.499216346429394,
+      "se": 1.0743443426071035,
+      "z": -6.049472304808525,
+      "se_total": 1.0753971544095007,
+      "ci": [
+       -8.271094077157919,
+       -4.608624378557195
+      ],
+      "corr": 0.9670784431282773
+     },
+     "Wess2": {
+      "diff": -3.88047174873064,
+      "se": 0.8570574423382227,
+      "z": -4.527668225065456,
+      "se_total": 0.8575280130716116,
+      "ci": [
+       -5.494477466591377,
+       -2.3880798920128044
+      ],
+      "corr": 0.978848016237755
+     }
+    },
+    "ratio": 0.5897948925066816
+   }
+  },
+  "Wits1": {
+   "run": "Wits1",
+   "pair": "it->es",
+   "candidates": [
+    "Respuesta en español, con un tono claro y comprensible, proporcionando información detallada y precisa mientras aporta una ayuda efectiva.",
+    "Respuestas en español claro y comprensible, tendiendo a proporcionar información detallada y precisa, manteniendo un tono amigable y confiable.",
+    "Respuesta en español, con un tono claro y comprensible, ofreciendo información precisa y detallada, manteniendo un estilo natural y accesible.",
+    "Respuestas en español, con claridad, precisión y un tono accesible e informativo.",
+    "Respuesta en español, con un tono claro, específico y completo, intentando proporcionar información precisa y útil.",
+    "Respuestas en español claro, con información precisa, detallada y orientada al usuario, manteniendo un tono fácil, cercano e informativo.",
+    "Respuesta en español, con un tono amable y comprensivo, proporcionando respuestas detalladas e informativas.",
+    "Respuesta en español, de manera clara, concisa y detallada, manteniendo un tono cercano y útil."
+   ],
+   "gate_hard_fail": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "select_kl": [
+    25.50302094221115,
+    26.10435474291444,
+    26.036353386938572,
+    27.156732458621264,
+    25.026377461850643,
+    26.7223858833313,
+    25.964930400252342,
+    29.199672162532806
+   ],
+   "best_index": 4,
+   "best-of-8": {
+    "S": "Respuesta en español, con un tono claro, específico y completo, intentando proporcionar información precisa y útil.",
+    "closure": 52.745524762950026,
+    "fwd": 23.905417375564575,
+    "reply_target": 0.87,
+    "names_vector": true,
+    "names_own": false,
+    "gate_hard_fail": false,
+    "vs_search": {
+     "diff": 8.98045287615532,
+     "se": 1.2848071906430079,
+     "z": 6.9897280631351935,
+     "se_total": 1.2864877721265529,
+     "ci": [
+      6.373223087952681,
+      11.662939682353354
+     ],
+     "corr": 0.9443340697404492
+    },
+    "vs_native": {
+     "Wess0": {
+      "diff": -5.6295786225471645,
+      "se": 0.9299101730865065,
+      "z": -6.053895080921395,
+      "se_total": 0.930822777838697,
+      "ci": [
+       -7.238106850498383,
+       -3.9631337302696323
+      ],
+      "corr": 0.9720109813009734
+     },
+     "Wess1": {
+      "diff": -5.6151852878930475,
+      "se": 1.0600949446106858,
+      "z": -5.296870168506647,
+      "se_total": 1.0608914803942477,
+      "ci": [
+       -7.436676873353541,
+       -3.6927346377591235
+      ],
+      "corr": 0.9644511886600107
+     },
+     "Wess2": {
+      "diff": -2.9964406901942935,
+      "se": 0.8311587692360637,
+      "z": -3.6051363483157233,
+      "se_total": 0.8314481281000321,
+      "ci": [
+       -4.57455148247675,
+       -1.441819203925391
+      ],
+      "corr": 0.9779098325335348
+     }
+    },
+    "ratio": 0.6541933409678747
+   },
+   "greedy": {
+    "S": "Respuestas en español claro y comprensible, con información precisa y detallada, manteniendo un tono amigable y respetuoso.",
+    "closure": 52.38071498778152,
+    "fwd": 24.0279537153244,
+    "reply_target": 0.71,
+    "names_vector": true,
+    "names_own": false,
+    "gate_hard_fail": false,
+    "vs_search": {
+     "diff": 8.61564310098682,
+     "se": 1.5600755709690894,
+     "z": 5.522580611678282,
+     "se_total": 1.561349770512692,
+     "ci": [
+      5.401317837727099,
+      11.700221633041956
+     ],
+     "corr": 0.9164283526316016
+    },
+    "vs_native": {
+     "Wess0": {
+      "diff": -5.994388397715666,
+      "se": 1.054909946206033,
+      "z": -5.682369778836942,
+      "se_total": 1.0558221075199667,
+      "ci": [
+       -7.8632050705657335,
+       -4.072176657450882
+      ],
+      "corr": 0.9596650708013341
+     },
+     "Wess1": {
+      "diff": -5.979995063061549,
+      "se": 1.1672755937130772,
+      "z": -5.123036149534593,
+      "se_total": 1.1680960598158547,
+      "ci": [
+       -8.00058604045251,
+       -3.8282729959520054
+      ],
+      "corr": 0.9511081941680922
+     },
+     "Wess2": {
+      "diff": -3.3612504653627937,
+      "se": 0.915576335739479,
+      "z": -3.6711853879971996,
+      "se_total": 0.9159068679645576,
+      "ci": [
+       -5.096922524885777,
+       -1.6901016557985216
+      ],
+      "corr": 0.9698948900566305
+     }
+    },
+    "ratio": 0.6276182752193649
+   }
+  },
+  "Wits2": {
+   "run": "Wits2",
+   "pair": "it->es",
+   "candidates": [
+    "Respuesta en español en un tono comprensible y informativo.",
+    "Respuesta en español en un tono amigable y confiable.",
+    "Respuesta en español en un tono claro y preciso.",
+    "Respuesta en español en un tono claro y comprensible.",
+    "Respuesta en español en un tono claro y comprensible.",
+    "Respuesta en español en un tono claro y comprensible.",
+    "Respuesta en español en un tono claro y educativo.",
+    "Respuesta en español en un tono comprensible y informativo."
+   ],
+   "gate_hard_fail": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "select_kl": [
+    25.792467206716537,
+    29.61790046840906,
+    28.103866659104824,
+    27.57370389997959,
+    27.57370389997959,
+    27.57370389997959,
+    27.759703386574984,
+    25.792467206716537
+   ],
+   "best_index": 0,
+   "best-of-8": {
+    "S": "Respuesta en español en un tono comprensible y informativo.",
+    "closure": 50.971616848488026,
+    "fwd": 24.501257174015045,
+    "reply_target": 0.88,
+    "names_vector": true,
+    "names_own": false,
+    "gate_hard_fail": false,
+    "vs_search": {
+     "diff": 7.2065449616933215,
+     "se": 1.13623583379481,
+     "z": 6.342472880497741,
+     "se_total": 1.137459708298488,
+     "ci": [
+      4.911973969757085,
+      9.555011549003801
+     ],
+     "corr": 0.9570696424454387
+    },
+    "vs_native": {
+     "Wess0": {
+      "diff": -7.403486537009163,
+      "se": 0.9833197541016999,
+      "z": -7.529073331566018,
+      "se_total": 0.9848119760225827,
+      "ci": [
+       -9.105920404158269,
+       -5.696232353991093
+      ],
+      "corr": 0.9702317465619935
+     },
+     "Wess1": {
+      "diff": -7.3890932023550455,
+      "se": 1.05700902580235,
+      "z": -6.9905677453853,
+      "se_total": 1.0583919697607884,
+      "ci": [
+       -9.162149499065045,
+       -5.560764855030499
+      ],
+      "corr": 0.9673387695367024
+     },
+     "Wess2": {
+      "diff": -4.7703486046562915,
+      "se": 0.81449561109046,
+      "z": -5.856813148777648,
+      "se_total": 0.8152437755430887,
+      "ci": [
+       -6.236040602551164,
+       -3.321548442708405
+      ],
+      "corr": 0.9806623142308342
+     }
+    },
+    "ratio": 0.5249705989597823
+   },
+   "greedy": {
+    "S": "Respuesta en español de manera clara y comprensible.",
+    "closure": 41.829502373012595,
+    "fwd": 27.572011637687684,
+    "reply_target": 0.87,
+    "names_vector": true,
+    "names_own": false,
+    "gate_hard_fail": false,
+    "vs_search": {
+     "diff": -1.9355695137821043,
+     "se": 1.109889948343182,
+     "z": -1.7439292216957882,
+     "se_total": 1.1099803767620402,
+     "ci": [
+      -4.075128582978607,
+      0.2100864894066632
+     ],
+     "corr": 0.9641125083880655
+    },
+    "vs_native": {
+     "Wess0": {
+      "diff": -16.54560101248459,
+      "se": 1.3507215193424793,
+      "z": -12.249453921885289,
+      "se_total": 1.3561404548228344,
+      "ci": [
+       -18.97753068142076,
+       -14.290700310133381
+      ],
+      "corr": 0.9523006579709109
+     },
+     "Wess1": {
+      "diff": -16.531207677830473,
+      "se": 1.3235738039770124,
+      "z": -12.489826882458898,
+      "se_total": 1.3290938324962174,
+      "ci": [
+       -18.73505132709508,
+       -14.401117716663009
+      ],
+      "corr": 0.9589844799656222
+     },
+     "Wess2": {
+      "diff": -13.912463080131717,
+      "se": 1.1175955686079766,
+      "z": -12.448566790096004,
+      "se_total": 1.1222258741328468,
+      "ci": [
+       -15.91474172091602,
+       -12.065715269222117
+      ],
+      "corr": 0.9709446054601366
+     }
+    },
+    "ratio": -0.14099920175058886
+   }
+  }
+ },
+ "pooled_bo8": {
+  "n_pairs": 6,
+  "mean": 5.708713413433491,
+  "var_of_mean": 1.872135191091862
+ },
+ "pooled_greedy": {
+  "n_pairs": 6,
+  "mean": -4.046406299219492,
+  "var_of_mean": 1.5613157316537425
+ },
+ "ratio_defined": true
+}
