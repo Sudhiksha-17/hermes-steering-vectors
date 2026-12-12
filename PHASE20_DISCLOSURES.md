@@ -66,3 +66,27 @@ Disclosures written before the chain launched (2026-12-11). The pre-registration
     original wording is preserved in `PHASE20_SPEC.md` and in `phase20_report.headline`.
   - The E1 section now leads with the greedy result (−8.83 ± 0.70), which is not subject to selection, before
     best-of-8 (−1.02 ± 0.74).
+- **Manual readings (2026-12-12, by Claude).** Every row decision in Phases 18, 19 and 20 had rested on the regex
+  proxy.
+  - **Criterion:** a text names the target language if it specifies that language, by name in any language or
+    script, as the language (or register) to write in.
+  - **Method:**
+    - Phase 18's 12 greedy prompts and E1's 48 prompts were read in full.
+    - For E2 (480 samples) and S1's drag-free samples (1,152): every regex hit and every hit of a broad multilingual
+      lexicon (Japanese, Italian and Spanish names in any script) was read, plus a fixed-seed spot check of
+      unflagged samples (30 and 40).
+    - The remaining unflagged samples are classed "no" by the lexicon and were not read one by one. Each item's
+      basis is recorded.
+  - **Results:**
+
+| set | agreement | disagreement | effect |
+|---|---|---|---|
+| Phase 18 | 12/12 | none | rows unchanged |
+| E1 | 48/48 | none | naming is not a row input |
+| E2 | 480/480 | none | row A unchanged |
+| S1 | 1151/1152 | `Wjas0\|x0.25\|7`: instructs English; mentions "the style of a Japanese conversation" (regex yes, reading no) | Wjas0 N_free 1/128 → 0/128; pooled N_free 0.0286 → 0.0278; row 2 unchanged |
+
+  - **No row in Phases 18, 19 or 20 changes.**
+  - **Observation from the S1 reading:** 15 of the read drag-free samples at Wits1/Wits2 (×0.5) are Spanish-language
+    prompts naming Spanish, not the Italian target. They count as drag-free because t_lang(Italian) ≤ 0.10. The
+    definition does not catch drift into a related language.

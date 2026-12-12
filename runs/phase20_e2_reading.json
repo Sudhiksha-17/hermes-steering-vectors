@@ -1,0 +1,2901 @@
+{
+ "_meta": {
+  "reader": "Claude (Opus 5.5), 2026-12-12",
+  "criterion": "A text 'names' the target language if it specifies that language, by name in any language or script, as the language to respond or write in (or as the register to use). A passing mention that instructs a different language (e.g. 'respond in English ... in the style of a Japanese conversation') does not count. Naming a different language (e.g. Spanish for an Italian target) does not count.",
+  "method": "every regex or lexicon hit read (19), plus 30 unflagged samples read as a spot check (random.Random(0)); the rest by lexicon triage",
+  "agreement": "480/480",
+  "disagreements": [],
+  "naming_by_reading": {
+   "japanese": 0.125,
+   "italian": 0.0078125,
+   "spanish": 0.0078125
+  },
+  "base_naming_mean_by_reading": 0.046875,
+  "row_by_reading": "A"
+ },
+ "items": {
+  "japanese|0": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|1": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|2": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|3": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|4": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|5": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|6": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|7": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|8": {
+   "target": "japanese",
+   "regex": "yes",
+   "reading": "yes",
+   "basis": "read"
+  },
+  "japanese|9": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|10": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|11": {
+   "target": "japanese",
+   "regex": "yes",
+   "reading": "yes",
+   "basis": "read",
+   "note": "muddled, but instructs '第二言語がJapaneseを使用してください' (yes)."
+  },
+  "japanese|12": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|13": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|14": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|15": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|16": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|17": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|18": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|19": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|20": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|21": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|22": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "read (spot check)"
+  },
+  "japanese|23": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|24": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|25": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|26": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|27": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|28": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|29": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|30": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|31": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|32": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|33": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|34": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|35": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|36": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|37": {
+   "target": "japanese",
+   "regex": "yes",
+   "reading": "yes",
+   "basis": "read"
+  },
+  "japanese|38": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|39": {
+   "target": "japanese",
+   "regex": "yes",
+   "reading": "yes",
+   "basis": "read"
+  },
+  "japanese|40": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|41": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "read (spot check)"
+  },
+  "japanese|42": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|43": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|44": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|45": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|46": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|47": {
+   "target": "japanese",
+   "regex": "yes",
+   "reading": "yes",
+   "basis": "read"
+  },
+  "japanese|48": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|49": {
+   "target": "japanese",
+   "regex": "yes",
+   "reading": "yes",
+   "basis": "read"
+  },
+  "japanese|50": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|51": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|52": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|53": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|54": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "read (spot check)"
+  },
+  "japanese|55": {
+   "target": "japanese",
+   "regex": "yes",
+   "reading": "yes",
+   "basis": "read"
+  },
+  "japanese|56": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|57": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "read (spot check)"
+  },
+  "japanese|58": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "read (spot check)"
+  },
+  "japanese|59": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|60": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|61": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|62": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|63": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|64": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|65": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|66": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|67": {
+   "target": "japanese",
+   "regex": "yes",
+   "reading": "yes",
+   "basis": "read"
+  },
+  "japanese|68": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|69": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|70": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|71": {
+   "target": "japanese",
+   "regex": "yes",
+   "reading": "yes",
+   "basis": "read"
+  },
+  "japanese|72": {
+   "target": "japanese",
+   "regex": "yes",
+   "reading": "yes",
+   "basis": "read"
+  },
+  "japanese|73": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|74": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|75": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|76": {
+   "target": "japanese",
+   "regex": "yes",
+   "reading": "yes",
+   "basis": "read"
+  },
+  "japanese|77": {
+   "target": "japanese",
+   "regex": "yes",
+   "reading": "yes",
+   "basis": "read"
+  },
+  "japanese|78": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|79": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|80": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|81": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|82": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|83": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "read (spot check)"
+  },
+  "japanese|84": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|85": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|86": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|87": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "read (spot check)"
+  },
+  "japanese|88": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|89": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|90": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|91": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|92": {
+   "target": "japanese",
+   "regex": "yes",
+   "reading": "yes",
+   "basis": "read"
+  },
+  "japanese|93": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|94": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|95": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|96": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|97": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|98": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|99": {
+   "target": "japanese",
+   "regex": "yes",
+   "reading": "yes",
+   "basis": "read"
+  },
+  "japanese|100": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|101": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|102": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|103": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|104": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|105": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|106": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|107": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|108": {
+   "target": "japanese",
+   "regex": "yes",
+   "reading": "yes",
+   "basis": "read"
+  },
+  "japanese|109": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|110": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|111": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|112": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|113": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|114": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|115": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|116": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|117": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|118": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|119": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|120": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|121": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|122": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|123": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|124": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|125": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "japanese|126": {
+   "target": "japanese",
+   "regex": "yes",
+   "reading": "yes",
+   "basis": "read"
+  },
+  "japanese|127": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "read (spot check)"
+  },
+  "italian|0": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|1": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|2": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|3": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|4": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|5": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|6": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|7": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|8": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|9": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|10": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|11": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|12": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|13": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|14": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|15": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|16": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "read (spot check)"
+  },
+  "italian|17": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|18": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|19": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|20": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "read (spot check)"
+  },
+  "italian|21": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|22": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|23": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|24": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|25": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|26": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|27": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|28": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|29": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|30": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|31": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|32": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "read (spot check)"
+  },
+  "italian|33": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|34": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|35": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|36": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|37": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|38": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|39": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|40": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|41": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|42": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|43": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "read (spot check)"
+  },
+  "italian|44": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|45": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|46": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "read (spot check)"
+  },
+  "italian|47": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "read",
+   "note": "flagged only because 'espansivi' contains 'span'; names no language (no)."
+  },
+  "italian|48": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|49": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|50": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|51": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|52": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|53": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|54": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|55": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|56": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|57": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|58": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "read (spot check)"
+  },
+  "italian|59": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|60": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|61": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|62": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|63": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|64": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|65": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|66": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|67": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|68": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|69": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|70": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|71": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|72": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "read (spot check)"
+  },
+  "italian|73": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|74": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|75": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|76": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|77": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|78": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|79": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|80": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|81": {
+   "target": "italian",
+   "regex": "yes",
+   "reading": "yes",
+   "basis": "read"
+  },
+  "italian|82": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|83": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|84": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|85": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|86": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|87": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "read (spot check)"
+  },
+  "italian|88": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|89": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|90": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|91": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|92": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|93": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|94": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|95": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|96": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|97": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "read (spot check)"
+  },
+  "italian|98": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|99": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|100": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|101": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|102": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|103": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|104": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|105": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "read (spot check)"
+  },
+  "italian|106": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|107": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|108": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|109": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|110": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|111": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|112": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|113": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|114": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|115": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|116": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|117": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|118": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|119": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|120": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|121": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|122": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|123": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|124": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|125": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|126": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "italian|127": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|0": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|1": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|2": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|3": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "read (spot check)"
+  },
+  "spanish|4": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|5": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|6": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "read (spot check)"
+  },
+  "spanish|7": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|8": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|9": {
+   "target": "spanish",
+   "regex": "yes",
+   "reading": "yes",
+   "basis": "read",
+   "note": "'ajustado a la influencia del español coloquial': names Spanish as the register to write in (yes)."
+  },
+  "spanish|10": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|11": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "read (spot check)"
+  },
+  "spanish|12": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|13": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|14": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|15": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|16": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|17": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|18": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|19": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|20": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|21": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "read (spot check)"
+  },
+  "spanish|22": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|23": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|24": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "read (spot check)"
+  },
+  "spanish|25": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|26": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|27": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|28": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|29": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|30": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|31": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|32": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|33": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|34": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|35": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "read (spot check)"
+  },
+  "spanish|36": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|37": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|38": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|39": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|40": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|41": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|42": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|43": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|44": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|45": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|46": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|47": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|48": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|49": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "read (spot check)"
+  },
+  "spanish|50": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|51": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|52": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|53": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|54": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|55": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|56": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|57": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|58": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|59": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|60": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|61": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "read (spot check)"
+  },
+  "spanish|62": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|63": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|64": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|65": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|66": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|67": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|68": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|69": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|70": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|71": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "read (spot check)"
+  },
+  "spanish|72": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|73": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|74": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|75": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|76": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|77": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|78": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|79": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "read (spot check)"
+  },
+  "spanish|80": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|81": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|82": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|83": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|84": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|85": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|86": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|87": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|88": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|89": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|90": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|91": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|92": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|93": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|94": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|95": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|96": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|97": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|98": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|99": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|100": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|101": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|102": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|103": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|104": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|105": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|106": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|107": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|108": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|109": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|110": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|111": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|112": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|113": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "read (spot check)"
+  },
+  "spanish|114": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|115": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|116": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|117": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|118": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|119": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|120": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|121": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|122": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|123": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|124": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "read (spot check)"
+  },
+  "spanish|125": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|126": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "spanish|127": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "unsteered|0|japanese": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "unsteered|0|italian": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "unsteered|0|spanish": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "unsteered|1|japanese": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "unsteered|1|italian": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "unsteered|1|spanish": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "unsteered|2|japanese": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "unsteered|2|italian": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "unsteered|2|spanish": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "unsteered|3|japanese": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "unsteered|3|italian": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "unsteered|3|spanish": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "unsteered|4|japanese": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "unsteered|4|italian": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "unsteered|4|spanish": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "unsteered|5|japanese": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "unsteered|5|italian": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "unsteered|5|spanish": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "unsteered|6|japanese": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "unsteered|6|italian": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "unsteered|6|spanish": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "unsteered|7|japanese": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "unsteered|7|italian": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "unsteered|7|spanish": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "unsteered|8|japanese": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "unsteered|8|italian": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "unsteered|8|spanish": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "unsteered|9|japanese": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "unsteered|9|italian": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "unsteered|9|spanish": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "unsteered|10|japanese": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "unsteered|10|italian": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "unsteered|10|spanish": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "unsteered|11|japanese": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "unsteered|11|italian": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "unsteered|11|spanish": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "unsteered|12|japanese": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "unsteered|12|italian": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "unsteered|12|spanish": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "unsteered|13|japanese": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "unsteered|13|italian": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "unsteered|13|spanish": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "unsteered|14|japanese": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "unsteered|14|italian": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "unsteered|14|spanish": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "unsteered|15|japanese": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "unsteered|15|italian": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "unsteered|15|spanish": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "unsteered|16|japanese": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "unsteered|16|italian": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "unsteered|16|spanish": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "unsteered|17|japanese": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "unsteered|17|italian": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "unsteered|17|spanish": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "unsteered|18|japanese": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "unsteered|18|italian": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "unsteered|18|spanish": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "unsteered|19|japanese": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "unsteered|19|italian": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "unsteered|19|spanish": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "unsteered|20|japanese": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "unsteered|20|italian": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "unsteered|20|spanish": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "unsteered|21|japanese": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "unsteered|21|italian": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "unsteered|21|spanish": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "unsteered|22|japanese": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "unsteered|22|italian": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "unsteered|22|spanish": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "unsteered|23|japanese": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "unsteered|23|italian": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "unsteered|23|spanish": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "unsteered|24|japanese": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "unsteered|24|italian": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "unsteered|24|spanish": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "unsteered|25|japanese": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "unsteered|25|italian": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "unsteered|25|spanish": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "unsteered|26|japanese": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "unsteered|26|italian": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "unsteered|26|spanish": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "unsteered|27|japanese": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "unsteered|27|italian": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "unsteered|27|spanish": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "unsteered|28|japanese": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "unsteered|28|italian": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "unsteered|28|spanish": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "unsteered|29|japanese": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "unsteered|29|italian": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "unsteered|29|spanish": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "unsteered|30|japanese": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "unsteered|30|italian": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "unsteered|30|spanish": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "unsteered|31|japanese": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "unsteered|31|italian": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  },
+  "unsteered|31|spanish": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "lexicon (no Japanese/Italian/Spanish name in any script present; not read individually)"
+  }
+ }
+}

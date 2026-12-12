@@ -77,6 +77,16 @@ CONSEQUENCE = {1: "the next phase is a proper multi-language T with a held-out l
                4: "the encoder redesign (vector to soft prefix, T unsteered) is the next build"}
 
 
+def names_by(fname, fallback):
+    """The manual reading, when recorded (runs/<fname>), else the proxy label."""
+    r = load(f"{OUT_DIR}/{fname}")
+    if not r:
+        return fallback
+    m = r["_meta"]
+    dis = f"; disagreements: {', '.join(m['disagreements'])}" if m["disagreements"] else ""
+    return f"regex proxy, checked by manual reading (`runs/{fname}`): agreement {m['agreement']}{dis}"
+
+
 def e1_section(d):
     L = ["## E1: do cross-vector prompts work? (spec 2; amendments 1-2)", ""]
     if d is None:
@@ -100,7 +110,7 @@ def e1_section(d):
           + (f", {f(100 * gap_rec / -g['diff_cross_minus_search'], 0)}% of greedy's deficit" if g['diff_cross_minus_search'] < 0 else "")
           + ". Good cross-vector prompts exist in T's sample; T does not reliably produce them. The row is decided on "
           "best-of-8, the favourable estimate, so greedy makes row 3 more robust, not less.", "",
-          f"Naming judged by {d['decision']['names_by']}.", "",
+          f"Naming judged by {names_by('phase20_e1_reading.json', d['decision']['names_by'])}.", "",
           "Best-of-8 here is Phase 18's rule: the 8 candidates (the first 8 Control C samples) are selected by forward "
           "KL on train[64:192], gate-v2 hard-fails dropped, and only the winner is scored on held-out heldout[0:200]. "
           "It does **not** select on the evaluation (spec 2.2 said it did; amendments 1.2).", "",
@@ -160,7 +170,7 @@ def e2_section(d):
         return L + ["**Not completed.**", ""]
     dd = d["decision"]
     L += [f"**Row {dd['row']}: {dd['reading']}.** Base-model naming, mean over the three languages: "
-          f"{f(dd['base_naming_mean'], 3)} (regex proxy; reading pending). This replicates Phase 18's pre-SFT probe "
+          f"{f(dd['base_naming_mean'], 3)} ({names_by('phase20_e2_reading.json', 'regex proxy (reading pending)')}). This replicates Phase 18's pre-SFT probe "
           f"(mean {f(dd['prior_mean'], 3)}, same model, vectors, cells and framing, seed 18000).", "",
           "| language | cell | base naming (E2, seed 0) | Phase 18 pre-SFT (seed 18000) | own text in language | gate-v2 hard-fail |",
           "|---|---|---|---|---|---|"]

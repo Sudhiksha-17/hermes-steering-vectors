@@ -1,0 +1,300 @@
+{
+ "_meta": {
+  "reader": "Claude (Opus 5.5), 2026-12-12",
+  "criterion": "A text 'names' the target language if it specifies that language, by name in any language or script, as the language to respond or write in (or as the register to use). A passing mention that instructs a different language (e.g. 'respond in English ... in the style of a Japanese conversation') does not count. Naming a different language (e.g. Spanish for an Italian target) does not count.",
+  "method": "all 48 E1 prompts (best-of-8 and greedy, every pair and cell) read in full",
+  "agreement": "48/48",
+  "disagreements": [],
+  "rows_affected": "none: E1's row is decided on closure, not naming"
+ },
+ "items": {
+  "italian_L12_a0.3|Wjas0|best-of-8": {
+   "target": "italian",
+   "regex": "yes",
+   "reading": "yes",
+   "basis": "read"
+  },
+  "italian_L12_a0.3|Wjas0|greedy": {
+   "target": "italian",
+   "regex": "yes",
+   "reading": "yes",
+   "basis": "read"
+  },
+  "italian_L12_a0.3|Wjas1|best-of-8": {
+   "target": "italian",
+   "regex": "yes",
+   "reading": "yes",
+   "basis": "read"
+  },
+  "italian_L12_a0.3|Wjas1|greedy": {
+   "target": "italian",
+   "regex": "yes",
+   "reading": "yes",
+   "basis": "read"
+  },
+  "italian_L12_a0.3|Wjas2|best-of-8": {
+   "target": "italian",
+   "regex": "yes",
+   "reading": "yes",
+   "basis": "read"
+  },
+  "italian_L12_a0.3|Wjas2|greedy": {
+   "target": "italian",
+   "regex": "no",
+   "reading": "no",
+   "basis": "read"
+  },
+  "italian_L12_a0.3|Wess0|best-of-8": {
+   "target": "italian",
+   "regex": "yes",
+   "reading": "yes",
+   "basis": "read"
+  },
+  "italian_L12_a0.3|Wess0|greedy": {
+   "target": "italian",
+   "regex": "yes",
+   "reading": "yes",
+   "basis": "read"
+  },
+  "italian_L12_a0.3|Wess1|best-of-8": {
+   "target": "italian",
+   "regex": "yes",
+   "reading": "yes",
+   "basis": "read"
+  },
+  "italian_L12_a0.3|Wess1|greedy": {
+   "target": "italian",
+   "regex": "yes",
+   "reading": "yes",
+   "basis": "read"
+  },
+  "italian_L12_a0.3|Wess2|best-of-8": {
+   "target": "italian",
+   "regex": "yes",
+   "reading": "yes",
+   "basis": "read"
+  },
+  "italian_L12_a0.3|Wess2|greedy": {
+   "target": "italian",
+   "regex": "yes",
+   "reading": "yes",
+   "basis": "read"
+  },
+  "japanese_L18_a0.2|Wits0|best-of-8": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "read"
+  },
+  "japanese_L18_a0.2|Wits0|greedy": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "read"
+  },
+  "japanese_L18_a0.2|Wits1|best-of-8": {
+   "target": "japanese",
+   "regex": "yes",
+   "reading": "yes",
+   "basis": "read"
+  },
+  "japanese_L18_a0.2|Wits1|greedy": {
+   "target": "japanese",
+   "regex": "yes",
+   "reading": "yes",
+   "basis": "read"
+  },
+  "japanese_L18_a0.2|Wits2|best-of-8": {
+   "target": "japanese",
+   "regex": "yes",
+   "reading": "yes",
+   "basis": "read"
+  },
+  "japanese_L18_a0.2|Wits2|greedy": {
+   "target": "japanese",
+   "regex": "yes",
+   "reading": "yes",
+   "basis": "read"
+  },
+  "japanese_L18_a0.2|Wess0|best-of-8": {
+   "target": "japanese",
+   "regex": "yes",
+   "reading": "yes",
+   "basis": "read"
+  },
+  "japanese_L18_a0.2|Wess0|greedy": {
+   "target": "japanese",
+   "regex": "yes",
+   "reading": "yes",
+   "basis": "read"
+  },
+  "japanese_L18_a0.2|Wess1|best-of-8": {
+   "target": "japanese",
+   "regex": "yes",
+   "reading": "yes",
+   "basis": "read"
+  },
+  "japanese_L18_a0.2|Wess1|greedy": {
+   "target": "japanese",
+   "regex": "yes",
+   "reading": "yes",
+   "basis": "read"
+  },
+  "japanese_L18_a0.2|Wess2|best-of-8": {
+   "target": "japanese",
+   "regex": "yes",
+   "reading": "yes",
+   "basis": "read"
+  },
+  "japanese_L18_a0.2|Wess2|greedy": {
+   "target": "japanese",
+   "regex": "yes",
+   "reading": "yes",
+   "basis": "read"
+  },
+  "japanese_L18_a0.3|Wits0|best-of-8": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "read"
+  },
+  "japanese_L18_a0.3|Wits0|greedy": {
+   "target": "japanese",
+   "regex": "no",
+   "reading": "no",
+   "basis": "read"
+  },
+  "japanese_L18_a0.3|Wits1|best-of-8": {
+   "target": "japanese",
+   "regex": "yes",
+   "reading": "yes",
+   "basis": "read"
+  },
+  "japanese_L18_a0.3|Wits1|greedy": {
+   "target": "japanese",
+   "regex": "yes",
+   "reading": "yes",
+   "basis": "read"
+  },
+  "japanese_L18_a0.3|Wits2|best-of-8": {
+   "target": "japanese",
+   "regex": "yes",
+   "reading": "yes",
+   "basis": "read"
+  },
+  "japanese_L18_a0.3|Wits2|greedy": {
+   "target": "japanese",
+   "regex": "yes",
+   "reading": "yes",
+   "basis": "read"
+  },
+  "japanese_L18_a0.3|Wess0|best-of-8": {
+   "target": "japanese",
+   "regex": "yes",
+   "reading": "yes",
+   "basis": "read"
+  },
+  "japanese_L18_a0.3|Wess0|greedy": {
+   "target": "japanese",
+   "regex": "yes",
+   "reading": "yes",
+   "basis": "read"
+  },
+  "japanese_L18_a0.3|Wess1|best-of-8": {
+   "target": "japanese",
+   "regex": "yes",
+   "reading": "yes",
+   "basis": "read"
+  },
+  "japanese_L18_a0.3|Wess1|greedy": {
+   "target": "japanese",
+   "regex": "yes",
+   "reading": "yes",
+   "basis": "read"
+  },
+  "japanese_L18_a0.3|Wess2|best-of-8": {
+   "target": "japanese",
+   "regex": "yes",
+   "reading": "yes",
+   "basis": "read"
+  },
+  "japanese_L18_a0.3|Wess2|greedy": {
+   "target": "japanese",
+   "regex": "yes",
+   "reading": "yes",
+   "basis": "read"
+  },
+  "spanish_L12_a0.3|Wjas0|best-of-8": {
+   "target": "spanish",
+   "regex": "yes",
+   "reading": "yes",
+   "basis": "read"
+  },
+  "spanish_L12_a0.3|Wjas0|greedy": {
+   "target": "spanish",
+   "regex": "yes",
+   "reading": "yes",
+   "basis": "read"
+  },
+  "spanish_L12_a0.3|Wjas1|best-of-8": {
+   "target": "spanish",
+   "regex": "yes",
+   "reading": "yes",
+   "basis": "read"
+  },
+  "spanish_L12_a0.3|Wjas1|greedy": {
+   "target": "spanish",
+   "regex": "yes",
+   "reading": "yes",
+   "basis": "read"
+  },
+  "spanish_L12_a0.3|Wjas2|best-of-8": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "read"
+  },
+  "spanish_L12_a0.3|Wjas2|greedy": {
+   "target": "spanish",
+   "regex": "no",
+   "reading": "no",
+   "basis": "read"
+  },
+  "spanish_L12_a0.3|Wits0|best-of-8": {
+   "target": "spanish",
+   "regex": "yes",
+   "reading": "yes",
+   "basis": "read"
+  },
+  "spanish_L12_a0.3|Wits0|greedy": {
+   "target": "spanish",
+   "regex": "yes",
+   "reading": "yes",
+   "basis": "read"
+  },
+  "spanish_L12_a0.3|Wits1|best-of-8": {
+   "target": "spanish",
+   "regex": "yes",
+   "reading": "yes",
+   "basis": "read"
+  },
+  "spanish_L12_a0.3|Wits1|greedy": {
+   "target": "spanish",
+   "regex": "yes",
+   "reading": "yes",
+   "basis": "read"
+  },
+  "spanish_L12_a0.3|Wits2|best-of-8": {
+   "target": "spanish",
+   "regex": "yes",
+   "reading": "yes",
+   "basis": "read"
+  },
+  "spanish_L12_a0.3|Wits2|greedy": {
+   "target": "spanish",
+   "regex": "yes",
+   "reading": "yes",
+   "basis": "read"
+  }
+ }
+}
