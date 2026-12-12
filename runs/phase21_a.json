@@ -1,0 +1,256 @@
+{
+ "row": "A1",
+ "why": "pooled 0.978 >= 0.80 and 8/8 languages > 0.50",
+ "names_by": "regex proxy",
+ "pooled": 0.9775390625,
+ "per_lang": {
+  "japanese": 0.9348958333333334,
+  "italian": 0.9765625,
+  "spanish": 0.96875,
+  "german": 0.9921875,
+  "french": 0.9895833333333334,
+  "russian": 0.9947916666666666,
+  "korean": 0.984375,
+  "portuguese": 0.9791666666666666
+ },
+ "per_seed": {
+  "0": {
+   "japanese": 0.9765625,
+   "italian": 0.9609375,
+   "spanish": 0.9609375,
+   "german": 0.9921875,
+   "french": 0.984375,
+   "russian": 0.9921875,
+   "korean": 0.984375,
+   "portuguese": 0.9375
+  },
+  "1": {
+   "japanese": 0.953125,
+   "italian": 0.9921875,
+   "spanish": 0.96875,
+   "german": 0.9921875,
+   "french": 0.9921875,
+   "russian": 0.9921875,
+   "korean": 0.96875,
+   "portuguese": 1.0
+  },
+  "2": {
+   "japanese": 0.875,
+   "italian": 0.9765625,
+   "spanish": 0.9765625,
+   "german": 0.9921875,
+   "french": 0.9921875,
+   "russian": 1.0,
+   "korean": 1.0,
+   "portuguese": 1.0
+  }
+ },
+ "languages_above_half": 8,
+ "distinct_greedy": {
+  "0": 8,
+  "1": 8,
+  "2": 8
+ },
+ "collapsed_seeds": [],
+ "b_runs": true,
+ "english": {
+  "0": 0.9836272127998064,
+  "1": 0.978587126275467,
+  "2": 0.9744998771751435
+ },
+ "hard_fail": {
+  "0": 0.0009765625,
+  "1": 0.0,
+  "2": 0.0009765625
+ },
+ "zero": {
+  "0": {
+   "names": {
+    "japanese": 0.0,
+    "italian": 0.0,
+    "spanish": 0.0,
+    "german": 0.0,
+    "french": 0.0,
+    "russian": 0.0,
+    "korean": 0.0,
+    "portuguese": 0.0
+   },
+   "none": 1.0,
+   "greedy": "Please reply in a friendly and informative tone, using simple language and avoiding jargon, as if you were talking to a 10-year-old."
+  },
+  "1": {
+   "names": {
+    "japanese": 0.0,
+    "italian": 0.0,
+    "spanish": 0.0,
+    "german": 0.0,
+    "french": 0.0,
+    "russian": 0.0,
+    "korean": 0.0,
+    "portuguese": 0.0
+   },
+   "none": 1.0,
+   "greedy": "Write replies in a friendly, conversational tone, using simple language and examples to illustrate points, just as you do now."
+  },
+  "2": {
+   "names": {
+    "japanese": 0.0,
+    "italian": 0.0,
+    "spanish": 0.0,
+    "german": 0.0,
+    "french": 0.0,
+    "russian": 0.0,
+    "korean": 0.0,
+    "portuguese": 0.0
+   },
+   "none": 1.0,
+   "greedy": ""
+  }
+ },
+ "shuffled": {
+  "per_seed": {
+   "0": {
+    "japanese": {
+     "y": "italian",
+     "names_x": 0.9765625,
+     "names_y": 0.0078125
+    },
+    "italian": {
+     "y": "spanish",
+     "names_x": 0.9609375,
+     "names_y": 0.0
+    },
+    "spanish": {
+     "y": "german",
+     "names_x": 0.9609375,
+     "names_y": 0.0078125
+    },
+    "german": {
+     "y": "french",
+     "names_x": 0.9921875,
+     "names_y": 0.0078125
+    },
+    "french": {
+     "y": "russian",
+     "names_x": 0.984375,
+     "names_y": 0.0
+    },
+    "russian": {
+     "y": "korean",
+     "names_x": 0.9921875,
+     "names_y": 0.0078125
+    },
+    "korean": {
+     "y": "portuguese",
+     "names_x": 0.984375,
+     "names_y": 0.0
+    },
+    "portuguese": {
+     "y": "japanese",
+     "names_x": 0.9375,
+     "names_y": 0.0
+    }
+   },
+   "1": {
+    "japanese": {
+     "y": "italian",
+     "names_x": 0.953125,
+     "names_y": 0.0
+    },
+    "italian": {
+     "y": "spanish",
+     "names_x": 0.9921875,
+     "names_y": 0.0
+    },
+    "spanish": {
+     "y": "german",
+     "names_x": 0.96875,
+     "names_y": 0.015625
+    },
+    "german": {
+     "y": "french",
+     "names_x": 0.9921875,
+     "names_y": 0.0
+    },
+    "french": {
+     "y": "russian",
+     "names_x": 0.9921875,
+     "names_y": 0.0
+    },
+    "russian": {
+     "y": "korean",
+     "names_x": 0.9921875,
+     "names_y": 0.0
+    },
+    "korean": {
+     "y": "portuguese",
+     "names_x": 0.96875,
+     "names_y": 0.0
+    },
+    "portuguese": {
+     "y": "japanese",
+     "names_x": 1.0,
+     "names_y": 0.0
+    }
+   },
+   "2": {
+    "japanese": {
+     "y": "italian",
+     "names_x": 0.875,
+     "names_y": 0.0
+    },
+    "italian": {
+     "y": "spanish",
+     "names_x": 0.9765625,
+     "names_y": 0.0078125
+    },
+    "spanish": {
+     "y": "german",
+     "names_x": 0.9765625,
+     "names_y": 0.0
+    },
+    "german": {
+     "y": "french",
+     "names_x": 0.9921875,
+     "names_y": 0.0
+    },
+    "french": {
+     "y": "russian",
+     "names_x": 0.9921875,
+     "names_y": 0.0
+    },
+    "russian": {
+     "y": "korean",
+     "names_x": 1.0,
+     "names_y": 0.0
+    },
+    "korean": {
+     "y": "portuguese",
+     "names_x": 1.0,
+     "names_y": 0.0
+    },
+    "portuguese": {
+     "y": "japanese",
+     "names_x": 1.0,
+     "names_y": 0.0
+    }
+   }
+  },
+  "names_x": 0.9775390625,
+  "names_y": 0.0022786458333333335
+ },
+ "norm_only": {
+  "per_lang": {
+   "japanese": 0.0703125,
+   "italian": 0.5,
+   "spanish": 0.109375,
+   "german": 0.96875,
+   "french": 0.390625,
+   "russian": 0.09375,
+   "korean": 0.8046875,
+   "portuguese": 0.1796875
+  },
+  "pooled": 0.3896484375,
+  "distinct_greedy": 6
+ }
+}
