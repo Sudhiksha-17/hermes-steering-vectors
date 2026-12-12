@@ -35,3 +35,10 @@ Disclosures written before the chain launched (2026-12-11). The pre-registration
   probability 0.01). If row B occurs, it is recorded as owed.
 - **Token.** The pod pushes with a broad classic GitHub token, against spec §7, by the user's decision for tonight.
   It is to be replaced with a repo-scoped fine-grained token before the next phase.
+- **Pod stop disabled (2026-12-12, during E1, on the user's instruction).** The wrapper is at `/usr/local/bin/runpodctl`,
+  and `/usr/bin/runpodctl` is shadowed with the real binary moved to `/usr/bin/runpodctl.real`, because the chain calls
+  `/usr/bin/runpodctl` by absolute path. The chain's five failed stop attempts at the end are expected
+  (`PHASE20_AMENDMENTS_2.md` §1).
+- **Edited during the run, before the stages that use them:** `phase20_e3.py` (B1–B4 language purity and the
+  language-confound reading) and `phase20_report.py` (the E1 pairing table and headline; the E3 purity column).
+  Both edits were pushed before E3 started. `phase20_e1.py` was not touched, and E1 was not restarted.

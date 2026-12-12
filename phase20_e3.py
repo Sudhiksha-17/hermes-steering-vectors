@@ -45,6 +45,8 @@ MAX_NEW, GEN_BATCH, SCORE_BATCH = 128, 100, 16
 PURITY_FLAG = 0.95
 GAP_MIN = 0.05
 HAND_AUC_MIN = 0.75
+LANG_SMALL, LANG_OUT = 0.80, 0.50   # B1/B2 target-language share: both >= SMALL -> confound small; either < OUT ->
+                                    # confounded (no instrument accepted); otherwise partial (flag attached)
 INSTRUMENTS = {"A0": ("nll", "neutral"), "A1": ("nll", "elicit"), "B": ("qnll", "elicit"), "C": ("qnll", "plain")}
 HAND_CALIB = f"{C19.REPO_DIR}/data/phase19_coh_calib.json"
 HAND_COH = ["baseline_B", "ctrl_formal_L18_a0.3", "ctrl_enthusiastic_L18_a0.3", "ctrl_lowercase_L18_a0.3"]
@@ -229,6 +231,20 @@ def calibrate_instruments(recs):
                          hand_auc=hand[inst], hand_auc_below_min=min(hand[inst].values()) < HAND_AUC_MIN,
                          bar=(max(pooled["coherent"]) + min(pooled["B1"])) / 2 if accepted else None,
                          per_language=per_lang)
+    # Language-confound reading (PHASE20_AMENDMENTS_2.md section 2, fixed before E3 ran): target-language share of
+    # the B1 and B2 replies, pooled over languages (equal n per language).
+    share = {n: st.mean(rec["sets"][n]["target_share"] for rec in recs) for n in TIERS}
+    if share["B1"] >= LANG_SMALL and share["B2"] >= LANG_SMALL:
+        confound = "small"
+    elif share["B1"] < LANG_OUT or share["B2"] < LANG_OUT:
+        confound = "confounded"
+    else:
+        confound = "partial"
+    passing = [i for i in INSTRUMENTS if res[i]["accepted"]]
+    if confound == "confounded":
+        for i in passing:
+            res[i]["accepted"] = False
+            res[i]["confounded"] = True
     acc = [i for i in INSTRUMENTS if res[i]["accepted"]]
     chosen = max(acc, key=lambda i: res[i]["gaps"]["B1"]) if acc else None
     rep = {n: dict(rep3_mean=st.mean(x for rec in recs for x in rec["sets"][n]["rep3"]),
@@ -236,12 +252,18 @@ def calibrate_instruments(recs):
                    open_mode_mean=st.mean(rec["sets"][n]["open_mode"] for rec in recs)) for n in ["coherent"] + TIERS}
     tiers = {rec["lang"]: dict(layer=rec["layer"], K=rec["K"], coherent_kept=rec["coherent_kept_share"],
                                coherent_flag=rec["coherent_flag"],
+                               coherent_target_share=rec["sets"]["coherent"]["target_share"],
                                tiers={n: dict(m=t["m"], kl=t["kl"], target=t["target"], unreachable=t["unreachable"],
+                                              target_share=rec["sets"][n]["target_share"],
                                               degenerate=rec["sets"][n]["degenerate"], n_short=rec["sets"][n]["n_short"],
                                               rep3=st.mean(rec["sets"][n]["rep3"]), lcp=rec["sets"][n]["lcp_mean"],
                                               open=rec["sets"][n]["open_mode"])
                                       for n, t in rec["tiers"].items()}) for rec in recs}
     return dict(instruments=res, accepted=acc, chosen=chosen,
+                language_confound=dict(reading=confound, pooled_target_share=share, small_min=LANG_SMALL,
+                                       out_below=LANG_OUT, passing_before_confound_rule=passing,
+                                       per_language={rec["lang"]: {n: rec["sets"][n]["target_share"] for n in TIERS}
+                                                     for rec in recs}),
                 partial=[i for i in INSTRUMENTS if res[i]["partial"]],
                 repetition_checks=rep, tiers=tiers, hand_auc=hand,
                 note="Diagnostic only (amendment 3). No cell is selected and no grid cell is scored.")
@@ -260,6 +282,8 @@ def main():
         print(f"{i}: B1 gap {r['gaps']['B1']:+.3f} B2 gap {r['gaps']['B2']:+.3f} | cond1 {r['cond1_strict_B1']} "
               f"cond2 {r['cond2_monotone']} cond4 {r['cond4_gap']} | AUC vs B1 {r['auc']['B1']:.3f} B2 {r['auc']['B2']:.3f} "
               f"| hand AUC {r['hand_auc']['all9']:.3f}/{r['hand_auc']['excl_formal']:.3f}")
+    lc = cal["language_confound"]
+    print(f"language confound: {lc['reading']} (B1/B2 target share {lc['pooled_target_share']})")
     print(f"\nE3: accepted {cal['accepted'] or 'none'}; chosen {cal['chosen']}; partial {cal['partial'] or 'none'}")
     return 0
 

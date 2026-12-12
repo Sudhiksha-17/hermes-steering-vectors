@@ -1,6 +1,7 @@
 """Phase 20: PHASE20_RESULTS.md from runs/phase20_e1.json, runs/phase20_e2.json, runs/phase20_e3_calib.json (whatever
 exists). Rules: PHASE20_SPEC.md + PHASE20_PREDICTION.md + PHASE20_AMENDMENTS.md (the amendments govern)."""
 import json
+import math
 import os
 
 from common import OUT_DIR, REPO_DIR
@@ -19,6 +20,45 @@ def f(x, d=2, sign=False):
     return f"{x:+.{d}f}" if sign else f"{x:.{d}f}"
 
 
+GROUPS = {"ja↔it": {"ja->it", "it->ja"}, "ja↔es": {"ja->es", "es->ja"}, "it↔es": {"it->es", "es->it"}}
+
+
+def pairing_groups(d):
+    """Per unordered pairing: mean over its pairs of the best-of-8 paired difference from the search (a Japanese-
+    vector pair = mean of its two alphas) and of the transfer ratio."""
+    per = {}
+    for cell in d["cells"]:
+        c = load(f"{OUT_DIR}/phase20_e1_{cell}.json")
+        for run, pr in c["pairs"].items():
+            vs = pr["best-of-8"].get("vs_search")
+            per.setdefault((run, pr["pair"]), []).append((vs["diff"], vs["se"]) if vs else (0.0, 0.0))
+    ratios = d["pooled"]["pooled_bo8"]["per_pair"]
+    out = {}
+    for k, members in GROUPS.items():
+        ds = [(sum(x for x, _ in v) / len(v), math.sqrt(sum(s * s for _, s in v)) / len(v))
+              for (run, p), v in per.items() if p in members]
+        rs = [v["ratio"] for pid, v in ratios.items()
+              if pid.split("->")[0][1:3] + "->" + pid.split("->")[1] in members and v["ratio"] is not None]
+        out[k] = dict(n=len(ds), diff=sum(x for x, _ in ds) / len(ds) if ds else None,
+                      se=math.sqrt(sum(s * s for _, s in ds)) / len(ds) if ds else None,
+                      ratio=sum(rs) / len(rs) if rs else None)
+    return out
+
+
+def headline(row, grp):
+    """Fixed before the E1 results were read (PHASE20_AMENDMENTS_2.md section 3)."""
+    ja_neg = [k for k in ("ja↔it", "ja↔es") if grp[k]["diff"] is not None and grp[k]["diff"] < 0]
+    if row in (1, 2) and len(ja_neg) == 2:
+        return ("transfer between closely related vectors only. The pooled row is carried by it↔es; both Japanese "
+                "pairings are negative against the search. This is not held-out transfer.")
+    if row in (1, 2) and len(ja_neg) == 1:
+        return (f"{'held-out' if row == 1 else 'partial'} transfer by the pooled rule, but {ja_neg[0]} is negative "
+                "against the search: the transfer does not hold across every pairing.")
+    return {1: "held-out transfer, carried by every pairing (see the table below).",
+            2: "partial transfer (see the table below for which pairings carry it).",
+            3: "naming without function.", 4: "the cross-vector prompts are worse than the search."}[row]
+
+
 def e1_section(d):
     L = ["## E1: do cross-vector prompts work? (spec 2; amendments 1-2)", ""]
     if d is None:
@@ -26,6 +66,8 @@ def e1_section(d):
                        and p not in ("phase20_e1_greedy.json",))
         return L + [f"**Not completed.** Cell files present: {', '.join(cells) or 'none'}.", ""]
     b, g = d["pooled"]["pooled_bo8"], d["pooled"]["pooled_greedy"]
+    grp = pairing_groups(d)
+    L += [f"**Headline: {headline(d['decision']['row'], grp)}**", ""]
     L += [f"**Row {d['decision']['row']}: {d['decision']['reading']}.** Pooled best-of-8 cross − search "
           f"{f(b['diff_cross_minus_search'], sign=True)} ± {f(b['se'])} closure points (z {f(b['z'])}); pooled transfer "
           f"ratio {f(b['ratio'])} over {b['n_pairs_in_ratio']} pairs. Naming judged by "
@@ -38,6 +80,15 @@ def e1_section(d):
           "**Drag is still the channel.** A positive result does not show T computed anything about the vector. It "
           "shows that whatever T produces under an unseen vector is a functioning prompt for that vector. That is "
           "weaker than a learned mapping and stronger than nothing.", "",
+          "**Which pairings carry the row** (amendments 2, section 3). Italian and Spanish share most of their vector "
+          "mass (Phase 11: 65–79% of each language vector's squared norm is a shared non-English component), so the "
+          "it↔es pairs are close to a positive control. The ja↔it and ja↔es pairings are the held-out test.", "",
+          "| pairing | pairs | mean best-of-8 − search | approx. SE | mean ratio |", "|---|---|---|---|---|"]
+    for k in ("ja↔it", "ja↔es", "it↔es"):
+        v = grp[k]
+        L.append(f"| {k} | {v['n']} | {f(v['diff'], 2, True)} | {f(v['se'])} | {f(v['ratio'])} |")
+    L += ["", "Approx. SE = sqrt(sum of pair SE²) / n, treating pairs as independent. Pairs share rollouts within a "
+          "cell, so this understates the SE; the pooled row above uses the exact per-prompt SE.", "",
           "| cell | B | F | search | native W (mean bo8) | ratio defined |", "|---|---|---|---|---|---|"]
     for k, c in d["cells"].items():
         L.append(f"| {k} | {f(c['B'])} | {f(c['F'])} | {f(c['closure_search'], 1)} | {f(c['closure_native'], 1)} | "
@@ -99,6 +150,14 @@ def e3_section(d):
     L = ["## E3: coherence anchors, rebuilt (spec 4 as amended; diagnostic only)", ""]
     if d is None:
         return L + ["**Not completed.**", ""]
+    lc = d.get("language_confound", {})
+    L += [f"**Language confound: {lc.get('reading', 'n/a')}.** Target-language share of the broken replies, pooled "
+          f"over languages: " + ", ".join(f"{n} {f(v)}" for n, v in lc.get("pooled_target_share", {}).items())
+          + ". Fixed reading (amendments 2, section 2): B1 and B2 both ≥ 0.80 → the language confound is small and a "
+          "separation means what it claims; either < 0.50 → any instrument that passes is flagged confounded and not "
+          "accepted; otherwise the share is attached as a flag."
+          + (f" Instruments that passed before this rule and were rejected by it: {', '.join(lc['passing_before_confound_rule'])}."
+             if lc.get("reading") == "confounded" and lc.get("passing_before_confound_rule") else ""), ""]
     L += [f"**Accepted: {', '.join(d['accepted']) or 'none'}.** Chosen: {d['chosen'] or 'none'}. Partial (strict "
           f"against B2 only): {', '.join(d['partial']) or 'none'}. Acceptance = strict separation from B1 (pooled over "
           "8 languages, per reply), monotone tier means, B1 gap ≥ 0.05. Lower NLL ratio = more fluent.", "",
@@ -112,13 +171,16 @@ def e3_section(d):
     L += ["", "Tier means (ratio): " + "; ".join(
         f"{i}: " + ", ".join(f"{k} {f(v, 3)}" for k, v in r["means"].items()) for i, r in d["instruments"].items()), "",
         "Broken tiers by matched KL (K = the language vector's KL at its cell; m = norm multiple of |w|):", "",
-        "| language | layer | K | B1 m / KL | B2 m / KL | B3 m / KL | B4 m / KL | flags |", "|---|---|---|---|---|---|---|---|"]
+        "Each cell is m / KL / target-language share (lingua; kana share ≥ 0.20 for Japanese). Every broken anchor "
+        "starts from the same in-language plain prompt as the coherent anchors, with the random direction added on top.", "",
+        "| language | layer | K | coherent share | B1 | B2 | B3 | B4 | flags |", "|---|---|---|---|---|---|---|---|---|"]
     for lang, t in d["tiers"].items():
         fl = [f"{n} unreachable" for n, x in t["tiers"].items() if x["unreachable"]] + \
              [f"{n} degenerate" for n, x in t["tiers"].items() if x["degenerate"]] + \
              ([f"coherent kept {f(t['coherent_kept'])} < 0.95"] if t["coherent_flag"] else [])
-        L.append(f"| {lang} | L{t['layer']} | {f(t['K'], 1)} | "
-                 + " | ".join(f"{f(x['m'], 2)} / {f(x['kl'], 1)}" for x in t["tiers"].values()) + f" | {'; '.join(fl) or '—'} |")
+        L.append(f"| {lang} | L{t['layer']} | {f(t['K'], 1)} | {f(t.get('coherent_target_share'))} | "
+                 + " | ".join(f"{f(x['m'], 2)} / {f(x['kl'], 1)} / {f(x.get('target_share'))}" for x in t["tiers"].values())
+                 + f" | {'; '.join(fl) or '—'} |")
     L += ["", "Repetition checks (scored separately): " + "; ".join(
         f"{n}: rep3 {f(v['rep3_mean'], 3)}, lcp {f(v['lcp_mean'], 1)}, open {f(v['open_mode_mean'], 2)}"
         for n, v in d["repetition_checks"].items()), "",
