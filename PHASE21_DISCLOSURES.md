@@ -84,3 +84,27 @@ been generated at that point.
 - **Consequence.** The generated variants differ across languages only through sampling noise and the name itself.
   They carry no language-specific content (for example "keep kanji"). For this phase that is arguably cleaner: the
   name is the only thing the encoder has to deliver.
+
+## Target sets built (2026-12-12): what the filters did
+
+The sets are `data/phase21_targets_<lang>.json`. Each holds 32 distinct targets, built in a single draw. The log is
+`/workspace/phase21_targets.log`, and the per-filter counts are in each file's provenance.
+
+- **Rung 2 ("Respond in X.") was dropped for Italian, German and Portuguese.** In each case lingua scored the full
+  three-word text below 99% English. This is the same short-text artefact that revision 1 addressed, now hitting the
+  full text instead of the name-stripped one.
+  - The fixed filter was applied as written. The sets were not redrawn.
+  - Those three languages therefore have one fewer ladder target. The 31 others all say "Always reply in X…".
+  - Rung 2 is kept for the other five languages.
+- **Other fixed candidates that were dropped:**
+  - German rung 4: written in German, so it does not name "German".
+  - French rung-3b and French rung 4: written in French.
+  - Japanese, Spanish and Italian rung 4: verbatim duplicates of a rung-2 or rung-3 prompt. The Italian rung 4 is
+    "Respond in Italian.", which also failed the English filter.
+- **Generated variants.**
+  - About 430–450 of 512 per language pass every filter. The English filter removes about 60, and gate v2 removes
+    none.
+  - About 241–258 remain after removing verbatim duplicates.
+  - The variants are nearly all "Always reply in X, …" followed by a tone clause.
+  - A few are odd but readable, for example "casting a literary spell through your words" or "…with warmth and
+    creativity, Japanese.". They passed gate v2 and are kept.
