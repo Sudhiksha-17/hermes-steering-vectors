@@ -6,7 +6,7 @@ Rules: `PHASE19_PRESCREEN_SPEC.md` (with the user's amendments) and `PHASE19_PRE
 
 N_en = n/a
 
-Naming judged by: regex proxy (reading pending in `runs/phase19_s1_reading.json`).
+Naming judged by: regex proxy. Manual reading (`runs/phase19_s1_reading.json`, Claude (Opus 5.5), 2026-12-12): agrees with the proxy on 1151/1152 drag-free samples; disagreement: Wjas0|x0.25|7 (a regex false positive: the text instructs English and mentions Japanese only as a style). Pooled N_free by reading 0.0278 vs 0.0286 by proxy; row by reading 2, unchanged. Observation: 15 read samples at Wits1/Wits2 x0.5 are Spanish-language prompts naming Spanish (not the Italian target); they count as drag-free because t_lang(Italian) <= 0.10.
 
 Per-language N_free (reported, does not change the row): japanese 0.02, italian 0.06, spanish 0.00
 

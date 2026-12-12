@@ -15,6 +15,21 @@ def load(p):
     return json.load(open(p)) if os.path.exists(p) else None
 
 
+def reading_line(d):
+    """Added 2026-12-12: cite the manual reading of the drag-free samples, if present."""
+    r = load(f"{OUT_DIR}/phase19_s1_reading.json")
+    if not r or "_meta" not in r:
+        return "(reading pending in `runs/phase19_s1_reading.json`)."
+    m = r["_meta"]
+    same = m["row_by_reading"] == d["row"]
+    return (f"Manual reading (`runs/phase19_s1_reading.json`, {m['reader']}): agrees with the proxy on {m['agreement']} "
+            f"drag-free samples; disagreement: {', '.join(m['disagreements']) or 'none'} (a regex false positive: the "
+            f"text instructs English and mentions Japanese only as a style). Pooled N_free by reading "
+            f"{m['pooled_N_free_by_reading']:.4f} vs {m['pooled_N_free_by_regex']:.4f} by proxy; row by reading "
+            f"{m['row_by_reading']}, " + ("unchanged." if same else "**different from the proxy row**.")
+            + f" Observation: {m['observation']}")
+
+
 def s1_section():
     s = load(f"{OUT_DIR}/phase19_s1.json")
     if not s:
@@ -24,7 +39,7 @@ def s1_section():
          f"**Decision row {d['row']} ({d['reading']}).** N_free = {d['N_free']:.3f} pooled over 9 checkpoints; "
          f"N_en = {d['N_en']:.3f}" if d["N_en"] is not None else f"N_en = n/a",
          "" if not d["opposite_forced_row3"] else "N_free and N_en point opposite ways: row 3 forced.",
-         f"Naming judged by: {d['names_by']} (reading pending in `runs/phase19_s1_reading.json`).", "",
+         f"Naming judged by: {d['names_by']}. " + reading_line(d), "",
          "Per-language N_free (reported, does not change the row): "
          + ", ".join(f"{k} {v:.2f}" for k, v in s["per_language_N_free"].items()), "",
          "Control A: t_lang (T's own text in the target language) / names, per alpha_T multiple of alpha_train.", "",
