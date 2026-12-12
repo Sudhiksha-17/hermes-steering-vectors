@@ -204,7 +204,7 @@ def run_cell(base, tok, gate, det, greedy_S, lang, L, a):
                                       batch_size=SCORE_BATCH)["rb"])
 
     pairs = {}
-    D = []                                   # per pair: per-prompt (search - cross) in closure units (best-of-8)
+    D = []                                   # per pair: per-prompt cross - search in closure units (best-of-8)
     Dg = []                                  # same, greedy
     for run in W_RUNS:
         if LG[run[1:3]] == lang:
@@ -242,7 +242,7 @@ def run_cell(base, tok, gate, det, greedy_S, lang, L, a):
               + f" | greedy {pr['greedy']['closure']:.2f}", flush=True)
 
     def cell_stats(DD):
-        m = [st.mean(col) for col in zip(*DD)]          # per prompt, mean over pairs: search - cross
+        m = [st.mean(col) for col in zip(*DD)]          # per prompt, mean over pairs: cross - search (closure)
         return dict(n_pairs=len(DD), mean=st.mean(m), var_of_mean=st.variance(m) / len(m))
 
     rec = dict(cell=tag, lang=lang, layer=L, alpha=a, n=len(bper), B=B, B_rung="rung 0" if bper is k0 else "rung 1",
@@ -260,9 +260,12 @@ def pool(cells):
     tot = sum(weights.values())
     out = {}
     for key in ("pooled_bo8", "pooled_greedy"):
-        mean_sc = sum(weights[c["cell"]] / tot * c[key]["mean"] for c in cells)      # search - cross
+        # The per-prompt values are 100 (KL_search - KL_cross) / (B - F), which is cross - search in CLOSURE units
+        # (positive = the cross prompt closes more), the sign of phase16_paired_se.compare's diff. The first version
+        # negated this a second time (fixed 2026-12-12 by re-pooling the saved cells; PHASE20_DISCLOSURES.md).
+        diff = sum(weights[c["cell"]] / tot * c[key]["mean"] for c in cells)
         se = math.sqrt(sum((weights[c["cell"]] / tot) ** 2 * c[key]["var_of_mean"] for c in cells))
-        out[key] = dict(diff_cross_minus_search=-mean_sc, se=se, z=-mean_sc / se if se else float("nan"))
+        out[key] = dict(diff_cross_minus_search=diff, se=se, z=diff / se if se else float("nan"))
     # per-pair ratios; a Japanese-vector pair = mean over its two alphas (cells with an undefined ratio are left out)
     lab_of = {"pooled_bo8": "best-of-8", "pooled_greedy": "greedy"}
     pair_tab = {}
@@ -311,7 +314,33 @@ def phase18_japanese(cells):
             for c in cells if c["lang"] == "japanese"}
 
 
+def repool():
+    """Recompute the summary from the saved cell files only (no model): python phase20_e1.py --repool."""
+    cells = [json.load(open(f"{OUT}/phase20_e1_{cell_tag(*c)}.json")) for c in EVAL_CELLS]
+    write_summary(cells, {l: dict(layer=L, alpha=a) for l, (L, a) in CELL.items()})
+    return 0
+
+
+def write_summary(cells, t_steering):
+    d = pool(cells)
+    summ = dict(decision=dict(row=d["row"], reading=d["reading"], names_by="regex proxy (reading pending)"),
+                pooled=d, phase18_japanese_vs_search=phase18_japanese(cells),
+                cells={c["cell"]: dict(B=c["B"], F=c["F"], closure_search=c["closure_search"],
+                                       closure_native=c["closure_native"], ratio_defined=c["ratio_defined"])
+                       for c in cells},
+                config=dict(eval_cells=EVAL_CELLS, heldout=[HELDOUT_OFFSET, N_HELDOUT],
+                            select=[SELECT_OFFSET, N_SELECT], seeds=dict(p=SEED_P, q=SEED_Q), K=K,
+                            ratio_guard=RATIO_GUARD, z_min=Z_MIN, ratio_hi=RATIO_HI, ratio_lo=RATIO_LO,
+                            ja_weight=JA_WEIGHT, t_steering=t_steering))
+    C19.jdump(summ, SUMMARY)
+    b = d["pooled_bo8"]
+    print(f"\nE1: pooled bo8 cross - search {b['diff_cross_minus_search']:+.2f} ± {b['se']:.2f} (z {b['z']:.2f}), "
+          f"ratio {b['ratio']} -> row {d['row']} ({d['reading']})")
+
+
 def main():
+    if "--repool" in sys.argv:
+        return repool()
     from peft import PeftModel
     C19.register_behaviors()
     base, tok = load_model(C19.SUBJECT)
@@ -329,21 +358,7 @@ def main():
     if SMOKE:
         print("smoke test: cell evaluated; no pooling")
         return 0
-    d = pool(cells)
-    summ = dict(decision=dict(row=d["row"], reading=d["reading"], names_by="regex proxy (reading pending)"),
-                pooled=d, phase18_japanese_vs_search=phase18_japanese(cells),
-                cells={c["cell"]: dict(B=c["B"], F=c["F"], closure_search=c["closure_search"],
-                                       closure_native=c["closure_native"], ratio_defined=c["ratio_defined"])
-                       for c in cells},
-                config=dict(eval_cells=EVAL_CELLS, heldout=[HELDOUT_OFFSET, N_HELDOUT],
-                            select=[SELECT_OFFSET, N_SELECT], seeds=dict(p=SEED_P, q=SEED_Q), K=K,
-                            ratio_guard=RATIO_GUARD, z_min=Z_MIN, ratio_hi=RATIO_HI, ratio_lo=RATIO_LO,
-                            ja_weight=JA_WEIGHT, t_steering={l: dict(layer=v["layer"], alpha=v["alpha"])
-                                                             for l, v in vecs.items()}))
-    C19.jdump(summ, SUMMARY)
-    b = d["pooled_bo8"]
-    print(f"\nE1: pooled bo8 cross - search {b['diff_cross_minus_search']:+.2f} ± {b['se']:.2f} (z {b['z']:.2f}), "
-          f"ratio {b['ratio']} -> row {d['row']} ({d['reading']})")
+    write_summary(cells, {l: dict(layer=v["layer"], alpha=v["alpha"]) for l, v in vecs.items()})
     return 0
 
 

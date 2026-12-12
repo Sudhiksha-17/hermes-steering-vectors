@@ -42,3 +42,18 @@ Disclosures written before the chain launched (2026-12-11). The pre-registration
 - **Edited during the run, before the stages that use them:** `phase20_e3.py` (B1–B4 language purity and the
   language-confound reading) and `phase20_report.py` (the E1 pairing table and headline; the E3 purity column).
   Both edits were pushed before E3 started. `phase20_e1.py` was not touched, and E1 was not restarted.
+- **E1 pooling sign bug, found and fixed after E1 finished (2026-12-12).**
+  - The per-prompt values pooled in `phase20_e1.pool` are 100 (KL_search − KL_cross) / (B − F), which is already
+    cross − search in closure units. The first version negated them a second time, so the pooled best-of-8 was saved
+    as +1.02 (z +1.37) and greedy as +8.83 (z +12.67).
+  - The correct values are **−1.02 ± 0.74 (z −1.37)** and **−8.83 ± 0.70 (z −12.67)**.
+  - Fixed by re-pooling the saved cell files (`python phase20_e1.py --repool`, no model, E1 not re-run).
+  - Cross-checked: the correct value equals the weighted mean of the per-pair `compare()` differences (−1.019).
+  - **The row is unchanged (row 3).** z = ±1.37 meets neither the row 1/2 nor the row 4 threshold. The ratio (−0.10),
+    the per-pair results and the cell files never went through the sign and are unaffected.
+  - The chain's E1 commit (`d8d5fab`) carries the wrong-sign summary. The corrected one is in a later commit.
+- **Correction to `PHASE20_AMENDMENTS.md` §1.1 on the Japanese figures.** It said +7.1 / +8.6 / +11.4 (α0.2) and
+  +11.9 / +18.0 / +18.6 (α0.3) were unpaired and should not be used as Phase 18 figures. They are in fact the paired
+  point estimates: on identical rollouts the difference of mean closures equals the mean paired difference. E1
+  reproduces them (+11.4, +8.5, +7.1; +18.6, +18.0, +11.9). What was missing was the paired SE, which E1 supplies
+  (1.5–2.0). They belong in `PHASE18_RESULTS.md` with those SEs.
