@@ -5,3 +5,4 @@
 - 2026-12-12 04:10 stage decide_A done
 - 2026-12-12 04:10 stage B started
 - 2026-12-12 04:36 stage B done
+- 2026-12-12 04:36 chain finished: exit 0, last stage complete

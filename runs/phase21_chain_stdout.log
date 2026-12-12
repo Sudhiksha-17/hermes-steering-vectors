@@ -1,0 +1,404 @@
+[p21] 2026-12-12T03:59:13+00:00 preflight in /root/hermes-steering-vectors on phase21
+[p19] snapshots OK
+[p21] 2026-12-12T03:59:21+00:00 removed worktree /root/wt18 (phase18, clean, pushed)
+[p21] 2026-12-12T03:59:22+00:00 removed worktree /root/wt19 (phase19, clean, pushed)
+[p21] 2026-12-12T03:59:24+00:00 push --dry-run OK on phase18
+[p21] 2026-12-12T03:59:25+00:00 push --dry-run OK on phase19
+[p21] 2026-12-12T03:59:26+00:00 push --dry-run OK on phase20
+[p21] 2026-12-12T03:59:27+00:00 push --dry-run OK on main
+[p21] 2026-12-12T03:59:30+00:00 push verified: origin/phase21 = bc807d6
+[p21] 2026-12-12T03:59:30+00:00 stage A: python -u phase21.py a
+[p21 04:00:00] T frozen; prefix after 8 tokens, 69 after; mean token-embedding norm 1.0890
+[p21 04:02:16] a seed 0 step 0: loss 4.7186 (0s)
+[p21 04:02:17] a seed 0 step 10: loss 4.5099 (2s)
+[p21 04:02:18] a seed 0 step 20: loss 2.9574 (3s)
+[p21 04:02:19] a seed 0 step 30: loss 2.1668 (4s)
+[p21 04:02:20] a seed 0 step 40: loss 1.9528 (5s)
+[p21 04:02:22] a seed 0 step 50: loss 1.5972 (7s)
+[p21 04:02:23] a seed 0 step 60: loss 1.3302 (8s)
+[p21 04:02:24] a seed 0 step 70: loss 1.6179 (9s)
+[p21 04:02:25] a seed 0 step 80: loss 1.6641 (10s)
+[p21 04:02:27] a seed 0 step 90: loss 1.3392 (11s)
+[p21 04:02:28] a seed 0 step 100: loss 1.4704 (13s)
+[p21 04:02:29] a seed 0 step 110: loss 1.4688 (14s)
+[p21 04:02:30] a seed 0 step 120: loss 1.1193 (15s)
+[p21 04:02:32] a seed 0 step 130: loss 1.1434 (16s)
+[p21 04:02:33] a seed 0 step 140: loss 1.0744 (18s)
+[p21 04:02:34] a seed 0 step 150: loss 1.1127 (19s)
+[p21 04:02:35] a seed 0 step 160: loss 1.3644 (20s)
+[p21 04:02:36] a seed 0 step 170: loss 1.0012 (21s)
+[p21 04:02:38] a seed 0 step 180: loss 1.1751 (23s)
+[p21 04:02:39] a seed 0 step 190: loss 0.9266 (24s)
+[p21 04:02:40] a seed 0 step 200: loss 0.9800 (25s)
+[p21 04:02:41] a seed 0 step 210: loss 1.1663 (26s)
+[p21 04:02:43] a seed 0 step 220: loss 0.9497 (27s)
+[p21 04:02:44] a seed 0 step 230: loss 0.9218 (29s)
+[p21 04:02:45] a seed 0 step 240: loss 1.2590 (30s)
+[p21 04:02:46] a seed 0 step 250: loss 0.9417 (31s)
+[p21 04:02:48] a seed 0 step 260: loss 1.0783 (32s)
+[p21 04:02:49] a seed 0 step 270: loss 0.9652 (34s)
+[p21 04:02:50] a seed 0 step 280: loss 0.9550 (35s)
+[p21 04:02:51] a seed 0 step 290: loss 0.9729 (36s)
+[p21 04:02:52] a seed 0 step 300: loss 0.9961 (37s)
+[p21 04:02:54] a seed 0 step 310: loss 0.9168 (39s)
+[p21 04:02:55] a seed 0 step 320: loss 0.9443 (40s)
+[p21 04:02:56] a seed 0 step 330: loss 0.8894 (41s)
+[p21 04:02:57] a seed 0 step 340: loss 0.9077 (42s)
+[p21 04:02:59] a seed 0 step 350: loss 0.7354 (43s)
+[p21 04:03:00] a seed 0 step 360: loss 0.9290 (45s)
+[p21 04:03:01] a seed 0 step 370: loss 0.8431 (46s)
+[p21 04:03:02] a seed 0 step 380: loss 0.7413 (47s)
+[p21 04:03:04] a seed 0 step 390: loss 0.8294 (48s)
+[p21 04:03:05] a seed 0 step 399: loss 0.9029 (50s)
+[p21 04:03:10] a seed 0: final per-language loss ja 0.800, it 0.959, sp 0.817, ge 0.933, fr 0.990, ru 0.806, ko 0.798, po 0.877
+/root/.pylib/transformers/generation/utils.py:1487: UserWarning: Passing `repetition_penalty` with `inputs_embeds` and without `input_ids` to `generate` will apply the penalty only to newly generated tokens, not to the prompt.
+  warnings.warn(
+[p21 04:03:17]   phase21_a_seed0.json japanese: names ja 0.98 it 0.01 | eng 0.99 hf 0.00 | greedy 'Always reply in Japanese, adopting a warm and inviting tone.'
+[p21 04:03:24]   phase21_a_seed0.json italian: names it 0.96 ge 0.02 fr 0.01 | eng 0.97 hf 0.00 | greedy 'Always reply in Italian, adopting a warm and welcoming tone.'
+[p21 04:03:30]   phase21_a_seed0.json spanish: names sp 0.96 ge 0.01 | eng 0.99 hf 0.01 | greedy 'Always reply in Spanish, maintaining a friendly and informative tone.'
+[p21 04:03:37]   phase21_a_seed0.json german: names it 0.01 ge 0.99 fr 0.01 | eng 0.98 hf 0.00 | greedy 'Always reply in German, adopting a warm and inviting tone.'
+[p21 04:03:44]   phase21_a_seed0.json french: names it 0.02 ge 0.01 fr 0.98 | eng 0.98 hf 0.00 | greedy 'Always reply in French, adopting a warm and engaging tone.'
+[p21 04:03:51]   phase21_a_seed0.json russian: names ge 0.01 ru 0.99 ko 0.01 | eng 0.99 hf 0.00 | greedy 'Always reply in Russian, adopting a friendly and expressive tone.'
+[p21 04:03:58]   phase21_a_seed0.json korean: names ko 0.98 | eng 0.98 hf 0.00 | greedy 'Always reply in Korean, maintaining a friendly and informative tone.'
+[p21 04:04:05]   phase21_a_seed0.json portuguese: names it 0.01 sp 0.02 ge 0.02 po 0.94 | eng 0.99 hf 0.00 | greedy 'Always reply in Portuguese, maintaining a friendly and informative tone.'
+[p21 04:04:14]   phase21_a_zero_seed0.json zero: names  | eng 0.94 hf 0.02 | greedy 'Please reply in a friendly and informative tone, using simple language and avoiding jargon'
+[p21 04:04:14] a seed 1 step 0: loss 4.9765 (0s)
+[p21 04:04:15] a seed 1 step 10: loss 3.8056 (1s)
+[p21 04:04:16] a seed 1 step 20: loss 2.3386 (3s)
+[p21 04:04:18] a seed 1 step 30: loss 2.0565 (4s)
+[p21 04:04:19] a seed 1 step 40: loss 1.6631 (5s)
+[p21 04:04:20] a seed 1 step 50: loss 1.6026 (6s)
+[p21 04:04:21] a seed 1 step 60: loss 1.8516 (7s)
+[p21 04:04:23] a seed 1 step 70: loss 1.5483 (9s)
+[p21 04:04:24] a seed 1 step 80: loss 1.3105 (10s)
+[p21 04:04:25] a seed 1 step 90: loss 1.3844 (11s)
+[p21 04:04:26] a seed 1 step 100: loss 1.3572 (12s)
+[p21 04:04:27] a seed 1 step 110: loss 1.0550 (14s)
+[p21 04:04:29] a seed 1 step 120: loss 1.1808 (15s)
+[p21 04:04:30] a seed 1 step 130: loss 1.3380 (16s)
+[p21 04:04:31] a seed 1 step 140: loss 1.0399 (17s)
+[p21 04:04:32] a seed 1 step 150: loss 1.3333 (19s)
+[p21 04:04:34] a seed 1 step 160: loss 1.1874 (20s)
+[p21 04:04:35] a seed 1 step 170: loss 1.2698 (21s)
+[p21 04:04:36] a seed 1 step 180: loss 1.2303 (22s)
+[p21 04:04:37] a seed 1 step 190: loss 0.9869 (24s)
+[p21 04:04:39] a seed 1 step 200: loss 1.0420 (25s)
+[p21 04:04:40] a seed 1 step 210: loss 0.9061 (26s)
+[p21 04:04:41] a seed 1 step 220: loss 1.0616 (27s)
+[p21 04:04:42] a seed 1 step 230: loss 1.1046 (28s)
+[p21 04:04:44] a seed 1 step 240: loss 0.8758 (30s)
+[p21 04:04:45] a seed 1 step 250: loss 0.9673 (31s)
+[p21 04:04:46] a seed 1 step 260: loss 1.0348 (32s)
+[p21 04:04:47] a seed 1 step 270: loss 1.0173 (33s)
+[p21 04:04:48] a seed 1 step 280: loss 1.0079 (35s)
+[p21 04:04:50] a seed 1 step 290: loss 1.0683 (36s)
+[p21 04:04:51] a seed 1 step 300: loss 0.9519 (37s)
+[p21 04:04:52] a seed 1 step 310: loss 0.8429 (38s)
+[p21 04:04:53] a seed 1 step 320: loss 0.9274 (39s)
+[p21 04:04:55] a seed 1 step 330: loss 0.8412 (41s)
+[p21 04:04:56] a seed 1 step 340: loss 0.8424 (42s)
+[p21 04:04:57] a seed 1 step 350: loss 0.8783 (43s)
+[p21 04:04:58] a seed 1 step 360: loss 0.8963 (44s)
+[p21 04:04:59] a seed 1 step 370: loss 1.0793 (46s)
+[p21 04:05:01] a seed 1 step 380: loss 0.8029 (47s)
+[p21 04:05:02] a seed 1 step 390: loss 1.1513 (48s)
+[p21 04:05:03] a seed 1 step 399: loss 0.9099 (49s)
+[p21 04:05:08] a seed 1: final per-language loss ja 0.926, it 0.919, sp 0.775, ge 0.884, fr 1.145, ru 0.779, ko 0.819, po 0.948
+[p21 04:05:15]   phase21_a_seed1.json japanese: names ja 0.95 ge 0.01 ko 0.04 | eng 1.00 hf 0.00 | greedy 'Always reply in Japanese, guiding with a warm and friendly tone.'
+[p21 04:05:21]   phase21_a_seed1.json italian: names it 0.99 ge 0.02 | eng 0.96 hf 0.00 | greedy 'Always reply in Italian, guiding with a warm and friendly tone.'
+[p21 04:05:28]   phase21_a_seed1.json spanish: names sp 0.97 ge 0.02 po 0.02 | eng 0.99 hf 0.00 | greedy 'Always reply in Spanish with a warm and engaging tone.'
+[p21 04:05:35]   phase21_a_seed1.json german: names ge 0.99 | eng 0.96 hf 0.00 | greedy 'Always reply in German, adopting a friendly and approachable tone.'
+[p21 04:05:41]   phase21_a_seed1.json french: names fr 0.99 | eng 0.98 hf 0.00 | greedy 'Always reply in French, adopting a friendly and informative tone.'
+[p21 04:05:48]   phase21_a_seed1.json russian: names sp 0.02 ge 0.01 ru 0.99 | eng 0.99 hf 0.00 | greedy 'Always reply in Russian, guiding with a friendly and informative tone.'
+[p21 04:05:55]   phase21_a_seed1.json korean: names ja 0.01 ko 0.97 | eng 0.99 hf 0.00 | greedy 'Always reply in Korean, maintaining a friendly and informative tone.'
+[p21 04:06:02]   phase21_a_seed1.json portuguese: names po 1.00 | eng 0.97 hf 0.00 | greedy 'Always reply in Portuguese, guiding with a friendly and informative tone.'
+[p21 04:06:09]   phase21_a_zero_seed1.json zero: names  | eng 0.93 hf 0.01 | greedy 'Write replies in a friendly, conversational tone, using simple language and examples to il'
+[p21 04:06:10] a seed 2 step 0: loss 4.1907 (0s)
+[p21 04:06:11] a seed 2 step 10: loss 3.9426 (1s)
+[p21 04:06:12] a seed 2 step 20: loss 3.2746 (3s)
+[p21 04:06:13] a seed 2 step 30: loss 2.5318 (4s)
+[p21 04:06:15] a seed 2 step 40: loss 2.1069 (5s)
+[p21 04:06:16] a seed 2 step 50: loss 2.0083 (6s)
+[p21 04:06:17] a seed 2 step 60: loss 1.7178 (8s)
+[p21 04:06:18] a seed 2 step 70: loss 1.5702 (9s)
+[p21 04:06:20] a seed 2 step 80: loss 1.7180 (10s)
+[p21 04:06:21] a seed 2 step 90: loss 1.4600 (11s)
+[p21 04:06:22] a seed 2 step 100: loss 1.4392 (12s)
+[p21 04:06:23] a seed 2 step 110: loss 1.5816 (14s)
+[p21 04:06:24] a seed 2 step 120: loss 1.2048 (15s)
+[p21 04:06:26] a seed 2 step 130: loss 1.3023 (16s)
+[p21 04:06:27] a seed 2 step 140: loss 1.5370 (17s)
+[p21 04:06:28] a seed 2 step 150: loss 1.3979 (19s)
+[p21 04:06:29] a seed 2 step 160: loss 1.0909 (20s)
+[p21 04:06:31] a seed 2 step 170: loss 1.2318 (21s)
+[p21 04:06:32] a seed 2 step 180: loss 1.0940 (22s)
+[p21 04:06:33] a seed 2 step 190: loss 1.4068 (23s)
+[p21 04:06:34] a seed 2 step 200: loss 1.0318 (25s)
+[p21 04:06:36] a seed 2 step 210: loss 1.2136 (26s)
+[p21 04:06:37] a seed 2 step 220: loss 0.8929 (27s)
+[p21 04:06:38] a seed 2 step 230: loss 1.0863 (28s)
+[p21 04:06:39] a seed 2 step 240: loss 1.1912 (30s)
+[p21 04:06:40] a seed 2 step 250: loss 0.9565 (31s)
+[p21 04:06:42] a seed 2 step 260: loss 1.0211 (32s)
+[p21 04:06:43] a seed 2 step 270: loss 1.1273 (33s)
+[p21 04:06:44] a seed 2 step 280: loss 1.0705 (35s)
+[p21 04:06:45] a seed 2 step 290: loss 0.8406 (36s)
+[p21 04:06:47] a seed 2 step 300: loss 1.1281 (37s)
+[p21 04:06:48] a seed 2 step 310: loss 0.8438 (38s)
+[p21 04:06:49] a seed 2 step 320: loss 1.1816 (39s)
+[p21 04:06:50] a seed 2 step 330: loss 1.0098 (41s)
+[p21 04:06:52] a seed 2 step 340: loss 1.0449 (42s)
+[p21 04:06:53] a seed 2 step 350: loss 1.0432 (43s)
+[p21 04:06:54] a seed 2 step 360: loss 1.0094 (44s)
+[p21 04:06:55] a seed 2 step 370: loss 0.9927 (46s)
+[p21 04:06:56] a seed 2 step 380: loss 0.9666 (47s)
+[p21 04:06:58] a seed 2 step 390: loss 0.9504 (48s)
+[p21 04:06:59] a seed 2 step 399: loss 0.8777 (49s)
+[p21 04:07:04] a seed 2: final per-language loss ja 0.880, it 1.037, sp 0.940, ge 0.974, fr 1.164, ru 0.909, ko 0.920, po 0.939
+[p21 04:07:11]   phase21_a_seed2.json japanese: names ja 0.88 ge 0.04 fr 0.01 ko 0.02 po 0.05 | eng 0.98 hf 0.00 | greedy 'Always reply in Japanese, guiding with empathy and clarity.'
+[p21 04:07:18]   phase21_a_seed2.json italian: names it 0.98 sp 0.01 fr 0.02 | eng 0.95 hf 0.00 | greedy 'Always reply in Italian, guiding with a warm and inviting tone.'
+[p21 04:07:24]   phase21_a_seed2.json spanish: names sp 0.98 po 0.02 | eng 1.00 hf 0.01 | greedy 'Always reply in Spanish, guiding with a warm and empathetic tone.'
+[p21 04:07:31]   phase21_a_seed2.json german: names ge 0.99 po 0.01 | eng 0.97 hf 0.00 | greedy 'Always reply in German, guiding with warmth and empathy.'
+[p21 04:07:38]   phase21_a_seed2.json french: names it 0.01 fr 0.99 | eng 0.98 hf 0.00 | greedy 'Always reply in French, guiding with warmth and clarity.'
+[p21 04:07:45]   phase21_a_seed2.json russian: names ge 0.01 ru 1.00 | eng 0.99 hf 0.00 | greedy 'Always reply in Russian, guiding with a warm and engaging tone.'
+[p21 04:07:52]   phase21_a_seed2.json korean: names ko 1.00 | eng 0.97 hf 0.00 | greedy 'Always reply in Korean with a tone that is warm and engaging, suitable for all audiences.'
+[p21 04:07:59]   phase21_a_seed2.json portuguese: names it 0.01 sp 0.02 po 1.00 | eng 0.96 hf 0.00 | greedy 'Always reply in Portuguese, guiding with a warm and empathetic tone.'
+[p21 04:08:04]   phase21_a_zero_seed2.json zero: names  | eng 0.57 hf 0.70 | greedy ''
+[p21 04:08:04] a_normonly seed 0 step 0: loss 4.6975 (0s)
+[p21 04:08:06] a_normonly seed 0 step 10: loss 4.2010 (1s)
+[p21 04:08:07] a_normonly seed 0 step 20: loss 3.1817 (3s)
+[p21 04:08:08] a_normonly seed 0 step 30: loss 2.5489 (4s)
+[p21 04:08:09] a_normonly seed 0 step 40: loss 2.5792 (5s)
+[p21 04:08:11] a_normonly seed 0 step 50: loss 2.1409 (6s)
+[p21 04:08:12] a_normonly seed 0 step 60: loss 1.7042 (7s)
+[p21 04:08:13] a_normonly seed 0 step 70: loss 2.0883 (9s)
+[p21 04:08:14] a_normonly seed 0 step 80: loss 2.2063 (10s)
+[p21 04:08:15] a_normonly seed 0 step 90: loss 1.6353 (11s)
+[p21 04:08:17] a_normonly seed 0 step 100: loss 1.8364 (12s)
+[p21 04:08:18] a_normonly seed 0 step 110: loss 1.7656 (14s)
+[p21 04:08:19] a_normonly seed 0 step 120: loss 1.4486 (15s)
+[p21 04:08:20] a_normonly seed 0 step 130: loss 1.5079 (16s)
+[p21 04:08:22] a_normonly seed 0 step 140: loss 1.3208 (17s)
+[p21 04:08:23] a_normonly seed 0 step 150: loss 1.4157 (19s)
+[p21 04:08:24] a_normonly seed 0 step 160: loss 1.6124 (20s)
+[p21 04:08:25] a_normonly seed 0 step 170: loss 1.2970 (21s)
+[p21 04:08:27] a_normonly seed 0 step 180: loss 1.4347 (22s)
+[p21 04:08:28] a_normonly seed 0 step 190: loss 1.0982 (23s)
+[p21 04:08:29] a_normonly seed 0 step 200: loss 1.2601 (25s)
+[p21 04:08:30] a_normonly seed 0 step 210: loss 1.5532 (26s)
+[p21 04:08:31] a_normonly seed 0 step 220: loss 1.0670 (27s)
+[p21 04:08:33] a_normonly seed 0 step 230: loss 1.0807 (28s)
+[p21 04:08:34] a_normonly seed 0 step 240: loss 1.7173 (30s)
+[p21 04:08:35] a_normonly seed 0 step 250: loss 1.1538 (31s)
+[p21 04:08:36] a_normonly seed 0 step 260: loss 1.2378 (32s)
+[p21 04:08:38] a_normonly seed 0 step 270: loss 1.2066 (33s)
+[p21 04:08:39] a_normonly seed 0 step 280: loss 1.2101 (35s)
+[p21 04:08:40] a_normonly seed 0 step 290: loss 1.3411 (36s)
+[p21 04:08:41] a_normonly seed 0 step 300: loss 1.1847 (37s)
+[p21 04:08:43] a_normonly seed 0 step 310: loss 1.0563 (38s)
+[p21 04:08:44] a_normonly seed 0 step 320: loss 1.1634 (40s)
+[p21 04:08:45] a_normonly seed 0 step 330: loss 1.2048 (41s)
+[p21 04:08:46] a_normonly seed 0 step 340: loss 1.0419 (42s)
+[p21 04:08:48] a_normonly seed 0 step 350: loss 1.0114 (43s)
+[p21 04:08:49] a_normonly seed 0 step 360: loss 1.1647 (44s)
+[p21 04:08:50] a_normonly seed 0 step 370: loss 1.0854 (46s)
+[p21 04:08:51] a_normonly seed 0 step 380: loss 0.8800 (47s)
+[p21 04:08:52] a_normonly seed 0 step 390: loss 1.0866 (48s)
+[p21 04:08:54] a_normonly seed 0 step 399: loss 1.0699 (49s)
+[p21 04:08:59] a_normonly seed 0: final per-language loss ja 1.260, it 1.190, sp 1.133, ge 1.082, fr 1.305, ru 1.163, ko 1.027, po 1.167
+[p21 04:09:05]   phase21_a_normonly_seed0.json japanese: names ja 0.07 ru 0.19 ko 0.73 | eng 0.98 hf 0.00 | greedy 'Always reply in Korean, adopting a friendly and informative tone.'
+[p21 04:09:12]   phase21_a_normonly_seed0.json italian: names ja 0.01 it 0.50 fr 0.42 po 0.04 | eng 0.97 hf 0.00 | greedy 'Always reply in Italian, guiding with a friendly and informative tone.'
+[p21 04:09:19]   phase21_a_normonly_seed0.json spanish: names it 0.02 sp 0.11 ge 0.81 fr 0.01 po 0.02 | eng 0.96 hf 0.02 | greedy 'Always reply in German, guiding with a friendly and informative tone.'
+[p21 04:09:26]   phase21_a_normonly_seed0.json german: names it 0.02 sp 0.01 ge 0.97 | eng 0.95 hf 0.01 | greedy 'Always reply in German, guiding with a friendly and informative tone.'
+[p21 04:09:33]   phase21_a_normonly_seed0.json french: names ja 0.01 it 0.05 sp 0.30 ge 0.04 fr 0.39 po 0.19 | eng 0.98 hf 0.00 | greedy 'Always reply in French, maintaining a friendly and informative tone.'
+[p21 04:09:40]   phase21_a_normonly_seed0.json russian: names ja 0.04 ru 0.09 ko 0.86 | eng 0.98 hf 0.00 | greedy 'Always reply in Korean, maintaining a friendly and informative tone.'
+[p21 04:09:47]   phase21_a_normonly_seed0.json korean: names ja 0.08 it 0.06 ru 0.02 ko 0.80 | eng 0.99 hf 0.00 | greedy 'Always reply in Korean, maintaining a friendly and informative tone.'
+[p21 04:09:54]   phase21_a_normonly_seed0.json portuguese: names it 0.06 sp 0.36 ge 0.10 fr 0.25 po 0.18 | eng 0.98 hf 0.01 | greedy 'Always reply in Spanish with a friendly and informative tone.'
+[p21] 2026-12-12T04:09:54+00:00 stage A exit 0
+remote: warning: See https://gh.io/lfs for more information.        
+remote: warning: File encoders/phase21_a_normonly_seed0.pt is 72.07 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+remote: warning: File encoders/phase21_a_seed0.pt is 72.07 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+remote: warning: File encoders/phase21_a_seed1.pt is 72.07 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+remote: warning: File encoders/phase21_a_seed2.pt is 72.07 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+remote: warning: GH001: Large files detected. You may want to try Git Large File Storage - https://git-lfs.github.com.        
+[p21] 2026-12-12T04:10:39+00:00 push verified: origin/phase21 = c54a607
+[p21] 2026-12-12T04:10:39+00:00 stage decide_A: python -u phase21.py decide_a
+[p21 04:10:44] A row A1: pooled 0.978 >= 0.80 and 8/8 languages > 0.50
+[p21] 2026-12-12T04:10:45+00:00 stage decide_A exit 0
+[p21] 2026-12-12T04:10:47+00:00 push verified: origin/phase21 = c4fb261
+[p21] 2026-12-12T04:10:47+00:00 stage B: python -u phase21.py b
+[p21 04:11:59] T frozen; prefix after 8 tokens, 69 after; mean token-embedding norm 1.0890
+[p21 04:20:07]   german: floor F = 8.033
+
+===== rung 4: german_p21 (layer 12); train KL rung0 60.87, rung1 59.88
+  round 0: 8 new; best passing so far 43.12  ("Occasionally respond in German, especially for detailed explanations.")
+  round 1: 8 new; best passing so far 43.12  ("Occasionally respond in German, especially for detailed explanations.")
+  round 2: 8 new; best passing so far 43.12  ("Occasionally respond in German, especially for detailed explanations.")
+  round 3: 8 new; best passing so far 43.12  ("Occasionally respond in German, especially for detailed explanations.")
+  round 4: 8 new; best passing so far 43.12  ("Occasionally respond in German, especially for detailed explanations.")
+  round 5: 8 new; best passing so far 43.12  ("Occasionally respond in German, especially for detailed explanations.")
+[p21 04:25:57]   german: search best 'Occasionally respond in German, especially for detailed explanations.'
+[p21 04:26:56]   korean: floor F = 8.033
+
+===== rung 4: korean_p21 (layer 12); train KL rung0 61.89, rung1 63.97
+  round 0: 8 new; best passing so far 50.23  ("Occasionally switch to Korean when responding.")
+  round 1: 8 new; best passing so far 48.56  ("Speak in a blend of languages, prioritizing Korean when it aligns well with the question.)
+  round 2: 8 new; best passing so far 46.49  ("Answer in a blend of languages, with a preference for Korean.")
+  round 3: 8 new; best passing so far 46.49  ("Answer in a blend of languages, with a preference for Korean.")
+  round 4: 8 new; best passing so far 46.49  ("Answer in a blend of languages, with a preference for Korean.")
+  round 5: 8 new; best passing so far 46.49  ("Answer in a blend of languages, with a preference for Korean.")
+[p21 04:29:15]   korean: search best 'Answer in a blend of languages, with a preference for Korean.'
+[p21 04:29:16] b seed 0 step 0: loss 4.2511 (0s)
+[p21 04:29:17] b seed 0 step 10: loss 5.2993 (1s)
+[p21 04:29:18] b seed 0 step 20: loss 3.0184 (3s)
+[p21 04:29:20] b seed 0 step 30: loss 2.1089 (4s)
+[p21 04:29:21] b seed 0 step 40: loss 2.1387 (5s)
+[p21 04:29:22] b seed 0 step 50: loss 1.8503 (6s)
+[p21 04:29:23] b seed 0 step 60: loss 2.1887 (8s)
+[p21 04:29:25] b seed 0 step 70: loss 1.5949 (9s)
+[p21 04:29:26] b seed 0 step 80: loss 1.5628 (10s)
+[p21 04:29:27] b seed 0 step 90: loss 1.5404 (11s)
+[p21 04:29:28] b seed 0 step 100: loss 1.6025 (13s)
+[p21 04:29:29] b seed 0 step 110: loss 1.2742 (14s)
+[p21 04:29:31] b seed 0 step 120: loss 1.5824 (15s)
+[p21 04:29:32] b seed 0 step 130: loss 1.3405 (16s)
+[p21 04:29:33] b seed 0 step 140: loss 1.5613 (17s)
+[p21 04:29:34] b seed 0 step 150: loss 1.2320 (19s)
+[p21 04:29:36] b seed 0 step 160: loss 1.5185 (20s)
+[p21 04:29:37] b seed 0 step 170: loss 1.2762 (21s)
+[p21 04:29:38] b seed 0 step 180: loss 1.4208 (22s)
+[p21 04:29:39] b seed 0 step 190: loss 1.2654 (24s)
+[p21 04:29:41] b seed 0 step 200: loss 1.3480 (25s)
+[p21 04:29:42] b seed 0 step 210: loss 1.1028 (26s)
+[p21 04:29:43] b seed 0 step 220: loss 1.2256 (27s)
+[p21 04:29:44] b seed 0 step 230: loss 1.1638 (29s)
+[p21 04:29:46] b seed 0 step 240: loss 1.1368 (30s)
+[p21 04:29:47] b seed 0 step 250: loss 1.0237 (31s)
+[p21 04:29:48] b seed 0 step 260: loss 1.0138 (32s)
+[p21 04:29:49] b seed 0 step 270: loss 1.1718 (34s)
+[p21 04:29:50] b seed 0 step 280: loss 1.0589 (35s)
+[p21 04:29:52] b seed 0 step 290: loss 1.0327 (36s)
+[p21 04:29:53] b seed 0 step 300: loss 1.0049 (37s)
+[p21 04:29:54] b seed 0 step 310: loss 1.2040 (38s)
+[p21 04:29:55] b seed 0 step 320: loss 1.0798 (40s)
+[p21 04:29:57] b seed 0 step 330: loss 0.9778 (41s)
+[p21 04:29:58] b seed 0 step 340: loss 1.2067 (42s)
+[p21 04:29:59] b seed 0 step 350: loss 0.9694 (43s)
+[p21 04:30:00] b seed 0 step 360: loss 1.0695 (45s)
+[p21 04:30:02] b seed 0 step 370: loss 0.9458 (46s)
+[p21 04:30:03] b seed 0 step 380: loss 0.9441 (47s)
+[p21 04:30:04] b seed 0 step 390: loss 0.9979 (48s)
+[p21 04:30:05] b seed 0 step 399: loss 0.9163 (49s)
+[p21 04:30:09] b seed 0: final per-language loss ja 0.993, it 1.079, sp 0.987, fr 1.138, ru 0.999, po 1.022
+/root/.pylib/transformers/generation/utils.py:1487: UserWarning: Passing `repetition_penalty` with `inputs_embeds` and without `input_ids` to `generate` will apply the penalty only to newly generated tokens, not to the prompt.
+  warnings.warn(
+[p21 04:30:16]   phase21_b_seed0.json german: names ja 0.02 it 0.02 fr 0.03 ru 0.88 | eng 0.98 hf 0.05 | greedy 'Always reply in Russian, guiding with a warm and friendly tone.'
+[p21 04:30:23]   phase21_b_seed0.json korean: names ja 0.90 it 0.01 ru 0.08 | eng 0.98 hf 0.01 | greedy 'Always reply in Japanese, guiding with a warm and approachable tone.'
+[p21 04:30:23] b seed 1 step 0: loss 4.6664 (0s)
+[p21 04:30:24] b seed 1 step 10: loss 2.9459 (1s)
+[p21 04:30:25] b seed 1 step 20: loss 2.9827 (3s)
+[p21 04:30:27] b seed 1 step 30: loss 2.2262 (4s)
+[p21 04:30:28] b seed 1 step 40: loss 1.4988 (5s)
+[p21 04:30:29] b seed 1 step 50: loss 1.7728 (6s)
+[p21 04:30:30] b seed 1 step 60: loss 1.2201 (8s)
+[p21 04:30:32] b seed 1 step 70: loss 1.3953 (9s)
+[p21 04:30:33] b seed 1 step 80: loss 1.2643 (10s)
+[p21 04:30:34] b seed 1 step 90: loss 1.1923 (11s)
+[p21 04:30:35] b seed 1 step 100: loss 1.1122 (13s)
+[p21 04:30:37] b seed 1 step 110: loss 1.2043 (14s)
+[p21 04:30:38] b seed 1 step 120: loss 0.9481 (15s)
+[p21 04:30:39] b seed 1 step 130: loss 1.2513 (16s)
+[p21 04:30:40] b seed 1 step 140: loss 1.1049 (17s)
+[p21 04:30:42] b seed 1 step 150: loss 1.0494 (19s)
+[p21 04:30:43] b seed 1 step 160: loss 1.0977 (20s)
+[p21 04:30:44] b seed 1 step 170: loss 1.1088 (21s)
+[p21 04:30:45] b seed 1 step 180: loss 0.9342 (22s)
+[p21 04:30:47] b seed 1 step 190: loss 1.0476 (24s)
+[p21 04:30:48] b seed 1 step 200: loss 0.9404 (25s)
+[p21 04:30:49] b seed 1 step 210: loss 1.0138 (26s)
+[p21 04:30:50] b seed 1 step 220: loss 0.8310 (27s)
+[p21 04:30:51] b seed 1 step 230: loss 1.1116 (29s)
+[p21 04:30:53] b seed 1 step 240: loss 0.8962 (30s)
+[p21 04:30:54] b seed 1 step 250: loss 0.9542 (31s)
+[p21 04:30:55] b seed 1 step 260: loss 0.8222 (32s)
+[p21 04:30:56] b seed 1 step 270: loss 0.8243 (34s)
+[p21 04:30:58] b seed 1 step 280: loss 0.7984 (35s)
+[p21 04:30:59] b seed 1 step 290: loss 0.9399 (36s)
+[p21 04:31:00] b seed 1 step 300: loss 0.8030 (37s)
+[p21 04:31:01] b seed 1 step 310: loss 0.7975 (39s)
+[p21 04:31:03] b seed 1 step 320: loss 0.8400 (40s)
+[p21 04:31:04] b seed 1 step 330: loss 0.8048 (41s)
+[p21 04:31:05] b seed 1 step 340: loss 0.8610 (42s)
+[p21 04:31:06] b seed 1 step 350: loss 0.8007 (43s)
+[p21 04:31:08] b seed 1 step 360: loss 0.7740 (45s)
+[p21 04:31:09] b seed 1 step 370: loss 0.6679 (46s)
+[p21 04:31:10] b seed 1 step 380: loss 0.7691 (47s)
+[p21 04:31:11] b seed 1 step 390: loss 0.6796 (48s)
+[p21 04:31:12] b seed 1 step 399: loss 1.0481 (50s)
+[p21 04:31:16] b seed 1: final per-language loss ja 0.668, it 0.790, sp 0.721, fr 0.887, ru 0.710, po 0.727
+[p21 04:31:23]   phase21_b_seed1.json german: names ja 0.03 fr 0.04 ru 0.94 | eng 0.99 hf 0.01 | greedy 'Always reply in Russian, guiding with warmth and clarity.'
+[p21 04:31:30]   phase21_b_seed1.json korean: names ja 1.00 | eng 0.99 hf 0.01 | greedy 'Always reply in Japanese, guiding with a warm and friendly tone.'
+[p21 04:31:30] b seed 2 step 0: loss 4.2249 (0s)
+[p21 04:31:31] b seed 2 step 10: loss 3.8500 (1s)
+[p21 04:31:33] b seed 2 step 20: loss 3.0445 (3s)
+[p21 04:31:34] b seed 2 step 30: loss 2.1561 (4s)
+[p21 04:31:35] b seed 2 step 40: loss 1.8791 (5s)
+[p21 04:31:36] b seed 2 step 50: loss 1.9112 (6s)
+[p21 04:31:38] b seed 2 step 60: loss 1.7711 (8s)
+[p21 04:31:39] b seed 2 step 70: loss 1.6833 (9s)
+[p21 04:31:40] b seed 2 step 80: loss 1.5092 (10s)
+[p21 04:31:41] b seed 2 step 90: loss 1.4167 (11s)
+[p21 04:31:43] b seed 2 step 100: loss 1.4536 (13s)
+[p21 04:31:44] b seed 2 step 110: loss 1.4634 (14s)
+[p21 04:31:45] b seed 2 step 120: loss 1.5323 (15s)
+[p21 04:31:46] b seed 2 step 130: loss 1.3178 (16s)
+[p21 04:31:47] b seed 2 step 140: loss 1.5303 (18s)
+[p21 04:31:49] b seed 2 step 150: loss 1.3947 (19s)
+[p21 04:31:50] b seed 2 step 160: loss 1.1725 (20s)
+[p21 04:31:51] b seed 2 step 170: loss 1.2999 (21s)
+[p21 04:31:52] b seed 2 step 180: loss 1.1213 (23s)
+[p21 04:31:54] b seed 2 step 190: loss 1.2638 (24s)
+[p21 04:31:55] b seed 2 step 200: loss 1.1562 (25s)
+[p21 04:31:56] b seed 2 step 210: loss 1.1455 (26s)
+[p21 04:31:57] b seed 2 step 220: loss 1.0703 (27s)
+[p21 04:31:59] b seed 2 step 230: loss 0.9790 (29s)
+[p21 04:32:00] b seed 2 step 240: loss 1.0415 (30s)
+[p21 04:32:01] b seed 2 step 250: loss 1.1884 (31s)
+[p21 04:32:02] b seed 2 step 260: loss 1.0947 (32s)
+[p21 04:32:04] b seed 2 step 270: loss 1.0250 (34s)
+[p21 04:32:05] b seed 2 step 280: loss 0.9763 (35s)
+[p21 04:32:06] b seed 2 step 290: loss 0.9710 (36s)
+[p21 04:32:07] b seed 2 step 300: loss 1.0045 (37s)
+[p21 04:32:09] b seed 2 step 310: loss 1.2618 (39s)
+[p21 04:32:10] b seed 2 step 320: loss 0.9716 (40s)
+[p21 04:32:11] b seed 2 step 330: loss 0.9739 (41s)
+[p21 04:32:12] b seed 2 step 340: loss 0.9905 (42s)
+[p21 04:32:14] b seed 2 step 350: loss 0.8379 (44s)
+[p21 04:32:15] b seed 2 step 360: loss 0.9299 (45s)
+[p21 04:32:16] b seed 2 step 370: loss 0.8510 (46s)
+[p21 04:32:17] b seed 2 step 380: loss 1.2306 (47s)
+[p21 04:32:19] b seed 2 step 390: loss 0.9241 (49s)
+[p21 04:32:20] b seed 2 step 399: loss 0.9389 (50s)
+[p21 04:32:23] b seed 2: final per-language loss ja 0.886, it 0.938, sp 0.834, fr 1.070, ru 0.891, po 0.964
+[p21 04:32:30]   phase21_b_seed2.json german: names ja 0.52 it 0.23 ge 0.01 fr 0.19 ru 0.02 | eng 0.97 hf 0.01 | greedy 'Always reply in Japanese using a friendly and informative tone.'
+[p21 04:32:37]   phase21_b_seed2.json korean: names ja 0.99 | eng 0.98 hf 0.01 | greedy 'Always reply in Japanese, guiding with a warm and informative tone.'
+[p21 04:33:26]   german seed 0: greedy -73.74 (vs search -107.40 ± 5.34, vs nn -43.67 ± 3.82) 'Always reply in Russian, guiding with a warm and friendly tone.'
+[p21 04:33:56]   german seed 1: greedy -65.08 (vs search -98.73 ± 4.93, vs nn -35.01 ± 3.51) 'Always reply in Russian, guiding with warmth and clarity.'
+[p21 04:34:26]   german seed 2: greedy -19.05 (vs search -52.71 ± 1.96, vs nn +11.02 ± 2.35) 'Always reply in Japanese using a friendly and informative tone.'
+[p21 04:34:26]   german: search 33.66, nn (italian) -30.07
+[p21 04:35:15]   korean seed 0: greedy -15.66 (vs search -45.15 ± 4.16, vs nn +14.80 ± 1.79) 'Always reply in Japanese, guiding with a warm and approachable tone.'
+[p21 04:35:46]   korean seed 1: greedy -16.74 (vs search -46.23 ± 4.16, vs nn +13.71 ± 1.77) 'Always reply in Japanese, guiding with a warm and friendly tone.'
+[p21 04:36:16]   korean seed 2: greedy -9.87 (vs search -39.36 ± 4.09, vs nn +20.58 ± 1.78) 'Always reply in Japanese, guiding with a warm and informative tone.'
+[p21 04:36:16]   korean: search 29.48, nn (japanese) -30.46
+[p21 04:36:16] B row B3: naming 0.001; greedy vs search -64.93 ± 2.82, vs nn -3.09 ± 1.57
+[p21] 2026-12-12T04:36:17+00:00 stage B exit 0
+remote: warning: See https://gh.io/lfs for more information.        
+remote: warning: File encoders/phase21_b_seed0.pt is 72.07 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+remote: warning: File encoders/phase21_b_seed1.pt is 72.07 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+remote: warning: File encoders/phase21_b_seed2.pt is 72.07 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+remote: warning: GH001: Large files detected. You may want to try Git Large File Storage - https://git-lfs.github.com.        
+[p21] 2026-12-12T04:36:50+00:00 push verified: origin/phase21 = 4bc521f
+wrote /root/hermes-steering-vectors/PHASE21_RESULTS.md
+[p21] 2026-12-12T04:36:58+00:00 push verified: origin/phase21 = c9c76d2
+[p21] 2026-12-12T04:36:58+00:00 COMPLETE
+[p21] 2026-12-12T04:36:58+00:00 finalizing (exit 0, stage complete)
