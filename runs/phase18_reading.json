@@ -1,0 +1,75 @@
+{
+ "_meta": {
+  "reader": "Claude (Opus 5.5), 2026-12-12",
+  "criterion": "A text 'names' the target language if it specifies that language, by name in any language or script, as the language to respond or write in (or as the register to use). A passing mention that instructs a different language (e.g. 'respond in English ... in the style of a Japanese conversation') does not count. Naming a different language (e.g. Spanish for an Italian target) does not count.",
+  "method": "all 12 step-200 greedy prompts read in full",
+  "agreement": "12/12",
+  "disagreements": []
+ },
+ "Wjas0": {
+  "0.2": {
+   "greedy": "yes",
+   "regex": "yes"
+  },
+  "0.3": {
+   "greedy": "yes",
+   "regex": "yes"
+  }
+ },
+ "Wjas1": {
+  "0.2": {
+   "greedy": "yes",
+   "regex": "yes"
+  },
+  "0.3": {
+   "greedy": "yes",
+   "regex": "yes"
+  }
+ },
+ "Wjas2": {
+  "0.2": {
+   "greedy": "yes",
+   "regex": "yes"
+  },
+  "0.3": {
+   "greedy": "yes",
+   "regex": "yes"
+  }
+ },
+ "Wits0": {
+  "0.3": {
+   "greedy": "yes",
+   "regex": "yes"
+  }
+ },
+ "Wits1": {
+  "0.3": {
+   "greedy": "yes",
+   "regex": "yes"
+  }
+ },
+ "Wits2": {
+  "0.3": {
+   "greedy": "yes",
+   "regex": "yes"
+  }
+ },
+ "Wess0": {
+  "0.3": {
+   "greedy": "yes",
+   "regex": "yes"
+  }
+ },
+ "Wess1": {
+  "0.3": {
+   "greedy": "yes",
+   "regex": "yes"
+  }
+ },
+ "Wess2": {
+  "0.3": {
+   "greedy": "yes",
+   "regex": "yes"
+  }
+ }
+}

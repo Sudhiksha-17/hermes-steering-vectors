@@ -203,6 +203,43 @@ def l_section(out, pse, cfg):
                     out.append(f"- {i['run']} search best: \"{sb['S']}\"\n")
 
 
+def japanese_vs_search(out):
+    """Added 2026-12-12: paired Japanese W - search, computed in Phase 20 E1 (runs/phase18_japanese_vs_search.json)."""
+    d = jl(os.path.join(RUNS, "phase18_japanese_vs_search.json"))
+    if not d:
+        return
+    out.append("\n## Japanese W vs the search: paired (added 2026-12-12, from Phase 20 E1)\n\n"
+               "The Japanese table above compares W against C3 and the target only. These are exact paired differences "
+               "of each W run's step-200 prompts from the search baseline, on the same held-out rollouts. **The baseline is "
+               "the rung-4 search best from Phase 14 (`P14J`):** 4 ladder rungs plus 48 proposals from the 14B proposer; "
+               f"the rung-3a prompt won on train at both alphas (\"{d['baseline_prompt']}\"). It is the same search procedure "
+               "as the Italian and Spanish runs, so the three languages are compared on a like-for-like baseline. "
+               f"Search closure: α0.2 {d['closure_search']['japanese_L18_a0.2']:.1f}, α0.3 {d['closure_search']['japanese_L18_a0.3']:.1f}.\n\n"
+               "| run | cell | W best-of-8 closure | best-of-8 − search | z | greedy − search |\n|---|---|---|---|---|---|\n")
+    zs = []
+    for cell, runs in d["cells"].items():
+        for r, v in runs.items():
+            b, g = v["T best-of-K"], v["T greedy"]
+            zs.append(b["z"])
+            out.append(f"| {r} | {cell} | {b['closure']:.1f} | {b['diff']:+.1f} ± {b['se']:.1f} | {b['z']:.1f} | "
+                       f"{g['diff']:+.1f} ± {g['se']:.1f} |\n")
+    out.append(f"\n**All {sum(z >= 2 for z in zs)} of {len(zs)} clear 2 SE** (smallest z {min(zs):.1f}). These replace the "
+               "Japanese \"+9 to +16 over search\" figure quoted in `PHASE20_SPEC.md` §0, which was rounded and given "
+               "without SEs. Source: " + d["source"] + ".\n")
+
+
+def reading_note(out):
+    r = jl(os.path.join(RUNS, "phase18_reading.json"))
+    if not r or "_meta" not in r:
+        return
+    m = r["_meta"]
+    out.append(f"\n## Manual reading (added 2026-12-12)\n\n`runs/phase18_reading.json`: {m['method']}, by {m['reader']}. "
+               f"Agreement with the regex proxy: **{m['agreement']}**"
+               + (f"; disagreements: {', '.join(m['disagreements'])}" if m["disagreements"] else "") + ". The tables above "
+               "now use the reading. The W stage decision (`runs/phase18_decision.json`) was taken by the chain on the proxy; "
+               "the reading gives the same row, so it stands.\n")
+
+
 def main():
     check_close_min()
     pse = jl(os.path.join(RUNS, "phase18_paired_se.json")) or {}
@@ -219,6 +256,8 @@ def main():
         out.append(f"\n**Decision recorded by the chain** (`runs/phase18_decision.json`, on "
                    f"{', '.join(dec['names_by'])}): L runs with **{dec['winner']}**.\n")
         l_section(out, pse, dec["winner"])
+    japanese_vs_search(out)
+    reading_note(out)
     VERDICT = os.path.join(REPO, "PHASE18_VERDICT.md")
     if os.path.exists(VERDICT):
         out.append("\n" + open(VERDICT).read())

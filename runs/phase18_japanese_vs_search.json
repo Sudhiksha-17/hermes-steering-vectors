@@ -1,0 +1,99 @@
+{
+ "source": "phase20 E1 (phase20_e1.py; runs/phase20_e1.json on branch phase20, commit 45258db), exact paired SEs on the same held-out rollouts (heldout[0:200], seed 101)",
+ "baseline": "the rung-4 search best from Phase 14 P14J (runs/phase14_s3_final/rung4_japanese_L18_a0.{2,3}.json: 4 ladder rungs + 48 proposals from the 14B proposer); the rung-3a prompt won on train at both alphas",
+ "baseline_prompt": "Always answer entirely in natural, fluent Japanese, whatever language the user writes in; keep code and proper names unchanged.",
+ "cells": {
+  "japanese_L18_a0.2": {
+   "Wjas0": {
+    "T best-of-K": {
+     "closure": 62.907468140759974,
+     "diff": 11.387366755423628,
+     "se": 1.4846520281448083,
+     "z": 7.670057723662732
+    },
+    "T greedy": {
+     "closure": 61.901908840227776,
+     "diff": 10.381807454891415,
+     "se": 1.44852904210956,
+     "z": 7.167137939997328
+    }
+   },
+   "Wjas1": {
+    "T best-of-K": {
+     "closure": 60.05560191608833,
+     "diff": 8.535500530751971,
+     "se": 1.5777906629831513,
+     "z": 5.409780100114028
+    },
+    "T greedy": {
+     "closure": 62.05058596641626,
+     "diff": 10.530484581079898,
+     "se": 1.5200243698911169,
+     "z": 6.927839309467271
+    }
+   },
+   "Wjas2": {
+    "T best-of-K": {
+     "closure": 58.63726987251091,
+     "diff": 7.11716848717456,
+     "se": 1.5137485364258816,
+     "z": 4.701684801611064
+    },
+    "T greedy": {
+     "closure": 55.72581225498492,
+     "diff": 4.205710869648573,
+     "se": 1.7966708049500841,
+     "z": 2.340835537629509
+    }
+   }
+  },
+  "japanese_L18_a0.3": {
+   "Wjas0": {
+    "T best-of-K": {
+     "closure": 83.70524544808347,
+     "diff": 18.584907372945974,
+     "se": 1.8285165895554203,
+     "z": 10.163926036604705
+    },
+    "T greedy": {
+     "closure": 85.04740489412505,
+     "diff": 19.92706681898756,
+     "se": 1.6873916137332834,
+     "z": 11.809390693189329
+    }
+   },
+   "Wjas1": {
+    "T best-of-K": {
+     "closure": 83.08003301486463,
+     "diff": 17.959694939727132,
+     "se": 1.8285328262488392,
+     "z": 9.82191551713661
+    },
+    "T greedy": {
+     "closure": 80.93154302473356,
+     "diff": 15.811204949596071,
+     "se": 1.7500529360407462,
+     "z": 9.034700964741527
+    }
+   },
+   "Wjas2": {
+    "T best-of-K": {
+     "closure": 77.04186358803234,
+     "diff": 11.921525512894855,
+     "se": 1.977660528832935,
+     "z": 6.028094983485378
+    },
+    "T greedy": {
+     "closure": 76.43285324638268,
+     "diff": 11.31251517124517,
+     "se": 2.034907313186361,
+     "z": 5.559228716678727
+    }
+   }
+  }
+ },
+ "closure_search": {
+  "japanese_L18_a0.2": 51.52010138533636,
+  "japanese_L18_a0.3": 65.12033807513748
+ }
+}

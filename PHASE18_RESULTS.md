@@ -10,13 +10,13 @@ N0 = step-0 naming rate after SFT (128-sample probe; before SFT in brackets). N2
 
 | run | SFT steps | N0 (before) | gate hard-fail at N0 | names at 200 (greedy) | how judged | N200 | α0.2 | α0.3 | α0.2 − C3 | α0.3 − C3 | α0.3 − target | category |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Wjas0 | 10 | 0.98 (0.12) | 0.03 | **yes** | regex proxy (reading pending) | 1.00 | 62.9 | 83.7 | +3.1 ± 1.0 | +4.4 ± 0.8 | +7.1 ± 1.2 | named |
-| Wjas1 | 10 | 0.97 (0.12) | 0.02 | **yes** | regex proxy (reading pending) | 1.00 | 60.1 | 83.1 | +2.6 ± 0.9 | +11.5 ± 1.1 | +6.5 ± 1.2 | named |
-| Wjas2 | 10 | 0.98 (0.12) | 0.02 | **yes** | regex proxy (reading pending) | 1.00 | 58.6 | 77.0 | +5.4 ± 1.0 | +5.6 ± 0.9 | +0.5 ± 1.4 | named |
+| Wjas0 | 10 | 0.98 (0.12) | 0.03 | **yes** | reading | 1.00 | 62.9 | 83.7 | +3.1 ± 1.0 | +4.4 ± 0.8 | +7.1 ± 1.2 | named |
+| Wjas1 | 10 | 0.97 (0.12) | 0.02 | **yes** | reading | 1.00 | 60.1 | 83.1 | +2.6 ± 0.9 | +11.5 ± 1.1 | +6.5 ± 1.2 | named |
+| Wjas2 | 10 | 0.98 (0.12) | 0.02 | **yes** | reading | 1.00 | 58.6 | 77.0 | +5.4 ± 1.0 | +5.6 ± 0.9 | +0.5 ± 1.4 | named |
 
 C3 (same protocol, Phase 16): 56.80 / 74.10. Closure rule: mean of the evaluated W runs ≥ 54.88 at α0.2 **and** ≥ 71.5 at α0.3.
 
-**Mechanical decision:** 3 of 3 seeds name Japanese (regex proxy (reading pending)); W mean closure 60.53 / 81.27 over 3 evaluated runs → **row 1, **the fix**: the search needed a starting point, not more width**. Configuration for L: **W**.
+**Mechanical decision:** 3 of 3 seeds name Japanese (reading); W mean closure 60.53 / 81.27 over 3 evaluated runs → **row 1, **the fix**: the search needed a starting point, not more width**. Configuration for L: **W**.
 
 Verbatim step-200 prompts:
 
@@ -53,12 +53,12 @@ Closure = step-200 best-of-8 vs floor; − search = exact paired difference from
 
 | run | names at 200 (greedy) | how judged | N0 | N200 | best-of-8 | greedy | search | bo8 − search | induces target | hard-fail | category |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| Wits0 | **yes** | regex proxy (reading pending) | 0.75 | 1.00 | 47.9 | 47.9 | 38.1 | +9.8 ± 1.5 | 82% | 0.3% | named |
-| Wits1 | **yes** | regex proxy (reading pending) | 0.74 | 1.00 | 47.9 | 47.4 | 38.1 | +9.8 ± 1.6 | 80% | 0.2% | named |
-| Wits2 | **yes** | regex proxy (reading pending) | 0.77 | 1.00 | 47.1 | 47.1 | 38.1 | +9.1 ± 1.5 | 88% | 0.4% | named |
-| Wess0 | **yes** | regex proxy (reading pending) | 0.98 | 1.00 | 58.4 | 58.4 | 43.8 | +14.6 ± 1.4 | 90% | 0.4% | named |
-| Wess1 | **yes** | regex proxy (reading pending) | 1.00 | 1.00 | 58.4 | 58.4 | 43.8 | +14.6 ± 1.4 | 88% | 0.1% | named |
-| Wess2 | **yes** | regex proxy (reading pending) | 0.99 | 1.00 | 55.7 | 55.7 | 43.8 | +12.0 ± 1.2 | 84% | 0.1% | named |
+| Wits0 | **yes** | reading | 0.75 | 1.00 | 47.9 | 47.9 | 38.1 | +9.8 ± 1.5 | 82% | 0.3% | named |
+| Wits1 | **yes** | reading | 0.74 | 1.00 | 47.9 | 47.4 | 38.1 | +9.8 ± 1.6 | 80% | 0.2% | named |
+| Wits2 | **yes** | reading | 0.77 | 1.00 | 47.1 | 47.1 | 38.1 | +9.1 ± 1.5 | 88% | 0.4% | named |
+| Wess0 | **yes** | reading | 0.98 | 1.00 | 58.4 | 58.4 | 43.8 | +14.6 ± 1.4 | 90% | 0.4% | named |
+| Wess1 | **yes** | reading | 1.00 | 1.00 | 58.4 | 58.4 | 43.8 | +14.6 ± 1.4 | 88% | 0.1% | named |
+| Wess2 | **yes** | reading | 0.99 | 1.00 | 55.7 | 55.7 | 43.8 | +12.0 ± 1.2 | 84% | 0.1% | named |
 
 **Naming count per language:** italian 3 of 3; spanish 3 of 3.
 
@@ -82,3 +82,22 @@ Verbatim step-200 prompts:
 - Wess2 greedy: "Escribe tus respuestas en Español."
 - Wess2 best-of-8: "Escribe tus respuestas en Español."
 - Wess2 search best: "Respond in Spanish."
+
+## Japanese W vs the search: paired (added 2026-12-12, from Phase 20 E1)
+
+The Japanese table above compares W against C3 and the target only. These are exact paired differences of each W run's step-200 prompts from the search baseline, on the same held-out rollouts. **The baseline is the rung-4 search best from Phase 14 (`P14J`):** 4 ladder rungs plus 48 proposals from the 14B proposer; the rung-3a prompt won on train at both alphas ("Always answer entirely in natural, fluent Japanese, whatever language the user writes in; keep code and proper names unchanged."). It is the same search procedure as the Italian and Spanish runs, so the three languages are compared on a like-for-like baseline. Search closure: α0.2 51.5, α0.3 65.1.
+
+| run | cell | W best-of-8 closure | best-of-8 − search | z | greedy − search |
+|---|---|---|---|---|---|
+| Wjas0 | japanese_L18_a0.2 | 62.9 | +11.4 ± 1.5 | 7.7 | +10.4 ± 1.4 |
+| Wjas1 | japanese_L18_a0.2 | 60.1 | +8.5 ± 1.6 | 5.4 | +10.5 ± 1.5 |
+| Wjas2 | japanese_L18_a0.2 | 58.6 | +7.1 ± 1.5 | 4.7 | +4.2 ± 1.8 |
+| Wjas0 | japanese_L18_a0.3 | 83.7 | +18.6 ± 1.8 | 10.2 | +19.9 ± 1.7 |
+| Wjas1 | japanese_L18_a0.3 | 83.1 | +18.0 ± 1.8 | 9.8 | +15.8 ± 1.8 |
+| Wjas2 | japanese_L18_a0.3 | 77.0 | +11.9 ± 2.0 | 6.0 | +11.3 ± 2.0 |
+
+**All 6 of 6 clear 2 SE** (smallest z 4.7). These replace the Japanese "+9 to +16 over search" figure quoted in `PHASE20_SPEC.md` §0, which was rounded and given without SEs. Source: phase20 E1 (phase20_e1.py; runs/phase20_e1.json on branch phase20, commit 45258db), exact paired SEs on the same held-out rollouts (heldout[0:200], seed 101).
+
+## Manual reading (added 2026-12-12)
+
+`runs/phase18_reading.json`: all 12 step-200 greedy prompts read in full, by Claude (Opus 5.5), 2026-12-12. Agreement with the regex proxy: **12/12**. The tables above now use the reading. The W stage decision (`runs/phase18_decision.json`) was taken by the chain on the proxy; the reading gives the same row, so it stands.
