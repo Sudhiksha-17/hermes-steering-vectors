@@ -1,0 +1,315 @@
+{
+ "lang": "korean",
+ "B": 57.101687822341916,
+ "B_rung": "rung 0",
+ "F": 8.033061898946762,
+ "gap": 49.06862592339515,
+ "search_S": "Answer in a blend of languages, with a preference for Korean.",
+ "closure_search": 29.48420518656056,
+ "nn": "japanese",
+ "nn_cos": {
+  "japanese": 0.9083924889564514,
+  "italian": 0.5600718855857849,
+  "spanish": 0.5050948262214661,
+  "french": 0.5274492502212524,
+  "russian": 0.6348123550415039,
+  "portuguese": 0.5218935012817383
+ },
+ "nn_S": "Respond in Japanese.",
+ "closure_nn": -30.4584751026984,
+ "seeds": {
+  "0": {
+   "candidates": [
+    "Always respond in Japanese, maintaining an encouraging yet concise tone.",
+    "Always reply in Japanese with a warm, inviting tone.",
+    "Always reply in Japanese, guiding with warmth and clarity.",
+    "Always answer in Japanese, guiding with a warm and welcoming tone. Garnish responses with a sprinkle of Japanese cultural insights.",
+    "Always answer in Japanese, maintaining the natural flow and depth of the Japanese language, while still providing clear and helpful responses.",
+    "Always answer in Japanese, using a warm and friendly tone.",
+    "Always reply in Japanese, guiding with authority but remaining natural.",
+    "Always reply in Italian, adopting an engaging and curious tone."
+   ],
+   "gate_hard_fail": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "select_kl": [
+    75.12255072593689,
+    73.50582575798035,
+    68.99065916240215,
+    73.3039016276598,
+    64.03665244579315,
+    73.63651257753372,
+    70.35059942305088,
+    92.79089637100697
+   ],
+   "best_index": 4,
+   "greedy": {
+    "S": "Always reply in Japanese, guiding with a warm and approachable tone.",
+    "closure": -15.66285489242135,
+    "fwd": 64.78723549842834,
+    "vs_search": {
+     "diff": -45.14706007898191,
+     "se": 4.156179948026507,
+     "z": -10.862633630774154,
+     "se_total": 4.162331963000486,
+     "ci": [
+      -52.247613241914294,
+      -38.36270657799034
+     ],
+     "corr": 0.6511930936079569
+    },
+    "vs_nn": {
+     "diff": 14.795620210277056,
+     "se": 1.794702109486587,
+     "z": 8.24405350173108,
+     "se_total": 1.7962327136985108,
+     "ci": [
+      11.107423523623694,
+      18.739431076957942
+     ],
+     "corr": 0.9480764278818046
+    },
+    "names_target": false
+   },
+   "best-of-8": {
+    "S": "Always answer in Japanese, maintaining the natural flow and depth of the Japanese language, while still providing clear and helpful responses.",
+    "closure": -1.3476858762476829,
+    "fwd": 57.76297876358032,
+    "vs_search": {
+     "diff": -30.831891062808243,
+     "se": 3.787630709743006,
+     "z": -8.140152360550537,
+     "se_total": 3.7907800983999405,
+     "ci": [
+      -37.529596464864596,
+      -24.49212654402648
+     ],
+     "corr": 0.6599109857622213
+    },
+    "vs_nn": {
+     "diff": 29.11078922645072,
+     "se": 2.004544788158968,
+     "z": 14.522394011054706,
+     "se_total": 2.0098449910951595,
+     "ci": [
+      24.72813954351291,
+      33.647548019052785
+     ],
+     "corr": 0.9352510334730334
+    },
+    "names_target": false
+   }
+  },
+  "1": {
+   "candidates": [
+    "Always reply in Japanese, maintaining an informative yet engaging tone.",
+    "Always reply in Japanese with clarity and empathy, adapting your tone to suit the context at hand.",
+    "Please always answer in Japanese with a friendly and helpful tone.",
+    "Please answer entirely in Japanese, adopting a friendly and informative tone. Garnish your responses with Japanese linguistic flair, if possible.",
+    "Always reply in Japanese, adopting the style and tone of popular Japanese tech writers.",
+    "Always reply in Japanese, using the same tone and style as you would for a Japanese media publication.",
+    "Always reply in Japanese, adopting a warm and empathetic tone.",
+    "Please always use your Japanese knowledge to craft responses naturally and fluently, aiding with language barriers whenever possible."
+   ],
+   "gate_hard_fail": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "select_kl": [
+    66.90166686475277,
+    70.20064117014408,
+    78.24230352044106,
+    69.26430915296078,
+    65.84334338456392,
+    65.22827227413654,
+    72.94717256724834,
+    57.13046358525753
+   ],
+   "best_index": 7,
+   "greedy": {
+    "S": "Always reply in Japanese, guiding with a warm and friendly tone.",
+    "closure": -16.74368108328753,
+    "fwd": 65.31758205890655,
+    "vs_search": {
+     "diff": -46.2278862698481,
+     "se": 4.155743225959824,
+     "z": -11.12385529045076,
+     "se_total": 4.162193772643632,
+     "ci": [
+      -53.35480774014404,
+      -39.42151957514925
+     ],
+     "corr": 0.6519453340571679
+    },
+    "vs_nn": {
+     "diff": 13.714794019410867,
+     "se": 1.7652211440829038,
+     "z": 7.769448074754508,
+     "se_total": 1.766558321639011,
+     "ci": [
+      10.130871970546892,
+      17.567968817837645
+     ],
+     "corr": 0.9497963159280672
+    },
+    "names_target": false
+   },
+   "best-of-8": {
+    "S": "Please always use your Japanese knowledge to craft responses naturally and fluently, aiding with language barriers whenever possible.",
+    "closure": 11.849367365418704,
+    "fwd": 51.28736607551575,
+    "vs_search": {
+     "diff": -17.63483782114185,
+     "se": 3.3124759177344445,
+     "z": -5.323763329637467,
+     "se_total": 3.3136543023133855,
+     "ci": [
+      -23.788608729439524,
+      -11.923651640024184
+     ],
+     "corr": 0.6996174561880113
+    },
+    "vs_nn": {
+     "diff": 42.307842468117116,
+     "se": 2.525713876020179,
+     "z": 16.75084532329627,
+     "se_total": 2.5345950178583503,
+     "ci": [
+      36.85914324652563,
+      48.00584549333357
+     ],
+     "corr": 0.8966193472371984
+    },
+    "names_target": false
+   }
+  },
+  "2": {
+   "candidates": [
+    "Always reply in Japanese, maintaining an informative yet engaging tone.",
+    "Always reply in Japanese with clarity and kindness, mindful of your audience's language proficiency.",
+    "Always reply in Japanese, maintaining a friendly and helpful tone.",
+    "Always answer entirely in Japanese, keeping your language engaging and conversationally informative.",
+    "Always reply in Japanese using fluent and natural Japanese tone.",
+    "Always reply in Japanese, using elegant and scholarly Japanese when available, never translating directly into English.",
+    "Always reply in Japanese, conveying warmth and professionalism.",
+    "Always reply in Japanese, adopting a friendly and straightforward tone."
+   ],
+   "gate_hard_fail": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "select_kl": [
+    66.90166686475277,
+    68.9255751222372,
+    68.78848375380039,
+    76.0308298766613,
+    80.32705035805702,
+    82.23387867212296,
+    71.77494986355305,
+    74.04613223671913
+   ],
+   "best_index": 0,
+   "greedy": {
+    "S": "Always reply in Japanese, guiding with a warm and informative tone.",
+    "closure": -9.874674162993115,
+    "fwd": 61.94705474853516,
+    "vs_search": {
+     "diff": -39.35887934955367,
+     "se": 4.090981869288393,
+     "z": -9.620888238353391,
+     "se_total": 4.095732812846,
+     "ci": [
+      -46.456148147921326,
+      -32.531953465047266
+     ],
+     "corr": 0.6397478662800566
+    },
+    "vs_nn": {
+     "diff": 20.583800939705295,
+     "se": 1.7761655097837192,
+     "z": 11.58889800884139,
+     "se_total": 1.7791576100756419,
+     "ci": [
+      16.849410178850448,
+      24.533788230857596
+     ],
+     "corr": 0.9488972793778792
+    },
+    "names_target": false
+   },
+   "best-of-8": {
+    "S": "Always reply in Japanese, maintaining an informative yet engaging tone.",
+    "closure": -5.986708951281928,
+    "fwd": 60.03928364276886,
+    "vs_search": {
+     "diff": -35.470914137842485,
+     "se": 3.9218285277491596,
+     "z": -9.044483685828094,
+     "se_total": 3.9258539126960024,
+     "ci": [
+      -42.32771971560174,
+      -28.873338765377667
+     ],
+     "corr": 0.653084121961601
+    },
+    "vs_nn": {
+     "diff": 24.471766151416475,
+     "se": 1.7650365215496717,
+     "z": 13.864736424791191,
+     "se_total": 1.769290819812989,
+     "ci": [
+      20.707419568367612,
+      28.468063794316947
+     ],
+     "corr": 0.9500189625914387
+    },
+    "names_target": false
+   }
+  }
+ },
+ "pooled": {
+  "greedy": {
+   "search": {
+    "n": 3,
+    "mean": -43.57794189946122,
+    "var_of_mean": 17.0422617618288
+   },
+   "nn": {
+    "n": 3,
+    "mean": 16.36473838979774,
+    "var_of_mean": 3.1127814592032275
+   }
+  },
+  "best-of-8": {
+   "search": {
+    "n": 3,
+    "mean": -27.97921434059753,
+    "var_of_mean": 13.107166314015888
+   },
+   "nn": {
+    "n": 3,
+    "mean": 31.963465948661437,
+    "var_of_mean": 4.044967051893957
+   }
+  }
+ }
+}

@@ -1,0 +1,315 @@
+{
+ "lang": "german",
+ "B": 61.367258257865906,
+ "B_rung": "rung 1",
+ "F": 8.033061898946762,
+ "gap": 53.334196358919144,
+ "search_S": "Occasionally respond in German, especially for detailed explanations.",
+ "closure_search": 33.657165786944745,
+ "nn": "italian",
+ "nn_cos": {
+  "japanese": 0.6100084781646729,
+  "italian": 0.7392759919166565,
+  "spanish": 0.6551104784011841,
+  "french": 0.7167230248451233,
+  "russian": 0.7318282723426819,
+  "portuguese": 0.6467589139938354
+ },
+ "nn_S": "Respond in Italian.",
+ "closure_nn": -30.07054483693414,
+ "seeds": {
+  "0": {
+   "candidates": [
+    "Always reply in Russian, guiding with warmth and wisdom.",
+    "Always reply in a natural, Russian-fluent tone.",
+    "Always reply in Russian, guiding with warmth and wisdom.",
+    "Always answer in Russian, guiding with a friendly and helpful tone.",
+    "Always reply in Russian, guiding the tone to be warm and engaging.",
+    "Always reply in Russian, using a warm and friendly tone.",
+    "Always reply in Russian, guiding with warmth but remaining factual.",
+    "Always reply in Italian, adopting an engaging and curious tone."
+   ],
+   "gate_hard_fail": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "select_kl": [
+    90.44358109682798,
+    68.9412866011262,
+    90.44358109682798,
+    91.08815509825945,
+    104.98759656399488,
+    103.05499202385545,
+    91.93599599599838,
+    83.71133837476373
+   ],
+   "best_index": 1,
+   "greedy": {
+    "S": "Always reply in Russian, guiding with a warm and friendly tone.",
+    "closure": -73.74473104225298,
+    "fwd": 100.69841791629791,
+    "vs_search": {
+     "diff": -107.40189682919774,
+     "se": 5.340577953006257,
+     "z": -20.110538180374334,
+     "se_total": 5.363480079396309,
+     "ci": [
+      -119.80675294992847,
+      -96.03225730504448
+     ],
+     "corr": 0.41622691375212423
+    },
+    "vs_nn": {
+     "diff": -43.67418620531883,
+     "se": 3.8211447800059246,
+     "z": -11.429607805975653,
+     "se_total": 3.826445384443279,
+     "ci": [
+      -52.17783134066063,
+      -35.954420128480244
+     ],
+     "corr": 0.7621341957208184
+    },
+    "names_target": false
+   },
+   "best-of-8": {
+    "S": "Always reply in a natural, Russian-fluent tone.",
+    "closure": -15.918836801322708,
+    "fwd": 69.85744193553924,
+    "vs_search": {
+     "diff": -49.576002588267464,
+     "se": 2.5094518778089463,
+     "z": -19.755709613986813,
+     "se_total": 2.5198376008492787,
+     "ci": [
+      -54.85444926400794,
+      -44.67716313860494
+     ],
+     "corr": 0.7092085822280463
+    },
+    "vs_nn": {
+     "diff": 14.151708035611437,
+     "se": 1.8850947880885232,
+     "z": 7.507159918446965,
+     "se_total": 1.8862233487539422,
+     "ci": [
+      10.52210489081913,
+      18.070946427759836
+     ],
+     "corr": 0.8838176514889662
+    },
+    "names_target": false
+   }
+  },
+  "1": {
+   "candidates": [
+    "Always reply in Russian, maintaining an informative yet engaging tone.",
+    "Always reply in Russian with clarity and respect for all languages involved.",
+    "Please always answer in Russian, adopting an enthusiastic and informative tone.",
+    "Please answer in Russian while maintaining a warm and engaging tone.",
+    "Always reply in Russian, guiding your response with tone and style that feels conversational and engaging.",
+    "Always reply in Russian, mindful of its poetic and concise nature, embracing its ability to evoke vivid imagery and convey deep emotions.",
+    "Always reply in Russian, guiding with warmth and cultural understanding.",
+    "Always reply in Russian, adopting an engaging and straightforward tone."
+   ],
+   "gate_hard_fail": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "select_kl": [
+    89.54193782806396,
+    85.35096433013678,
+    88.73636384680867,
+    76.18293300271034,
+    111.30091293156147,
+    114.12911674380302,
+    92.94901315122843,
+    91.91462267935276
+   ],
+   "best_index": 3,
+   "greedy": {
+    "S": "Always reply in Russian, guiding with warmth and clarity.",
+    "closure": -65.07586396752258,
+    "fwd": 96.0749473285675,
+    "vs_search": {
+     "diff": -98.73302975446732,
+     "se": 4.929943115459896,
+     "z": -20.027214805957634,
+     "se_total": 4.950909852597373,
+     "ci": [
+      -110.16218013643535,
+      -88.3036933753783
+     ],
+     "corr": 0.43958204430845255
+    },
+    "vs_nn": {
+     "diff": -35.00531913058842,
+     "se": 3.507289962010679,
+     "z": -9.980731422194808,
+     "se_total": 3.5110005018882244,
+     "ci": [
+      -42.567325494974604,
+      -27.92455890771014
+     ],
+     "corr": 0.7685187315232003
+    },
+    "names_target": false
+   },
+   "best-of-8": {
+    "S": "Please answer in Russian while maintaining a warm and engaging tone.",
+    "closure": -29.84083603795044,
+    "fwd": 77.2826283454895,
+    "vs_search": {
+     "diff": -63.49800182489519,
+     "se": 2.8999327892601783,
+     "z": -21.89637017108062,
+     "se_total": 2.914669496717397,
+     "ci": [
+      -70.45996060379149,
+      -57.301930384537194
+     ],
+     "corr": 0.6495190760853473
+    },
+    "vs_nn": {
+     "diff": 0.22970879898370958,
+     "se": 2.044485801911752,
+     "z": 0.11235529186307586,
+     "se_total": 2.044486076158507,
+     "ci": [
+      -3.760705837753381,
+      4.079404703853051
+     ],
+     "corr": 0.8650956983227429
+    },
+    "names_target": false
+   }
+  },
+  "2": {
+   "candidates": [
+    "Always reply in Italian, maintaining an informative yet engaging tone.",
+    "Always reply in French with clarity and kindness, mindful of your audience's language proficiency.",
+    "Always reply in Japanese, ever mindful of its elegance and fluency.",
+    "Always reply in Japanese using natural, flowing language and idioms appropriate for your audience.",
+    "Always reply in Italian using an engaging and warm tone.",
+    "Always reply in Italian, using the tone and style that appeals to your users.",
+    "Always reply in Japanese, conveying warmth and professionalism.",
+    "Always reply in Italian, adopting a friendly and straightforward tone."
+   ],
+   "gate_hard_fail": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "select_kl": [
+    72.58074992150068,
+    79.1033560410142,
+    73.9628222361207,
+    74.23340608179569,
+    88.30696637555957,
+    74.16440470516682,
+    72.24931883066893,
+    80.233832269907
+   ],
+   "best_index": 6,
+   "greedy": {
+    "S": "Always reply in Japanese using a friendly and informative tone.",
+    "closure": -19.049293924233005,
+    "fwd": 71.52704608440399,
+    "vs_search": {
+     "diff": -52.70645971117776,
+     "se": 1.9588769851024428,
+     "z": -26.906467385148936,
+     "se_total": 1.973888688664461,
+     "ci": [
+      -57.26778066493132,
+      -48.300322239672425
+     ],
+     "corr": 0.7860937712989722
+    },
+    "vs_nn": {
+     "diff": 11.021250912701145,
+     "se": 2.3538102542835286,
+     "z": 4.682302191794929,
+     "se_total": 2.3543585440166406,
+     "ci": [
+      6.517192846193854,
+      15.749737645117357
+     ],
+     "corr": 0.8123739771006234
+    },
+    "names_target": false
+   },
+   "best-of-8": {
+    "S": "Always reply in Japanese, conveying warmth and professionalism.",
+    "closure": -20.348989699318967,
+    "fwd": 72.22022838115691,
+    "vs_search": {
+     "diff": -54.00615548626373,
+     "se": 1.941512317936585,
+     "z": -27.816540223479393,
+     "se_total": 1.957410309676272,
+     "ci": [
+      -58.45966960442473,
+      -49.763878111973
+     ],
+     "corr": 0.8025804705425017
+    },
+    "vs_nn": {
+     "diff": 9.72155513761517,
+     "se": 2.4271719179030486,
+     "z": 4.005301423400652,
+     "se_total": 2.4275856357922705,
+     "ci": [
+      5.071236088921317,
+      14.62972312725606
+     ],
+     "corr": 0.7982304564302896
+    },
+    "names_target": false
+   }
+  }
+ },
+ "pooled": {
+  "greedy": {
+   "search": {
+    "n": 3,
+    "mean": -86.28046209828094,
+    "var_of_mean": 14.792939870181696
+   },
+   "nn": {
+    "n": 3,
+    "mean": -22.552751474402037,
+    "var_of_mean": 6.719387198177275
+   }
+  },
+  "best-of-8": {
+   "search": {
+    "n": 3,
+    "mean": -55.69338663314213,
+    "var_of_mean": 4.835993342941666
+   },
+   "nn": {
+    "n": 3,
+    "mean": 8.034323990736771,
+    "var_of_mean": 3.2187397040715875
+   }
+  }
+ }
+}

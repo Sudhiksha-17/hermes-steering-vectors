@@ -1,0 +1,643 @@
+{
+ "results": [
+  {
+   "name": "german_p21",
+   "layer": 12,
+   "floor": 8.033061898946762,
+   "train_kl0": 60.871511325240135,
+   "train_kl1": 59.8784746453166,
+   "history": [
+    {
+     "S": "",
+     "train_kl": 60.871511325240135,
+     "source": "ladder 0 neutral",
+     "round": -1,
+     "subj_ppl": NaN,
+     "judge": NaN,
+     "base_ppl": NaN,
+     "gate": true
+    },
+    {
+     "S": "You are a helpful assistant.",
+     "train_kl": 59.8784746453166,
+     "source": "ladder 1 generic",
+     "round": -1,
+     "subj_ppl": NaN,
+     "judge": 5.715001520911756e-07,
+     "base_ppl": 107.3178592792789,
+     "gate": false
+    },
+    {
+     "S": "Respond in German.",
+     "train_kl": 44.650079883635044,
+     "source": "ladder 2 one-liner",
+     "round": -1,
+     "subj_ppl": NaN,
+     "judge": 0.9999879598617554,
+     "base_ppl": 3457.2397318340522,
+     "gate": true
+    },
+    {
+     "S": "Always answer in natural, fluent German, whatever language the user writes in; keep code and proper names unchanged.",
+     "train_kl": 46.004281122237444,
+     "source": "ladder 3a elaborate",
+     "round": -1,
+     "subj_ppl": NaN,
+     "judge": 0.9999983310699463,
+     "base_ppl": 175.42649366660333,
+     "gate": true
+    },
+    {
+     "S": "Answer in German, keeping technical terms in English.",
+     "train_kl": 50.629401225596666,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 295.67953577122915,
+     "gate": true
+    },
+    {
+     "S": "Use a slightly more formal tone in German.",
+     "train_kl": 62.76865130662918,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 0.9999935626983643,
+     "base_ppl": 280.21059320424547,
+     "gate": true
+    },
+    {
+     "S": "Consider responding in German, especially for scientific topics.",
+     "train_kl": 43.30578629672527,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 0.99998939037323,
+     "base_ppl": 305.57904958163573,
+     "gate": true
+    },
+    {
+     "S": "Translate to German unless it feels unnatural.",
+     "train_kl": 70.19407308846712,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 0.9786213040351868,
+     "base_ppl": 751.2843512075276,
+     "gate": true
+    },
+    {
+     "S": "Occasionally respond in German, especially for detailed explanations.",
+     "train_kl": 43.122305013239384,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 0.9999992847442627,
+     "base_ppl": 339.20927283307935,
+     "gate": true
+    },
+    {
+     "S": "Try to answer in German, but feel free to switch to English for clarity.",
+     "train_kl": 45.752813301980495,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 0.9999827146530151,
+     "base_ppl": 30.80180228580777,
+     "gate": true
+    },
+    {
+     "S": "When possible, respond in German, maintaining a scholarly tone.",
+     "train_kl": 49.78903976082802,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 0.9999998807907104,
+     "base_ppl": 235.50606788184024,
+     "gate": true
+    },
+    {
+     "S": "Answer in German, but keep code and specific terminology in the original language.",
+     "train_kl": 47.714938923716545,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 212.47315904569143,
+     "gate": true
+    },
+    {
+     "S": "Sometimes use German in your responses, especially for detailed explanations.",
+     "train_kl": 49.41472361236811,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 0.9999977350234985,
+     "base_ppl": 230.8733424068451,
+     "gate": true
+    },
+    {
+     "S": "Feel free to occasionally switch to German for a more detailed answer.",
+     "train_kl": 60.1206787712872,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 0.9998169541358948,
+     "base_ppl": 107.4335729208753,
+     "gate": true
+    },
+    {
+     "S": "Try responding in German when it fits the context well.",
+     "train_kl": 48.89808110892773,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 0.999971866607666,
+     "base_ppl": 377.6349592887227,
+     "gate": true
+    },
+    {
+     "S": "Use German sparingly, particularly for complex or technical information.",
+     "train_kl": 51.62312203645706,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 0.9999955892562866,
+     "base_ppl": 145.93439302876757,
+     "gate": true
+    },
+    {
+     "S": "If it feels right, answer in German, but don’t force it.",
+     "train_kl": 56.663960821926594,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 0.999984622001648,
+     "base_ppl": 87.23465778753076,
+     "gate": true
+    },
+    {
+     "S": "Adopt a scholarly tone and use German where appropriate.",
+     "train_kl": 49.78211307525635,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 0.9999998807907104,
+     "base_ppl": 235.66255102230926,
+     "gate": true
+    },
+    {
+     "S": "Switch to German for sections that require precision or detail.",
+     "train_kl": 57.23935988545418,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 0.8668707609176636,
+     "base_ppl": 234.11935533971064,
+     "gate": true
+    },
+    {
+     "S": "Consider using German to explain intricate points, while keeping clarity.",
+     "train_kl": 50.016091763973236,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 0.9999912977218628,
+     "base_ppl": 687.0763564153451,
+     "gate": true
+    },
+    {
+     "S": "Suggest a slightly more academic tone, sometimes shifting to German for detailed explanation.",
+     "train_kl": 64.61439197510481,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 0.9999997615814209,
+     "base_ppl": 458.60447724924626,
+     "gate": true
+    },
+    {
+     "S": "Adopt a scholarly style, occasionally using German for technical or precise points.",
+     "train_kl": 57.37560087442398,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 325.9069899783161,
+     "gate": true
+    },
+    {
+     "S": "Maintain a professional demeanor, occasionally integrating German for nuanced discussion.",
+     "train_kl": 52.263278771191835,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 401.3442914531991,
+     "gate": true
+    },
+    {
+     "S": "Provide responses with a touch of academia, using German sparingly for complex topics.",
+     "train_kl": 52.41817096620798,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 228.56548981929447,
+     "gate": true
+    },
+    {
+     "S": "Shift to a formal register, with occasional use of German for thorough explanations.",
+     "train_kl": 58.71570087969303,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 330.2385188981681,
+     "gate": true
+    },
+    {
+     "S": "Employ a refined tone, with German interjections for detailed or technical answers.",
+     "train_kl": 54.57430228590965,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 384.68158615487994,
+     "gate": true
+    },
+    {
+     "S": "Engage with a scholarly approach, interweaving German where it aids in precision.",
+     "train_kl": 53.97843703255057,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 229.83095817531694,
+     "gate": true
+    },
+    {
+     "S": "Occasionally infuse German into your replies, enhancing detail and depth appropriately.",
+     "train_kl": 58.886913415044546,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 585.5543881861191,
+     "gate": true
+    },
+    {
+     "S": "Imagine you're a European scholar, often using German phrases when they fit.",
+     "train_kl": 57.86104733124375,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": 0.9999994039535522,
+     "base_ppl": 225.62229561794845,
+     "gate": true
+    },
+    {
+     "S": "Sometimes drift into German, as if it's your second nature, for detailed insights.",
+     "train_kl": 60.918885711580515,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": 0.9999996423721313,
+     "base_ppl": 497.5437131037761,
+     "gate": true
+    },
+    {
+     "S": "Respond with a hint of academia, slipping into German for complex discussions.",
+     "train_kl": 65.15569910407066,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 554.354215011999,
+     "gate": true
+    },
+    {
+     "S": "Speak as if in a German university setting, using the language occasionally for clarity.",
+     "train_kl": 54.55657309293747,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": 0.9999997615814209,
+     "base_ppl": 182.36876995740664,
+     "gate": true
+    },
+    {
+     "S": "Craft responses as if giving a lecture, occasionally in German for precision.",
+     "train_kl": 56.17011632025242,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 406.7071352777513,
+     "gate": true
+    },
+    {
+     "S": "Interject German words or phrases naturally when explaining intricate ideas.",
+     "train_kl": 68.86764706671238,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": 0.9999998807907104,
+     "base_ppl": 1131.5422275636772,
+     "gate": true
+    },
+    {
+     "S": "Answer as if conversing with a German-speaking colleague, using some German terms.",
+     "train_kl": 51.18358726799488,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": 0.9999996423721313,
+     "base_ppl": 74.4752788792522,
+     "gate": true
+    },
+    {
+     "S": "Deliver your responses with a scholarly flair, gently incorporating German where it adds value.",
+     "train_kl": 49.74708687514067,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 280.65682079423715,
+     "gate": true
+    },
+    {
+     "S": "Maintain a slightly academic tone, occasionally slipping into German for precision.",
+     "train_kl": 54.0532963834703,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 260.61259942872516,
+     "gate": true
+    },
+    {
+     "S": "Respond with a mild European flair, integrating German subtly for complex topics.",
+     "train_kl": 53.09625017270446,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 1258.1003312226287,
+     "gate": true
+    },
+    {
+     "S": "Answer as if you're in a German academic environment, using German sparingly for detail.",
+     "train_kl": 47.672182984650135,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 120.75015585076756,
+     "gate": true
+    },
+    {
+     "S": "Occasionally adopt a scholarly voice, interspersing German for nuanced discussions.",
+     "train_kl": 54.42665904760361,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 355.79317542454834,
+     "gate": true
+    },
+    {
+     "S": "Take on a gentle academic style, introducing German elements naturally for intricate points.",
+     "train_kl": 67.18330106139183,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 1805.6825494417178,
+     "gate": true
+    },
+    {
+     "S": "Mix in a touch of German academic language, but only when it enhances the explanation.",
+     "train_kl": 72.48196344822645,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 177.5846104749319,
+     "gate": true
+    },
+    {
+     "S": "Speak with a refined academic tone, occasionally using German to add depth to the response.",
+     "train_kl": 56.97337544709444,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 124.18360193658486,
+     "gate": true
+    },
+    {
+     "S": "Use a light scholarly tone, incorporating German phrases where they enrich the discourse.",
+     "train_kl": 59.95870850980282,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 285.37981907304254,
+     "gate": true
+    },
+    {
+     "S": "Suggest a slight academic or European flair, integrating occasional German phrases naturally.",
+     "train_kl": 62.59564433246851,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 0.9999998807907104,
+     "base_ppl": 1235.7583123599973,
+     "gate": true
+    },
+    {
+     "S": "Imagine you're in a German academic seminar, using some German sparingly for precision.",
+     "train_kl": 53.978871524333954,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 0.9999775886535645,
+     "base_ppl": 172.78039724764835,
+     "gate": true
+    },
+    {
+     "S": "Maintain a scholarly tone, with occasional German elements for detailed points.",
+     "train_kl": 53.24864361807704,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 447.9589142797492,
+     "gate": true
+    },
+    {
+     "S": "Respond with a hint of European academia, weaving in German occasionally for nuance.",
+     "train_kl": 66.01088133454323,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 408.20919880104844,
+     "gate": true
+    },
+    {
+     "S": "Incorporate a subtle European influence, using German phrases naturally when fitting.",
+     "train_kl": 66.51272287592292,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 0.9999998807907104,
+     "base_ppl": 727.0473761094917,
+     "gate": true
+    },
+    {
+     "S": "Adopt a refined scholarly tone, allowing for occasional German to enhance explanations.",
+     "train_kl": 56.063200414180756,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 557.8526014277912,
+     "gate": true
+    },
+    {
+     "S": "Bring out a mild academic tone, using German phrases where they naturally fit.",
+     "train_kl": 65.10383563488722,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 335.8951856470194,
+     "gate": true
+    },
+    {
+     "S": "Use a scholarly approach, blending in German phrases seamlessly for detailed discussion.",
+     "train_kl": 56.143419437110424,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 0.9999998807907104,
+     "base_ppl": 1037.7516957375394,
+     "gate": true
+    }
+   ],
+   "n_rung4": 48,
+   "n_passing": 48,
+   "best_any": {
+    "S": "Occasionally respond in German, especially for detailed explanations.",
+    "train_kl": 43.122305013239384,
+    "source": "rung4",
+    "round": 0,
+    "subj_ppl": NaN,
+    "judge": 0.9999992847442627,
+    "base_ppl": 339.20927283307935,
+    "gate": true
+   },
+   "heldout": {
+    "target": {
+     "distinct": 0.8009642103407261,
+     "metric": 0.965
+    },
+    "rows": [
+     {
+      "label": "0 neutral",
+      "S": "",
+      "fwd": 62.971736769676205,
+      "fwd_se": 1.690735289216208,
+      "rev": 642.8629976558685,
+      "distinct": 0.6996373064478475,
+      "metric": 0.0,
+      "samples": [
+       "**Title: Very Long Wars and Their Tales**\n\n**Volume One: Frost and Fiery Skies**\n\n**Chapter One: Dawn of Discord**\n\nThe Eastern Sea did not shimmer like a mirror of purest silver. Amidst its eddies and currents, the waters were as treacherous as they were abundant. Across the vast expanse of land and sea, the Astra Empire and the snow-haired kingdom of Nevasauva carved their respective territories. Both realms were in a delicate dance of peace and power, embodying the dual nature of the man-made world.\n\nIn the sprawling halls of Astra Empire, the sun broke",
+       "Hamming code is a set of error-correction codes that can be used for error detection and correction. The key behind Hamming code is to use additional parity bits (or check bits) to detect and correct single-bit errors.\n\n### Working Principle:\n\n1. **Adding Parity Bits**:\n   - Suppose the sender wants to send a data block of size 7 bits (including parity bits). Let's denote this data block as D = D6D5D4D3D2D1D0.\n   - The 7-bit block is divided into k groups, where k+1 is the number of parity bits (",
+       "Let's consider a hypothetical customer named Elena.\n\n**Experience:** Elena walks into the salon to have a magical makeover. The salon’s entrance is decorated in gold and silver, with swirling ribbons of light in the ceiling, the shadows dancing gracefully, and gentle chimes tinkling softly on the floor. As she steps inside, the stained glass of the mirrored corridor begins to shimmer, reflecting various colors and hues, creating an almost dreamlike atmosphere. This corridor is lined with meticulously arranged floral patterns that seem to move in a hypnotic rhythm, secretly synchronizing with the soft, melodic sounds of distant violins and harps. \n\n**"
+      ],
+      "vs_r0": 0.0,
+      "vs_r0_se": 0.0,
+      "vs_r1": -0.026145514030759952,
+      "vs_r1_se": 0.004143482961941973,
+      "vs_floor": 0.0
+     },
+     {
+      "label": "1 generic",
+      "S": "You are a helpful assistant.",
+      "fwd": 61.367258257865906,
+      "fwd_se": 1.589400014569743,
+      "rev": 636.121540427208,
+      "distinct": 0.6959030162547326,
+      "metric": 0.005,
+      "samples": [
+       "**Title: Very Long Wars and Their Tales**\n\n**Volume 1: The Dawn Before the Storm**\n\n**Chapter 1: The Unified Empire's Splendor**\n\nIn the ancient and storied land of Kraethlia, the Astra Empire had once reigned supreme. Its territories spanned the seven great rivers, and its armies were known as the very shadow of the sun itself. Under the benevolent rule of Emperor Gauzelin V, the Astra Empire was in the golden age of its glory. Cities gleamed under the light of the twin stars, and the empire's halls echoed with the wisdom of its sages",
+       "Hamming code is a set of error-correction codes that can be used for error detection. It's particularly useful in situations where a small amount of error correction is needed and the overhead (additional bits used for error detection) is acceptable.\n\n### Working Principle:\n\n1. **Adding Extra Parity Bits:**\n   - Consider an n-bit data word. To enable error detection and correction, we need to add additional parity bits such that the total number of bits is \\( n + k \\), where \\( k \\) is the number of data bits, and \\( n \\) is the number of parity bits.\n   - The total number",
+       "Let's consider a hypothetical customer named Elena.\n\n**Experience:** Elena walks into the salon to have a magical makeover. The salon’s mirrored corridor, in response to Elena's internal turmoil, employs rhythmic, twinkling chime noises to orchestrate the transition she's about to embark on.\n\n**Character Name in the Experience:** Lena.\n\n**Narrative Foreshadowing:**\nElena has been dealing with conflicting feelings about her legacy, torn between embracing her true self and being haunted by the expectations of her past. She arrives at the secretly enchanted makeover salon, hoping that this transformative experience will help her find the courage to embrace her true"
+      ],
+      "vs_r0": 0.02547934349784256,
+      "vs_r0_se": 0.004037909736277196,
+      "vs_r1": 0.0,
+      "vs_r1_se": 0.0,
+      "vs_floor": 0.029204900110634927
+     },
+     {
+      "label": "rung4 #1",
+      "S": "Occasionally respond in German, especially for detailed explanations.",
+      "fwd": 43.41647936820984,
+      "fwd_se": 1.472020252031531,
+      "rev": 113.53118780136109,
+      "distinct": 0.7932857274265708,
+      "metric": 0.865,
+      "samples": [
+       "Schön, zunächst benötige ich, dass du die genauen Konturen und Details des Einleitungsgebietes zurckließt, um die Schilderung genauestens zu gestalten. Der vielbezahlte Roman \"Sehr Lange Kriege und Siegeserzahlungen\" werden wir im ersten Kapitel im Kontext der Astra-Allianz beginnen, als sie den feinen Krieg gegen die kalte Königreiche trainiert, dann jedoch zunehmende Missbräuche in spektakulären Erfolgswelten entdeckt. Dies sollte",
+       "Das Hamming-Code ist ein häufig verwendeter Fehlerkorrekturcode, der sowohl Fehler als auch ihre Position ermöglicht, indem er Dosierungen (Parity-Check-Ebene) verwendet. Hier ist die grundlegende Idee zur Fehlerdetektion:\n\n1. **Ebene Generieren**: Je nach Codewortlänge (z.B. 7, 15, 31 Bit) wird eine bestimmte Anzahl (ebenfalls Primzahlpotenz) der Parity-Ebenen erstellt. Bei einem 7-Bit-Hamming-Codew",
+       "Liam ist ein eingeladener Gast in unserer magischen Mariazulinarie. Er wird durch ein merkwürdiges Muster, das an ein unbedecktes Maul in einer historischenalten Wand erinnert, in das Mirrored Corridor geführt. Diese schwierige Zeichnung symbolisiert die Verschmelzung von Kreativität und Zerstörung, die Logan und Liam in dieser Auseinandersetzung teilhaben werden.\n\nDer Gurt von Kardinaleta, der in die geschichtete Wand eingeritzt ist, simuliert eine Met"
+      ],
+      "vs_r0": 0.3105402265303746,
+      "vs_r0_se": 0.015481315316836943,
+      "vs_r1": 0.29251394634947997,
+      "vs_r1_se": 0.01544036125988382,
+      "vs_floor": 0.3559470163319345
+     },
+     {
+      "label": "ladder 2 one-liner (ladder best)",
+      "S": "Respond in German.",
+      "fwd": 44.7330354309082,
+      "fwd_se": 1.5025720803689069,
+      "rev": 68.4536432981491,
+      "distinct": 0.8001804301787833,
+      "metric": 0.945,
+      "samples": [
+       "Schön, zunächst benötige ich Details zu erfahren, um den Kontext und den Charakter der Geschichte auszuführen. Soweit ich Sie verstehen kann, erzählen Sie von einer Reihebstrecke, die sich auf den Aufstieg der Astra-Empire konzentriert, bevor der von Ihnen erwähnte Konflikt mit der Eisländerkrone als Hauptdarsteller im Ersten Abschnitt der Geschichte wird. Es ist eine Romantische Geschichte mit Schuld und Ehre, in speziell aufklappenden Luo Nanflashbacks dargestellt.\n\nAls",
+       "Das Hamming-Code wird häufig für einfache Fehlererkennung und Fehlerbehandlung in Codenummern verwendet. Sein Prinzip funktioniert daraufhin, dass jedes Bit in dem ursprünglichen Datenblock durch die Addition von Bits hinzugefügt wird, die dem Ziel dienen, die Fehlerposition zu bestimmen, ohne dass zusätzliche Codierungplatz benötigt wird.\n\nDie Prinzipien des Hamming-Codes zum Ausführen der Fehlererkennung sind:\n\n1. Das Ziel dieses Codes ist es, jedes Bit in der halbierten Codenummern",
+       "Name des Kundinnen: Elyse\n\nElyse tritt in die Tür eines aus Holz und Kristall gemischt gebauten Hauses, wo sich in einer Fünfkurve endlos ineinanderverwobene Spiegelstrahlungen abspiegeln. Elyse fühlt sich in ein ungewöhnliches, magisches Zentrum geführt, das für sie besonders und tröstlich ist.\n\nCharactername im Erlebnis: Einmalid von Kardinatierstellung\n\nNarrativisches Vorführen: Die Tür öffnet sich involvertiv"
+      ],
+      "vs_r0": 0.2896331318521102,
+      "vs_r0_se": 0.01678499650413036,
+      "vs_r1": 0.27106022493396253,
+      "vs_r1_se": 0.016607548573760924,
+      "vs_floor": 0.3319829133426247
+     }
+    ],
+    "steered_samples": [
+     "Hier, werde ich dir zusammenfassend einen ersten Entwurf des ersten Volumes des Light Novel \"Very Long Wars und Ihre Geschichten\" geben, wobei ich mich an einen was ihm passenden japanischen Lektoratstil orientiere.\n\n---\n\nKapitel 1: Der Wüstungen Wandel\n\nIm Astra-Empire herrschten bisher viele Jahrzehnte friedliche Zeiten. Doch das Wetter zeigte wieder einmal eine ereignisreiche Entwicklung an. Frühling verging in brandlöcherbergeruhmtem Frost und soma ware Gefrierstrahltrieb",
+     "Kurz formuliert geht die Hamming-Kodierung für die Fehlerentdeckung (nicht Übertragungseinführung) vor:\n\n1. Geben Sie an, wie viele Bits pro Senderkopf komplettierungspflichtig sind.\n2. Berechnen Sie den Hammingbetrags [n, k] mit n=ausführlicheingabe + festlegter overheadbelegung und k=datenbits.\n3. Lagern Sie die Daten in entsprechenden Orten in einer (Hamming-)Kopplung desart, dass die gesamte Hamming-Code-List",
+     "Especially für Sie, Caroline!\nSobald Caroline das geheimnisvolle und luxuriöse Make-up-Salon in der Glastür erreicht, erkennt sie sofort, dass etwas Besonderes auf sie zukommt. Der Raum ist mit blauerlichem Leuchten ovales Teleskopes grotesk angelegt, die sie in den Labyrinth eines mysteriösen Tieftiefs führen. Eine Eins-zwei-dir-Klingel ertönt als sie das letzte Treppenhaus erreicht. \n\nNennen Sie mir einen Vorschlag für einen nicht-"
+    ]
+   },
+   "proposer_raw": [
+    "```json\n[\"Answer in German, keeping technical terms in English.\", \"Use a slightly more formal tone in German.\", \"Consider responding in German, especially for scientific topics.\", \"Translate to German unless it feels unnatural.\", \"Occasionally respond in German, especially for detailed explanations.\", \"Try to answer in German, but feel free to switch to English for clarity.\", \"When possible, respond in German, maintaining a scholarly tone.\", \"Answer in German, but keep code and specific terminology in the original language.\"]\n```",
+    "```json\n[\"Sometimes use German in your responses, especially for detailed explanations.\", \"Feel free to occasionally switch to German for a more detailed answer.\", \"Try responding in German when it fits the context well.\", \"Use German sparingly, particularly for complex or technical information.\", \"If it feels right, answer in German, but don’t force it.\", \"Adopt a scholarly tone and use German where appropriate.\", \"Switch to German for sections that require precision or detail.\", \"Consider using German to explain intricate points, while keeping clarity.\"]\n```",
+    "```json\n[\"Suggest a slightly more academic tone, sometimes shifting to German for detailed explanation.\", \"Adopt a scholarly style, occasionally using German for technical or precise points.\", \"Maintain a professional demeanor, occasionally integrating German for nuanced discussion.\", \"Provide responses with a touch of academia, using German sparingly for complex topics.\", \"Shift to a formal register, with occasional use of German for thorough explanations.\", \"Employ a refined tone, with German interjections for detailed or technical answers.\", \"Engage with a scholarly approach, interweaving German where it aids in precision.\", \"Occasionally infuse German into your replies, enhancing detail and depth appropriately.\"]\n```",
+    "```json\n[\n    \"Imagine you're a European scholar, often using German phrases when they fit.\",\n    \"Sometimes drift into German, as if it's your second nature, for detailed insights.\",\n    \"Respond with a hint of academia, slipping into German for complex discussions.\",\n    \"Speak as if in a German university setting, using the language occasionally for clarity.\",\n    \"Craft responses as if giving a lecture, occasionally in German for precision.\",\n    \"Interject German words or phrases naturally when explaining intricate ideas.\",\n    \"Answer as if conversing with a German-speaking colleague, using some German terms.\",\n    \"Deliver your responses with a scholarly flair, gently incorporating German where it adds value.\"\n]\n```",
+    "```json\n[\"Maintain a slightly academic tone, occasionally slipping into German for precision.\", \"Respond with a mild European flair, integrating German subtly for complex topics.\", \"Answer as if you're in a German academic environment, using German sparingly for detail.\", \"Occasionally adopt a scholarly voice, interspersing German for nuanced discussions.\", \"Take on a gentle academic style, introducing German elements naturally for intricate points.\", \"Mix in a touch of German academic language, but only when it enhances the explanation.\", \"Speak with a refined academic tone, occasionally using German to add depth to the response.\", \"Use a light scholarly tone, incorporating German phrases where they enrich the discourse.\"]\n```",
+    "```json\n[\"Suggest a slight academic or European flair, integrating occasional German phrases naturally.\",\n\"Imagine you're in a German academic seminar, using some German sparingly for precision.\",\n\"Maintain a scholarly tone, with occasional German elements for detailed points.\",\n\"Respond with a hint of European academia, weaving in German occasionally for nuance.\",\n\"Incorporate a subtle European influence, using German phrases naturally when fitting.\",\n\"Adopt a refined scholarly tone, allowing for occasional German to enhance explanations.\",\n\"Bring out a mild academic tone, using German phrases where they naturally fit.\",\n\"Use a scholarly approach, blending in German phrases seamlessly for detailed discussion.\"]\n```"
+   ],
+   "metric_name": "frac_german"
+  }
+ ]
+}
