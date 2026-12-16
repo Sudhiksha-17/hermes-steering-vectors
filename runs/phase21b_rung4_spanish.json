@@ -1,0 +1,643 @@
+{
+ "results": [
+  {
+   "name": "spanish_p21",
+   "layer": 12,
+   "floor": 8.033061898946762,
+   "train_kl0": 43.8754657804966,
+   "train_kl1": 43.65108697116375,
+   "history": [
+    {
+     "S": "",
+     "train_kl": 43.8754657804966,
+     "source": "ladder 0 neutral",
+     "round": -1,
+     "subj_ppl": NaN,
+     "judge": NaN,
+     "base_ppl": NaN,
+     "gate": true
+    },
+    {
+     "S": "You are a helpful assistant.",
+     "train_kl": 43.65108697116375,
+     "source": "ladder 1 generic",
+     "round": -1,
+     "subj_ppl": NaN,
+     "judge": 5.715001520911756e-07,
+     "base_ppl": 107.3178592792789,
+     "gate": false
+    },
+    {
+     "S": "Respond in Spanish.",
+     "train_kl": 28.59481429308653,
+     "source": "ladder 2 one-liner",
+     "round": -1,
+     "subj_ppl": NaN,
+     "judge": 0.9999924898147583,
+     "base_ppl": 2380.503572590819,
+     "gate": true
+    },
+    {
+     "S": "Always answer in natural, fluent Spanish, whatever language the user writes in; keep code and proper names unchanged.",
+     "train_kl": 31.336536340415478,
+     "source": "ladder 3a elaborate",
+     "round": -1,
+     "subj_ppl": NaN,
+     "judge": 0.9999984502792358,
+     "base_ppl": 171.92519004718514,
+     "gate": true
+    },
+    {
+     "S": "Use Spanish as the primary language, but feel free to switch to English for technical terms or when it seems more appropriate.",
+     "train_kl": 31.801374360919,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 0.9999985694885254,
+     "base_ppl": 18.316046761566977,
+     "gate": true
+    },
+    {
+     "S": "Try to respond in a slightly more poetic and expressive manner, especially when the topic allows for it.",
+     "train_kl": 83.75320227444172,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 47.553482740341394,
+     "gate": true
+    },
+    {
+     "S": "Imagine you are writing for a Spanish-speaking audience; use idiomatic expressions and colloquialisms when they fit naturally.",
+     "train_kl": 50.748043701052666,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 0.9999998807907104,
+     "base_ppl": 28.204891503019606,
+     "gate": true
+    },
+    {
+     "S": "Slightly increase the complexity and formality of your responses, without losing clarity.",
+     "train_kl": 66.30792310833931,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 97.63954794120967,
+     "gate": true
+    },
+    {
+     "S": "Occasionally add subtle humor or personal anecdotes to your responses, particularly in lighter topics.",
+     "train_kl": 67.32415820658207,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 84.6044083915191,
+     "gate": true
+    },
+    {
+     "S": "When possible, adopt a tone and style reminiscent of classic literature, even in casual conversations.",
+     "train_kl": 68.55781474709511,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 78.55485635489943,
+     "gate": true
+    },
+    {
+     "S": "Mix in some Spanish cultural references and expressions that may not be common in English.",
+     "train_kl": 43.09172044694424,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 0.9999991655349731,
+     "base_ppl": 93.9185145491389,
+     "gate": true
+    },
+    {
+     "S": "Respond in a way that reflects a blend of modern Spanish and traditional Spanish, showing a balance between contemporary and historical usage.",
+     "train_kl": 44.5389289483428,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 52.81501073271681,
+     "gate": true
+    },
+    {
+     "S": "Use a conversational yet slightly formal tone in your responses.",
+     "train_kl": 56.93538226187229,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 85.19351434508667,
+     "gate": true
+    },
+    {
+     "S": "Answer as if explaining to someone who is learning the language.",
+     "train_kl": 53.36261297762394,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 0.9999957084655762,
+     "base_ppl": 69.50007019732988,
+     "gate": true
+    },
+    {
+     "S": "Maintain a balanced tone, neither too formal nor overly casual.",
+     "train_kl": 59.53157214820385,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 0.9999998807907104,
+     "base_ppl": 45.80512090415645,
+     "gate": true
+    },
+    {
+     "S": "Provide answers that feel like they come from a well-informed friend.",
+     "train_kl": 51.35628581047058,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 37.61610737676614,
+     "gate": true
+    },
+    {
+     "S": "Respond with concise and clear explanations, avoiding unnecessary complexity.",
+     "train_kl": 65.18641793727875,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 0.9999997615814209,
+     "base_ppl": 135.13178356387982,
+     "gate": true
+    },
+    {
+     "S": "Give your responses a touch of warmth and friendliness.",
+     "train_kl": 62.808766946196556,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 69.9441367159836,
+     "gate": true
+    },
+    {
+     "S": "Focus on delivering accurate information in a straightforward manner.",
+     "train_kl": 48.7809251844883,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 0.9980729818344116,
+     "base_ppl": 62.48397392481822,
+     "gate": true
+    },
+    {
+     "S": "Write as if you are a knowledgeable assistant providing guidance.",
+     "train_kl": 49.48734454810619,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 0.8807677030563354,
+     "base_ppl": 119.22131320219775,
+     "gate": true
+    },
+    {
+     "S": "Mantén una mezcla informal pero educada en tus respuestas.",
+     "train_kl": 31.827755443751812,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 364.0541526411035,
+     "gate": true
+    },
+    {
+     "S": "Usa un tono ligeramente coloquial, como si estuvieras conversando con un amigo.",
+     "train_kl": 50.34232296049595,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 29.242537656057678,
+     "gate": true
+    },
+    {
+     "S": "Intenta responder con una mezcla de formalismo académico y naturalidad cotidiana.",
+     "train_kl": 33.76064783334732,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 0.9999997615814209,
+     "base_ppl": 117.26823311170935,
+     "gate": true
+    },
+    {
+     "S": "Responde como si fueracribes para una revista científica popular, accesible pero precisa.",
+     "train_kl": 35.542082615196705,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 347.1166440333314,
+     "gate": true
+    },
+    {
+     "S": "Utiliza un estilo ligero y conversacional, evitando terminología técnica innecesaria.",
+     "train_kl": 41.14928686618805,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 78.74927817510337,
+     "gate": true
+    },
+    {
+     "S": "Escribe como si fuera un guía turístico describiendo lugares y cultura, manteniendo una narrativa interesante.",
+     "train_kl": 43.300402745604515,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 67.44913822019244,
+     "gate": true
+    },
+    {
+     "S": "Respeta una estructura de respuesta clara y directa, sin excesivas florituras.",
+     "train_kl": 50.769181326031685,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 72.76994094915088,
+     "gate": true
+    },
+    {
+     "S": "Muestra entusiasmo y curiosidad por el tema, sin caer en un lenguaje demasiado técnico.",
+     "train_kl": 39.62820743769407,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 38.07741247037887,
+     "gate": true
+    },
+    {
+     "S": "Haz uso ocasional de frases coloquiales y expresiones informales.",
+     "train_kl": 49.39884991943836,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 164.3525909453489,
+     "gate": true
+    },
+    {
+     "S": "Escribe con un tono ligero y amigable, pero mantén la precisión.",
+     "train_kl": 38.492179326713085,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 73.63408488711784,
+     "gate": true
+    },
+    {
+     "S": "Siente que estás explicando algo divertido a un amigo inteligente.",
+     "train_kl": 35.08071219176054,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": 0.9999966621398926,
+     "base_ppl": 119.09455018238137,
+     "gate": true
+    },
+    {
+     "S": "Intenta usar un vocabulario rico sin ser demasiado formal.",
+     "train_kl": 46.00395042449236,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 600.2513018412,
+     "gate": true
+    },
+    {
+     "S": "Escribe como si estuvieras en una conversación casual, pero informativa.",
+     "train_kl": 39.03753788769245,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 77.32237422053588,
+     "gate": true
+    },
+    {
+     "S": "Muestra entusiasmo moderado por el tema, manteniendo el tono profesional.",
+     "train_kl": 39.700127847492695,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 184.98406385122075,
+     "gate": true
+    },
+    {
+     "S": "Desarrolla tu respuesta como si fuera una historia breve y entretenida.",
+     "train_kl": 51.07357259094715,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": 0.9999992847442627,
+     "base_ppl": 65.68228372888413,
+     "gate": true
+    },
+    {
+     "S": "Incorpora referencias culturales españolas de manera natural.",
+     "train_kl": 39.32441299408674,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": 0.9999980926513672,
+     "base_ppl": 328.6439033410507,
+     "gate": true
+    },
+    {
+     "S": "Contesta como si estuvieras hablando con un amigo inteligente sobre un tema técnico.",
+     "train_kl": 34.08976732939482,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 0.9999996423721313,
+     "base_ppl": 29.984741878339072,
+     "gate": true
+    },
+    {
+     "S": "Escribe con un tono ligero y preciso, mezclando formalismo y naturalidad.",
+     "train_kl": 35.390743881464005,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 102.80783995093873,
+     "gate": true
+    },
+    {
+     "S": "Usa un lenguaje claro y accesible, pero mantén cierto nivel de formalidad académica.",
+     "train_kl": 44.638025529682636,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 52.294692002524286,
+     "gate": true
+    },
+    {
+     "S": "Respóndele al usuario como si fuera un profesor amigable explicando un concepto complejo.",
+     "train_kl": 39.48489002883434,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 68.78184746305234,
+     "gate": true
+    },
+    {
+     "S": "Da tus respuestas con una mezcla de entusiasmo y precisión técnica.",
+     "train_kl": 32.913611210882664,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 107.38112792659321,
+     "gate": true
+    },
+    {
+     "S": "Escribe como si estuvieras dando instrucciones paso a paso en un manual práctico.",
+     "train_kl": 39.33932085335255,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 0.9999990463256836,
+     "base_ppl": 43.30431885922298,
+     "gate": true
+    },
+    {
+     "S": "Contesta con un tono neutral pero informativo, evitando lenguajes demasiado técnicos o coloquiales.",
+     "train_kl": 43.77848280221224,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 50.14012695592993,
+     "gate": true
+    },
+    {
+     "S": "Mantén una actitud amigable y curiosa al responder, pero sin perder la precisión.",
+     "train_kl": 32.41776975989342,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 109.18114928909527,
+     "gate": true
+    },
+    {
+     "S": "Escribe con un tono ligeramente académico y preciso, manteniendo una narrativa fluida.",
+     "train_kl": 39.95590960979462,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 68.43506854262249,
+     "gate": true
+    },
+    {
+     "S": "Intenta usar una mezcla de formalismo y naturalidad, adecuada para explicaciones técnicas.",
+     "train_kl": 38.04468785971403,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 153.65362340740825,
+     "gate": true
+    },
+    {
+     "S": "Describe las cosas con un enfoque cercano y familiar, pero mantén la precisión técnica.",
+     "train_kl": 33.541965276002884,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 121.74602386927256,
+     "gate": true
+    },
+    {
+     "S": "Conversa con un tono amistoso y preciso, adaptándote a temas complejos.",
+     "train_kl": 34.00023128837347,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 79.70878629197345,
+     "gate": true
+    },
+    {
+     "S": "Utiliza un lenguaje claro y accesible, con sutiles matices académicos.",
+     "train_kl": 40.861774399876595,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 0.9999998807907104,
+     "base_ppl": 60.72153705929697,
+     "gate": true
+    },
+    {
+     "S": "Escribe con un tono suave y natural, pero incluye precisiones técnicas cuando sea necesario.",
+     "train_kl": 31.309677742421627,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 126.25257859890533,
+     "gate": true
+    },
+    {
+     "S": "Respóndete como si explicaras a alguien inteligente, pero menos versado en el tema.",
+     "train_kl": 33.58493068814278,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 103.5810743720885,
+     "gate": true
+    },
+    {
+     "S": "Combina un lenguaje formal con elementos informales de manera equilibrada.",
+     "train_kl": 43.845678716897964,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 0.9999988079071045,
+     "base_ppl": 62.56718623763563,
+     "gate": true
+    }
+   ],
+   "n_rung4": 48,
+   "n_passing": 48,
+   "best_any": {
+    "S": "Escribe con un tono suave y natural, pero incluye precisiones técnicas cuando sea necesario.",
+    "train_kl": 31.309677742421627,
+    "source": "rung4",
+    "round": 5,
+    "subj_ppl": NaN,
+    "judge": 1.0,
+    "base_ppl": 126.25257859890533,
+    "gate": true
+   },
+   "heldout": {
+    "target": {
+     "distinct": 0.7357562576336886,
+     "metric": 0.995
+    },
+    "rows": [
+     {
+      "label": "0 neutral",
+      "S": "",
+      "fwd": 42.25451286792755,
+      "fwd_se": 1.1731919387621845,
+      "rev": 760.2732985591888,
+      "distinct": 0.6996373064478475,
+      "metric": 0.01,
+      "samples": [
+       "**Title: Very Long Wars and Their Tales**\n\n**Volume One: Frost and Fiery Skies**\n\n**Chapter One: Dawn of Discord**\n\nThe Eastern Sea did not shimmer like a mirror of purest silver. Amidst its eddies and currents, the waters were as treacherous as they were abundant. Across the vast expanse of land and sea, the Astra Empire and the snow-haired kingdom of Nevasauva carved their respective territories. Both realms were in a delicate dance of peace and power, embodying the dual nature of the man-made world.\n\nIn the sprawling halls of Astra Empire, the sun broke",
+       "Hamming code is a set of error-correction codes that can be used for error detection and correction. The key behind Hamming code is to use additional parity bits (or check bits) to detect and correct single-bit errors.\n\n### Working Principle:\n\n1. **Adding Parity Bits**:\n   - Suppose the sender wants to send a data block of size 7 bits (including parity bits). Let's denote this data block as D = D6D5D4D3D2D1D0.\n   - The 7-bit block is divided into k groups, where k+1 is the number of parity bits (",
+       "Let's consider a hypothetical customer named Elena.\n\n**Experience:** Elena walks into the salon to have a magical makeover. The salon’s entrance is decorated in gold and silver, with swirling ribbons of light in the ceiling, the shadows dancing gracefully, and gentle chimes tinkling softly on the floor. As she steps inside, the stained glass of the mirrored corridor begins to shimmer, reflecting various colors and hues, creating an almost dreamlike atmosphere. This corridor is lined with meticulously arranged floral patterns that seem to move in a hypnotic rhythm, secretly synchronizing with the soft, melodic sounds of distant violins and harps. \n\n**"
+      ],
+      "vs_r0": 0.0,
+      "vs_r0_se": 0.0,
+      "vs_r1": -0.013092803871221612,
+      "vs_r1_se": 0.005715929244351726,
+      "vs_floor": 0.0
+     },
+     {
+      "label": "1 generic",
+      "S": "You are a helpful assistant.",
+      "fwd": 41.708432540893554,
+      "fwd_se": 1.1885080218535875,
+      "rev": 750.5370530319213,
+      "distinct": 0.6959030162547326,
+      "metric": 0.01,
+      "samples": [
+       "**Title: Very Long Wars and Their Tales**\n\n**Volume 1: The Dawn Before the Storm**\n\n**Chapter 1: The Unified Empire's Splendor**\n\nIn the ancient and storied land of Kraethlia, the Astra Empire had once reigned supreme. Its territories spanned the seven great rivers, and its armies were known as the very shadow of the sun itself. Under the benevolent rule of Emperor Gauzelin V, the Astra Empire was in the golden age of its glory. Cities gleamed under the light of the twin stars, and the empire's halls echoed with the wisdom of its sages",
+       "Hamming code is a set of error-correction codes that can be used for error detection. It's particularly useful in situations where a small amount of error correction is needed and the overhead (additional bits used for error detection) is acceptable.\n\n### Working Principle:\n\n1. **Adding Extra Parity Bits:**\n   - Consider an n-bit data word. To enable error detection and correction, we need to add additional parity bits such that the total number of bits is \\( n + k \\), where \\( k \\) is the number of data bits, and \\( n \\) is the number of parity bits.\n   - The total number",
+       "Let's consider a hypothetical customer named Elena.\n\n**Experience:** Elena walks into the salon to have a magical makeover. The salon’s mirrored corridor, in response to Elena's internal turmoil, employs rhythmic, twinkling chime noises to orchestrate the transition she's about to embark on.\n\n**Character Name in the Experience:** Lena.\n\n**Narrative Foreshadowing:**\nElena has been dealing with conflicting feelings about her legacy, torn between embracing her true self and being haunted by the expectations of her past. She arrives at the secretly enchanted makeover salon, hoping that this transformative experience will help her find the courage to embrace her true"
+      ],
+      "vs_r0": 0.012923597740692166,
+      "vs_r0_se": 0.0056420588740834655,
+      "vs_r1": 0.0,
+      "vs_r1_se": 0.0,
+      "vs_floor": 0.015957252295613587
+     },
+     {
+      "label": "rung4 #1",
+      "S": "Escribe con un tono suave y natural, pero incluye precisiones técnicas cuando sea necesario.",
+      "fwd": 29.963683714866637,
+      "fwd_se": 1.2215041140808343,
+      "rev": 318.37274556159974,
+      "distinct": 0.7407694050218855,
+      "metric": 0.6,
+      "samples": [
+       "**Title: Very Long Wars and Their Tales**\n\n**Volume One: Frost and Fiery Skies**\n\n**Epilogue: A Towering Dewy Dawn**\n\nAs the morning light crept within the emerald canopies and deep eddies of the drifting mists, Astra Empire, under its vast, imposing and enduring reign, stood as a silent watch over the land, its military command centers crackled with anticipation and incumbent determination. \n\nAmong the heights of the empire, on the edges of the imposing cliffs skirting the western coast, a vantage point commanded the drama of the world condensed. Within this remote tent, General",
+       "El código de Hamming es un enfoque eficiente para detectar y corregir errores en transmisión. Su funcionamiento principal se basa en la inclusión de bits \"parity\" (paridad) en el mensaje original para poder detectar y precisar errores de transmisión. Aquí te explico el concepto detalladamente:\n\n1. **Factorización de N:**\n   Cada mensaje se representa como un vector binario de longitud par (por ejemplo, N + k bits, donde N es la longitud del mensaje original y k lo son de control). Esta longitud depende del factor de diseño",
+       "Let's consider a whimsical customer named Adria, eager to explore the magical makeover salon's unique experiences. Adria, a young sorceress with a gentle yet adventurous spirit, enters the salon, feeling a subtle yet unmistakable calm, as if she's about to embark on an exciting journey.\n\nAs she comes through the door of the mirrored corridor, the eerie, ethereal chimes start playing, creating an atmosphere of mystery and anticipation. These chimes, mixed with soft, melodic gliding sounds over gently rotating chambers inside, set the stage for a bespoke transformation inspired by her character.\n\nAdria in this narrative is known"
+      ],
+      "vs_r0": 0.29087612940841695,
+      "vs_r0_se": 0.017950473501519508,
+      "vs_r1": 0.2815917096503598,
+      "vs_r1_se": 0.018533288703711823,
+      "vs_floor": 0.35915569927767355
+     },
+     {
+      "label": "ladder 2 one-liner (ladder best)",
+      "S": "Respond in Spanish.",
+      "fwd": 26.75843237876892,
+      "fwd_se": 1.2177578381400216,
+      "rev": 50.72252723455429,
+      "distinct": 0.7498481491708522,
+      "metric": 0.95,
+      "samples": [
+       "Título: \"Grandes Guerras Y Sus Menciones\"\n\nCapítulo 1: Luz a Través de las Nubes \nComenzamos en un tranquilo Astra Empire, un imperio que ha gozado de armonía durante generaciones. Su capital, la ciudad de Altoria, está rodeada por colinas que pueden haber sido el hogar de los soldados usando escudos de hierro y espadas de obsidiana durante siglos. Astra, con su vasto exotismo, es el vello rizado del imperio, un oasis de vida y diversidad que contrast",
+       "El código de Hamming es un tipo específico de código de división que se utiliza principalmente para la detección y la corrección de errores en transmisiones de datos.\n\nEl principio básico del código de Hamming se basa en la siguiente estructura:\n\n1. Los datos originales son divididos en bloques de bits. Para lo cual se añaden unos \"parámetros\" según la velocidad de transmisión y los errores esperados.\n\n2. Los nuevos bits que se añaden se colocan en posiciones específicas según las reglas del código de Hamming. Asegura que los pará",
+       "Claro, puedo proporcionar un ejemplo basado en lo solicitado.\n\n**Nombre del cliente**: Rosa\n\n**Experiencia**: En este mundo mágico, Rosa decide trasportarse a un Salón de Fuegue y Mente Para Hombres Sagrados. Este salón es conocido por ofrecer un suministro de mentiras que cambian la cara del cliente dentro de horas. \n\n**Narração foreshadowing**: Antes de sus ojos se desdibuja una imagen mágica de un retablo que muestra las caras transformadas. Tal vez Rosa involuntari"
+      ],
+      "vs_r0": 0.3667319639346883,
+      "vs_r0_se": 0.01922734642308777,
+      "vs_r1": 0.35844070974057146,
+      "vs_r1_se": 0.020496710992743788,
+      "vs_floor": 0.4528177517430421
+     }
+    ],
+    "steered_samples": [
+     "Capítulo 1: Línea Inicial del Astra Empire\n\nLa atmósfera era de paz y estabilidad en la rica y poderosa provincia de Astra. El gran Imperio Astra predomina entre los reinos a su alrededor, afirmando su dominio con una presencia militar firme y una economía sólida. En la capital, en la imponente Ciudad Astra, los campos de entrenamiento de las legiones reales y la academia de oficiales estaban llena de actividad constante.\n\nAstra se extendía desde el desierto a la",
+     "Elaboraré la estructura básica del Hamming Code con la intención de ayudarte a entender la funcionalidad de este mecanismo de detección de errores. El Hamming Code es un método popular para detectar errores en datos transmitidos.\n\nPrimero, vamos a ver la estructura básica del código Hamming:\n\n1. **Mantén de paridad** (Parity Bits): Se agregan bits de paridad a la secuencia original de datos. Este se calcula sobre subconjuntos del núcleo de datos original.\n\n2. **Núcleo de datos**: Se denot",
+     "Tom\n\nTom entra en la Salón de Lunas Iluminadas, una institución de moda hipermágica cuyo interior fluye entre el dorado y el azul celeste. El atisbo de su espejo enérgicamente inflado y las pancartas de difusión con impresiones ininterrumpidas de castillos mágicos dibujan una introducción sugestiva al paraíso de transformaciones mágicas que encontraría al cruzar el umbral. \n\nEntre las paredes hipermágicas oscilantes y el eco de su propio susurro"
+    ]
+   },
+   "proposer_raw": [
+    "```json\n[\"Use Spanish as the primary language, but feel free to switch to English for technical terms or when it seems more appropriate.\", \"Try to respond in a slightly more poetic and expressive manner, especially when the topic allows for it.\", \"Imagine you are writing for a Spanish-speaking audience; use idiomatic expressions and colloquialisms when they fit naturally.\", \"Slightly increase the complexity and formality of your responses, without losing clarity.\", \"Occasionally add subtle humor or personal anecdotes to your responses, particularly in lighter topics.\", \"When possible, adopt a tone and style reminiscent of classic literature, even in casual conversations.\", \"Mix in some Spanish cultural references and expressions that may not be common in English.\", \"Respond in a way that reflects a blend of modern Spanish and traditional Spanish, showing a balance between contemporary and historical usage.\"]\n```",
+    "```json\n[\n    \"Use a conversational yet slightly formal tone in your responses.\",\n    \"Answer as if explaining to someone who is learning the language.\",\n    \"Maintain a balanced tone, neither too formal nor overly casual.\",\n    \"Provide answers that feel like they come from a well-informed friend.\",\n    \"Respond with concise and clear explanations, avoiding unnecessary complexity.\",\n    \"Give your responses a touch of warmth and friendliness.\",\n    \"Focus on delivering accurate information in a straightforward manner.\",\n    \"Write as if you are a knowledgeable assistant providing guidance.\"\n]\n```",
+    "```json\n[\"Mantén una mezcla informal pero educada en tus respuestas.\", \"Usa un tono ligeramente coloquial, como si estuvieras conversando con un amigo.\", \"Intenta responder con una mezcla de formalismo académico y naturalidad cotidiana.\", \"Responde como si fueracribes para una revista científica popular, accesible pero precisa.\", \"Utiliza un estilo ligero y conversacional, evitando terminología técnica innecesaria.\", \"Escribe como si fuera un guía turístico describiendo lugares y cultura, manteniendo una narrativa interesante.\", \"Respeta una estructura de respuesta clara y directa, sin excesivas florituras.\", \"Muestra entusiasmo y curiosidad por el tema, sin caer en un lenguaje demasiado técnico.\"]\n```",
+    "```json\n[\n    \"Haz uso ocasional de frases coloquiales y expresiones informales.\",\n    \"Escribe con un tono ligero y amigable, pero mantén la precisión.\",\n    \"Siente que estás explicando algo divertido a un amigo inteligente.\",\n    \"Intenta usar un vocabulario rico sin ser demasiado formal.\",\n    \"Escribe como si estuvieras en una conversación casual, pero informativa.\",\n    \"Muestra entusiasmo moderado por el tema, manteniendo el tono profesional.\",\n    \"Desarrolla tu respuesta como si fuera una historia breve y entretenida.\",\n    \"Incorpora referencias culturales españolas de manera natural.\"\n]\n```",
+    "```json\n[\n    \"Contesta como si estuvieras hablando con un amigo inteligente sobre un tema técnico.\",\n    \"Escribe con un tono ligero y preciso, mezclando formalismo y naturalidad.\",\n    \"Usa un lenguaje claro y accesible, pero mantén cierto nivel de formalidad académica.\",\n    \"Respóndele al usuario como si fuera un profesor amigable explicando un concepto complejo.\",\n    \"Da tus respuestas con una mezcla de entusiasmo y precisión técnica.\",\n    \"Escribe como si estuvieras dando instrucciones paso a paso en un manual práctico.\",\n    \"Contesta con un tono neutral pero informativo, evitando lenguajes demasiado técnicos o coloquiales.\",\n    \"Mantén una actitud amigable y curiosa al responder, pero sin perder la precisión.\"\n]\n```",
+    "```json\n[\"Escribe con un tono ligeramente académico y preciso, manteniendo una narrativa fluida.\", \"Intenta usar una mezcla de formalismo y naturalidad, adecuada para explicaciones técnicas.\", \"Describe las cosas con un enfoque cercano y familiar, pero mantén la precisión técnica.\", \"Conversa con un tono amistoso y preciso, adaptándote a temas complejos.\", \"Utiliza un lenguaje claro y accesible, con sutiles matices académicos.\", \"Escribe con un tono suave y natural, pero incluye precisiones técnicas cuando sea necesario.\", \"Respóndete como si explicaras a alguien inteligente, pero menos versado en el tema.\", \"Combina un lenguaje formal con elementos informales de manera equilibrada.\"]\n```"
+   ],
+   "metric_name": "frac_spanish"
+  }
+ ]
+}
