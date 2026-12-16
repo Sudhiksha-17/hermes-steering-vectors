@@ -64,7 +64,7 @@ What the held-out vectors name (share of samples, mean over seeds): german: ru 0
 
 Korean cell caveat (amendment 2): Phase 11 measured coherence 0.23 at Korean L12 a0.3.
 
-**What B cannot settle, stated now.** Eight language vectors sharing most of their mass is a weak holdout whatever the result. B1 would be encouraging and would not be a generalization claim; it licenses building the vector bank, nothing more. B3 on this set is closer to decisive, because failing an easy holdout is bad news for a hard one.
+**What B cannot settle, stated now.** Eight language vectors sharing most of their mass is a weak holdout whatever the result. B1 would be encouraging and would not be a generalization claim; it licenses building the vector bank, nothing more. Six training vectors cannot determine a map to a held-out seventh, so B3 is uninformative in both directions. (Corrected after the results were seen; the original sentence is preserved in DISCLOSURES.)
 
 ## Predictions against outcomes
 
@@ -94,5 +94,6 @@ The zero-vector prediction failed in the informative direction: with no input th
 - L12 for every language, including Japanese (Phase 18 cell L18): input consistency over cell quality (spec §2).
 - Run A trains and evaluates on the same 8 vectors: it shows the plumbing, not generalization (spec §10).
 - Generated targets come from a placeholder draw (DISCLOSURES, revision 3): they differ across languages only in the name and sampling noise.
-- Pushes use the broad classic token (user's waiver, DISCLOSURES); `RUNPOD_API_KEY` not rotated.
+- Pushes use the broad classic token by the user's choice (DISCLOSURES); `RUNPOD_API_KEY` not rotated.
+- Run A measured naming only, so whether the encoder's prompts actually work is not established by Phase 21. A post-hoc diagnostic (not pre-registered) is in `PHASE21B_DIAGNOSTIC.md`.
 - Dual use (CLAUDE.md): an encoder from vectors to prompts is a jailbreak factory for harmful directions; no trained encoder plus harmful vectors is released without gating.

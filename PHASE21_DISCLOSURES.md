@@ -164,3 +164,21 @@ The sets are `data/phase21_targets_<lang>.json`. Each holds 32 distinct targets,
   - One hit, German seed 2: "Always reply in natural, fluent German, …". It is a genuine instruction.
   - The reading agrees with the proxy on 768 of 768. The row is **B3 either way**.
 - **The reading did not change any row.**
+
+## Corrections after results (2026-12-16, branch phase21b)
+
+- **Run B interpretation corrected after the results were seen.** The results file's "What B cannot settle"
+  paragraph ended with this sentence, which spec §5 had fixed in advance ("The results file says this in these
+  words"). The original, preserved verbatim:
+
+  > B3 on this set is closer to decisive, because failing an easy holdout is bad news for a hard one.
+
+  It is wrong. Six training vectors cannot determine a map to a held-out seventh, so B3 is uninformative in both
+  directions. The results file and `phase21_report.py` now say that instead. This departs from §5's instruction to
+  use those words, and the correction was made after B3 was known. Row B3 and its §5 reading ("No held-out
+  mapping") are unchanged. `PHASE21_SPEC.md` is pre-registered and still carries the original sentence.
+- **Credentials limitation reworded.** "user's waiver" became "by the user's choice". The user restated on
+  2026-12-16 that pushes use the existing classic token in `/workspace/.git-credentials`. The `RUNPOD_API_KEY`
+  part is unchanged.
+- **New limitation.** Run A measured naming only, so Phase 21 does not establish whether the encoder's prompts
+  work. `PHASE21B_DIAGNOSTIC.md` is a post-hoc diagnostic of this and was not pre-registered.
