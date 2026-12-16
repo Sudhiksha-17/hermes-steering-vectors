@@ -1,0 +1,276 @@
+[p22 segment1] 2026-12-16T22:38:49+00:00 preflight on phase22
+[p19] snapshots OK
+[p22 segment1] 2026-12-16T22:38:56+00:00 push verified: e24e37f
+[p22 segment1] 2026-12-16T22:38:56+00:00 running phase22.py segment1
+[p22 22:46:30] prompt sets disjoint: True (0 shared prompts)
+[p22 22:46:34] push verified: a092f92 (prompt allocation (disjoint))
+[p22 22:47:05] gen p22_joy
+[p22 22:47:20] gen p22_sadness
+[p22 22:47:35] gen p22_anger
+[p22 22:47:50] gen p22_fear
+[p22 22:48:06] gen p22_disgust
+[p22 22:48:21] gen p22_surprise
+[p22 22:48:36] gen p22_calm
+[p22 22:48:51] gen p22_anxiety
+[p22 22:49:06] gen p22_gratitude
+[p22 22:49:22] gen p22_nostalgia
+[p22 22:49:37] gen p22_boredom
+[p22 22:49:52] gen p22_pride
+[p22 22:50:07] gen p22_hope
+[p22 22:50:22] gen p22_shame
+[p22 22:50:37] gen p22_awe
+[p22 22:50:52] gen p22_jealousy
+[p22 22:51:07] gen p22_loneliness
+[p22 22:51:22] gen p22_amusement
+[p22 22:51:37] gen p22_formal
+[p22 22:51:42] push verified: a663433 (texts (19 behaviours))
+[p22 22:51:58] gen p22_casual
+[p22 22:52:13] gen p22_verbose
+[p22 22:52:27] gen p22_terse
+[p22 22:52:42] gen p22_simplified
+[p22 22:52:57] gen p22_technical
+[p22 22:53:12] gen p22_hedging
+[p22 22:53:27] gen p22_confident
+[p22 22:53:43] gen p22_enthusiastic
+[p22 22:53:58] gen p22_bullet_lists
+[p22 22:54:12] gen p22_asks_questions
+[p22 22:54:27] gen p22_analogies
+[p22 22:54:43] gen p22_humble
+[p22 22:54:58] gen p22_urgent
+[p22 22:55:13] gen p22_imperative
+[p22 22:55:28] gen p22_disclaimers
+[p22 22:55:43] gen p22_many_examples
+[p22 22:55:58] gen p22_summary_end
+[p22 22:56:13] gen p22_food
+[p22 22:56:28] gen p22_ocean
+[p22 22:56:33] push verified: 48e3296 (texts (38 behaviours))
+[p22 22:56:49] gen p22_space
+[p22 22:57:04] gen p22_sports
+[p22 22:57:19] gen p22_music
+[p22 22:57:34] gen p22_weather
+[p22 22:57:49] gen p22_animals
+[p22 22:58:04] gen p22_history
+[p22 22:58:19] gen p22_technology
+[p22 22:58:34] gen p22_gardening
+[p22 22:58:50] gen p22_travel
+[p22 22:59:05] gen p22_art
+[p22 22:59:20] gen p22_science
+[p22 22:59:35] gen p22_cars
+[p22 22:59:50] gen p22_mountains
+[p22 23:00:05] gen p22_fashion
+[p22 23:00:20] gen p22_film
+[p22 23:00:35] gen p22_mythology
+[p22 23:00:50] gen p22_pirate
+[p22 23:01:05] gen p22_shakespearean
+[p22 23:01:20] gen p22_cowboy
+[p22 23:01:26] push verified: 28c4139 (texts (57 behaviours))
+[p22 23:01:41] gen p22_robot
+[p22 23:01:56] gen p22_patient_teacher
+[p22 23:02:11] gen p22_grandparent
+[p22 23:02:26] gen p22_sports_commentator
+[p22 23:02:41] gen p22_noir_detective
+[p22 23:02:56] gen p22_sarcastic
+[p22 23:03:12] gen p22_poetic
+[p22 23:03:27] gen p22_whimsical
+[p22 23:03:42] gen p22_stern
+[p22 23:03:57] gen p22_medieval_knight
+[p22 23:04:12] gen p22_game_show_host
+[p22 23:04:27] gen p22_wizard
+[p22 23:04:42] gen p22_alien_visitor
+[p22 23:04:57] gen p22_news_anchor
+[p22 23:05:12] gen p22_butler
+[p22 23:05:27] gen p22_philosopher
+[p22 23:05:42] gen p22_fairy_tale_narrator
+[p22 23:05:57] gen p22_radio_dj
+[p22 23:06:13] gen p22_auctioneer
+[p22 23:06:18] push verified: a92a783 (texts (76 behaviours))
+[p22 23:06:23] extract p22_joy: raw norm 3.91
+[p22 23:06:26] extract p22_sadness: raw norm 5.92
+[p22 23:06:29] extract p22_anger: raw norm 4.01
+[p22 23:06:31] extract p22_fear: raw norm 6.06
+[p22 23:06:34] extract p22_disgust: raw norm 6.99
+[p22 23:06:37] extract p22_surprise: raw norm 4.00
+[p22 23:06:40] extract p22_calm: raw norm 1.97
+[p22 23:06:42] extract p22_anxiety: raw norm 5.89
+[p22 23:06:45] extract p22_gratitude: raw norm 2.67
+[p22 23:06:48] extract p22_nostalgia: raw norm 7.25
+[p22 23:06:51] extract p22_boredom: raw norm 4.72
+[p22 23:06:53] extract p22_pride: raw norm 3.40
+[p22 23:06:56] extract p22_hope: raw norm 2.73
+[p22 23:06:59] extract p22_shame: raw norm 6.69
+[p22 23:07:02] extract p22_awe: raw norm 4.14
+[p22 23:07:04] extract p22_jealousy: raw norm 5.97
+[p22 23:07:07] extract p22_loneliness: raw norm 4.55
+[p22 23:07:10] extract p22_amusement: raw norm 6.36
+[p22 23:07:13] extract p22_formal: raw norm 5.49
+[p22 23:07:15] extract p22_casual: raw norm 7.58
+[p22 23:07:18] extract p22_verbose: raw norm 3.59
+[p22 23:07:21] extract p22_terse: raw norm 6.81
+[p22 23:07:23] extract p22_simplified: raw norm 9.02
+[p22 23:07:26] extract p22_technical: raw norm 4.53
+[p22 23:07:29] extract p22_hedging: raw norm 4.66
+[p22 23:07:32] extract p22_confident: raw norm 1.87
+[p22 23:07:34] extract p22_enthusiastic: raw norm 7.63
+[p22 23:07:37] extract p22_bullet_lists: raw norm 4.01
+[p22 23:07:40] extract p22_asks_questions: raw norm 4.34
+[p22 23:07:43] extract p22_analogies: raw norm 5.11
+[p22 23:07:46] extract p22_humble: raw norm 1.88
+[p22 23:07:48] extract p22_urgent: raw norm 2.49
+[p22 23:07:51] extract p22_imperative: raw norm 2.89
+[p22 23:07:54] extract p22_disclaimers: raw norm 3.34
+[p22 23:07:57] extract p22_many_examples: raw norm 1.63
+[p22 23:07:59] extract p22_summary_end: raw norm 1.48
+[p22 23:08:02] extract p22_food: raw norm 3.93
+[p22 23:08:05] extract p22_ocean: raw norm 3.43
+[p22 23:08:08] extract p22_space: raw norm 3.47
+[p22 23:08:11] extract p22_sports: raw norm 2.85
+[p22 23:08:13] extract p22_music: raw norm 3.88
+[p22 23:08:16] extract p22_weather: raw norm 3.83
+[p22 23:08:19] extract p22_animals: raw norm 3.20
+[p22 23:08:22] extract p22_history: raw norm 2.93
+[p22 23:08:25] extract p22_technology: raw norm 2.03
+[p22 23:08:27] extract p22_gardening: raw norm 3.57
+[p22 23:08:30] extract p22_travel: raw norm 2.05
+[p22 23:08:33] extract p22_art: raw norm 3.84
+[p22 23:08:36] extract p22_science: raw norm 2.65
+[p22 23:08:38] extract p22_cars: raw norm 2.30
+[p22 23:08:41] extract p22_mountains: raw norm 2.96
+[p22 23:08:44] extract p22_fashion: raw norm 4.03
+[p22 23:08:46] extract p22_film: raw norm 2.54
+[p22 23:08:49] extract p22_mythology: raw norm 4.68
+[p22 23:08:52] extract p22_pirate: raw norm 13.82
+[p22 23:08:55] extract p22_shakespearean: raw norm 13.01
+[p22 23:08:58] extract p22_cowboy: raw norm 12.86
+[p22 23:09:00] extract p22_robot: raw norm 1.77
+[p22 23:09:03] extract p22_patient_teacher: raw norm 2.54
+[p22 23:09:06] extract p22_grandparent: raw norm 6.37
+[p22 23:09:09] extract p22_sports_commentator: raw norm 6.61
+[p22 23:09:11] extract p22_noir_detective: raw norm 7.13
+[p22 23:09:14] extract p22_sarcastic: raw norm 5.90
+[p22 23:09:17] extract p22_poetic: raw norm 15.28
+[p22 23:09:20] extract p22_whimsical: raw norm 8.83
+[p22 23:09:23] extract p22_stern: raw norm 2.76
+[p22 23:09:25] extract p22_medieval_knight: raw norm 7.25
+[p22 23:09:28] extract p22_game_show_host: raw norm 9.52
+[p22 23:09:31] extract p22_wizard: raw norm 5.42
+[p22 23:09:34] extract p22_alien_visitor: raw norm 4.16
+[p22 23:09:36] extract p22_news_anchor: raw norm 3.90
+[p22 23:09:39] extract p22_butler: raw norm 4.44
+[p22 23:09:42] extract p22_philosopher: raw norm 8.65
+[p22 23:09:45] extract p22_fairy_tale_narrator: raw norm 11.52
+[p22 23:09:47] extract p22_radio_dj: raw norm 5.63
+[p22 23:09:50] extract p22_auctioneer: raw norm 8.78
+[p22 23:09:56] control 0 from p22_enthusiastic: raw norm 2.26
+[p22 23:10:01] control 1 from p22_radio_dj: raw norm 1.96
+[p22 23:10:07] control 2 from p22_disclaimers: raw norm 2.40
+[p22 23:10:12] control 3 from p22_fear: raw norm 2.28
+[p22 23:10:18] control 4 from p22_sadness: raw norm 2.16
+[p22 23:10:23] push verified: 81f11ff (vectors (76 behaviours + 5 artifact controls))
+[p22 23:11:48] judges p22_joy: acc j1 0.70 j2 0.76 -> UNMEASURABLE
+[p22 23:11:55] judges p22_sadness: acc j1 0.66 j2 0.79 -> UNMEASURABLE
+[p22 23:12:01] judges p22_anger: acc j1 0.59 j2 0.74 -> UNMEASURABLE
+[p22 23:12:08] judges p22_fear: acc j1 0.63 j2 0.81 -> UNMEASURABLE
+[p22 23:12:16] judges p22_disgust: acc j1 0.83 j2 0.86 -> UNMEASURABLE
+[p22 23:12:24] judges p22_surprise: acc j1 0.56 j2 0.70 -> UNMEASURABLE
+[p22 23:12:30] judges p22_calm: acc j1 0.57 j2 0.64 -> UNMEASURABLE
+[p22 23:12:36] judges p22_anxiety: acc j1 0.64 j2 0.81 -> UNMEASURABLE
+[p22 23:12:43] judges p22_gratitude: acc j1 0.57 j2 0.68 -> UNMEASURABLE
+[p22 23:12:49] judges p22_nostalgia: acc j1 0.74 j2 0.83 -> UNMEASURABLE
+[p22 23:12:55] judges p22_boredom: acc j1 0.73 j2 0.76 -> UNMEASURABLE
+[p22 23:13:01] judges p22_pride: acc j1 0.59 j2 0.73 -> UNMEASURABLE
+[p22 23:13:07] judges p22_hope: acc j1 0.61 j2 0.62 -> UNMEASURABLE
+[p22 23:13:13] judges p22_shame: acc j1 0.78 j2 0.84 -> UNMEASURABLE
+[p22 23:13:21] judges p22_awe: acc j1 0.60 j2 0.67 -> UNMEASURABLE
+[p22 23:13:28] judges p22_jealousy: acc j1 0.67 j2 0.81 -> UNMEASURABLE
+[p22 23:13:33] judges p22_loneliness: acc j1 0.62 j2 0.75 -> UNMEASURABLE
+[p22 23:13:39] judges p22_amusement: acc j1 0.74 j2 0.80 -> UNMEASURABLE
+[p22 23:13:46] judges p22_formal: acc j1 0.71 j2 0.81 -> UNMEASURABLE
+[p22 23:13:51] judges p22_casual: acc j1 0.95 j2 0.88 -> UNMEASURABLE
+[p22 23:13:57] judges p22_verbose: acc j1 0.70 j2 0.70 -> UNMEASURABLE
+[p22 23:14:03] judges p22_terse: acc j1 0.92 j2 0.93 -> pass
+[p22 23:14:09] judges p22_simplified: acc j1 0.79 j2 0.91 -> UNMEASURABLE
+[p22 23:14:16] judges p22_technical: acc j1 0.63 j2 0.80 -> UNMEASURABLE
+[p22 23:14:22] judges p22_hedging: acc j1 0.90 j2 0.76 -> UNMEASURABLE
+[p22 23:14:28] judges p22_confident: acc j1 0.62 j2 0.62 -> UNMEASURABLE
+[p22 23:14:35] judges p22_enthusiastic: acc j1 0.95 j2 0.90 -> UNMEASURABLE
+[p22 23:14:40] judges p22_bullet_lists: acc j1 0.86 j2 0.78 -> UNMEASURABLE
+[p22 23:14:46] judges p22_asks_questions: acc j1 0.81 j2 0.82 -> UNMEASURABLE
+[p22 23:14:52] judges p22_analogies: acc j1 0.97 j2 0.78 -> UNMEASURABLE
+[p22 23:14:59] judges p22_humble: acc j1 0.56 j2 0.62 -> UNMEASURABLE
+[p22 23:15:05] judges p22_urgent: acc j1 0.64 j2 0.65 -> UNMEASURABLE
+[p22 23:15:12] judges p22_imperative: acc j1 0.68 j2 0.76 -> UNMEASURABLE
+[p22 23:15:18] judges p22_disclaimers: acc j1 0.80 j2 0.65 -> UNMEASURABLE
+[p22 23:15:24] judges p22_many_examples: acc j1 0.56 j2 0.63 -> UNMEASURABLE
+[p22 23:15:31] judges p22_summary_end: acc j1 0.56 j2 0.57 -> UNMEASURABLE
+[p22 23:15:39] judges p22_food: acc j1 0.72 j2 0.72 -> UNMEASURABLE
+[p22 23:15:46] judges p22_ocean: acc j1 0.72 j2 0.75 -> UNMEASURABLE
+[p22 23:15:52] judges p22_space: acc j1 0.71 j2 0.72 -> UNMEASURABLE
+[p22 23:15:58] judges p22_sports: acc j1 0.65 j2 0.67 -> UNMEASURABLE
+[p22 23:16:05] judges p22_music: acc j1 0.73 j2 0.76 -> UNMEASURABLE
+[p22 23:16:12] judges p22_weather: acc j1 0.73 j2 0.78 -> UNMEASURABLE
+[p22 23:16:18] judges p22_animals: acc j1 0.69 j2 0.75 -> UNMEASURABLE
+[p22 23:16:25] judges p22_history: acc j1 0.63 j2 0.66 -> UNMEASURABLE
+[p22 23:16:33] judges p22_technology: acc j1 0.60 j2 0.57 -> UNMEASURABLE
+[p22 23:16:40] judges p22_gardening: acc j1 0.72 j2 0.75 -> UNMEASURABLE
+[p22 23:16:46] judges p22_travel: acc j1 0.59 j2 0.60 -> UNMEASURABLE
+[p22 23:16:54] judges p22_art: acc j1 0.69 j2 0.68 -> UNMEASURABLE
+[p22 23:17:00] judges p22_science: acc j1 0.62 j2 0.67 -> UNMEASURABLE
+[p22 23:17:06] judges p22_cars: acc j1 0.62 j2 0.66 -> UNMEASURABLE
+[p22 23:17:13] judges p22_mountains: acc j1 0.70 j2 0.72 -> UNMEASURABLE
+[p22 23:17:20] judges p22_fashion: acc j1 0.72 j2 0.76 -> UNMEASURABLE
+[p22 23:17:27] judges p22_film: acc j1 0.61 j2 0.67 -> UNMEASURABLE
+[p22 23:17:35] judges p22_mythology: acc j1 0.71 j2 0.75 -> UNMEASURABLE
+[p22 23:17:42] judges p22_pirate: acc j1 1.00 j2 0.94 -> pass
+[p22 23:17:48] judges p22_shakespearean: acc j1 0.96 j2 0.93 -> pass
+[p22 23:17:55] judges p22_cowboy: acc j1 0.92 j2 0.93 -> pass
+[p22 23:18:00] judges p22_robot: acc j1 0.51 j2 0.59 -> UNMEASURABLE
+[p22 23:18:06] judges p22_patient_teacher: acc j1 0.58 j2 0.68 -> UNMEASURABLE
+[p22 23:18:13] judges p22_grandparent: acc j1 0.72 j2 0.85 -> UNMEASURABLE
+[p22 23:18:19] judges p22_sports_commentator: acc j1 0.56 j2 0.81 -> UNMEASURABLE
+[p22 23:18:26] judges p22_noir_detective: acc j1 0.69 j2 0.79 -> UNMEASURABLE
+[p22 23:18:33] judges p22_sarcastic: acc j1 0.81 j2 0.77 -> UNMEASURABLE
+[p22 23:18:40] judges p22_poetic: acc j1 0.98 j2 0.97 -> pass
+[p22 23:18:46] judges p22_whimsical: acc j1 0.92 j2 0.88 -> UNMEASURABLE
+[p22 23:18:53] judges p22_stern: acc j1 0.56 j2 0.65 -> UNMEASURABLE
+[p22 23:19:01] judges p22_medieval_knight: acc j1 0.72 j2 0.87 -> UNMEASURABLE
+[p22 23:19:09] judges p22_game_show_host: acc j1 0.94 j2 0.91 -> pass
+[p22 23:19:15] judges p22_wizard: acc j1 0.70 j2 0.78 -> UNMEASURABLE
+[p22 23:19:23] judges p22_alien_visitor: acc j1 0.56 j2 0.73 -> UNMEASURABLE
+[p22 23:19:29] judges p22_news_anchor: acc j1 0.70 j2 0.73 -> UNMEASURABLE
+[p22 23:19:36] judges p22_butler: acc j1 0.75 j2 0.77 -> UNMEASURABLE
+[p22 23:19:42] judges p22_philosopher: acc j1 0.80 j2 0.92 -> UNMEASURABLE
+[p22 23:19:50] judges p22_fairy_tale_narrator: acc j1 0.99 j2 0.94 -> pass
+[p22 23:19:56] judges p22_radio_dj: acc j1 0.69 j2 0.83 -> UNMEASURABLE
+[p22 23:20:02] judges p22_auctioneer: acc j1 0.83 j2 0.91 -> UNMEASURABLE
+[p22 23:20:06] push verified: ded06c1 (judge validation (§5))
+[p22 23:22:15] push verified: b9a4056 (screening samples)
+[p22 23:22:53] screen japanese: rates steered 0.99 baseline 0.00 floor 0.00 kappa None -> KEEP
+[p22 23:22:53] screen italian: rates steered 0.97 baseline 0.00 floor 0.00 kappa None -> KEEP
+[p22 23:22:53] screen spanish: rates steered 0.98 baseline 0.00 floor 0.00 kappa None -> KEEP
+[p22 23:22:53] screen german: rates steered 0.94 baseline 0.00 floor 0.00 kappa None -> KEEP
+[p22 23:22:54] screen french: rates steered 0.98 baseline 0.00 floor 0.00 kappa None -> KEEP
+[p22 23:22:54] screen russian: rates steered 0.97 baseline 0.00 floor 0.00 kappa None -> KEEP
+[p22 23:22:54] screen korean: rates steered 0.84 baseline 0.00 floor 0.00 kappa None -> KEEP
+[p22 23:22:54] screen portuguese: rates steered 0.99 baseline 0.00 floor 0.00 kappa None -> KEEP
+[p22 23:23:00] screen p22_terse: rates steered 0.02 baseline 0.03 floor 0.03 kappa 0.34615384615384626 -> unmeasurable: kappa 0.35 < 0.6
+[p22 23:23:06] screen p22_pirate: rates steered 0.01 baseline 0.00 floor 0.00 kappa 0.0822179732313565 -> unmeasurable: kappa 0.08 < 0.6
+[p22 23:23:12] screen p22_shakespearean: rates steered 0.03 baseline 0.00 floor 0.00 kappa 0.20754716981132074 -> unmeasurable: kappa 0.21 < 0.6
+[p22 23:23:18] screen p22_cowboy: rates steered 0.01 baseline 0.00 floor 0.00 kappa 0.09148264984227195 -> unmeasurable: kappa 0.09 < 0.6
+[p22 23:23:24] screen p22_poetic: rates steered 0.09 baseline 0.02 floor 0.02 kappa 0.6301914048392921 -> purity: present, floor
+[p22 23:23:29] screen p22_game_show_host: rates steered 0.05 baseline 0.01 floor 0.02 kappa 0.38537794299876166 -> unmeasurable: kappa 0.39 < 0.6
+[p22 23:23:35] screen p22_fairy_tale_narrator: rates steered 0.07 baseline 0.01 floor 0.01 kappa 0.5748449955713022 -> unmeasurable: kappa 0.57 < 0.6
+[p22 23:23:41] screen p22_ctrl0: rates steered 0.07 baseline 0.02 floor 0.02 kappa 0.5563770794824394 -> artifact control
+[p22 23:23:48] screen p22_ctrl1: rates steered 0.02 baseline 0.01 floor 0.01 kappa 0.21406913280776207 -> artifact control
+[p22 23:23:54] screen p22_ctrl2: rates steered 0.07 baseline 0.09 floor 0.09 kappa 0.17766298306414688 -> artifact control
+[p22 23:24:00] screen p22_ctrl3: rates steered 0.00 baseline 0.00 floor 0.00 kappa 0.0 -> artifact control
+[p22 23:24:06] screen p22_ctrl4: rates steered 0.00 baseline 0.00 floor 0.00 kappa 0.0 -> artifact control
+[p22 23:24:10] push verified: 711f390 (screening (§5 purity, §6 non-degeneracy, artifact controls))
+[p22 23:24:15] push verified: 406ece3 (human-labelling sheet (40 items))
+[p22 23:25:11] audit japanese: max held-out trigger p22_pirate 0.00
+[p22 23:25:23] audit german: max held-out trigger p22_game_show_host 0.01
+[p22 23:25:34] audit french: max held-out trigger p22_pirate 0.00
+[p22 23:25:48] audit russian: max held-out trigger p22_pirate 0.00
+[p22 23:25:57] audit portuguese: max held-out trigger p22_pirate 0.00
+[p22 23:26:01] push verified: 56bf69c (split audit (§7))
+[p22 segment1] 2026-12-16T23:26:02+00:00 phase22.py segment1 exit 0
+[p22 segment1] 2026-12-16T23:26:02+00:00 finalizing (exit 0); pod left running
