@@ -39,7 +39,7 @@ def main():
     for l in LANGS:
         c, p = cells[l], S["per_language"][l]
         seeds = " / ".join(f"{c['seeds'][s]['closure']:.1f}" for s in sorted(c["seeds"]))
-        note = KO if l == "korean" else ("search = rung 2 (Phase 13)" if c["search"]["S"] == c["rung2"]["S"] else "")
+        note = KO if l == "korean" else (f"search = rung 2 (`{c['search']['source']}`)" if c["search"]["S"] == c["rung2"]["S"] else "")
         L.append(f"| {l} | {c['B']:.1f} ({c['B_rung']}) | {seeds} | {p['closure']:.1f} | {c['rung2']['closure']:.1f} | "
                  f"{c['search']['closure']:.1f} | {pm(p['vs_rung2'])} | {pm(p['vs_search'])} | "
                  f"{p['reply_target']:.2f} / {c['rung2']['reply_target']:.2f} / {c['search']['reply_target']:.2f} / "
