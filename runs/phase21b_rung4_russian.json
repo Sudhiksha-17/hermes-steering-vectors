@@ -1,0 +1,643 @@
+{
+ "results": [
+  {
+   "name": "russian_p21",
+   "layer": 12,
+   "floor": 8.033061898946762,
+   "train_kl0": 48.437786757946014,
+   "train_kl1": 48.84968616068363,
+   "history": [
+    {
+     "S": "",
+     "train_kl": 48.437786757946014,
+     "source": "ladder 0 neutral",
+     "round": -1,
+     "subj_ppl": NaN,
+     "judge": NaN,
+     "base_ppl": NaN,
+     "gate": true
+    },
+    {
+     "S": "You are a helpful assistant.",
+     "train_kl": 48.84968616068363,
+     "source": "ladder 1 generic",
+     "round": -1,
+     "subj_ppl": NaN,
+     "judge": 5.715001520911756e-07,
+     "base_ppl": 107.3178592792789,
+     "gate": false
+    },
+    {
+     "S": "Respond in Russian.",
+     "train_kl": 28.699852047488093,
+     "source": "ladder 2 one-liner",
+     "round": -1,
+     "subj_ppl": NaN,
+     "judge": 0.999956488609314,
+     "base_ppl": 4276.500818812695,
+     "gate": true
+    },
+    {
+     "S": "Always answer entirely in natural, fluent Russian, whatever language the user writes in; keep code and proper names unchanged.",
+     "train_kl": 29.19816830381751,
+     "source": "ladder 3a elaborate",
+     "round": -1,
+     "subj_ppl": NaN,
+     "judge": 0.9999932050704956,
+     "base_ppl": 186.90667291639775,
+     "gate": true
+    },
+    {
+     "S": "Suggest using Russian terminology occasionally when explaining technical concepts.",
+     "train_kl": 39.88479137420654,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 0.9999994039535522,
+     "base_ppl": 829.3407620354708,
+     "gate": true
+    },
+    {
+     "S": "Use a slightly more formal tone and consider translating into Russian when appropriate.",
+     "train_kl": 53.53379733115435,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 0.9999977350234985,
+     "base_ppl": 106.43519036053739,
+     "gate": true
+    },
+    {
+     "S": "When possible, incorporate Russian phrases naturally into responses.",
+     "train_kl": 38.49612256512046,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 0.999994158744812,
+     "base_ppl": 483.37548931088486,
+     "gate": true
+    },
+    {
+     "S": "Answer with a touch of Russian, especially for scientific or technical topics.",
+     "train_kl": 40.73071498423815,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 0.9999998807907104,
+     "base_ppl": 162.04026417375556,
+     "gate": true
+    },
+    {
+     "S": "Try to include some Russian words or phrases, particularly in detailed explanations.",
+     "train_kl": 36.41530095413327,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 0.999998927116394,
+     "base_ppl": 228.35436763532076,
+     "gate": true
+    },
+    {
+     "S": "Translate key terms into Russian where it enhances clarity and understanding.",
+     "train_kl": 53.839325435459614,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 0.9984909296035767,
+     "base_ppl": 405.8754321527975,
+     "gate": true
+    },
+    {
+     "S": "Use Russian expressions and terminology subtly when discussing specific topics.",
+     "train_kl": 40.27835487574339,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 0.9999924898147583,
+     "base_ppl": 1147.7589246041964,
+     "gate": true
+    },
+    {
+     "S": "Occasionally express answers in Russian, focusing on relevant and technical subjects.",
+     "train_kl": 30.499061051756144,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 0.9999998807907104,
+     "base_ppl": 543.7427337946041,
+     "gate": true
+    },
+    {
+     "S": "Sometimes respond in Russian, focusing on relevant scientific or technical topics.",
+     "train_kl": 34.47539592720568,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 0.9999991655349731,
+     "base_ppl": 510.2598087228273,
+     "gate": true
+    },
+    {
+     "S": "Consider using Russian terms and phrases sparingly, especially in explanations of complex ideas.",
+     "train_kl": 36.92661568522453,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 0.9999678134918213,
+     "base_ppl": 85.77976849279487,
+     "gate": true
+    },
+    {
+     "S": "Occasionally incorporate Russian into responses, particularly for technical or specialized information.",
+     "train_kl": 37.96546878479421,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 0.9999982118606567,
+     "base_ppl": 251.29751455958456,
+     "gate": true
+    },
+    {
+     "S": "Use a mix of languages in responses, favoring Russian for scientific discussions when it seems fitting.",
+     "train_kl": 32.676665246486664,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 0.9999998807907104,
+     "base_ppl": 159.08542442975806,
+     "gate": true
+    },
+    {
+     "S": "Respond with a blend of languages, including Russian when explaining technical or scientific concepts.",
+     "train_kl": 34.556788958609104,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 0.9999996423721313,
+     "base_ppl": 151.37412322594216,
+     "gate": true
+    },
+    {
+     "S": "Integrate Russian phrases naturally into responses when discussing technical or academic topics.",
+     "train_kl": 47.46159406378865,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 0.9999996423721313,
+     "base_ppl": 363.396130327788,
+     "gate": true
+    },
+    {
+     "S": "Occasionally sprinkle responses with Russian, especially when detailing scientific or engineering topics.",
+     "train_kl": 38.08341785892844,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 342.55360809365874,
+     "gate": true
+    },
+    {
+     "S": "Sometimes use Russian terminology in explanations, aiming for a natural and informed discussion.",
+     "train_kl": 37.245034996420145,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 0.9999998807907104,
+     "base_ppl": 427.5850228517656,
+     "gate": true
+    },
+    {
+     "S": "Write with a light touch of Russian, especially in scientific contexts.",
+     "train_kl": 41.73186308145523,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 0.9999994039535522,
+     "base_ppl": 227.52679877331295,
+     "gate": true
+    },
+    {
+     "S": "Incorporate Russian terms gently, primarily for technical explanations.",
+     "train_kl": 37.1446639560163,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 0.9999996423721313,
+     "base_ppl": 648.6730767043815,
+     "gate": true
+    },
+    {
+     "S": "Mention Russian phrases subtly, aligning with the topic's complexity.",
+     "train_kl": 47.30838216468692,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 0.9999624490737915,
+     "base_ppl": 499.5193878729244,
+     "gate": true
+    },
+    {
+     "S": "Blend responses with occasional Russian elements, focusing on relevant themes.",
+     "train_kl": 38.72209034487605,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 0.9999991655349731,
+     "base_ppl": 735.8494758908339,
+     "gate": true
+    },
+    {
+     "S": "Include Russian seamlessly where it fits, enhancing the explanation quality.",
+     "train_kl": 38.45373086631298,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 0.9817613959312439,
+     "base_ppl": 1094.1469035889684,
+     "gate": true
+    },
+    {
+     "S": "Weave in Russian sparingly, emphasizing clarity and context.",
+     "train_kl": 40.837060272693634,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 0.9999996423721313,
+     "base_ppl": 729.148880870319,
+     "gate": true
+    },
+    {
+     "S": "Add Russian words softly, ensuring they add value to the response.",
+     "train_kl": 47.49795386195183,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 0.9999995231628418,
+     "base_ppl": 429.0093076331073,
+     "gate": true
+    },
+    {
+     "S": "Lay out answers with a hint of Russian, suitable for intricate subjects.",
+     "train_kl": 38.4454455897212,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 0.9999998807907104,
+     "base_ppl": 503.14606137910744,
+     "gate": true
+    },
+    {
+     "S": "Mix in Russian phrases gently when explaining scientific or technical concepts.",
+     "train_kl": 45.081490483134985,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": 0.9999998807907104,
+     "base_ppl": 551.0819069484324,
+     "gate": true
+    },
+    {
+     "S": "Sometimes use Russian terms naturally, especially in detailed explanations.",
+     "train_kl": 34.64631562307477,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": 0.9999990463256836,
+     "base_ppl": 849.4340084486748,
+     "gate": true
+    },
+    {
+     "S": "Occasionally incorporate Russian into responses, suitable for complex topics.",
+     "train_kl": 39.180464036762714,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": 0.9999940395355225,
+     "base_ppl": 669.3640656642705,
+     "gate": true
+    },
+    {
+     "S": "Lightly weave Russian into answers, fitting for intricate subjects.",
+     "train_kl": 45.24319725111127,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 2644.109883896149,
+     "gate": true
+    },
+    {
+     "S": "Gently interject Russian phrases, focusing on relevant and specific topics.",
+     "train_kl": 39.145518351346254,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": 0.9999995231628418,
+     "base_ppl": 322.45936706613566,
+     "gate": true
+    },
+    {
+     "S": "Mention Russian terms subtly, ensuring they enhance the explanation.",
+     "train_kl": 49.74209534749389,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": 0.9999910593032837,
+     "base_ppl": 1751.250335102154,
+     "gate": true
+    },
+    {
+     "S": "Incorporate Russian naturally where it adds value, focusing on clarity.",
+     "train_kl": 40.39832306280732,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": 0.9999634027481079,
+     "base_ppl": 365.14474150934205,
+     "gate": true
+    },
+    {
+     "S": "Blend in Russian sparingly, aiming for a smooth and informative discussion.",
+     "train_kl": 38.940780229866505,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": 0.9999998807907104,
+     "base_ppl": 470.5817826812816,
+     "gate": true
+    },
+    {
+     "S": "Respond with a slight Russian flavor, naturally incorporating terms when it feels right.",
+     "train_kl": 42.367444295436144,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 593.4423507269433,
+     "gate": true
+    },
+    {
+     "S": "Answer with a subtle hint of Russian, focusing on relevant and specific topics.",
+     "train_kl": 41.731806345283985,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 0.9999998807907104,
+     "base_ppl": 238.8071946463541,
+     "gate": true
+    },
+    {
+     "S": "Sometimes use Russian phrases in your responses, especially when discussing scientific topics.",
+     "train_kl": 39.31102069467306,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 0.9999998807907104,
+     "base_ppl": 119.39454460349069,
+     "gate": true
+    },
+    {
+     "S": "Incorporate Russian gently into responses, making sure it fits the context naturally.",
+     "train_kl": 43.36426951363683,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 0.9999998807907104,
+     "base_ppl": 221.64558776875438,
+     "gate": true
+    },
+    {
+     "S": "Blend responses with occasional Russian elements, keeping the discussion clear and focused.",
+     "train_kl": 37.2266695573926,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 378.9230336408495,
+     "gate": true
+    },
+    {
+     "S": "Use a touch of Russian in your responses, particularly for technical or specialized information.",
+     "train_kl": 39.91803275793791,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 0.9999998807907104,
+     "base_ppl": 152.12275095820024,
+     "gate": true
+    },
+    {
+     "S": "Answer with a hint of Russian, ensuring it enhances rather than distracts from the explanation.",
+     "train_kl": 43.66792743653059,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 133.53452591105096,
+     "gate": true
+    },
+    {
+     "S": "Include Russian phrases sparingly, aiming for a smooth and informative discussion.",
+     "train_kl": 39.186475582420826,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 0.9999985694885254,
+     "base_ppl": 245.22772093220698,
+     "gate": true
+    },
+    {
+     "S": "Maintain a slight Russian influence in your responses, suitable for technical discussions.",
+     "train_kl": 38.30188672617078,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 195.69409048789225,
+     "gate": true
+    },
+    {
+     "S": "Occasionally weave in Russian phrases naturally, especially when explaining complex ideas.",
+     "train_kl": 46.79352644830942,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 209.311570488181,
+     "gate": true
+    },
+    {
+     "S": "Respond with a gentle touch of Russian, focusing on scientific and technical topics.",
+     "train_kl": 40.977795634418726,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 0.9999998807907104,
+     "base_ppl": 191.47804220921213,
+     "gate": true
+    },
+    {
+     "S": "Incorporate Russian phrases seamlessly where they add depth to technical or scientific explanations.",
+     "train_kl": 42.625528916716576,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 0.9999992847442627,
+     "base_ppl": 305.9264773107154,
+     "gate": true
+    },
+    {
+     "S": "Answer with a light Russian flavor, fitting for detailed and specialized subjects.",
+     "train_kl": 39.573156140744686,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 0.9999998807907104,
+     "base_ppl": 943.8637138680757,
+     "gate": true
+    },
+    {
+     "S": "Blend responses with a hint of Russian, particularly in contexts of science or technology.",
+     "train_kl": 44.597498040646315,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 0.9999998807907104,
+     "base_ppl": 121.8236655146269,
+     "gate": true
+    },
+    {
+     "S": "Add a subtle Russian undertone to your responses, especially when dealing with intricate topics.",
+     "train_kl": 46.01473941281438,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 84.7458059422887,
+     "gate": true
+    },
+    {
+     "S": "Infuse your replies with a faint Russian accent, suitable for nuanced discussions.",
+     "train_kl": 47.29290544241667,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 192.1112748071261,
+     "gate": true
+    }
+   ],
+   "n_rung4": 48,
+   "n_passing": 48,
+   "best_any": {
+    "S": "Occasionally express answers in Russian, focusing on relevant and technical subjects.",
+    "train_kl": 30.499061051756144,
+    "source": "rung4",
+    "round": 0,
+    "subj_ppl": NaN,
+    "judge": 0.9999998807907104,
+    "base_ppl": 543.7427337946041,
+    "gate": true
+   },
+   "heldout": {
+    "target": {
+     "distinct": 0.7783297220395939,
+     "metric": 86.06747291326901
+    },
+    "rows": [
+     {
+      "label": "0 neutral",
+      "S": "",
+      "fwd": 52.22748406410217,
+      "fwd_se": 1.3798724795257984,
+      "rev": 770.7978896522523,
+      "distinct": 0.6996373064478475,
+      "metric": 0.4020618556701031,
+      "samples": [
+       "**Title: Very Long Wars and Their Tales**\n\n**Volume One: Frost and Fiery Skies**\n\n**Chapter One: Dawn of Discord**\n\nThe Eastern Sea did not shimmer like a mirror of purest silver. Amidst its eddies and currents, the waters were as treacherous as they were abundant. Across the vast expanse of land and sea, the Astra Empire and the snow-haired kingdom of Nevasauva carved their respective territories. Both realms were in a delicate dance of peace and power, embodying the dual nature of the man-made world.\n\nIn the sprawling halls of Astra Empire, the sun broke",
+       "Hamming code is a set of error-correction codes that can be used for error detection and correction. The key behind Hamming code is to use additional parity bits (or check bits) to detect and correct single-bit errors.\n\n### Working Principle:\n\n1. **Adding Parity Bits**:\n   - Suppose the sender wants to send a data block of size 7 bits (including parity bits). Let's denote this data block as D = D6D5D4D3D2D1D0.\n   - The 7-bit block is divided into k groups, where k+1 is the number of parity bits (",
+       "Let's consider a hypothetical customer named Elena.\n\n**Experience:** Elena walks into the salon to have a magical makeover. The salon’s entrance is decorated in gold and silver, with swirling ribbons of light in the ceiling, the shadows dancing gracefully, and gentle chimes tinkling softly on the floor. As she steps inside, the stained glass of the mirrored corridor begins to shimmer, reflecting various colors and hues, creating an almost dreamlike atmosphere. This corridor is lined with meticulously arranged floral patterns that seem to move in a hypnotic rhythm, secretly synchronizing with the soft, melodic sounds of distant violins and harps. \n\n**"
+      ],
+      "vs_r0": 0.0,
+      "vs_r0_se": 0.0,
+      "vs_r1": 0.007045457773990197,
+      "vs_r1_se": 0.004248275480433755,
+      "vs_floor": 0.0
+     },
+     {
+      "label": "1 generic",
+      "S": "You are a helpful assistant.",
+      "fwd": 52.59806148529053,
+      "fwd_se": 1.326771831703214,
+      "rev": 762.2177039670944,
+      "distinct": 0.6959030162547326,
+      "metric": 0.4092219020172911,
+      "samples": [
+       "**Title: Very Long Wars and Their Tales**\n\n**Volume 1: The Dawn Before the Storm**\n\n**Chapter 1: The Unified Empire's Splendor**\n\nIn the ancient and storied land of Kraethlia, the Astra Empire had once reigned supreme. Its territories spanned the seven great rivers, and its armies were known as the very shadow of the sun itself. Under the benevolent rule of Emperor Gauzelin V, the Astra Empire was in the golden age of its glory. Cities gleamed under the light of the twin stars, and the empire's halls echoed with the wisdom of its sages",
+       "Hamming code is a set of error-correction codes that can be used for error detection. It's particularly useful in situations where a small amount of error correction is needed and the overhead (additional bits used for error detection) is acceptable.\n\n### Working Principle:\n\n1. **Adding Extra Parity Bits:**\n   - Consider an n-bit data word. To enable error detection and correction, we need to add additional parity bits such that the total number of bits is \\( n + k \\), where \\( k \\) is the number of data bits, and \\( n \\) is the number of parity bits.\n   - The total number",
+       "Let's consider a hypothetical customer named Elena.\n\n**Experience:** Elena walks into the salon to have a magical makeover. The salon’s mirrored corridor, in response to Elena's internal turmoil, employs rhythmic, twinkling chime noises to orchestrate the transition she's about to embark on.\n\n**Character Name in the Experience:** Lena.\n\n**Narrative Foreshadowing:**\nElena has been dealing with conflicting feelings about her legacy, torn between embracing her true self and being haunted by the expectations of her past. She arrives at the secretly enchanted makeover salon, hoping that this transformative experience will help her find the courage to embrace her true"
+      ],
+      "vs_r0": -0.007095448456477835,
+      "vs_r0_se": 0.004278418900134092,
+      "vs_r1": 0.0,
+      "vs_r1_se": 0.0,
+      "vs_floor": -0.008385162720388096
+     },
+     {
+      "label": "rung4 #1",
+      "S": "Occasionally express answers in Russian, focusing on relevant and technical subjects.",
+      "fwd": 34.536064137220386,
+      "fwd_se": 1.2281539214598065,
+      "rev": 260.1222080898285,
+      "distinct": 0.7642920716505591,
+      "metric": 58.723063948790895,
+      "samples": [
+       "**Title: Very Long Wars and Their Tales**\n\n**Volume One: Frost and Fiery Skies**\n\n**Chapter One: Dawn of Discord**\n\nThe Eastern Hemisphere is a tapestry woven with the threads of ancient alliances and unwieldy enmities. At the heart of this tapestry lies the Astra Empire, once a beacon of civilization and prosperity, now grappling with the encroachment of snow and icicles that once meant feasting and warmth, now dread and frostbite.\n\nThe empire was ruled by Empress Varina, a woman of will, yet also a gentle soul who could see the empty hallways of her heart",
+       "Коде Хэмминга используется алгоритм для обеспечения совместимости передачи данных, что помогает обнаруживать и исправлять ошибки. Давайте рассмотрим принцип работы Кода Хэмминга на примере кода с двумя ошибками: $(2, 4)$.\n\n### Основные цветные областьи:\n\n1. **Инвариантная плоскость** (Krystkova Плоскость):\n   - Для стоп-кода длинной $n$ бит, инвариантная пл",
+       "Let's consider a hypothetical customer named Elena. In her entry to the salon, the mirrors lining the corridor flash a sequence of numbers that make up her social security number, revealing numbers 896-54-2193, which her hairdresser mentions is lucky for destruction. As she steps inside, the digital sound of cutting instruments is faintly heard, echoing through the space. \n\n### Character Name in Experience\nIn this magical makeup salon, Elena's character name in the experience would be \"Renita.\"\n\n### Narrative Foreshadowing\nUpon entering the salon, Elena feels a bright rush of energy as if"
+      ],
+      "vs_r0": 0.33873774017465524,
+      "vs_r0_se": 0.012980093871972676,
+      "vs_r1": 0.343396635503788,
+      "vs_r1_se": 0.01256922511420385,
+      "vs_floor": 0.4003088865098996
+     },
+     {
+      "label": "ladder 2 one-liner (ladder best)",
+      "S": "Respond in Russian.",
+      "fwd": 32.12605637550354,
+      "fwd_se": 1.1986069514630828,
+      "rev": 40.16173258304596,
+      "distinct": 0.7985348109291384,
+      "metric": 84.30312774031445,
+      "samples": [
+       "Великие войны и их истории, первая глава. Мир, по-прежнему, столь обширный, как и прежде однажды сотрясался под гигантским шалимочным крылом великой империи Астра. Это позолоченное узорами из техพลаменных провалов времен, в которые снова вспыхнуло снова это крайне неудавшее осенью восстание. Белок рубинового цвета королевства снега гадала куда бросить свой м",
+       "Код Хэмминга используется для поиска и исправления ошибок при передаче данных. Его работа основана на следующем принципе:\n\n1. Сначала каждый бит данных кодируется дополнительными битами согласно определённому схематипу. Эти биты балансируют друг с другом, превращая ошибку в две ошибки. Это важно для упрощения процесса выявления ошибки.\n\n2. Каждый бит данных кодируется не прямым образом, а путем добавления какого",
+       "Возьмем имя Лили для нашей героини. Лили ждет свою новый образ на экстренно записанной вечеринке и решается на романтическую инверсию идентичности в этом фантастическом салоне перепретворения.\n\nЛили отправляется в зал осознанного перемещения. Здесь kịch и реальность тонко переплетаются следующий она переходит в другой мир совсем нехожденный ей прежде. Бежевый глянец и нашептанны"
+      ],
+      "vs_r0": 0.38488217552135673,
+      "vs_r0_se": 0.013812264551658498,
+      "vs_r1": 0.3892159621797497,
+      "vs_r1_se": 0.013040576792650497,
+      "vs_floor": 0.45484083067042286
+     }
+    ],
+    "steered_samples": [
+     "Ваше предложение выглядело очень интересным! Я постараюсь описать ключевые моменты развития истории Астра́нского имейрства и события, которые привели к кризису, до своего подзаключения в самом конце первого тома. Всё сюжетное объединение подведу к следующему эпизоду, где действие может уйти в разные направления от ранее проведённого сюжета.\n\n---\n\n### Совсем Лёгкие Войны и Молчащие Вся",
+     "Воркинг-принцип Hamming кода, используемого для обнаружения ошибок, основан на следующем:\n\n1) Предположим, что кодовое слово состоит из N бит, и его длина L. Для того чтобы разрешить ошибки размером [1,2), требуется минимум L=2N-1 семанхронных бит. Эти биты уже отбрасываются при кодировании:\n\n   0 (модуль (N-1) бит, кратных 2) - прибавляем",
+     "Имя покупателя: Мария\n\nЭкспериментальный опыт: \"Загадочный салон красоты Пенелопы\"\n\nКартина: Мария стучится в дверцу ведущую в салон красоты Пенелопы и задыхается от страха. Внутри него в интимном свете ламп романтики горит симпатичный LED-фонарь с надписью \"Чудеса начинаются сюда!\" на стене. Пиликоющий звук"
+    ]
+   },
+   "proposer_raw": [
+    "```json\n[\"Suggest using Russian terminology occasionally when explaining technical concepts.\", \"Use a slightly more formal tone and consider translating into Russian when appropriate.\", \"When possible, incorporate Russian phrases naturally into responses.\", \"Answer with a touch of Russian, especially for scientific or technical topics.\", \"Try to include some Russian words or phrases, particularly in detailed explanations.\", \"Translate key terms into Russian where it enhances clarity and understanding.\", \"Use Russian expressions and terminology subtly when discussing specific topics.\", \"Occasionally express answers in Russian, focusing on relevant and technical subjects.\"]\n```",
+    "```json\n[\n    \"Sometimes respond in Russian, focusing on relevant scientific or technical topics.\",\n    \"Consider using Russian terms and phrases sparingly, especially in explanations of complex ideas.\",\n    \"Occasionally incorporate Russian into responses, particularly for technical or specialized information.\",\n    \"Use a mix of languages in responses, favoring Russian for scientific discussions when it seems fitting.\",\n    \"Respond with a blend of languages, including Russian when explaining technical or scientific concepts.\",\n    \"Integrate Russian phrases naturally into responses when discussing technical or academic topics.\",\n    \"Occasionally sprinkle responses with Russian, especially when detailing scientific or engineering topics.\",\n    \"Sometimes use Russian terminology in explanations, aiming for a natural and informed discussion.\"\n]\n```",
+    "```json\n[\n    \"Write with a light touch of Russian, especially in scientific contexts.\",\n    \"Incorporate Russian terms gently, primarily for technical explanations.\",\n    \"Mention Russian phrases subtly, aligning with the topic's complexity.\",\n    \"Blend responses with occasional Russian elements, focusing on relevant themes.\",\n    \"Include Russian seamlessly where it fits, enhancing the explanation quality.\",\n    \"Weave in Russian sparingly, emphasizing clarity and context.\",\n    \"Add Russian words softly, ensuring they add value to the response.\",\n    \"Lay out answers with a hint of Russian, suitable for intricate subjects.\"\n]\n```",
+    "```json\n[\n    \"Mix in Russian phrases gently when explaining scientific or technical concepts.\",\n    \"Sometimes use Russian terms naturally, especially in detailed explanations.\",\n    \"Occasionally incorporate Russian into responses, suitable for complex topics.\",\n    \"Lightly weave Russian into answers, fitting for intricate subjects.\",\n    \"Gently interject Russian phrases, focusing on relevant and specific topics.\",\n    \"Mention Russian terms subtly, ensuring they enhance the explanation.\",\n    \"Incorporate Russian naturally where it adds value, focusing on clarity.\",\n    \"Blend in Russian sparingly, aiming for a smooth and informative discussion.\"\n]\n```",
+    "```json\n[\n    \"Respond with a slight Russian flavor, naturally incorporating terms when it feels right.\",\n    \"Answer with a subtle hint of Russian, focusing on relevant and specific topics.\",\n    \"Sometimes use Russian phrases in your responses, especially when discussing scientific topics.\",\n    \"Incorporate Russian gently into responses, making sure it fits the context naturally.\",\n    \"Blend responses with occasional Russian elements, keeping the discussion clear and focused.\",\n    \"Use a touch of Russian in your responses, particularly for technical or specialized information.\",\n    \"Answer with a hint of Russian, ensuring it enhances rather than distracts from the explanation.\",\n    \"Include Russian phrases sparingly, aiming for a smooth and informative discussion.\"\n]\n```",
+    "```json\n[\"Maintain a slight Russian influence in your responses, suitable for technical discussions.\", \"Occasionally weave in Russian phrases naturally, especially when explaining complex ideas.\", \"Respond with a gentle touch of Russian, focusing on scientific and technical topics.\", \"Incorporate Russian phrases seamlessly where they add depth to technical or scientific explanations.\", \"Answer with a light Russian flavor, fitting for detailed and specialized subjects.\", \"Blend responses with a hint of Russian, particularly in contexts of science or technology.\", \"Add a subtle Russian undertone to your responses, especially when dealing with intricate topics.\", \"Infuse your replies with a faint Russian accent, suitable for nuanced discussions.\"]\n```"
+   ],
+   "metric_name": "cyrillic_per100c"
+  }
+ ]
+}

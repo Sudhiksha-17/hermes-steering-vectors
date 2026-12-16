@@ -9,3 +9,5 @@
 - 2026-12-16 20:19 stage search_spanish done
 - 2026-12-16 20:20 stage search_french started
 - 2026-12-16 20:57 stage search_french done
+- 2026-12-16 20:57 stage search_russian started
+- 2026-12-16 21:22 stage search_russian done
