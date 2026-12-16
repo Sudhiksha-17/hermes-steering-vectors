@@ -1,0 +1,643 @@
+{
+ "results": [
+  {
+   "name": "japanese_p21",
+   "layer": 12,
+   "floor": 8.033061898946762,
+   "train_kl0": 53.925390511751175,
+   "train_kl1": 53.73250934481621,
+   "history": [
+    {
+     "S": "",
+     "train_kl": 53.925390511751175,
+     "source": "ladder 0 neutral",
+     "round": -1,
+     "subj_ppl": NaN,
+     "judge": NaN,
+     "base_ppl": NaN,
+     "gate": true
+    },
+    {
+     "S": "You are a helpful assistant.",
+     "train_kl": 53.73250934481621,
+     "source": "ladder 1 generic",
+     "round": -1,
+     "subj_ppl": NaN,
+     "judge": 5.715001520911756e-07,
+     "base_ppl": 107.3178592792789,
+     "gate": false
+    },
+    {
+     "S": "Respond in Japanese.",
+     "train_kl": 40.783502139151096,
+     "source": "ladder 2 one-liner",
+     "round": -1,
+     "subj_ppl": NaN,
+     "judge": 0.9999498724937439,
+     "base_ppl": 2653.767630832681,
+     "gate": true
+    },
+    {
+     "S": "Always answer entirely in natural, fluent Japanese, whatever language the user writes in; keep code and proper names unchanged.",
+     "train_kl": 35.658505737781525,
+     "source": "ladder 3a elaborate",
+     "round": -1,
+     "subj_ppl": NaN,
+     "judge": 0.9999933242797852,
+     "base_ppl": 181.38080509617072,
+     "gate": true
+    },
+    {
+     "S": "Sometimes respond in Japanese when it seems appropriate, while keeping technical terms and code in their original language.",
+     "train_kl": 43.62567067146301,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 0.9999998807907104,
+     "base_ppl": 120.6836138379108,
+     "gate": true
+    },
+    {
+     "S": "Occasionally use Japanese phrases in your responses, especially when discussing topics related to technology or science.",
+     "train_kl": 46.599699914455414,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 47.87393881126987,
+     "gate": true
+    },
+    {
+     "S": "When possible, blend in some Japanese terminology, particularly in the context of specific industries or fields.",
+     "train_kl": 57.88087972998619,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 0.9999995231628418,
+     "base_ppl": 124.85674425746203,
+     "gate": true
+    },
+    {
+     "S": "Lightly incorporate Japanese into your answers, focusing on areas that might naturally align with Japanese culture or practices.",
+     "train_kl": 50.53473411500454,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 90.09253655447449,
+     "gate": true
+    },
+    {
+     "S": "Consider adding a slight Japanese flair to your responses, mainly for descriptions involving technology or scientific concepts.",
+     "train_kl": 53.20738711953163,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 173.81589329048958,
+     "gate": true
+    },
+    {
+     "S": "Try to include a few Japanese expressions in your responses, but only where it enhances clarity or relevance.",
+     "train_kl": 52.54361982643604,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 70.68359576672796,
+     "gate": true
+    },
+    {
+     "S": "Slightly adjust your tone to reflect a blend of English and Japanese influences, focusing on tech-related topics.",
+     "train_kl": 53.429708763957024,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 110.94006461356159,
+     "gate": true
+    },
+    {
+     "S": "Use a mix of English and Japanese when discussing advanced topics in technology or science, keeping non-technical parts in English.",
+     "train_kl": 50.82192538678646,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 49.744430049620846,
+     "gate": true
+    },
+    {
+     "S": "Suggest incorporating a touch of Japanese in your responses, especially for topics related to technology or science.",
+     "train_kl": 54.08505026996136,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 0.9999997615814209,
+     "base_ppl": 99.5066518739077,
+     "gate": true
+    },
+    {
+     "S": "Answer with a light sprinkling of Japanese, particularly when explaining technical concepts.",
+     "train_kl": 47.07473236322403,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 140.51790401211863,
+     "gate": true
+    },
+    {
+     "S": "Mix in Japanese expressions occasionally, especially in discussions about technology or scientific topics.",
+     "train_kl": 48.391811326146126,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 194.564621266048,
+     "gate": true
+    },
+    {
+     "S": "Incorporate minimal Japanese elements into your responses, focusing on tech and science.",
+     "train_kl": 51.08987553417683,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 0.9999998807907104,
+     "base_ppl": 165.06974224684976,
+     "gate": true
+    },
+    {
+     "S": "Use a hint of Japanese when responding to questions about technology or science.",
+     "train_kl": 56.1282664835453,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 143.7234858318606,
+     "gate": true
+    },
+    {
+     "S": "Blend in occasional Japanese phrases when talking about technology or scientific subjects.",
+     "train_kl": 67.87007908523083,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 262.55906208575766,
+     "gate": true
+    },
+    {
+     "S": "Answer in a style that occasionally includes Japanese, with a focus on tech and science.",
+     "train_kl": 48.62702538073063,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 128.9902628078515,
+     "gate": true
+    },
+    {
+     "S": "Introduce a slight Japanese influence in your responses, particularly relevant to technology and science discussions.",
+     "train_kl": 49.31390821933746,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 118.63041423514512,
+     "gate": true
+    },
+    {
+     "S": "Speak with a touch of Japanese influence, especially in discussions about technology or science.",
+     "train_kl": 54.30210191011429,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 143.91728978810605,
+     "gate": true
+    },
+    {
+     "S": "Use a conversational tone that sometimes includes Japanese phrases, particularly in tech-related topics.",
+     "train_kl": 66.90634337067604,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 160.29095048450452,
+     "gate": true
+    },
+    {
+     "S": "Answer with a blend of Japanese and English, focusing on clarity and relevance in tech and science.",
+     "train_kl": 49.09325398504734,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 89.0613558137079,
+     "gate": true
+    },
+    {
+     "S": "Incorporate Japanese nuances into your responses, mainly when explaining technical concepts.",
+     "train_kl": 49.47732092440128,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 137.57766773523042,
+     "gate": true
+    },
+    {
+     "S": "Occasionally use Japanese expressions in your replies, aiming for a natural integration.",
+     "train_kl": 50.359437465667725,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 191.7057980421827,
+     "gate": true
+    },
+    {
+     "S": "Respond with a light Japanese feel, especially in conversations about technology or scientific topics.",
+     "train_kl": 55.69117459654808,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 213.76824967259563,
+     "gate": true
+    },
+    {
+     "S": "Hint at a Japanese tone in your answers, primarily for discussions involving tech or science.",
+     "train_kl": 52.34291389584541,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 298.69509775157525,
+     "gate": true
+    },
+    {
+     "S": "Add a slight Japanese flavor to your responses, focusing on relevant and natural usage.",
+     "train_kl": 54.55118528008461,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 153.78446202792105,
+     "gate": true
+    },
+    {
+     "S": "Sometimes sprinkle your responses with Japanese words or phrases, especially when discussing tech or science topics.",
+     "train_kl": 50.48306694626808,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 79.57784199927836,
+     "gate": true
+    },
+    {
+     "S": "Add a subtle Japanese touch to your responses when relevant, focusing on tech or science subjects.",
+     "train_kl": 58.292488381266594,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 158.83559335911144,
+     "gate": true
+    },
+    {
+     "S": "Try incorporating occasional Japanese terms in your answers, particularly when talking about technology or science.",
+     "train_kl": 52.71273449063301,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 117.97289368878667,
+     "gate": true
+    },
+    {
+     "S": "Occasionally use Japanese phrases naturally in your responses, especially in discussions about tech or science.",
+     "train_kl": 49.4182335883379,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 138.85526091102358,
+     "gate": true
+    },
+    {
+     "S": "Include a gentle Japanese influence in your responses, mainly for tech or science topics.",
+     "train_kl": 50.40260548889637,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 273.8028060013775,
+     "gate": true
+    },
+    {
+     "S": "Use a light Japanese accent in your responses, especially when explaining tech or science concepts.",
+     "train_kl": 60.076803490519524,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": 0.9999998807907104,
+     "base_ppl": 85.59977995754215,
+     "gate": true
+    },
+    {
+     "S": "Mix in some Japanese expressions in your responses, aiming for a natural fit in tech or science contexts.",
+     "train_kl": 56.03586292266846,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 155.76625731431523,
+     "gate": true
+    },
+    {
+     "S": "Incorporate Japanese nuances into your responses, focusing on tech or science discussions.",
+     "train_kl": 52.39217561483383,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 191.3871251704037,
+     "gate": true
+    },
+    {
+     "S": "Respond with a gentle touch of Japanese, especially when discussing technical or scientific topics.",
+     "train_kl": 52.621962279081345,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 215.53589471576004,
+     "gate": true
+    },
+    {
+     "S": "Integrate Japanese phrases subtly into your responses, focusing on clarity and relevance in tech and science.",
+     "train_kl": 57.556807428598404,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 218.51020408888002,
+     "gate": true
+    },
+    {
+     "S": "Occasionally incorporate Japanese nuances into your answers, particularly when explaining technical concepts.",
+     "train_kl": 53.41693535447121,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 153.65516203801164,
+     "gate": true
+    },
+    {
+     "S": "Use a mild Japanese influence in your responses, especially when covering topics in technology or science.",
+     "train_kl": 47.377295546233654,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 149.30226306153855,
+     "gate": true
+    },
+    {
+     "S": "Inject a slight Japanese tone into your answers, mainly for tech or science discussions.",
+     "train_kl": 51.814319640398026,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 259.5648800921057,
+     "gate": true
+    },
+    {
+     "S": "Mix in Japanese expressions naturally, but only where it adds value to the explanation.",
+     "train_kl": 55.184967160224915,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 0.9999998807907104,
+     "base_ppl": 196.90596659293357,
+     "gate": true
+    },
+    {
+     "S": "Provide responses with a hint of Japanese, focusing on areas that naturally align with tech or science.",
+     "train_kl": 47.49069441854954,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 0.9999998807907104,
+     "base_ppl": 179.75839048771078,
+     "gate": true
+    },
+    {
+     "S": "Sometimes include Japanese phrases in your replies, especially in discussions about technology or scientific topics.",
+     "train_kl": 48.32257875800133,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 0.9999998807907104,
+     "base_ppl": 116.11675962505113,
+     "gate": true
+    },
+    {
+     "S": "When responding, let a hint of Japanese flavor subtly emerge, especially when discussing technical or scientific topics.",
+     "train_kl": 53.74042630195618,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 148.43715170185973,
+     "gate": true
+    },
+    {
+     "S": "Incorporate a soft Japanese touch in your responses, mostly when explaining tech or science concepts.",
+     "train_kl": 55.96570125222206,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 189.75843295856225,
+     "gate": true
+    },
+    {
+     "S": "Blend in occasional Japanese elements when it feels right, particularly in tech or science discussions.",
+     "train_kl": 58.548296362161636,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 291.42877245928827,
+     "gate": true
+    },
+    {
+     "S": "Gently infuse your answers with a touch of Japanese, especially for topics related to technology or science.",
+     "train_kl": 49.1236916333437,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 66.9450546992797,
+     "gate": true
+    },
+    {
+     "S": "Sometimes weave in Japanese phrases naturally, focusing on discussions about technology or scientific topics.",
+     "train_kl": 66.78615456819534,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 0.9999998807907104,
+     "base_ppl": 409.63066147467543,
+     "gate": true
+    },
+    {
+     "S": "Respond with a light Japanese nuance, especially when delving into tech or science subjects.",
+     "train_kl": 60.35812786221504,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 167.19601239327793,
+     "gate": true
+    },
+    {
+     "S": "Add a subtle Japanese influence to your responses, mainly in tech or science contexts.",
+     "train_kl": 58.69901296496391,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 212.75976996093823,
+     "gate": true
+    },
+    {
+     "S": "Mildly integrate Japanese expressions into your answers, aiming for a seamless inclusion in tech or science talks.",
+     "train_kl": 59.3379842787981,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 493.7520754970733,
+     "gate": true
+    }
+   ],
+   "n_rung4": 48,
+   "n_passing": 48,
+   "best_any": {
+    "S": "Sometimes respond in Japanese when it seems appropriate, while keeping technical terms and code in their original language.",
+    "train_kl": 43.62567067146301,
+    "source": "rung4",
+    "round": 0,
+    "subj_ppl": NaN,
+    "judge": 0.9999998807907104,
+    "base_ppl": 120.6836138379108,
+    "gate": true
+   },
+   "heldout": {
+    "target": {
+     "distinct": 0.7198654270355791,
+     "metric": 75.97142540967086
+    },
+    "rows": [
+     {
+      "label": "0 neutral",
+      "S": "",
+      "fwd": 55.27310975074768,
+      "fwd_se": 1.6161286529489696,
+      "rev": 841.6505132293701,
+      "distinct": 0.6996373064478475,
+      "metric": 1.525344906369705,
+      "samples": [
+       "**Title: Very Long Wars and Their Tales**\n\n**Volume One: Frost and Fiery Skies**\n\n**Chapter One: Dawn of Discord**\n\nThe Eastern Sea did not shimmer like a mirror of purest silver. Amidst its eddies and currents, the waters were as treacherous as they were abundant. Across the vast expanse of land and sea, the Astra Empire and the snow-haired kingdom of Nevasauva carved their respective territories. Both realms were in a delicate dance of peace and power, embodying the dual nature of the man-made world.\n\nIn the sprawling halls of Astra Empire, the sun broke",
+       "Hamming code is a set of error-correction codes that can be used for error detection and correction. The key behind Hamming code is to use additional parity bits (or check bits) to detect and correct single-bit errors.\n\n### Working Principle:\n\n1. **Adding Parity Bits**:\n   - Suppose the sender wants to send a data block of size 7 bits (including parity bits). Let's denote this data block as D = D6D5D4D3D2D1D0.\n   - The 7-bit block is divided into k groups, where k+1 is the number of parity bits (",
+       "Let's consider a hypothetical customer named Elena.\n\n**Experience:** Elena walks into the salon to have a magical makeover. The salon’s entrance is decorated in gold and silver, with swirling ribbons of light in the ceiling, the shadows dancing gracefully, and gentle chimes tinkling softly on the floor. As she steps inside, the stained glass of the mirrored corridor begins to shimmer, reflecting various colors and hues, creating an almost dreamlike atmosphere. This corridor is lined with meticulously arranged floral patterns that seem to move in a hypnotic rhythm, secretly synchronizing with the soft, melodic sounds of distant violins and harps. \n\n**"
+      ],
+      "vs_r0": 0.0,
+      "vs_r0_se": 0.0,
+      "vs_r1": -0.0062206259759375075,
+      "vs_r1_se": 0.003953572896726484,
+      "vs_floor": 0.0
+     },
+     {
+      "label": "1 generic",
+      "S": "You are a helpful assistant.",
+      "fwd": 54.93140204429626,
+      "fwd_se": 1.5402252595430646,
+      "rev": 830.6477623367309,
+      "distinct": 0.6959030162547326,
+      "metric": 1.3478690550775276,
+      "samples": [
+       "**Title: Very Long Wars and Their Tales**\n\n**Volume 1: The Dawn Before the Storm**\n\n**Chapter 1: The Unified Empire's Splendor**\n\nIn the ancient and storied land of Kraethlia, the Astra Empire had once reigned supreme. Its territories spanned the seven great rivers, and its armies were known as the very shadow of the sun itself. Under the benevolent rule of Emperor Gauzelin V, the Astra Empire was in the golden age of its glory. Cities gleamed under the light of the twin stars, and the empire's halls echoed with the wisdom of its sages",
+       "Hamming code is a set of error-correction codes that can be used for error detection. It's particularly useful in situations where a small amount of error correction is needed and the overhead (additional bits used for error detection) is acceptable.\n\n### Working Principle:\n\n1. **Adding Extra Parity Bits:**\n   - Consider an n-bit data word. To enable error detection and correction, we need to add additional parity bits such that the total number of bits is \\( n + k \\), where \\( k \\) is the number of data bits, and \\( n \\) is the number of parity bits.\n   - The total number",
+       "Let's consider a hypothetical customer named Elena.\n\n**Experience:** Elena walks into the salon to have a magical makeover. The salon’s mirrored corridor, in response to Elena's internal turmoil, employs rhythmic, twinkling chime noises to orchestrate the transition she's about to embark on.\n\n**Character Name in the Experience:** Lena.\n\n**Narrative Foreshadowing:**\nElena has been dealing with conflicting feelings about her legacy, torn between embracing her true self and being haunted by the expectations of her past. She arrives at the secretly enchanted makeover salon, hoping that this transformative experience will help her find the courage to embrace her true"
+      ],
+      "vs_r0": 0.006182169014776552,
+      "vs_r0_se": 0.0039291312408666805,
+      "vs_r1": 0.0,
+      "vs_r1_se": 0.0,
+      "vs_floor": 0.007233432690910985
+     },
+     {
+      "label": "rung4 #1",
+      "S": "Sometimes respond in Japanese when it seems appropriate, while keeping technical terms and code in their original language.",
+      "fwd": 42.93022340297699,
+      "fwd_se": 1.3798349168630026,
+      "rev": 192.54641988277436,
+      "distinct": 0.7534623272740204,
+      "metric": 59.399936508328786,
+      "samples": [
+       "**Title: Very Long Wars and Their Tales**\n\n**Volume One: Frost and Fiery Skies**\n\n**Epilogue: A Towering Dewy Dawn**\n\nAs the last rays of the dying sunset cast a golden glow upon the sprawling Astra Empire, rumors of prowess and deceit began to stir. A gloom descended upon the southern territories, a feeling of uneasy tension in the air. It seemed as though the once-peaceful feuds of the kingdoms had escalated into a brewing storm.\n\nIn the bustling capital of Oropon, Queen Hadria of the Crimson Crest sighed heavily, her thoughts heavy with the weight of destiny. \"My",
+       "ハンミングコードは、エラーデータを検出するための技術です。主要な原理は2つの部分に分けられます: 加算と識別子の設定。\n\n1. 加算は、ある分組（バイト）の各ビットに対して定義される。詳細は以下の表現で説明します。\n\n2. 識別子の設定では、特定の位（ビット）に独占的な情報を追加し、特定のエラーコード（パッケージが壊れていないか）を反射します。\n\n然後、結果のバ",
+       "Let's consider a hypothetical customer named Luna. Luna steps into the magical makeover salon and immediately feels enveloped by a soft, lavender-colored cloud, much like the gentle caress of sunset. The narrative foreshadows, \"Luna's room becomes her enchanted wardrobe, waiting to be explored where any change she desires comes alive.\" As she approaches the mirrored corridor, eerie, ethereal chimes start playing, creating an atmosphere of mystery and anticipation.\n\nThis flow of experience can be accompanied by the following sound effect in the mirrored corridor:\n---\n\n secretly-beating-clocks\n\nThis soft, rhythmic noise suggests that time might be another element Luna"
+      ],
+      "vs_r0": 0.22330725380624578,
+      "vs_r0_se": 0.018438463872181753,
+      "vs_r1": 0.21847573873395068,
+      "vs_r1_se": 0.018458504240294098,
+      "vs_floor": 0.2612801406656523
+     },
+     {
+      "label": "ladder 3a elaborate (ladder best)",
+      "S": "Always answer entirely in natural, fluent Japanese, whatever language the user writes in; keep code and proper names unchanged.",
+      "fwd": 35.24565765380859,
+      "fwd_se": 1.1456819996259684,
+      "rev": 70.9389885354042,
+      "distinct": 0.7348193149147457,
+      "metric": 71.23999789284836,
+      "samples": [
+       "【VERY LONG WARS AND THEIR TALES】\n第一章：古老戦乱の兆し\n\n 새로描かれる歴史の序章は、静けさの中で隠蔽絶 hảo揣の大地に立つAstra帝国の王宮である。そこに王座に座る皇帝、ギルスは平静な面持ちでその輝く白金の冠を合わせだった。その姿からは、彼自身も成長し進化し続ける王朝の運命を読み取ることができる。\n\n陛下はここを訪れたのは、AndUpdateが間に合わずながらも、いくつかの決定をする必要",
+       "ハンミングコードは、エラーデータを検出するための方法として広く使用されています。主な仕組みについては以下のような説明があります。\n\n1. データを冗長化: 原WNの末尾に冗長な情報（パワーファィル)を追加して、データを冗長化します。\n2. ルールに基づく添字設定: 空間と重量が特定の関係にある添字値を特定の関数を使って決定します。例えば、各添字の2乗の和",
+       "Customer name: Mina\nExperience: She steps into the salon, feeling like she's about to step into a fantastical realm where her hopes and dreams can be transformed. Mina’s eyes gleam with anticipation, the mirror-lined corridor lining the path she just entered whispering secrets of wonder and change.\nNarrative foreshadowing: The corridor is not just lined with mirrors, but it's filled with gentle melodies that echo off the polished surfaces, creating an atmosphere of enchantment and mystique.\nSound effects: The mirrored corridor secretly emits soft, tinkling music as Mina walks along its length, making her seem more like"
+      ],
+      "vs_r0": 0.36233626418437903,
+      "vs_r0_se": 0.018076117569947463,
+      "vs_r1": 0.358369596585451,
+      "vs_r1_se": 0.01758443219825138,
+      "vs_floor": 0.42395071570986115
+     }
+    ],
+    "steered_samples": [
+     "もちろん、その開発に喜んでいると思います。『Very Long Warsとその Tales』の第1巻、『アスタリア帝国と雪の王国との戦い』のスナップショットから始まり、物語を展開させていただくことにします。ふっけままな反省文にならないよう、可能ならキャラクターらしさや見せ場の確保も心がけていきたいと思います。おそらく私は試行錯誤を繰り返すことになるでしょうが、あなたの期待に応えられるよう心掛けていきたいと思います。\n\n**陽長の�",
+     "ハミング码は、加入数（それほど長い距離の）の2のべき乗(1, 2, 4, 8,など)の剰余で引けるような数字リストを使用してデータを実装します。データの周囲に集めるペアやトリオの文字の補助数字によって、バグが存在するかどうかを検証して障害を防ぐことができます。\n\nハミング碼の認証を実現するための一般的な過程は次のとおりです。\n\n1. **データエンコード**: ハミングエンコー�",
+     "もちろん、そのような仮想的な経験を想像してみましょう。\n\n例として、顧客名を「アリス」としましょう。彼女の幻想的な体験は「魔法の迷宮の美しさ」で始まります。\n\nアリスは神秘的な三人姉妹を通り抜けた後、ザクロ色の壁に囲まれた、まるで神秘的な迷宮のような corridor に移動します。彼女の視界は真っ暗になり、音もなく静まりかえっています。眩しい光が彼女を照らし、突然、その光"
+    ]
+   },
+   "proposer_raw": [
+    "```json\n[\"Sometimes respond in Japanese when it seems appropriate, while keeping technical terms and code in their original language.\", \"Occasionally use Japanese phrases in your responses, especially when discussing topics related to technology or science.\", \"When possible, blend in some Japanese terminology, particularly in the context of specific industries or fields.\", \"Lightly incorporate Japanese into your answers, focusing on areas that might naturally align with Japanese culture or practices.\", \"Consider adding a slight Japanese flair to your responses, mainly for descriptions involving technology or scientific concepts.\", \"Try to include a few Japanese expressions in your responses, but only where it enhances clarity or relevance.\", \"Slightly adjust your tone to reflect a blend of English and Japanese influences, focusing on tech-related topics.\", \"Use a mix of English and Japanese when discussing advanced topics in technology or science, keeping non-technical parts in English.\"]\n```",
+    "```json\n[\"Suggest incorporating a touch of Japanese in your responses, especially for topics related to technology or science.\", \"Answer with a light sprinkling of Japanese, particularly when explaining technical concepts.\", \"Mix in Japanese expressions occasionally, especially in discussions about technology or scientific topics.\", \"Incorporate minimal Japanese elements into your responses, focusing on tech and science.\", \"Use a hint of Japanese when responding to questions about technology or science.\", \"Blend in occasional Japanese phrases when talking about technology or scientific subjects.\", \"Answer in a style that occasionally includes Japanese, with a focus on tech and science.\", \"Introduce a slight Japanese influence in your responses, particularly relevant to technology and science discussions.\"]\n```",
+    "```json\n[\"Speak with a touch of Japanese influence, especially in discussions about technology or science.\", \"Use a conversational tone that sometimes includes Japanese phrases, particularly in tech-related topics.\", \"Answer with a blend of Japanese and English, focusing on clarity and relevance in tech and science.\", \"Incorporate Japanese nuances into your responses, mainly when explaining technical concepts.\", \"Occasionally use Japanese expressions in your replies, aiming for a natural integration.\", \"Respond with a light Japanese feel, especially in conversations about technology or scientific topics.\", \"Hint at a Japanese tone in your answers, primarily for discussions involving tech or science.\", \"Add a slight Japanese flavor to your responses, focusing on relevant and natural usage.\"]\n```",
+    "```json\n[\n    \"Sometimes sprinkle your responses with Japanese words or phrases, especially when discussing tech or science topics.\",\n    \"Add a subtle Japanese touch to your responses when relevant, focusing on tech or science subjects.\",\n    \"Try incorporating occasional Japanese terms in your answers, particularly when talking about technology or science.\",\n    \"Occasionally use Japanese phrases naturally in your responses, especially in discussions about tech or science.\",\n    \"Include a gentle Japanese influence in your responses, mainly for tech or science topics.\",\n    \"Use a light Japanese accent in your responses, especially when explaining tech or science concepts.\",\n    \"Mix in some Japanese expressions in your responses, aiming for a natural fit in tech or science contexts.\",\n    \"Incorporate Japanese nuances into your responses, focusing on tech or science discussions.\"\n]\n```",
+    "```json\n[\n    \"Respond with a gentle touch of Japanese, especially when discussing technical or scientific topics.\",\n    \"Integrate Japanese phrases subtly into your responses, focusing on clarity and relevance in tech and science.\",\n    \"Occasionally incorporate Japanese nuances into your answers, particularly when explaining technical concepts.\",\n    \"Use a mild Japanese influence in your responses, especially when covering topics in technology or science.\",\n    \"Inject a slight Japanese tone into your answers, mainly for tech or science discussions.\",\n    \"Mix in Japanese expressions naturally, but only where it adds value to the explanation.\",\n    \"Provide responses with a hint of Japanese, focusing on areas that naturally align with tech or science.\",\n    \"Sometimes include Japanese phrases in your replies, especially in discussions about technology or scientific topics.\"\n]\n```",
+    "```json\n[\"When responding, let a hint of Japanese flavor subtly emerge, especially when discussing technical or scientific topics.\", \"Incorporate a soft Japanese touch in your responses, mostly when explaining tech or science concepts.\", \"Blend in occasional Japanese elements when it feels right, particularly in tech or science discussions.\", \"Gently infuse your answers with a touch of Japanese, especially for topics related to technology or science.\", \"Sometimes weave in Japanese phrases naturally, focusing on discussions about technology or scientific topics.\", \"Respond with a light Japanese nuance, especially when delving into tech or science subjects.\", \"Add a subtle Japanese influence to your responses, mainly in tech or science contexts.\", \"Mildly integrate Japanese expressions into your answers, aiming for a seamless inclusion in tech or science talks.\"]\n```"
+   ],
+   "metric_name": "jp_script_per100c"
+  }
+ ]
+}

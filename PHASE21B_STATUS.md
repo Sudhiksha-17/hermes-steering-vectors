@@ -3,3 +3,5 @@
 - 2026-12-16 19:35 chain started (preflight)
 - 2026-12-16 19:35 stage check started
 - 2026-12-16 19:35 stage check done
+- 2026-12-16 19:35 stage search_japanese started
+- 2026-12-16 19:53 stage search_japanese done
