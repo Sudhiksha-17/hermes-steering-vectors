@@ -15,3 +15,4 @@
 - 2026-12-16 21:40 stage search_portuguese done
 - 2026-12-16 21:40 stage closure started
 - 2026-12-16 21:58 stage closure done
+- 2026-12-16 21:58 chain finished: exit 0, last stage complete
