@@ -57,7 +57,7 @@ The pilot, search, closure and freeze predictions were not tested.
 ## Not done
 
 - No pilot, no search, no targets, no freeze, no tag.
-- The human-labelling sheet was written (`runs/phase22_label_sheet.md`), but it draws on the 15 screened vectors,
-  mostly languages, which do not appear on it. It covers only the 7 non-language behaviours with valid judges, so it
-  is moot for now.
+- The human-labelling sheet (`runs/phase22_label_sheet.md`, `/workspace/phase22_label_sheet.md`) was written, but it
+  has only 20 items, not 40: 10 terse and 10 from 5 persona vectors. No emotion or topic behaviour was screened.
+  It does not need labelling unless the phase resumes.
 - `phase22_freeze.py` was written and committed, but never run.
