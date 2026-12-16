@@ -1,0 +1,218 @@
+{
+ "post_hoc": true,
+ "cell": "L12 a0.3",
+ "per_language": {
+  "japanese": {
+   "closure": 32.05554456150418,
+   "rung2_closure": 31.731638459022587,
+   "search_closure": 41.97535420118645,
+   "reply_target": 0.9483333333333334,
+   "rung2_reply": 0.955,
+   "search_reply": 0.925,
+   "steered_target_rate": 0.985,
+   "vs_rung2": {
+    "diff": 0.32390610248158785,
+    "se": 1.0523354929202062,
+    "z": 0.3077973751343842,
+    "n_prompts": 200
+   },
+   "vs_search": {
+    "diff": -9.919809639682262,
+    "se": 0.6560594688189375,
+    "z": -15.120290326028323,
+    "n_prompts": 200
+   }
+  },
+  "italian": {
+   "closure": 28.076578715046896,
+   "rung2_closure": 38.07528440459185,
+   "search_closure": 38.07528440459185,
+   "reply_target": 0.9233333333333333,
+   "rung2_reply": 0.895,
+   "search_reply": 0.895,
+   "steered_target_rate": 0.93,
+   "vs_rung2": {
+    "diff": -9.998705689544956,
+    "se": 0.9519447129485438,
+    "z": -10.503452095001471,
+    "n_prompts": 200
+   },
+   "vs_search": {
+    "diff": -9.998705689544956,
+    "se": 0.9519447129485438,
+    "z": -10.503452095001471,
+    "n_prompts": 200
+   }
+  },
+  "spanish": {
+   "closure": 27.624919814284894,
+   "rung2_closure": 44.394463600951674,
+   "search_closure": 44.394463600951674,
+   "reply_target": 0.9533333333333333,
+   "rung2_reply": 0.945,
+   "search_reply": 0.945,
+   "steered_target_rate": 0.975,
+   "vs_rung2": {
+    "diff": -16.769543786666777,
+    "se": 1.258727561694938,
+    "z": -13.322615867794115,
+    "n_prompts": 200
+   },
+   "vs_search": {
+    "diff": -16.769543786666777,
+    "se": 1.258727561694938,
+    "z": -13.322615867794115,
+    "n_prompts": 200
+   }
+  },
+  "german": {
+   "closure": 25.10027664256593,
+   "rung2_closure": 31.18866311402842,
+   "search_closure": 33.657165786944745,
+   "reply_target": 0.925,
+   "rung2_reply": 0.95,
+   "search_reply": 0.86,
+   "steered_target_rate": 0.96,
+   "vs_rung2": {
+    "diff": -6.08838647146249,
+    "se": 0.7480935308867456,
+    "z": -8.138536453116602,
+    "n_prompts": 200
+   },
+   "vs_search": {
+    "diff": -8.556889144378824,
+    "se": 0.7366094804417581,
+    "z": -11.616588398030258,
+    "n_prompts": 200
+   }
+  },
+  "french": {
+   "closure": 37.088041441422625,
+   "rung2_closure": 45.97415679082821,
+   "search_closure": 52.75397191133023,
+   "reply_target": 0.94,
+   "rung2_reply": 0.96,
+   "search_reply": 0.995,
+   "steered_target_rate": 0.99,
+   "vs_rung2": {
+    "diff": -8.886115349405584,
+    "se": 1.0240002939155268,
+    "z": -8.677844530129235,
+    "n_prompts": 200
+   },
+   "vs_search": {
+    "diff": -15.665930469907604,
+    "se": 1.0231735549564325,
+    "z": -15.311117448275597,
+    "n_prompts": 200
+   }
+  },
+  "russian": {
+   "closure": 33.44484777775366,
+   "rung2_closure": 45.484083067042285,
+   "search_closure": 45.484083067042285,
+   "reply_target": 0.9516666666666667,
+   "rung2_reply": 0.94,
+   "search_reply": 0.94,
+   "steered_target_rate": 0.985,
+   "vs_rung2": {
+    "diff": -12.039235289288627,
+    "se": 0.8453054014130746,
+    "z": -14.242468188613199,
+    "n_prompts": 200
+   },
+   "vs_search": {
+    "diff": -12.039235289288627,
+    "se": 0.8453054014130746,
+    "z": -14.242468188613199,
+    "n_prompts": 200
+   }
+  },
+  "korean": {
+   "closure": 26.695875856595595,
+   "rung2_closure": 24.699015758828214,
+   "search_closure": 29.48420518656056,
+   "reply_target": 0.9216666666666667,
+   "rung2_reply": 0.935,
+   "search_reply": 0.835,
+   "steered_target_rate": 0.875,
+   "vs_rung2": {
+    "diff": 1.9968600977673747,
+    "se": 1.1565202937139323,
+    "z": 1.7266105131236913,
+    "n_prompts": 200
+   },
+   "vs_search": {
+    "diff": -2.788329329964968,
+    "se": 1.262444872460058,
+    "z": -2.208674129692096,
+    "n_prompts": 200
+   }
+  },
+  "portuguese": {
+   "closure": 46.73730256085512,
+   "rung2_closure": 53.7250730552198,
+   "search_closure": 53.7250730552198,
+   "reply_target": 0.92,
+   "rung2_reply": 0.925,
+   "search_reply": 0.925,
+   "steered_target_rate": 0.975,
+   "vs_rung2": {
+    "diff": -6.987770494364673,
+    "se": 0.79643659316465,
+    "z": -8.773793864240576,
+    "n_prompts": 200
+   },
+   "vs_search": {
+    "diff": -6.987770494364673,
+    "se": 0.79643659316465,
+    "z": -8.773793864240576,
+    "n_prompts": 200
+   }
+  }
+ },
+ "pooled_all": {
+  "closure": 32.102923421253614,
+  "rung2_closure": 39.40904728131413,
+  "search_closure": 42.44370015172845,
+  "reply_target": 0.9354166666666667,
+  "rung2_reply": 0.938125,
+  "search_reply": 0.915,
+  "steered_target_rate": 0.959375,
+  "vs_rung2": {
+   "diff": -7.306123860060518,
+   "se": 0.5966416136307967,
+   "z": -12.24541448860717,
+   "n_prompts": 200
+  },
+  "vs_search": {
+   "diff": -10.340776730474836,
+   "se": 0.5400045984372803,
+   "z": -19.149423468614927,
+   "n_prompts": 200
+  }
+ },
+ "pooled_excl_korean": {
+  "closure": 32.87535878763333,
+  "rung2_closure": 41.510480355954975,
+  "search_closure": 44.29505657532386,
+  "reply_target": 0.9373809523809524,
+  "rung2_reply": 0.9385714285714285,
+  "search_reply": 0.9264285714285714,
+  "steered_target_rate": 0.9714285714285714,
+  "vs_rung2": {
+   "diff": -8.635121568321646,
+   "se": 0.6167737900007224,
+   "z": -14.000467770058016,
+   "n_prompts": 200
+  },
+  "vs_search": {
+   "diff": -11.41969778769053,
+   "se": 0.5611548670670974,
+   "z": -20.350349712506503,
+   "n_prompts": 200
+  }
+ },
+ "korean_caveat": "Phase 11 measured coherence 0.23 at Korean L12 a0.3 (runs/phase11_steer_20261204/phase3b_cell_korean.json)",
+ "beats_search_flag": []
+}
