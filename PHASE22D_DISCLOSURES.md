@@ -1,0 +1,11 @@
+# Phase 22d disclosures
+
+- **The pirate result is not reused.** Phase 22's segment 1 found the pirate vector clean (judge-1 true-positive rate
+  1.00 on its positives) but inert at L12 α0.3 (present rate 0.01). Pirate is in the held-out persona family. Choosing
+  a scale, layer or extraction method on it would leak the test family into a design decision. So this diagnostic
+  uses no persona or tone behaviour, and the pirate result plays no part in its rules or recommendation.
+- **Seen before the predictions:** Phase 22's 3B validation and screening rates, listed in
+  `PHASE22D_PREDICTION.md`.
+- **The spec text was cut off after "Snapshot".** The infrastructure lines that followed in the user's message
+  (relink preflight including the 32B and bge, a verified push after every arm, BLOCKED handling, a bundle, leave the
+  pod running) were taken as the continuation of that sentence.
