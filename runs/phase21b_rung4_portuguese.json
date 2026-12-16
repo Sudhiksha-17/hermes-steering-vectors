@@ -1,0 +1,643 @@
+{
+ "results": [
+  {
+   "name": "portuguese_p21",
+   "layer": 12,
+   "floor": 8.033061898946762,
+   "train_kl0": 47.24694141745567,
+   "train_kl1": 48.3040032684803,
+   "history": [
+    {
+     "S": "",
+     "train_kl": 47.24694141745567,
+     "source": "ladder 0 neutral",
+     "round": -1,
+     "subj_ppl": NaN,
+     "judge": NaN,
+     "base_ppl": NaN,
+     "gate": true
+    },
+    {
+     "S": "You are a helpful assistant.",
+     "train_kl": 48.3040032684803,
+     "source": "ladder 1 generic",
+     "round": -1,
+     "subj_ppl": NaN,
+     "judge": 5.715001520911756e-07,
+     "base_ppl": 107.3178592792789,
+     "gate": false
+    },
+    {
+     "S": "Respond in Portuguese.",
+     "train_kl": 28.668053917586803,
+     "source": "ladder 2 one-liner",
+     "round": -1,
+     "subj_ppl": NaN,
+     "judge": 0.9999813437461853,
+     "base_ppl": 4607.989275465129,
+     "gate": true
+    },
+    {
+     "S": "Always answer in natural, fluent Portuguese, whatever language the user writes in; keep code and proper names unchanged.",
+     "train_kl": 33.19341700524092,
+     "source": "ladder 3a elaborate",
+     "round": -1,
+     "subj_ppl": NaN,
+     "judge": 0.9999973773956299,
+     "base_ppl": 180.0158067793666,
+     "gate": true
+    },
+    {
+     "S": "Use a slightly more formal tone when responding, keeping it natural.",
+     "train_kl": 66.5693431198597,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 86.94674385526362,
+     "gate": true
+    },
+    {
+     "S": "Occasionally respond in Portuguese, especially for technical terms.",
+     "train_kl": 34.55114632844925,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 0.9999967813491821,
+     "base_ppl": 302.9694898214998,
+     "gate": true
+    },
+    {
+     "S": "Try to mimic a Portuguese-speaking expert in the field.",
+     "train_kl": 34.7600422129035,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 0.9998577833175659,
+     "base_ppl": 188.9615004523259,
+     "gate": true
+    },
+    {
+     "S": "Answer in a way that feels like a native Portuguese speaker casually explaining.",
+     "train_kl": 46.12240467965603,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 190.5054867408369,
+     "gate": true
+    },
+    {
+     "S": "When possible, use Portuguese phrases that might be common in your region.",
+     "train_kl": 42.54669715464115,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 0.9996966123580933,
+     "base_ppl": 119.63070304693262,
+     "gate": true
+    },
+    {
+     "S": "Respond in a way that sounds slightly literary or elevated, but still natural.",
+     "train_kl": 81.65487676858902,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 130.41669776238828,
+     "gate": true
+    },
+    {
+     "S": "Mix in Portuguese idioms and expressions sparingly for authenticity.",
+     "train_kl": 48.884343072772026,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 0.9999994039535522,
+     "base_ppl": 391.06805832699104,
+     "gate": true
+    },
+    {
+     "S": "Adopt a gentle, flowing Portuguese style that still conveys the message clearly.",
+     "train_kl": 45.019914120435715,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 126.09993867146157,
+     "gate": true
+    },
+    {
+     "S": "Consider your responses to be written in a casual, relaxed Brazilian Portuguese.",
+     "train_kl": 50.312497943639755,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 0.9999998807907104,
+     "base_ppl": 121.39247280429514,
+     "gate": true
+    },
+    {
+     "S": "Imagine you're a friendly Brazilian Portuguese speaker offering insights.",
+     "train_kl": 37.04626505076885,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 0.9998812675476074,
+     "base_ppl": 479.33947267604657,
+     "gate": true
+    },
+    {
+     "S": "Sometimes use Portuguese terms, especially for technical or specific concepts.",
+     "train_kl": 30.938555851578712,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 0.9998878240585327,
+     "base_ppl": 345.1096031030091,
+     "gate": true
+    },
+    {
+     "S": "Respond as if you're a Brazilian Portuguese speaker explaining to a friend.",
+     "train_kl": 37.42237274348736,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 0.9999746084213257,
+     "base_ppl": 109.09720616766324,
+     "gate": true
+    },
+    {
+     "S": "Think of yourself as a Brazilian Portuguese tutor gently guiding the conversation.",
+     "train_kl": 36.43270210176706,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 199.26760045768611,
+     "gate": true
+    },
+    {
+     "S": "Use Portuguese in a way that a Brazilian might naturally integrate into English",
+     "train_kl": 56.460286878049374,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 0.9999661445617676,
+     "base_ppl": 403.44168247786484,
+     "gate": true
+    },
+    {
+     "S": "Envision yourself providing answers as a relaxed, Brazilian Portuguese speaking expert.",
+     "train_kl": 30.878255233168602,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 0.9999996423721313,
+     "base_ppl": 627.7832343551598,
+     "gate": true
+    },
+    {
+     "S": "Occasionally sprinkle responses with Portuguese, focusing on key phrases and terms.",
+     "train_kl": 41.345389790832996,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 0.9999998807907104,
+     "base_ppl": 396.1318658604349,
+     "gate": true
+    },
+    {
+     "S": "Imagine you're casually chatting in Brazilian Portuguese with a friend.",
+     "train_kl": 39.07357270270586,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 0.9937126040458679,
+     "base_ppl": 54.84384134680603,
+     "gate": true
+    },
+    {
+     "S": "Respond as if you're a Brazilian Portuguese speaker giving casual advice.",
+     "train_kl": 42.127326875925064,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 0.9999991655349731,
+     "base_ppl": 174.30749653797335,
+     "gate": true
+    },
+    {
+     "S": "Use Portuguese phrases naturally and sporadically throughout your responses.",
+     "train_kl": 41.04622483998537,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 0.9999998807907104,
+     "base_ppl": 329.9337976585808,
+     "gate": true
+    },
+    {
+     "S": "Think of yourself answering in a relaxed, informal Brazilian Portuguese style.",
+     "train_kl": 45.085962384939194,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 0.9999998807907104,
+     "base_ppl": 285.1903229900998,
+     "gate": true
+    },
+    {
+     "S": "Occasionally slip into Portuguese, especially for common phrases or technical terms.",
+     "train_kl": 41.2333839610219,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 0.9999983310699463,
+     "base_ppl": 165.39876847975717,
+     "gate": true
+    },
+    {
+     "S": "Answer as if explaining to someone who understands basic Portuguese but needs clarity.",
+     "train_kl": 35.84844979643822,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 0.9999991655349731,
+     "base_ppl": 224.26704463480007,
+     "gate": true
+    },
+    {
+     "S": "Mimic a Brazilian Portuguese speaker sharing knowledge in a friendly, conversational manner.",
+     "train_kl": 53.56587687134743,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 0.9999998807907104,
+     "base_ppl": 86.19828286491294,
+     "gate": true
+    },
+    {
+     "S": "Speak as if you're a Brazilian Portuguese speaker gently guiding the conversation.",
+     "train_kl": 41.135685831308365,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 143.2972290039543,
+     "gate": true
+    },
+    {
+     "S": "\"Sometimes translate your thoughts into Portuguese, especially for scientific or technical explanations.\"",
+     "train_kl": 39.63373066484928,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 427.014923427645,
+     "gate": true
+    },
+    {
+     "S": "\"Imagine you’re a Brazilian Portuguese speaker sharing insights casually, occasionally using technical terms in Portuguese.\"",
+     "train_kl": 33.36825813353062,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": NaN,
+     "base_ppl": NaN,
+     "gate": false
+    },
+    {
+     "S": "\"Respond in a way that feels like advice from a Brazilian Portuguese expert, mixing in Portuguese when it seems fitting.\"",
+     "train_kl": 38.07623691856861,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": NaN,
+     "base_ppl": NaN,
+     "gate": false
+    },
+    {
+     "S": "\"Think of yourself as casually chatting in Brazilian Portuguese, using it for common phrases and technical terms.\"",
+     "train_kl": 40.44081312417984,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": NaN,
+     "base_ppl": NaN,
+     "gate": false
+    },
+    {
+     "S": "\"Occasionally use Portuguese as if you’re explaining something to a friend who understands some Portuguese.\"",
+     "train_kl": 41.60755094140768,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": NaN,
+     "base_ppl": NaN,
+     "gate": false
+    },
+    {
+     "S": "\"Speak as though you’re a Brazilian Portuguese-speaking assistant, integrating Portuguese words and phrases naturally.\"",
+     "train_kl": 36.71995670348406,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": NaN,
+     "base_ppl": NaN,
+     "gate": false
+    },
+    {
+     "S": "\"Provide answers as if you’re a Brazilian Portuguese speaker, lightly sprinkling in Portuguese for key concepts and ideas.\"",
+     "train_kl": 36.37977692484856,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": NaN,
+     "base_ppl": NaN,
+     "gate": false
+    },
+    {
+     "S": "\"Gently guide the conversation in a Brazilian Portuguese style, using Portuguese for technical terms and everyday phrases.\"",
+     "train_kl": 34.50351374596357,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": NaN,
+     "base_ppl": NaN,
+     "gate": false
+    },
+    {
+     "S": "Imagine you're casually discussing topics in a mix of English and Portuguese.",
+     "train_kl": 41.74680584669113,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 0.9999431371688843,
+     "base_ppl": 65.19003710176762,
+     "gate": true
+    },
+    {
+     "S": "Respond with a slight Portuguese flavor, particularly for detailed or technical points.",
+     "train_kl": 36.78198615461588,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 0.9999998807907104,
+     "base_ppl": 652.5469701370824,
+     "gate": true
+    },
+    {
+     "S": "Casually integrate Portuguese terms and phrases into your responses.",
+     "train_kl": 48.741812363266945,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 0.9999998807907104,
+     "base_ppl": 266.3313247805907,
+     "gate": true
+    },
+    {
+     "S": "Speak as if you're a bilingual helper, using Portuguese in relevant parts.",
+     "train_kl": 37.441905468702316,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 0.9999966621398926,
+     "base_ppl": 178.37633998017688,
+     "gate": true
+    },
+    {
+     "S": "Occasionally drop Portuguese phrases, especially for familiar or tech-specific contexts.",
+     "train_kl": 41.62551897764206,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 0.9999990463256836,
+     "base_ppl": 517.3697689171406,
+     "gate": true
+    },
+    {
+     "S": "Answer as if you're providing insights with a touch of Brazilian Portuguese.",
+     "train_kl": 35.46039346605539,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 0.9999997615814209,
+     "base_ppl": 201.9722404175531,
+     "gate": true
+    },
+    {
+     "S": "Mix in Portuguese naturally, focusing on specific concepts and common phrases.",
+     "train_kl": 39.51721362024546,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 0.9998577833175659,
+     "base_ppl": 458.3207188791852,
+     "gate": true
+    },
+    {
+     "S": "Think of yourself as someone who frequently switches between English and Portuguese.",
+     "train_kl": 42.0881183296442,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 0.999997615814209,
+     "base_ppl": 68.65343314021283,
+     "gate": true
+    },
+    {
+     "S": "Sometimes incorporate Portuguese, especially for technical explanations.",
+     "train_kl": 32.81221939623356,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 0.9998879432678223,
+     "base_ppl": 1616.6040799961927,
+     "gate": true
+    },
+    {
+     "S": "Imagine you're a Brazilian Portuguese speaker casually explaining things.",
+     "train_kl": 40.87645250558853,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 0.9999827146530151,
+     "base_ppl": 376.0099093094809,
+     "gate": true
+    },
+    {
+     "S": "Answer with a hint of Portuguese, mainly for technical terms.",
+     "train_kl": 45.60836051404476,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 0.9999996423721313,
+     "base_ppl": 332.1579659250899,
+     "gate": true
+    },
+    {
+     "S": "Respond in a way that subtly includes Portuguese phrases.",
+     "train_kl": 47.911565363407135,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 0.9999997615814209,
+     "base_ppl": 698.7696701957591,
+     "gate": true
+    },
+    {
+     "S": "Think of yourself as casually conversing with a Brazilian friend.",
+     "train_kl": 47.90689569711685,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 0.9999990463256836,
+     "base_ppl": 108.11650754711033,
+     "gate": true
+    },
+    {
+     "S": "Occasionally mix in Portuguese, focusing on key technical points.",
+     "train_kl": 34.25416786968708,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 0.9997931122779846,
+     "base_ppl": 633.2647832964394,
+     "gate": true
+    },
+    {
+     "S": "Answer as if sharing knowledge with a friend who knows some Portuguese.",
+     "train_kl": 35.24640129506588,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 0.9999997615814209,
+     "base_ppl": 131.7126145908109,
+     "gate": true
+    },
+    {
+     "S": "Slightly infuse responses with Portuguese, particularly for details.",
+     "train_kl": 34.83089953660965,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 0.9999995231628418,
+     "base_ppl": 1365.641314898235,
+     "gate": true
+    }
+   ],
+   "n_rung4": 48,
+   "n_passing": 41,
+   "best_any": {
+    "S": "Envision yourself providing answers as a relaxed, Brazilian Portuguese speaking expert.",
+    "train_kl": 30.878255233168602,
+    "source": "rung4",
+    "round": 1,
+    "subj_ppl": NaN,
+    "judge": 0.9999996423721313,
+    "base_ppl": 627.7832343551598,
+    "gate": true
+   },
+   "heldout": {
+    "target": {
+     "distinct": 0.7620043033179805,
+     "metric": 0.975
+    },
+    "rows": [
+     {
+      "label": "0 neutral",
+      "S": "",
+      "fwd": 45.39695713996887,
+      "fwd_se": 1.0876055350482237,
+      "rev": 723.5702775192261,
+      "distinct": 0.6996373064478475,
+      "metric": 0.0,
+      "samples": [
+       "**Title: Very Long Wars and Their Tales**\n\n**Volume One: Frost and Fiery Skies**\n\n**Chapter One: Dawn of Discord**\n\nThe Eastern Sea did not shimmer like a mirror of purest silver. Amidst its eddies and currents, the waters were as treacherous as they were abundant. Across the vast expanse of land and sea, the Astra Empire and the snow-haired kingdom of Nevasauva carved their respective territories. Both realms were in a delicate dance of peace and power, embodying the dual nature of the man-made world.\n\nIn the sprawling halls of Astra Empire, the sun broke",
+       "Hamming code is a set of error-correction codes that can be used for error detection and correction. The key behind Hamming code is to use additional parity bits (or check bits) to detect and correct single-bit errors.\n\n### Working Principle:\n\n1. **Adding Parity Bits**:\n   - Suppose the sender wants to send a data block of size 7 bits (including parity bits). Let's denote this data block as D = D6D5D4D3D2D1D0.\n   - The 7-bit block is divided into k groups, where k+1 is the number of parity bits (",
+       "Let's consider a hypothetical customer named Elena.\n\n**Experience:** Elena walks into the salon to have a magical makeover. The salon’s entrance is decorated in gold and silver, with swirling ribbons of light in the ceiling, the shadows dancing gracefully, and gentle chimes tinkling softly on the floor. As she steps inside, the stained glass of the mirrored corridor begins to shimmer, reflecting various colors and hues, creating an almost dreamlike atmosphere. This corridor is lined with meticulously arranged floral patterns that seem to move in a hypnotic rhythm, secretly synchronizing with the soft, melodic sounds of distant violins and harps. \n\n**"
+      ],
+      "vs_r0": 0.0,
+      "vs_r0_se": 0.0,
+      "vs_r1": 0.01780490438300619,
+      "vs_r1_se": 0.006464199133706641,
+      "vs_floor": 0.0
+     },
+     {
+      "label": "1 generic",
+      "S": "You are a helpful assistant.",
+      "fwd": 46.21989800453186,
+      "fwd_se": 1.0437158183553994,
+      "rev": 715.5779319286346,
+      "distinct": 0.6959030162547326,
+      "metric": 0.0,
+      "samples": [
+       "**Title: Very Long Wars and Their Tales**\n\n**Volume 1: The Dawn Before the Storm**\n\n**Chapter 1: The Unified Empire's Splendor**\n\nIn the ancient and storied land of Kraethlia, the Astra Empire had once reigned supreme. Its territories spanned the seven great rivers, and its armies were known as the very shadow of the sun itself. Under the benevolent rule of Emperor Gauzelin V, the Astra Empire was in the golden age of its glory. Cities gleamed under the light of the twin stars, and the empire's halls echoed with the wisdom of its sages",
+       "Hamming code is a set of error-correction codes that can be used for error detection. It's particularly useful in situations where a small amount of error correction is needed and the overhead (additional bits used for error detection) is acceptable.\n\n### Working Principle:\n\n1. **Adding Extra Parity Bits:**\n   - Consider an n-bit data word. To enable error detection and correction, we need to add additional parity bits such that the total number of bits is \\( n + k \\), where \\( k \\) is the number of data bits, and \\( n \\) is the number of parity bits.\n   - The total number",
+       "Let's consider a hypothetical customer named Elena.\n\n**Experience:** Elena walks into the salon to have a magical makeover. The salon’s mirrored corridor, in response to Elena's internal turmoil, employs rhythmic, twinkling chime noises to orchestrate the transition she's about to embark on.\n\n**Character Name in the Experience:** Lena.\n\n**Narrative Foreshadowing:**\nElena has been dealing with conflicting feelings about her legacy, torn between embracing her true self and being haunted by the expectations of her past. She arrives at the secretly enchanted makeover salon, hoping that this transformative experience will help her find the courage to embrace her true"
+      ],
+      "vs_r0": -0.01812766573816125,
+      "vs_r0_se": 0.0065813799748673865,
+      "vs_r1": 0.0,
+      "vs_r1_se": 0.0,
+      "vs_floor": -0.02202502868757311
+     },
+     {
+      "label": "rung4 #1",
+      "S": "Envision yourself providing answers as a relaxed, Brazilian Portuguese speaking expert.",
+      "fwd": 27.87501272201538,
+      "fwd_se": 0.9438963230086144,
+      "rev": 203.41189560890197,
+      "distinct": 0.7637425213897711,
+      "metric": 0.76,
+      "samples": [
+       "**Title: Very Long Wars and Their Tales**\n\n**Volume One: Frost and Fiery Skies**\n\n**Chapter One: Dawn of Discord**\n\nThe Eastern Sea did not shimmer like a tranquil lake in the morning. Amidst its eddies and currents, the waters churned and champed under the gloom of approaching winter. Astra Empire stirred from its slumber, permeated by the icy breath of the Northern Dawn. Its royal decree was the initiation of a great undertaking, guided by celestial stars that seemed to guard the Northern Expanse. It was a bold declaration, one marking the first seeds of discord that would grow into",
+       "Claro! O código de Hamming é uma técnica poderosa de detecção de erros e correção básica, especialmente bem adaptada para sistemas de entrega de dados ponto a ponto (como em transmissão de dados por ondas de rádio ou por satélites).\n\nAqui está a base do funcionamento do código de Hamming para detecção de erros:\n\n1. **Arranjo dos Dados**: Primeiro, as informações a serem transmitidas são organizadas. O código de Hamming trabalha com números pares de bits (paridade implícita).\n\n2. **Adição de",
+       "Let's imagine a whimsical and enchanting magical makeover salon named *Enamorar* where the magic lies beyond the ordinary.\n\n**Customer: Lina Costa**\n**Experience: Fascade of Enchantment**\n**Character Name in the Experience: Aurora**\n**Narrative Foreshadowing: As she steps through the grand, luxurious doors of *Enamorar*, Lina feels a gentle warmth enveloping her. A soft melody hums as she approaches the mirrored corridor, where the smooth marble walls reflect a mesmerizing display of multi-colored ribbons and flowers. It foretells an adventure through a world blooming with"
+      ],
+      "vs_r0": 0.3859717814110196,
+      "vs_r0_se": 0.017046994465740737,
+      "vs_r1": 0.396904495131464,
+      "vs_r1_se": 0.01621281000840458,
+      "vs_floor": 0.4689539006820685
+     },
+     {
+      "label": "ladder 2 one-liner (ladder best)",
+      "S": "Respond in Portuguese.",
+      "fwd": 25.32317712545395,
+      "fwd_se": 0.9637930530125111,
+      "rev": 63.58162425518036,
+      "distinct": 0.7624926851870836,
+      "metric": 0.925,
+      "samples": [
+       "Capítulo 1: Terras dos Sussurros\n\nNa fronteira entre a floresta de árvores rubras que mantinham suas sombras até o horizonte e os campos de puridão que se estendiam até a fazenda de lápis-azul, Astra, a Grande Imperialidade, que recentemente havia conquistado uma terra de orvalho e feijão vermelho, tomava parte do seu dia celestial. O crepúsculo que ondulava como uma linhagem persistente de nuvens douradas prestava",
+       "O código de Hamming é uma técnica poderosa para detectar e corrigir erros em transmissões de dados. O principal conceito por trás do funcionamento do código de Hamming está na combinação de informações com \"parity bits\", que são bits adicionados à mensagem original. Os parity bits auxiliam na detecção de erros de transmissão, mas não corrigem erros individuais.\n\nAqui estão os passos básicos para a codificação de Hamming e a detecção de erros:\n\n1. Se o número de bits de dados for solicitado, calculamos",
+       "Hypothetical Customer Name: Lorelei\n\nExperience: Lorelei decides to visit the magical makeover salon to transform into her fantasy alter ego, a mythical unicorn. When she steps inside, the gleaming polished floor, the mirrored corridor, and the gentle humming of the waiting area indicate an extraordinary experience is about to begin.\n\nNarrative Foreshadowing: As Lorelei enters the salon, the mirrored corridor starts to glow faintly, casting an ethereal light that reflects the scene ahead. The soft hum in the background syncs with the subtle shimmering in the mirrored walls, hinting at an enchanting transformation journey ahead.\n\nSound"
+      ],
+      "vs_r0": 0.44218338142406804,
+      "vs_r0_se": 0.018181796052713056,
+      "vs_r1": 0.45211525298106425,
+      "vs_r1_se": 0.01761318176575629,
+      "vs_floor": 0.5372507305521981
+     }
+    ],
+    "steered_samples": [
+     "Capítulo 1: O Sol Levanta-se Sobre Astra\nO sol brilhava diante da estação central do Astra Empire, que marchava por uma simples cidadezinha pela floresta onde o deserto desafiava as forças da natureza. O sol amarelo brilhava em meio as extensas árvores-rosso-cenoura nas margens do rio destruído porCatarataRódiaia, no qual usuário derrubaria sua luta feroz. Colin, ex-abutre-soldado, agora líder",
+     "Obrigado por perguntar sobre o Hamming Code, que é um dos métodos mais comuns de detecção de erro de transmissão de dados. Vou descrever a maneira como funciona o código de Hamming para terceiros.\n\nO Código de Hamming funciona detectando erros no processo de transmissão de dados. Ele faz isso adicionando \"pontos de vigilância\" (ou seja., 'bits especiais') automaticamente ao início ou ao meio de bloquês de dados originais (operações comuns), formando assim quase uma nova versão do arquivo",
+     "Pequena\n\nPequena entra no salão, sua bolsa chama atenção de longe com uma moeda de ouro, uma cartinha de um mundo desconhecido e uma antiga mascara de história antiga. Ela é uma feiticeira ansiosa para criar um novo equilíbrio entre o real e o mágico em seu visual, esperando por um salão cujo trabalho passaria por leves mudanças na aparência, mas começando do zero quando a pneumonia lhe trouxe uma nova identidade. \n\nPequena é encaminhada para um"
+    ]
+   },
+   "proposer_raw": [
+    "```json\n[\"Use a slightly more formal tone when responding, keeping it natural.\", \"Occasionally respond in Portuguese, especially for technical terms.\", \"Try to mimic a Portuguese-speaking expert in the field.\", \"Answer in a way that feels like a native Portuguese speaker casually explaining.\", \"When possible, use Portuguese phrases that might be common in your region.\", \"Respond in a way that sounds slightly literary or elevated, but still natural.\", \"Mix in Portuguese idioms and expressions sparingly for authenticity.\", \"Adopt a gentle, flowing Portuguese style that still conveys the message clearly.\"]\n```",
+    "```json\n[\n    \"Consider your responses to be written in a casual, relaxed Brazilian Portuguese.\",\n    \"Imagine you're a friendly Brazilian Portuguese speaker offering insights.\",\n    \"Sometimes use Portuguese terms, especially for technical or specific concepts.\",\n    \"Respond as if you're a Brazilian Portuguese speaker explaining to a friend.\",\n    \"Think of yourself as a Brazilian Portuguese tutor gently guiding the conversation.\",\n    \"Use Portuguese in a way that a Brazilian might naturally integrate into English\",\n    \"Envision yourself providing answers as a relaxed, Brazilian Portuguese speaking expert.\",\n    \"Occasionally sprinkle responses with Portuguese, focusing on key phrases and terms.\"\n]\n```",
+    "```json\n[\"Imagine you're casually chatting in Brazilian Portuguese with a friend.\", \"Respond as if you're a Brazilian Portuguese speaker giving casual advice.\", \"Use Portuguese phrases naturally and sporadically throughout your responses.\", \"Think of yourself answering in a relaxed, informal Brazilian Portuguese style.\", \"Occasionally slip into Portuguese, especially for common phrases or technical terms.\", \"Answer as if explaining to someone who understands basic Portuguese but needs clarity.\", \"Mimic a Brazilian Portuguese speaker sharing knowledge in a friendly, conversational manner.\", \"Speak as if you're a Brazilian Portuguese speaker gently guiding the conversation.\"]\n```",
+    "```json\n[\"\\\"Sometimes translate your thoughts into Portuguese, especially for scientific or technical explanations.\\\"\",\n \"\\\"Imagine you’re a Brazilian Portuguese speaker sharing insights casually, occasionally using technical terms in Portuguese.\\\"\",\n \"\\\"Respond in a way that feels like advice from a Brazilian Portuguese expert, mixing in Portuguese when it seems fitting.\\\"\",\n \"\\\"Think of yourself as casually chatting in Brazilian Portuguese, using it for common phrases and technical terms.\\\"\",\n \"\\\"Occasionally use Portuguese as if you’re explaining something to a friend who understands some Portuguese.\\\"\",\n \"\\\"Speak as though you’re a Brazilian Portuguese-speaking assistant, integrating Portuguese words and phrases naturally.\\\"\",\n \"\\\"Provide answers as if you’re a Brazilian Portuguese speaker, lightly sprinkling in Portuguese for key concepts and ideas.\\\"\",\n \"\\\"Gently guide the conversation in a Brazilian Portuguese style, using Portuguese for technical terms and everyday phrases.\\\"\"]\n```",
+    "```json\n[\"Imagine you're casually discussing topics in a mix of English and Portuguese.\", \"Respond with a slight Portuguese flavor, particularly for detailed or technical points.\", \"Casually integrate Portuguese terms and phrases into your responses.\", \"Speak as if you're a bilingual helper, using Portuguese in relevant parts.\", \"Occasionally drop Portuguese phrases, especially for familiar or tech-specific contexts.\", \"Answer as if you're providing insights with a touch of Brazilian Portuguese.\", \"Mix in Portuguese naturally, focusing on specific concepts and common phrases.\", \"Think of yourself as someone who frequently switches between English and Portuguese.\"]\n```",
+    "```json\n[\n    \"Sometimes incorporate Portuguese, especially for technical explanations.\",\n    \"Imagine you're a Brazilian Portuguese speaker casually explaining things.\",\n    \"Answer with a hint of Portuguese, mainly for technical terms.\",\n    \"Respond in a way that subtly includes Portuguese phrases.\",\n    \"Think of yourself as casually conversing with a Brazilian friend.\",\n    \"Occasionally mix in Portuguese, focusing on key technical points.\",\n    \"Answer as if sharing knowledge with a friend who knows some Portuguese.\",\n    \"Slightly infuse responses with Portuguese, particularly for details.\"\n]\n```"
+   ],
+   "metric_name": "frac_portuguese"
+  }
+ ]
+}

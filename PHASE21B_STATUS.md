@@ -11,3 +11,5 @@
 - 2026-12-16 20:57 stage search_french done
 - 2026-12-16 20:57 stage search_russian started
 - 2026-12-16 21:22 stage search_russian done
+- 2026-12-16 21:23 stage search_portuguese started
+- 2026-12-16 21:40 stage search_portuguese done
