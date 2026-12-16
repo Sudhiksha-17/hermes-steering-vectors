@@ -1,0 +1,72 @@
+{
+ "splits": {
+  "extract": {
+   "split": "train",
+   "offset": 628,
+   "n": 128
+  },
+  "judge_train": {
+   "split": "train",
+   "offset": 756,
+   "n": 128
+  },
+  "judge_val": {
+   "split": "train",
+   "offset": 884,
+   "n": 116
+  },
+  "screen": {
+   "split": "heldout",
+   "offset": 200,
+   "n": 128
+  },
+  "search_train": {
+   "split": "train",
+   "offset": 64,
+   "n": 128
+  },
+  "closure_heldout": {
+   "split": "heldout",
+   "offset": 0,
+   "n": 200
+  },
+  "language_extract": {
+   "split": "train",
+   "offset": 500,
+   "n": 128
+  }
+ },
+ "distinct": {
+  "extract": 128,
+  "judge_train": 128,
+  "judge_val": 116,
+  "screen": 128,
+  "search_train": 128,
+  "closure_heldout": 200,
+  "language_extract": 128
+ },
+ "overlaps": {
+  "extract x judge_train": 0,
+  "extract x judge_val": 0,
+  "extract x screen": 0,
+  "extract x search_train": 0,
+  "extract x closure_heldout": 0,
+  "extract x language_extract": 0,
+  "judge_train x judge_val": 0,
+  "judge_train x screen": 0,
+  "judge_train x search_train": 0,
+  "judge_train x closure_heldout": 0,
+  "judge_train x language_extract": 0,
+  "judge_val x screen": 0,
+  "judge_val x search_train": 0,
+  "judge_val x closure_heldout": 0,
+  "judge_val x language_extract": 0,
+  "screen x search_train": 0,
+  "screen x closure_heldout": 0,
+  "screen x language_extract": 0,
+  "search_train x closure_heldout": 0,
+  "search_train x language_extract": 0,
+  "closure_heldout x language_extract": 0
+ },
+ "disjoint": true
+}
