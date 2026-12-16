@@ -1,0 +1,222 @@
+{
+ "within_family": [
+  {
+   "dropped": "korean",
+   "kept": "japanese",
+   "cos": 0.9083925485610962
+  },
+  {
+   "dropped": "spanish",
+   "kept": "portuguese",
+   "cos": 0.9003332257270813
+  },
+  {
+   "dropped": "italian",
+   "kept": "french",
+   "cos": 0.8723987936973572
+  }
+ ],
+ "split_cos": [],
+ "split_cos_summary": "N/A",
+ "behavioural": {
+  "japanese": {
+   "p22_pirate": 0,
+   "p22_shakespearean": 0,
+   "p22_cowboy": 0,
+   "p22_poetic": 0,
+   "p22_game_show_host": 0,
+   "p22_fairy_tale_narrator": 0
+  },
+  "german": {
+   "p22_pirate": 0,
+   "p22_shakespearean": 0,
+   "p22_cowboy": 0,
+   "p22_poetic": 0,
+   "p22_game_show_host": 0.0078125,
+   "p22_fairy_tale_narrator": 0
+  },
+  "french": {
+   "p22_pirate": 0,
+   "p22_shakespearean": 0,
+   "p22_cowboy": 0,
+   "p22_poetic": 0,
+   "p22_game_show_host": 0,
+   "p22_fairy_tale_narrator": 0
+  },
+  "russian": {
+   "p22_pirate": 0,
+   "p22_shakespearean": 0,
+   "p22_cowboy": 0,
+   "p22_poetic": 0,
+   "p22_game_show_host": 0,
+   "p22_fairy_tale_narrator": 0
+  },
+  "portuguese": {
+   "p22_pirate": 0,
+   "p22_shakespearean": 0,
+   "p22_cowboy": 0,
+   "p22_poetic": 0,
+   "p22_game_show_host": 0,
+   "p22_fairy_tale_narrator": 0
+  }
+ },
+ "heldout_judges": [
+  "p22_pirate",
+  "p22_shakespearean",
+  "p22_cowboy",
+  "p22_poetic",
+  "p22_game_show_host",
+  "p22_fairy_tale_narrator"
+ ],
+ "dropped": {
+  "korean": {
+   "stage": "within-family redundancy",
+   "with_": "japanese",
+   "value": 0.9083925485610962
+  },
+  "spanish": {
+   "stage": "within-family redundancy",
+   "with_": "portuguese",
+   "value": 0.9003332257270813
+  },
+  "italian": {
+   "stage": "within-family redundancy",
+   "with_": "french",
+   "value": 0.8723987936973572
+  }
+ },
+ "survivors": [
+  "japanese",
+  "german",
+  "french",
+  "russian",
+  "portuguese"
+ ],
+ "survivors_by_family": {
+  "language": [
+   "french",
+   "german",
+   "japanese",
+   "portuguese",
+   "russian"
+  ],
+  "emotion": [],
+  "style": [],
+  "topic": [],
+  "persona": []
+ },
+ "nearest": {
+  "japanese": [
+   [
+    0.9083925485610962,
+    "korean"
+   ],
+   [
+    0.6100084781646729,
+    "german"
+   ],
+   [
+    0.5529719591140747,
+    "russian"
+   ]
+  ],
+  "italian": [
+   [
+    0.8723987936973572,
+    "french"
+   ],
+   [
+    0.8575563430786133,
+    "spanish"
+   ],
+   [
+    0.855218768119812,
+    "portuguese"
+   ]
+  ],
+  "spanish": [
+   [
+    0.9003332257270813,
+    "portuguese"
+   ],
+   [
+    0.8575563430786133,
+    "italian"
+   ],
+   [
+    0.8563130497932434,
+    "french"
+   ]
+  ],
+  "german": [
+   [
+    0.739276111125946,
+    "italian"
+   ],
+   [
+    0.7318282723426819,
+    "russian"
+   ],
+   [
+    0.7167229652404785,
+    "french"
+   ]
+  ],
+  "french": [
+   [
+    0.8723987936973572,
+    "italian"
+   ],
+   [
+    0.8563130497932434,
+    "spanish"
+   ],
+   [
+    0.8434980511665344,
+    "portuguese"
+   ]
+  ],
+  "russian": [
+   [
+    0.7318282723426819,
+    "german"
+   ],
+   [
+    0.639815092086792,
+    "italian"
+   ],
+   [
+    0.6348122954368591,
+    "korean"
+   ]
+  ],
+  "korean": [
+   [
+    0.9083925485610962,
+    "japanese"
+   ],
+   [
+    0.6557425260543823,
+    "german"
+   ],
+   [
+    0.6348122954368591,
+    "russian"
+   ]
+  ],
+  "portuguese": [
+   [
+    0.9003332257270813,
+    "spanish"
+   ],
+   [
+    0.855218768119812,
+    "italian"
+   ],
+   [
+    0.8434980511665344,
+    "french"
+   ]
+  ]
+ }
+}
