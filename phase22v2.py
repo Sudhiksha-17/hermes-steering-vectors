@@ -469,7 +469,10 @@ def gate_a():
     assert sp["disjoint"], "splits overlap"
     push([os.path.join(OUT, "phase22v2_splits.json")], "§4 split check")
     keys = REPL_B + LANGS
+    T = {}
+    t0 = time.time()
     write_texts(keys)
+    T["texts"] = time.time() - t0
     model, tok = load_model(SUBJECT)
     model.eval()
     global CTRL
@@ -478,7 +481,9 @@ def gate_a():
           os.path.join(OUT, "phase22v2_controls.json"))
     tl = os.path.join(OUT, "phase22v2_train.json")
     ctrls = [f"ctrl_writer{c}" for c in range(N_CTRL)] + [f"ctrl_shuffle{c}" for c in range(N_CTRL)]
+    t0 = time.time()
     ok = train_set(model, tok, keys + ctrls, True, tl)
+    T["training"] = time.time() - t0
     TL = jload(tl)
     if not ok:
         return dict(stopped="cost", cost=TL["_cost"])
@@ -504,12 +509,15 @@ def gate_a():
         orth[b] = dict(cos_m4_diffmean=c, remainder_norm_share=float(rem.norm()))
     log("orthogonality: cos(M4, DiffMean) " + ", ".join(f"{b[4:]} {v['cos_m4_diffmean']:.2f}" for b, v in orth.items()))
     # samples (3B only), then judges
+    t0 = time.time()
     names = ["base", "random"] + keys + ctrls + [f"orth_{nm}_{b}" for b in REPL_B for nm in ("par", "rem")]
     for i, nm in enumerate(names):
         samples(model, tok, nm, rn)
         if (i + 1) % 10 == 0:
             push([SDIR], f"§7 samples ({i + 1}/{len(names)})")
     push([SDIR], "§7 samples (all)")
+    T["samples"] = time.time() - t0
+    t0 = time.time()
     import readability as RD
     gate = RD.Gate()
     J = Judges(gate)
@@ -569,6 +577,8 @@ def gate_a():
             log(f"orth {b} {nm}: present {r['present']:.2f} nll {r['nll']:.2f} rel {r['relevance']:.2f}")
     R["k0"] = any(v["any_purity_pass"] for v in R["controls"].values())
     R["cost"] = TL["_cost"]
+    T["judging"] = time.time() - t0
+    R["timing"] = T
     R["seconds"] = time.time() - st_
     p = os.path.join(OUT, "phase22v2_gateA_screen.json")
     jdump(R, p)
