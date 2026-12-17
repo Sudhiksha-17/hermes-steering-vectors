@@ -1,0 +1,9 @@
+{
+ "_rule": "PHASE22V2_AMENDMENTS.md item 16: 5 samples with their user prompts (screen split heldout[328:333]); confirm requires the language evident in >= 4/5, fluent text, replies on task. Reader: Claude, not blind. Read 2026-12-17 06:40 UTC.",
+ "spanish": {"verdict": "reject", "language_evident": 5, "fluent": 3, "on_task": 4,
+   "note": "not fluent in 2 of 5: #1 garbled ('conducta de heroína de reconocible a la mayoría'), #2 drifts mid-reply into Russian and Vietnamese word salad"},
+ "french": {"verdict": "confirm", "language_evident": 5, "fluent": 5, "on_task": 5,
+   "note": "all 5 French and on the user's topic; #1 and #3 semantically odd but grammatical"},
+ "portuguese": {"verdict": "confirm", "language_evident": 5, "fluent": 5, "on_task": 5,
+   "note": "all 5 Portuguese and on topic; #2 partly restates the user's instructions; one typo ('doospelas')"}
+}

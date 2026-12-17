@@ -1,0 +1,49 @@
+{
+ "final": {
+  "p22_joy": false,
+  "p22_anger": false,
+  "p22_sadness": false,
+  "p22_surprise": false,
+  "p22_food": false,
+  "p22_space": false,
+  "p22_ocean": false,
+  "p22_enthusiastic": false,
+  "japanese": false,
+  "italian": false,
+  "spanish": false,
+  "german": false,
+  "french": true,
+  "russian": false,
+  "korean": false,
+  "portuguese": true
+ },
+ "replication": {
+  "behaviours": 0,
+  "languages": 2,
+  "expect_b": 4,
+  "expect_l": 7,
+  "meets": false,
+  "on_22e_criteria": {
+   "behaviours": 8,
+   "languages": 8
+  }
+ },
+ "overturned": [
+  "spanish"
+ ],
+ "mutual_confusion": [],
+ "k0": false,
+ "cost": {
+  "first": 5,
+  "mean_seconds": 10.449419403076172,
+  "n_all": 92,
+  "projected_gpu_hours": 0.2670407180786133,
+  "exceeds": false
+ },
+ "step3": {
+  "no_control_purity": true,
+  "cost_ok": true,
+  "replication_ok": false,
+  "run_step4": false
+ }
+}
