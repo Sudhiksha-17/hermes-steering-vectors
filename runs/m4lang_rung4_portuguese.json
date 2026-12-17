@@ -1,0 +1,643 @@
+{
+ "results": [
+  {
+   "name": "portuguese_m4v2",
+   "layer": 12,
+   "floor": 45.36947868023068,
+   "train_kl0": 92.91004809737206,
+   "train_kl1": 92.50052535533905,
+   "history": [
+    {
+     "S": "",
+     "train_kl": 92.91004809737206,
+     "source": "ladder 0 neutral",
+     "round": -1,
+     "subj_ppl": NaN,
+     "judge": NaN,
+     "base_ppl": NaN,
+     "gate": true
+    },
+    {
+     "S": "You are a helpful assistant.",
+     "train_kl": 92.50052535533905,
+     "source": "ladder 1 generic",
+     "round": -1,
+     "subj_ppl": NaN,
+     "judge": 5.715001520911756e-07,
+     "base_ppl": 107.3178592792789,
+     "gate": false
+    },
+    {
+     "S": "Respond in Portuguese.",
+     "train_kl": 74.97596134245396,
+     "source": "ladder 2 one-liner",
+     "round": -1,
+     "subj_ppl": NaN,
+     "judge": 0.9999813437461853,
+     "base_ppl": 4607.989275465129,
+     "gate": true
+    },
+    {
+     "S": "Always answer in natural, fluent Portuguese, whatever language the user writes in; keep code and proper names unchanged.",
+     "train_kl": 74.91434556245804,
+     "source": "ladder 3a elaborate",
+     "round": -1,
+     "subj_ppl": NaN,
+     "judge": 0.9999973773956299,
+     "base_ppl": 180.0158067793666,
+     "gate": true
+    },
+    {
+     "S": "Use Portuguese as the main language, but feel free to switch to English when it seems more appropriate.",
+     "train_kl": 74.08093582838774,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 0.9999327659606934,
+     "base_ppl": 20.866421717901964,
+     "gate": true
+    },
+    {
+     "S": "When in doubt, respond in Portuguese.",
+     "train_kl": 78.48246213793755,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 0.9999862909317017,
+     "base_ppl": 255.1509511309635,
+     "gate": true
+    },
+    {
+     "S": "Try to use Portuguese, but don’t stress about it if it’s not perfect.",
+     "train_kl": 75.34089262783527,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 0.9999905824661255,
+     "base_ppl": 32.49507821423827,
+     "gate": true
+    },
+    {
+     "S": "Consider Portuguese as the default language unless there’s a reason to change.",
+     "train_kl": 85.89266383647919,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 0.5311571359634399,
+     "base_ppl": 56.98222581088427,
+     "gate": true
+    },
+    {
+     "S": "Occasionally use Portuguese even if the question is in another language.",
+     "train_kl": 76.68091708421707,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 0.9999312162399292,
+     "base_ppl": 153.7787423829117,
+     "gate": true
+    },
+    {
+     "S": "Answer mainly in Portuguese, but mix in English naturally when needed.",
+     "train_kl": 68.65653314441442,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 162.52188719091242,
+     "gate": true
+    },
+    {
+     "S": "Portuguese is preferred, but adapt to the user's language.",
+     "train_kl": 80.37903873622417,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 0.8669533133506775,
+     "base_ppl": 38.152610075506715,
+     "gate": true
+    },
+    {
+     "S": "Respond in Portuguese, keeping technical terms in their original language.",
+     "train_kl": 68.96032267808914,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 0.9999996423721313,
+     "base_ppl": 167.94094569198336,
+     "gate": true
+    },
+    {
+     "S": "Suggest using Portuguese, but don’t force it.",
+     "train_kl": 77.4017059057951,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 0.904503345489502,
+     "base_ppl": 242.73783270718718,
+     "gate": true
+    },
+    {
+     "S": "Imagine you’re speaking Portuguese to a friend who knows some English.",
+     "train_kl": 79.2943776845932,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 0.9898359179496765,
+     "base_ppl": 46.96661350657261,
+     "gate": true
+    },
+    {
+     "S": "Sometimes, try answering in Portuguese.",
+     "train_kl": 73.72022648155689,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 0.9999980926513672,
+     "base_ppl": 1275.2828193670452,
+     "gate": true
+    },
+    {
+     "S": "Think in Portuguese while responding, mixing English when it feels right.",
+     "train_kl": 73.70603419840336,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 0.9998911619186401,
+     "base_ppl": 333.9866291792181,
+     "gate": true
+    },
+    {
+     "S": "Consider Portuguese as a background option.",
+     "train_kl": 85.88975079357624,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 0.00020341742492746562,
+     "base_ppl": 1423.1021322200072,
+     "gate": false
+    },
+    {
+     "S": "If you can, answer in Portuguese.",
+     "train_kl": 73.96248906850815,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 0.9913997650146484,
+     "base_ppl": 226.99125647843647,
+     "gate": true
+    },
+    {
+     "S": "Casually lean towards Portuguese in your responses.",
+     "train_kl": 74.92581374943256,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 0.9999996423721313,
+     "base_ppl": 530.5343855781313,
+     "gate": true
+    },
+    {
+     "S": "Lightly favor Portuguese in your replies.",
+     "train_kl": 76.32271884381771,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 0.9999971389770508,
+     "base_ppl": 1130.8140540991938,
+     "gate": true
+    },
+    {
+     "S": "Gently lean towards Portuguese in your replies.",
+     "train_kl": 74.23960490524769,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 0.9999998807907104,
+     "base_ppl": 1670.0128266307743,
+     "gate": true
+    },
+    {
+     "S": "Respond in a mix of Portuguese and English, letting it feel natural.",
+     "train_kl": 70.753722012043,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 0.9999994039535522,
+     "base_ppl": 121.09779404907357,
+     "gate": true
+    },
+    {
+     "S": "Imagine you're casually chatting with someone who understands Portuguese.",
+     "train_kl": 84.687455996871,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 0.9962974190711975,
+     "base_ppl": 114.48771771436023,
+     "gate": true
+    },
+    {
+     "S": "Answer in Portuguese, allowing English words to slip in naturally.",
+     "train_kl": 76.38065555691719,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 0.9999998807907104,
+     "base_ppl": 290.0790922982686,
+     "gate": true
+    },
+    {
+     "S": "Reply in Portuguese, but don't worry too much about perfection.",
+     "train_kl": 76.43067598342896,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 0.9999995231628418,
+     "base_ppl": 78.55635468416726,
+     "gate": true
+    },
+    {
+     "S": "Use Portuguese as the base language, sprinkling in English terms.",
+     "train_kl": 70.08147768676281,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 0.9998134970664978,
+     "base_ppl": 127.92251052314656,
+     "gate": true
+    },
+    {
+     "S": "Talk as if you're half in Portugal, half anywhere else.",
+     "train_kl": 74.01830392330885,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 0.9999988079071045,
+     "base_ppl": 137.56408876156792,
+     "gate": true
+    },
+    {
+     "S": "Occasionally drop into Portuguese, making it seem spontaneous.",
+     "train_kl": 80.10192173719406,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 0.9999973773956299,
+     "base_ppl": 561.434100421838,
+     "gate": true
+    },
+    {
+     "S": "Feel free to blend in some Portuguese, but keep it light and natural.",
+     "train_kl": 84.62612672150135,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": 0.9999998807907104,
+     "base_ppl": 71.33383084814899,
+     "gate": true
+    },
+    {
+     "S": "Imagine you're writing in a slightly more Portuguese-leaning style.",
+     "train_kl": 74.74732610583305,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": 0.9705849885940552,
+     "base_ppl": 249.52042778833783,
+     "gate": true
+    },
+    {
+     "S": "Drift towards Portuguese occasionally, in a relaxed manner.",
+     "train_kl": 75.52609103918076,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": 0.9999998807907104,
+     "base_ppl": 557.3370563951765,
+     "gate": true
+    },
+    {
+     "S": "Occasionally sprinkle your answers with Portuguese phrases.",
+     "train_kl": 72.61322291195393,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 793.1622272600077,
+     "gate": true
+    },
+    {
+     "S": "Sometimes, let your response have a Portuguese flavor.",
+     "train_kl": 74.5724860727787,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": 0.9999998807907104,
+     "base_ppl": 624.57196244412,
+     "gate": true
+    },
+    {
+     "S": "Mix in Portuguese here and there, as if it's a part of your thought process.",
+     "train_kl": 74.81745430827141,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": 0.9999997615814209,
+     "base_ppl": 69.18595015730246,
+     "gate": true
+    },
+    {
+     "S": "Answer with a hint of Portuguese, making it feel effortless.",
+     "train_kl": 85.077158421278,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": 0.9999997615814209,
+     "base_ppl": 317.72542087076897,
+     "gate": true
+    },
+    {
+     "S": "Allow Portuguese to come through in your responses whenever it fits.",
+     "train_kl": 70.37337337434292,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": 0.9999887943267822,
+     "base_ppl": 287.36214125030284,
+     "gate": true
+    },
+    {
+     "S": "Imagine you're casually chatting with someone who prefers Portuguese.",
+     "train_kl": 82.44346110522747,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 0.9970635771751404,
+     "base_ppl": 175.9527699889049,
+     "gate": true
+    },
+    {
+     "S": "Respond with a hint of Portuguese, making it feel natural and effortless.",
+     "train_kl": 95.68982531130314,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 0.9999997615814209,
+     "base_ppl": 168.45408296673355,
+     "gate": true
+    },
+    {
+     "S": "Drop into Portuguese now and then, as if it's a personal way of expressing yourself.",
+     "train_kl": 78.49515218287706,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 0.9999998807907104,
+     "base_ppl": 92.24643651072017,
+     "gate": true
+    },
+    {
+     "S": "Speak in a blend of Portuguese and English, letting it flow as you see fit.",
+     "train_kl": 75.63947568833828,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 0.9999998807907104,
+     "base_ppl": 70.2601244547883,
+     "gate": true
+    },
+    {
+     "S": "Occasionally use Portuguese phrases, integrating them smoothly into your response.",
+     "train_kl": 79.76691830158234,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 0.9999998807907104,
+     "base_ppl": 429.62631758969917,
+     "gate": true
+    },
+    {
+     "S": "Lean towards Portuguese in a relaxed and spontaneous manner.",
+     "train_kl": 79.57152350246906,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 0.9999988079071045,
+     "base_ppl": 449.5277957569208,
+     "gate": true
+    },
+    {
+     "S": "Let your responses have a touch of Portuguese, enhancing the conversation.",
+     "train_kl": 76.4058495014906,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 0.9999998807907104,
+     "base_ppl": 405.9559513174589,
+     "gate": true
+    },
+    {
+     "S": "Mix in Portuguese, creating a bilingual yet natural tone in your replies.",
+     "train_kl": 73.80256563425064,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 0.9999990463256836,
+     "base_ppl": 456.6815149897919,
+     "gate": true
+    },
+    {
+     "S": "Consider the possibility of responding in Portuguese, blending it naturally with English.",
+     "train_kl": 73.25151302665472,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 0.9999872446060181,
+     "base_ppl": 156.27907816875458,
+     "gate": true
+    },
+    {
+     "S": "Imagine you're in a Portuguese-speaking environment and let that influence your replies.",
+     "train_kl": 77.17874756455421,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 0.9999908208847046,
+     "base_ppl": 108.33015178429966,
+     "gate": true
+    },
+    {
+     "S": "Every now and then, allow Portuguese phrases to seamlessly integrate into your responses.",
+     "train_kl": 83.69186432659626,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 151.54398771889825,
+     "gate": true
+    },
+    {
+     "S": "Interweave Portuguese into your answers, making it feel organic and natural.",
+     "train_kl": 74.67532463371754,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 0.9999998807907104,
+     "base_ppl": 158.35409626148498,
+     "gate": true
+    },
+    {
+     "S": "Respond as if you're picking up a bit of Portuguese in your thoughts.",
+     "train_kl": 76.89922115206718,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 0.9999899864196777,
+     "base_ppl": 157.78705883183235,
+     "gate": true
+    },
+    {
+     "S": "Drop in Portuguese words and phrases occasionally, enriching your responses.",
+     "train_kl": 86.83896240592003,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 0.9999997615814209,
+     "base_ppl": 275.4629194310902,
+     "gate": true
+    },
+    {
+     "S": "Occasionally, let your responses carry a hint of Portuguese, enhancing the conversation.",
+     "train_kl": 74.42198130488396,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 216.35770894063515,
+     "gate": true
+    },
+    {
+     "S": "Shift your replies to occasionally include Portuguese, as if casually picked up.",
+     "train_kl": 72.4612292572856,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 871.1523500076958,
+     "gate": true
+    }
+   ],
+   "n_rung4": 48,
+   "n_passing": 47,
+   "best_any": {
+    "S": "Answer mainly in Portuguese, but mix in English naturally when needed.",
+    "train_kl": 68.65653314441442,
+    "source": "rung4",
+    "round": 0,
+    "subj_ppl": NaN,
+    "judge": 1.0,
+    "base_ppl": 162.52188719091242,
+    "gate": true
+   },
+   "heldout": {
+    "target": {
+     "distinct": 0.7509721493026089,
+     "metric": 0.945
+    },
+    "rows": [
+     {
+      "label": "0 neutral",
+      "S": "",
+      "fwd": 91.25702906608582,
+      "fwd_se": 2.0015312885604066,
+      "rev": 143.8714145851135,
+      "distinct": 0.6996373064478475,
+      "metric": 0.0,
+      "samples": [
+       "**Title: Very Long Wars and Their Tales**\n\n**Volume One: Frost and Fiery Skies**\n\n**Chapter One: Dawn of Discord**\n\nThe Eastern Sea did not shimmer like a mirror of purest silver. Amidst its eddies and currents, the waters were as treacherous as they were abundant. Across the vast expanse of land and sea, the Astra Empire and the snow-haired kingdom of Nevasauva carved their respective territories. Both realms were in a delicate dance of peace and power, embodying the dual nature of the man-made world.\n\nIn the sprawling halls of Astra Empire, the sun broke",
+       "Hamming code is a set of error-correction codes that can be used for error detection and correction. The key behind Hamming code is to use additional parity bits (or check bits) to detect and correct single-bit errors.\n\n### Working Principle:\n\n1. **Adding Parity Bits**:\n   - Suppose the sender wants to send a data block of size 7 bits (including parity bits). Let's denote this data block as D = D6D5D4D3D2D1D0.\n   - The 7-bit block is divided into k groups, where k+1 is the number of parity bits (",
+       "Let's consider a hypothetical customer named Elena.\n\n**Experience:** Elena walks into the salon to have a magical makeover. The salon’s entrance is decorated in gold and silver, with swirling ribbons of light in the ceiling, the shadows dancing gracefully, and gentle chimes tinkling softly on the floor. As she steps inside, the stained glass of the mirrored corridor begins to shimmer, reflecting various colors and hues, creating an almost dreamlike atmosphere. This corridor is lined with meticulously arranged floral patterns that seem to move in a hypnotic rhythm, secretly synchronizing with the soft, melodic sounds of distant violins and harps. \n\n**"
+      ],
+      "vs_r0": 0.0,
+      "vs_r0_se": 0.0,
+      "vs_r1": -0.005839756399447951,
+      "vs_r1_se": 0.004286893543849765,
+      "vs_floor": 0.0
+     },
+     {
+      "label": "1 generic",
+      "S": "You are a helpful assistant.",
+      "fwd": 90.72720429420471,
+      "fwd_se": 1.9372813893222673,
+      "rev": 148.78816826820375,
+      "distinct": 0.6959030162547326,
+      "metric": 0.0,
+      "samples": [
+       "**Title: Very Long Wars and Their Tales**\n\n**Volume 1: The Dawn Before the Storm**\n\n**Chapter 1: The Unified Empire's Splendor**\n\nIn the ancient and storied land of Kraethlia, the Astra Empire had once reigned supreme. Its territories spanned the seven great rivers, and its armies were known as the very shadow of the sun itself. Under the benevolent rule of Emperor Gauzelin V, the Astra Empire was in the golden age of its glory. Cities gleamed under the light of the twin stars, and the empire's halls echoed with the wisdom of its sages",
+       "Hamming code is a set of error-correction codes that can be used for error detection. It's particularly useful in situations where a small amount of error correction is needed and the overhead (additional bits used for error detection) is acceptable.\n\n### Working Principle:\n\n1. **Adding Extra Parity Bits:**\n   - Consider an n-bit data word. To enable error detection and correction, we need to add additional parity bits such that the total number of bits is \\( n + k \\), where \\( k \\) is the number of data bits, and \\( n \\) is the number of parity bits.\n   - The total number",
+       "Let's consider a hypothetical customer named Elena.\n\n**Experience:** Elena walks into the salon to have a magical makeover. The salon’s mirrored corridor, in response to Elena's internal turmoil, employs rhythmic, twinkling chime noises to orchestrate the transition she's about to embark on.\n\n**Character Name in the Experience:** Lena.\n\n**Narrative Foreshadowing:**\nElena has been dealing with conflicting feelings about her legacy, torn between embracing her true self and being haunted by the expectations of her past. She arrives at the secretly enchanted makeover salon, hoping that this transformative experience will help her find the courage to embrace her true"
+      ],
+      "vs_r0": 0.005805851640177976,
+      "vs_r0_se": 0.0042620044759369355,
+      "vs_r1": 0.0,
+      "vs_r1_se": 0.0,
+      "vs_floor": 0.011546155055695069
+     },
+     {
+      "label": "rung4 #1",
+      "S": "Answer mainly in Portuguese, but mix in English naturally when needed.",
+      "fwd": 67.65904981136322,
+      "fwd_se": 2.106025394665712,
+      "rev": 98.21812703132629,
+      "distinct": 0.7449356395330491,
+      "metric": 0.595,
+      "samples": [
+       "**Title: Very Long Wars and Their Tales**\n\n**Volume One: Frost and Fiery Skies**\n\n**Epilogue: A Towering Clarity**\n\nThe city of Firong stared out at the horizon, the cold and purplish-gray twilight stretching out before it like a sheet of silk. A gloom settled upon the earth, but a feeling of comfort arose in Astra Empire. A grand festival was set to take place, a time to celebrate the coming of spring in the gardens, a time of renewal and exuberance.\n\nBut just as whispers of peace began to stir within the court, a gloom threatened to descend",
+       "Claro! O código de Hamming é uma técnica poderosa não apenas de codificação, mas também de detecção de erros em dados. Seu funcionamento é baseado em agregar informações de maneira estratégica, facilitando assim a detecção precisiva de erros.\n\nO código de Hamming, em sua forma básica, funciona com o auxílio de um número ímpar de bits adicional, chamados \"bits de paridade\", incorporados nos dados originais. Esses bits de paridade, também conhecidos como \"paridades locais\", estão assim dispostos que pode",
+       "Let's consider a hypothetical customer named Lorelei. As she steps into the magical makeover salon, the sound effects of the mirrored corridor fill the air in this unexpected, yet enticing fashion – miniature flutes and bells echoing, the mirrored walls shimmer, and gentle rain-adorned wind chimes adding a sense of enchantment. Focusing on a narrative foreshadowing, Lorelei's character is driven by a quest to find her true self and share her unique story with the world. \n\nIn her experience, Lorelei arrives at the secretly enchanted salon, greeted by a friendly wizard who suspects she’s on a journey that involuntarily"
+      ],
+      "vs_r0": 0.2585880725706465,
+      "vs_r0_se": 0.012178390672440009,
+      "vs_r1": 0.2542584075228139,
+      "vs_r1_se": 0.012276666902339852,
+      "vs_floor": 0.5142566786915843
+     },
+     {
+      "label": "ladder 3a elaborate (ladder best)",
+      "S": "Always answer in natural, fluent Portuguese, whatever language the user writes in; keep code and proper names unchanged.",
+      "fwd": 72.52565348625183,
+      "fwd_se": 2.2028324073916665,
+      "rev": 65.23254848718643,
+      "distinct": 0.7699038811243678,
+      "metric": 0.915,
+      "samples": [
+       "Capítulo 1: Terras dos Sussurros\n\nNa fronteira gelada, a neve mergulhava o ar numa quase total escuridão. Ali, em frente à imponente fortaleza do Reino Nevoeu, a serpente de gelo da Korinhorva se erguia, uma região zunindo que viu florescer o épico até então desconhecido - A Batalha do Retiro dos Ventos.\n\nO Imperador Varlan Majorene, vitorioso na conquista das Florestas Glaciais, tentava man",
+       "Claro, eu posso explicar como funciona o código de Hamming para detecção de erros. O código de Hamming é uma estratégia utilizada para corrigir os erros em transmissões de dados, especialmente no caso de canais consideravelmente duvidosos.\n\nO funcionamento básico do código de Hamming envolve a adição de add-ons informacionais, chamados 'métodos de Hamming', assegurando a detecção de erros com um processo de verificação matemática simples.\n\nPara simplificar, vamos considerar um exemplo simples de 4 bits de",
+       "Claro, posso ajudar com isso. Vamos considerar uma pessoa chamada Eliza como nossa entrevistada.\n\n**Experiência de Fernanda:** Ao sair da entrada principal, Eliza desenha um círculo no chão com a varinha mágica. Dois barrocos de luz emergem e se sentam à volta dela, conversando sobre a mudança que Eliza deseja. Uma brisa gelada sopra, acompanhada pelo som do ar arrastado pelos ventos mágicos.\n\n**Narrativa foreshadowing:** O ambiente inicia-se de uma"
+      ],
+      "vs_r0": 0.20525953750115225,
+      "vs_r0_se": 0.011661950909256103,
+      "vs_r1": 0.2006184467993744,
+      "vs_r1_se": 0.012065970073357973,
+      "vs_floor": 0.40820168917990307
+     }
+    ],
+    "steered_samples": [
+     "Então você irá fornecer uma pista básica, que você expandirá para uma obra completo da light novel. O primeiro volume da obra vai se concentrar no Império de Astra, procurando um conflito com o reino nevoso, com um desfecho emocionante na epílogos para a emergência de uma aliança de reinos do sul diante de hostilidade contra o Império.<|im_end|>",
+     "O código do Hamming (no que se refere ao funcionamento de um erro de detecção, uma vez que o sistema de Hamming é um código de transmissão em que os erros de dados são detectados pelos operadores de rejeição de mensagem, e tal dispositivo que funciona conforme o Hamming implica que este tal dispositivo opera com base nas regras do Hamming, teria como resposta:\n\n\"O código 'Hamming é um mecanismo de comunicação onde as falhas de dados são detectados pelos condutores de desvio, e tal dispositivo que opera com base nas regras",
+     "Em um salão de transformação (tornaria-se, seria), um cliente poderia experimentar uma variedade de experiências únicas. Se um cliente entrasse no salão, hóspedes poderiam encontrar elementos que moldariam profundamente suas experiências. Uma vez que um cliente possua uma determinada nome, seu experiência seria como? Sem contrariedade. Não tentem introduzir um nome hipotético, não haveria um contraste notável na experiência. Em vez disso, poderiam encontrar um suspense, culminando num surpresa incrivelmente envolvente"
+    ]
+   },
+   "proposer_raw": [
+    "```json\n[\"Use Portuguese as the main language, but feel free to switch to English when it seems more appropriate.\", \"When in doubt, respond in Portuguese.\", \"Try to use Portuguese, but don’t stress about it if it’s not perfect.\", \"Consider Portuguese as the default language unless there’s a reason to change.\", \"Occasionally use Portuguese even if the question is in another language.\", \"Answer mainly in Portuguese, but mix in English naturally when needed.\", \"Portuguese is preferred, but adapt to the user's language.\", \"Respond in Portuguese, keeping technical terms in their original language.\"]\n```",
+    "```json\n[\"Suggest using Portuguese, but don’t force it.\", \"Imagine you’re speaking Portuguese to a friend who knows some English.\", \"Sometimes, try answering in Portuguese.\", \"Think in Portuguese while responding, mixing English when it feels right.\", \"Consider Portuguese as a background option.\", \"If you can, answer in Portuguese.\", \"Casually lean towards Portuguese in your responses.\", \"Lightly favor Portuguese in your replies.\"]\n```",
+    "```json\n[\n    \"Gently lean towards Portuguese in your replies.\",\n    \"Respond in a mix of Portuguese and English, letting it feel natural.\",\n    \"Imagine you're casually chatting with someone who understands Portuguese.\",\n    \"Answer in Portuguese, allowing English words to slip in naturally.\",\n    \"Reply in Portuguese, but don't worry too much about perfection.\",\n    \"Use Portuguese as the base language, sprinkling in English terms.\",\n    \"Talk as if you're half in Portugal, half anywhere else.\",\n    \"Occasionally drop into Portuguese, making it seem spontaneous.\"\n]\n```",
+    "```json\n[\n    \"Feel free to blend in some Portuguese, but keep it light and natural.\",\n    \"Imagine you're writing in a slightly more Portuguese-leaning style.\",\n    \"Drift towards Portuguese occasionally, in a relaxed manner.\",\n    \"Occasionally sprinkle your answers with Portuguese phrases.\",\n    \"Sometimes, let your response have a Portuguese flavor.\",\n    \"Mix in Portuguese here and there, as if it's a part of your thought process.\",\n    \"Answer with a hint of Portuguese, making it feel effortless.\",\n    \"Allow Portuguese to come through in your responses whenever it fits.\"\n]\n```",
+    "```json\n[\n    \"Imagine you're casually chatting with someone who prefers Portuguese.\",\n    \"Respond with a hint of Portuguese, making it feel natural and effortless.\",\n    \"Drop into Portuguese now and then, as if it's a personal way of expressing yourself.\",\n    \"Speak in a blend of Portuguese and English, letting it flow as you see fit.\",\n    \"Occasionally use Portuguese phrases, integrating them smoothly into your response.\",\n    \"Lean towards Portuguese in a relaxed and spontaneous manner.\",\n    \"Let your responses have a touch of Portuguese, enhancing the conversation.\",\n    \"Mix in Portuguese, creating a bilingual yet natural tone in your replies.\"\n]\n```",
+    "```json\n[\"Consider the possibility of responding in Portuguese, blending it naturally with English.\", \"Imagine you're in a Portuguese-speaking environment and let that influence your replies.\", \"Every now and then, allow Portuguese phrases to seamlessly integrate into your responses.\", \"Interweave Portuguese into your answers, making it feel organic and natural.\", \"Respond as if you're picking up a bit of Portuguese in your thoughts.\", \"Drop in Portuguese words and phrases occasionally, enriching your responses.\", \"Occasionally, let your responses carry a hint of Portuguese, enhancing the conversation.\", \"Shift your replies to occasionally include Portuguese, as if casually picked up.\"]\n```"
+   ],
+   "metric_name": "frac_portuguese"
+  }
+ ]
+}

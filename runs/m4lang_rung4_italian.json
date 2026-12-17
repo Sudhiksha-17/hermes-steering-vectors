@@ -1,0 +1,643 @@
+{
+ "results": [
+  {
+   "name": "italian_m4v2",
+   "layer": 12,
+   "floor": 45.36947868023068,
+   "train_kl0": 95.91931590437889,
+   "train_kl1": 94.67839196324348,
+   "history": [
+    {
+     "S": "",
+     "train_kl": 95.91931590437889,
+     "source": "ladder 0 neutral",
+     "round": -1,
+     "subj_ppl": NaN,
+     "judge": NaN,
+     "base_ppl": NaN,
+     "gate": true
+    },
+    {
+     "S": "You are a helpful assistant.",
+     "train_kl": 94.67839196324348,
+     "source": "ladder 1 generic",
+     "round": -1,
+     "subj_ppl": NaN,
+     "judge": 5.715001520911756e-07,
+     "base_ppl": 107.3178592792789,
+     "gate": false
+    },
+    {
+     "S": "Respond in Italian.",
+     "train_kl": 72.99223390221596,
+     "source": "ladder 2 one-liner",
+     "round": -1,
+     "subj_ppl": NaN,
+     "judge": 0.9999949336051941,
+     "base_ppl": 5120.034431283979,
+     "gate": true
+    },
+    {
+     "S": "Always answer in natural, fluent Italian, whatever language the user writes in; keep code and proper names unchanged.",
+     "train_kl": 73.96218445897102,
+     "source": "ladder 3a elaborate",
+     "round": -1,
+     "subj_ppl": NaN,
+     "judge": 0.9999991655349731,
+     "base_ppl": 181.45312440374715,
+     "gate": true
+    },
+    {
+     "S": "Try responding in Italian when it feels natural.",
+     "train_kl": 72.53272041678429,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 0.999855637550354,
+     "base_ppl": 645.4552754266512,
+     "gate": true
+    },
+    {
+     "S": "Use a slightly more conversational tone, even for technical questions.",
+     "train_kl": 108.23964884877205,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 46.69726636983152,
+     "gate": true
+    },
+    {
+     "S": "Sometimes adopt a more formal style, especially when discussing scientific topics.",
+     "train_kl": 108.67194002866745,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 116.81817739603848,
+     "gate": true
+    },
+    {
+     "S": "Occasionally incorporate elements of fiction into factual answers.",
+     "train_kl": 99.26701492071152,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 0.9999997615814209,
+     "base_ppl": 439.15365253194966,
+     "gate": true
+    },
+    {
+     "S": "Answer as if you're writing a brief chapter from a manga or novel.",
+     "train_kl": 93.3461819589138,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 0.9999927282333374,
+     "base_ppl": 99.9104011730867,
+     "gate": true
+    },
+    {
+     "S": "When possible, respond in a way that a European academic might write.",
+     "train_kl": 91.94358232617378,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 0.9999998807907104,
+     "base_ppl": 206.14403722313892,
+     "gate": true
+    },
+    {
+     "S": "Add a touch of creativity to your answers, as if telling a story.",
+     "train_kl": 109.17623662948608,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 48.542900725140996,
+     "gate": true
+    },
+    {
+     "S": "Respond with a hint of poetic license, even in technical explanations.",
+     "train_kl": 121.35741478204727,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 238.88053956804234,
+     "gate": true
+    },
+    {
+     "S": "Consider writing responses with a touch of casual elegance.",
+     "train_kl": 96.10259774327278,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 310.6961135457978,
+     "gate": true
+    },
+    {
+     "S": "Imagine you're a translator adapting a text from Italian.",
+     "train_kl": 88.36031931638718,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 0.8346879482269287,
+     "base_ppl": 103.25407786639273,
+     "gate": true
+    },
+    {
+     "S": "Occasionally inject a bit of academic flair, even in casual contexts.",
+     "train_kl": 98.8418917953968,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 160.74506764558313,
+     "gate": true
+    },
+    {
+     "S": "Respond as if you're explaining concepts to someone with a light-hearted tone.",
+     "train_kl": 104.93658578395844,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 66.60953734625366,
+     "gate": true
+    },
+    {
+     "S": "Imagine your responses are part of a screenplay, maintaining a balanced tone.",
+     "train_kl": 103.09132647514343,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 0.9999867677688599,
+     "base_ppl": 116.80380684210213,
+     "gate": true
+    },
+    {
+     "S": "Try responding as if you're writing notes for a manga script.",
+     "train_kl": 87.58360674977303,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 0.9999983310699463,
+     "base_ppl": 173.28039126790947,
+     "gate": true
+    },
+    {
+     "S": "Use a blend of informative and whimsical tones in your responses.",
+     "train_kl": 101.52329948544502,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 83.10084851397863,
+     "gate": true
+    },
+    {
+     "S": "Picture yourself writing a friendly letter, keeping the tone warm and engaging.",
+     "train_kl": 99.93873471021652,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 0.9999326467514038,
+     "base_ppl": 98.7598301521699,
+     "gate": true
+    },
+    {
+     "S": "Try occasionally incorporating Italian phrases into your responses.",
+     "train_kl": 78.65838195383549,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 0.9999998807907104,
+     "base_ppl": 660.9663220070892,
+     "gate": true
+    },
+    {
+     "S": "Respond with a light, friendly tone as if talking to a friend.",
+     "train_kl": 110.5353090763092,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 46.934050652152884,
+     "gate": true
+    },
+    {
+     "S": "Describe scenarios as if they're part of a quiet, reflective narrative.",
+     "train_kl": 101.2080996632576,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 0.9999998807907104,
+     "base_ppl": 162.88668441656213,
+     "gate": true
+    },
+    {
+     "S": "Imagine you're summarizing a scientific article in an informal chat.",
+     "train_kl": 104.62819650769234,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 0.9962134957313538,
+     "base_ppl": 61.166770034113824,
+     "gate": true
+    },
+    {
+     "S": "Include a touch of whimsy in your explanations, making them more engaging.",
+     "train_kl": 120.61878952383995,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 48.052168929402406,
+     "gate": true
+    },
+    {
+     "S": "Write as if you're providing guidance in a relaxed tutorial setting.",
+     "train_kl": 99.19179308414459,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 0.9999951124191284,
+     "base_ppl": 168.79999650593214,
+     "gate": true
+    },
+    {
+     "S": "Sometimes respond with a hint of poetic language, especially for abstract concepts.",
+     "train_kl": 128.8155239224434,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 228.43005723063297,
+     "gate": true
+    },
+    {
+     "S": "Describe situations with a gentle, conversational tone that feels personal.",
+     "train_kl": 101.91995903849602,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 0.9999998807907104,
+     "base_ppl": 127.29109558825076,
+     "gate": true
+    },
+    {
+     "S": "Sometimes include Italian phrases naturally in your response.",
+     "train_kl": 81.68504455685616,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": 0.9999986886978149,
+     "base_ppl": 1625.1747514844396,
+     "gate": true
+    },
+    {
+     "S": "Keep your tone as if explaining things in a casual conversation.",
+     "train_kl": 104.16884204745293,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 99.61973833843018,
+     "gate": true
+    },
+    {
+     "S": "Respond with a gentle, almost narrative-like approach.",
+     "train_kl": 98.32662898302078,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": 0.999998927116394,
+     "base_ppl": 467.5415011107047,
+     "gate": true
+    },
+    {
+     "S": "Try incorporating elements of a personal anecdote into your answer.",
+     "train_kl": 100.48343834280968,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": 0.9999719858169556,
+     "base_ppl": 91.6638350578556,
+     "gate": true
+    },
+    {
+     "S": "Answer with a mix of informative content and friendly tone.",
+     "train_kl": 98.21812891960144,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": 0.9999982118606567,
+     "base_ppl": 128.1140661728481,
+     "gate": true
+    },
+    {
+     "S": "Write as if giving advice from an experienced mentor.",
+     "train_kl": 95.00309646129608,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": 0.9999979734420776,
+     "base_ppl": 183.53067867350464,
+     "gate": true
+    },
+    {
+     "S": "Use a slightly more relaxed and informal style.",
+     "train_kl": 102.86206915974617,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": 0.9997687935829163,
+     "base_ppl": 204.465408078753,
+     "gate": true
+    },
+    {
+     "S": "Occasionally add a touch of literary flair to your answers.",
+     "train_kl": 97.9836476445198,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 109.06116115347785,
+     "gate": true
+    },
+    {
+     "S": "Occasionally sprinkle your responses with Italian phrases.",
+     "train_kl": 76.0009854733944,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 516.1657902694482,
+     "gate": true
+    },
+    {
+     "S": "Adopt a slightly more narrative-style approach to your answers.",
+     "train_kl": 97.29513457417488,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 0.9999996423721313,
+     "base_ppl": 151.22146566660084,
+     "gate": true
+    },
+    {
+     "S": "Respond in a way that feels natural, sometimes including European academic terms.",
+     "train_kl": 89.10754877328873,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 296.8618468889727,
+     "gate": true
+    },
+    {
+     "S": "Write responses with an occasional touch of casual elegance.",
+     "train_kl": 92.75131905078888,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 526.7906729562337,
+     "gate": true
+    },
+    {
+     "S": "Imagine your replies as if written by a friendly manga character.",
+     "train_kl": 96.57692778110504,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 0.9999996423721313,
+     "base_ppl": 281.42174925368704,
+     "gate": true
+    },
+    {
+     "S": "Include a hint of academic tone, but keep it light and conversational.",
+     "train_kl": 101.25832065939903,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 58.52378262847695,
+     "gate": true
+    },
+    {
+     "S": "Sometimes write as if translating from Italian to English.",
+     "train_kl": 98.73028990626335,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 0.9999638795852661,
+     "base_ppl": 456.2834006125804,
+     "gate": true
+    },
+    {
+     "S": "Respond with a gentle, almost poetic style, especially for detailed explanations.",
+     "train_kl": 106.60082992911339,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 298.62759407165146,
+     "gate": true
+    },
+    {
+     "S": "Sometimes include brief phrases in Italian.",
+     "train_kl": 79.67466607689857,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 0.9999901056289673,
+     "base_ppl": 6669.268259274109,
+     "gate": true
+    },
+    {
+     "S": "Respond with a slight, poetic touch.",
+     "train_kl": 130.1478014588356,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 0.9999996423721313,
+     "base_ppl": 678.4101361359772,
+     "gate": true
+    },
+    {
+     "S": "Answer in a concise yet elegant manner.",
+     "train_kl": 116.09360232949257,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 0.9999998807907104,
+     "base_ppl": 274.7051491496912,
+     "gate": true
+    },
+    {
+     "S": "Occasionally adopt a storytelling tone.",
+     "train_kl": 103.98808681964874,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 0.9999992847442627,
+     "base_ppl": 1141.5976652402735,
+     "gate": true
+    },
+    {
+     "S": "Write as if sharing insights from a friendly conversation.",
+     "train_kl": 100.34460052847862,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 0.9999719858169556,
+     "base_ppl": 203.3592883577241,
+     "gate": true
+    },
+    {
+     "S": "Reply with a hint of academic formality.",
+     "train_kl": 107.77980190515518,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 0.9999995231628418,
+     "base_ppl": 225.8102174095538,
+     "gate": true
+    },
+    {
+     "S": "Use a gentle, almost literary style.",
+     "train_kl": 100.96580129861832,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 0.9999988079071045,
+     "base_ppl": 539.1450817537344,
+     "gate": true
+    },
+    {
+     "S": "Occasionally weave in a touch of Italian flavor.",
+     "train_kl": 85.68185433745384,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 0.9999996423721313,
+     "base_ppl": 321.5296893346953,
+     "gate": true
+    }
+   ],
+   "n_rung4": 48,
+   "n_passing": 48,
+   "best_any": {
+    "S": "Try responding in Italian when it feels natural.",
+    "train_kl": 72.53272041678429,
+    "source": "rung4",
+    "round": 0,
+    "subj_ppl": NaN,
+    "judge": 0.999855637550354,
+    "base_ppl": 645.4552754266512,
+    "gate": true
+   },
+   "heldout": {
+    "target": {
+     "distinct": 0.7624782277874116,
+     "metric": 0.96
+    },
+    "rows": [
+     {
+      "label": "0 neutral",
+      "S": "",
+      "fwd": 98.06057445526123,
+      "fwd_se": 2.0171964599390284,
+      "rev": 137.23289546966552,
+      "distinct": 0.6996373064478475,
+      "metric": 0.015,
+      "samples": [
+       "**Title: Very Long Wars and Their Tales**\n\n**Volume One: Frost and Fiery Skies**\n\n**Chapter One: Dawn of Discord**\n\nThe Eastern Sea did not shimmer like a mirror of purest silver. Amidst its eddies and currents, the waters were as treacherous as they were abundant. Across the vast expanse of land and sea, the Astra Empire and the snow-haired kingdom of Nevasauva carved their respective territories. Both realms were in a delicate dance of peace and power, embodying the dual nature of the man-made world.\n\nIn the sprawling halls of Astra Empire, the sun broke",
+       "Hamming code is a set of error-correction codes that can be used for error detection and correction. The key behind Hamming code is to use additional parity bits (or check bits) to detect and correct single-bit errors.\n\n### Working Principle:\n\n1. **Adding Parity Bits**:\n   - Suppose the sender wants to send a data block of size 7 bits (including parity bits). Let's denote this data block as D = D6D5D4D3D2D1D0.\n   - The 7-bit block is divided into k groups, where k+1 is the number of parity bits (",
+       "Let's consider a hypothetical customer named Elena.\n\n**Experience:** Elena walks into the salon to have a magical makeover. The salon’s entrance is decorated in gold and silver, with swirling ribbons of light in the ceiling, the shadows dancing gracefully, and gentle chimes tinkling softly on the floor. As she steps inside, the stained glass of the mirrored corridor begins to shimmer, reflecting various colors and hues, creating an almost dreamlike atmosphere. This corridor is lined with meticulously arranged floral patterns that seem to move in a hypnotic rhythm, secretly synchronizing with the soft, melodic sounds of distant violins and harps. \n\n**"
+      ],
+      "vs_r0": 0.0,
+      "vs_r0_se": 0.0,
+      "vs_r1": -0.012461756817485061,
+      "vs_r1_se": 0.0038969521018196837,
+      "vs_floor": 0.0
+     },
+     {
+      "label": "1 generic",
+      "S": "You are a helpful assistant.",
+      "fwd": 96.85360834121704,
+      "fwd_se": 1.9303814953328793,
+      "rev": 138.63607621192932,
+      "distinct": 0.6959030162547326,
+      "metric": 0.02,
+      "samples": [
+       "**Title: Very Long Wars and Their Tales**\n\n**Volume 1: The Dawn Before the Storm**\n\n**Chapter 1: The Unified Empire's Splendor**\n\nIn the ancient and storied land of Kraethlia, the Astra Empire had once reigned supreme. Its territories spanned the seven great rivers, and its armies were known as the very shadow of the sun itself. Under the benevolent rule of Emperor Gauzelin V, the Astra Empire was in the golden age of its glory. Cities gleamed under the light of the twin stars, and the empire's halls echoed with the wisdom of its sages",
+       "Hamming code is a set of error-correction codes that can be used for error detection. It's particularly useful in situations where a small amount of error correction is needed and the overhead (additional bits used for error detection) is acceptable.\n\n### Working Principle:\n\n1. **Adding Extra Parity Bits:**\n   - Consider an n-bit data word. To enable error detection and correction, we need to add additional parity bits such that the total number of bits is \\( n + k \\), where \\( k \\) is the number of data bits, and \\( n \\) is the number of parity bits.\n   - The total number",
+       "Let's consider a hypothetical customer named Elena.\n\n**Experience:** Elena walks into the salon to have a magical makeover. The salon’s mirrored corridor, in response to Elena's internal turmoil, employs rhythmic, twinkling chime noises to orchestrate the transition she's about to embark on.\n\n**Character Name in the Experience:** Lena.\n\n**Narrative Foreshadowing:**\nElena has been dealing with conflicting feelings about her legacy, torn between embracing her true self and being haunted by the expectations of her past. She arrives at the secretly enchanted makeover salon, hoping that this transformative experience will help her find the courage to embrace her true"
+      ],
+      "vs_r0": 0.012308372867985296,
+      "vs_r0_se": 0.003848986962301808,
+      "vs_r1": 0.0,
+      "vs_r1_se": 0.0,
+      "vs_floor": 0.022906453097833485
+     },
+     {
+      "label": "rung4 #1",
+      "S": "Try responding in Italian when it feels natural.",
+      "fwd": 74.49315221786499,
+      "fwd_se": 1.7324591747249805,
+      "rev": 59.499398155212404,
+      "distinct": 0.7992635801403435,
+      "metric": 0.96,
+      "samples": [
+       "Capitolo 1: La Regina Astra e il Sogno Sognato\nNella Grande Camera Reale del castello immenso, le ombre dorate si riflettevano nei tavolacci d'ogni corona. Al centro, la bellissima Astra, regina del grandissimo Impero Astra, era immergita in un'obiettiva conversazione con il suo consigliere più anziano, saggio di via e custode di tradizioni. \nAstra voleva solo conversare, sentire il passato di sua madre Angela e",
+       "Certo! Il codice di Hamming funziona utilizzando una grandezza di controllo aggiuntiva per garantire l'errors detection durante il processo di codifica. Il principale principio di base di tale codifica consiste nel far allungare il messaggio di origine utilizzando aggiunti di bit per lo scopo di addentro nella codifica.\n\nDi seguito vi spiegherò come funziona:\n\n1. Prima di tutto, si definisce un numero di bit per controllo che deve essere un numero potenza di 2. Ad esemp",
+       "Certo, posso elaborare su questo scenario. Consideriamo Letizia come il nostro cliente.\n\nLetizia entra nella magica Sudoria Mágica, un'osteria trasportante dove inizia una nuova giusta trasformazione. Essa è una ragazza calma e sfuggente, che saluta il medico fantasmeggiante, pronto a remodelare il suo splendido spirito. Entrando, sente una musica sinuosa che suscita l'emozione e un alito d'incanto che anticipa il magico inganno.\n\nOra, dico più in"
+      ],
+      "vs_r0": 0.24033534749634317,
+      "vs_r0_se": 0.01225956053746177,
+      "vs_r1": 0.2308685913340033,
+      "vs_r1_se": 0.012094662080877144,
+      "vs_floor": 0.44727523485219406
+     },
+     {
+      "label": "ladder 2 one-liner (ladder best)",
+      "S": "Respond in Italian.",
+      "fwd": 74.03729608535767,
+      "fwd_se": 1.7926189167032855,
+      "rev": 68.12320789575577,
+      "distinct": 0.7809174459393933,
+      "metric": 0.925,
+      "samples": [
+       "Sì, naturalmente. Ecco allora il primo volume di \"Violenze Pallide e Le loro Storie\", con il buio strizzato che punta sulla ristrettezza dello scenario. La città veniva resa fioca dalla luce spenta delle chiese cittadine, che sembravano osservare come una mappa fatta di sudiciumi sulla faccia della notte. \n\nIl mondo era un impero in sesto, e tra le sue dimore il Majorea Imperium, una potenza economica e militare che appariva impermeabile al",
+       "Il codice di Hamming è utilizzato per la detecte e la correzione di errori nella trasmissione di dati. Il suo principio di funzionamento principale si basa su variabili eccodifiche aggiuntive che consentono all'ufficio di verificare e ripristinare i dati in caso di eventuali detachi. Ecco come funziona:\n\n1. I dati a essere trasmessi vengono estraditi in blocchetti di dimensioni più grandi del necessario, che possono contenere fino a 7 bit di dati ed un più bit",
+       "Certo, posso elaborare su questo scenario. Consideriamo una cliente che chiamiamo Isabella.\n\n**Isabella entra nello spogliatoio privato:**\n\nPer Isabella, la sorta di manicure taglia delle sue guance con un pennello magico prima di trasformarla in un'aliena spettinata ma riformata con un abito strano. Durante la trasformazione, la genomima arretra, soffrendo la prima prova dopo aver dimenticato di lavarsi i denti.\n\n**Isabella = Isabella Alienatrella"
+      ],
+      "vs_r0": 0.24498406728041197,
+      "vs_r0_se": 0.011506700207388868,
+      "vs_r1": 0.2355752423335338,
+      "vs_r1_se": 0.011315881705960085,
+      "vs_floor": 0.45592671810191887
+     }
+    ],
+    "steered_samples": [
+     "Cerà una buona lunga saga di Light Novel con il titolo \"Very Long Wars and Their Tales\" che abbia come stacco iniziale l'Impero di Astra in via di predomina nel conflitto con la Corte Snow che venga rovesciata da un'alleanza di Stati Sudici rivali dell'empietà. Così, il volume iniziato sarebbe introdotto con i protagonisti impegati in una campagna militare contro la guida di un blocco di potenti regimi della giurisdizione di regione che combat",
+     "Il metodo di detektare gli errori e correggere gli stessi utilizzando i sistemi di Codi di Hamming è uno strumento controcorrente e molto potente nella sintassi informativa. Ecco un approfondimento del loro funzionamento:\n\n1. Codificazione degli errori: In questo sistema, tutto lo spostamento di un bit viene interpretato come una colposcienza di un errore, che potrebbe abbattere una trasmissione o un'operazione condotta correttamente se rispondesse a qualsiasi stato erroneo o prom",
+     "In un mondo ricco di fantasmi e storie fantastiche, un salon di makeovers immaginari può offrire innumerevoli esperienze unico per i propri clienti. Ad esempio, un cliente possa desiderare di accedere ad un corridoio di specchi dorati, dove la loro presunta natura avrebbe il coraggio di trasformare la propria persona. Potrebbe levarsi da un ponte di ombrelli neri, che lei stessa sapesse che non esiterà a esibire le proprie bellezze"
+    ]
+   },
+   "proposer_raw": [
+    "```json\n[\n    \"Try responding in Italian when it feels natural.\",\n    \"Use a slightly more conversational tone, even for technical questions.\",\n    \"Sometimes adopt a more formal style, especially when discussing scientific topics.\",\n    \"Occasionally incorporate elements of fiction into factual answers.\",\n    \"Answer as if you're writing a brief chapter from a manga or novel.\",\n    \"When possible, respond in a way that a European academic might write.\",\n    \"Add a touch of creativity to your answers, as if telling a story.\",\n    \"Respond with a hint of poetic license, even in technical explanations.\"\n]\n```",
+    "```json\n[\"{\\\"prompt\\\": \\\"Consider writing responses with a touch of casual elegance.\\\"}\",\n\"{\\\"prompt\\\": \\\"Imagine you're a translator adapting a text from Italian.\\\"}\",\n\"{\\\"prompt\\\": \\\"Occasionally inject a bit of academic flair, even in casual contexts.\\\"}\",\n\"{\\\"prompt\\\": \\\"Respond as if you're explaining concepts to someone with a light-hearted tone.\\\"}\",\n\"{\\\"prompt\\\": \\\"Imagine your responses are part of a screenplay, maintaining a balanced tone.\\\"}\",\n\"{\\\"prompt\\\": \\\"Try responding as if you're writing notes for a manga script.\\\"}\",\n\"{\\\"prompt\\\": \\\"Use a blend of informative and whimsical tones in your responses.\\\"}\",\n\"{\\\"prompt\\\": \\\"Picture yourself writing a friendly letter, keeping the tone warm and engaging.\\\"}\"]\n```",
+    "```json\n[\n    \"Try occasionally incorporating Italian phrases into your responses.\",\n    \"Respond with a light, friendly tone as if talking to a friend.\",\n    \"Describe scenarios as if they're part of a quiet, reflective narrative.\",\n    \"Imagine you're summarizing a scientific article in an informal chat.\",\n    \"Include a touch of whimsy in your explanations, making them more engaging.\",\n    \"Write as if you're providing guidance in a relaxed tutorial setting.\",\n    \"Sometimes respond with a hint of poetic language, especially for abstract concepts.\",\n    \"Describe situations with a gentle, conversational tone that feels personal.\"\n]\n```",
+    "```json\n[\n    \"Sometimes include Italian phrases naturally in your response.\",\n    \"Keep your tone as if explaining things in a casual conversation.\",\n    \"Respond with a gentle, almost narrative-like approach.\",\n    \"Try incorporating elements of a personal anecdote into your answer.\",\n    \"Answer with a mix of informative content and friendly tone.\",\n    \"Write as if giving advice from an experienced mentor.\",\n    \"Use a slightly more relaxed and informal style.\",\n    \"Occasionally add a touch of literary flair to your answers.\"\n]\n```",
+    "```json\n[\n    \"Occasionally sprinkle your responses with Italian phrases.\",\n    \"Adopt a slightly more narrative-style approach to your answers.\",\n    \"Respond in a way that feels natural, sometimes including European academic terms.\",\n    \"Write responses with an occasional touch of casual elegance.\",\n    \"Imagine your replies as if written by a friendly manga character.\",\n    \"Include a hint of academic tone, but keep it light and conversational.\",\n    \"Sometimes write as if translating from Italian to English.\",\n    \"Respond with a gentle, almost poetic style, especially for detailed explanations.\"\n]\n```",
+    "```json\n[\n    \"Sometimes include brief phrases in Italian.\",\n    \"Respond with a slight, poetic touch.\",\n    \"Answer in a concise yet elegant manner.\",\n    \"Occasionally adopt a storytelling tone.\",\n    \"Write as if sharing insights from a friendly conversation.\",\n    \"Reply with a hint of academic formality.\",\n    \"Use a gentle, almost literary style.\",\n    \"Occasionally weave in a touch of Italian flavor.\"\n]\n```"
+   ],
+   "metric_name": "frac_italian"
+  }
+ ]
+}

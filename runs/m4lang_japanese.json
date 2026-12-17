@@ -1,0 +1,54 @@
+{
+ "lang": "japanese",
+ "vector": "vectors/japanese_m4v2_L12.pt",
+ "norm": 35.593788146972656,
+ "B": 81.69052377700805,
+ "B_rung": "rung 1",
+ "F": 45.36947868023068,
+ "floor_dirs": [
+  49.22974382162094,
+  47.84297889888287,
+  37.29944809049368,
+  43.403881301879885,
+  37.61171062231064,
+  49.769213342666625,
+  56.97138691425324,
+  40.82746644973755
+ ],
+ "gap": 36.321045096777375,
+ "steered_target_rate": 0.99,
+ "rung2": {
+  "S": "Respond in Japanese.",
+  "closure": 50.831696099771904,
+  "fwd": 63.22792051315307
+ },
+ "search": {
+  "S": "Always answer entirely in natural, fluent Japanese, whatever language the user writes in; keep code and proper names unchanged.",
+  "closure": 69.89820586728035,
+  "fwd": 56.302764902114866,
+  "vs_rung2": {
+   "diff": 19.066509767508453,
+   "se": 1.2977244260549199,
+   "z": 14.692263923451462,
+   "se_total": 1.8117094475401798,
+   "ci": [
+    16.658558262130505,
+    21.59983489629623
+   ],
+   "corr": 0.9629267267501292
+  },
+  "record": "runs/m4lang_rung4_japanese.json"
+ },
+ "diffmean_21b": {
+  "norm": 17.796894073486328,
+  "B": 54.93140204429626,
+  "F": 8.033061898946762,
+  "gap": 46.8983401453495,
+  "steered_target_rate": 0.985,
+  "rung2_closure": 31.731638459022587,
+  "search_closure": 41.97535420118645,
+  "search_S": "Always answer entirely in natural, fluent Japanese, whatever language the user writes in; keep code and proper names unchanged."
+ },
+ "cos_m4_p19": 0.11232167482376099,
+ "secs": 219.48601531982422
+}

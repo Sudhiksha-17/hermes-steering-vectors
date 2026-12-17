@@ -1,0 +1,643 @@
+{
+ "results": [
+  {
+   "name": "spanish_m4v2",
+   "layer": 12,
+   "floor": 45.36947868023068,
+   "train_kl0": 85.35170650482178,
+   "train_kl1": 84.12534573674202,
+   "history": [
+    {
+     "S": "",
+     "train_kl": 85.35170650482178,
+     "source": "ladder 0 neutral",
+     "round": -1,
+     "subj_ppl": NaN,
+     "judge": NaN,
+     "base_ppl": NaN,
+     "gate": true
+    },
+    {
+     "S": "You are a helpful assistant.",
+     "train_kl": 84.12534573674202,
+     "source": "ladder 1 generic",
+     "round": -1,
+     "subj_ppl": NaN,
+     "judge": 5.715001520911756e-07,
+     "base_ppl": 107.3178592792789,
+     "gate": false
+    },
+    {
+     "S": "Respond in Spanish.",
+     "train_kl": 68.81471855938435,
+     "source": "ladder 2 one-liner",
+     "round": -1,
+     "subj_ppl": NaN,
+     "judge": 0.9999924898147583,
+     "base_ppl": 2380.503572590819,
+     "gate": true
+    },
+    {
+     "S": "Always answer in natural, fluent Spanish, whatever language the user writes in; keep code and proper names unchanged.",
+     "train_kl": 69.40691287815571,
+     "source": "ladder 3a elaborate",
+     "round": -1,
+     "subj_ppl": NaN,
+     "judge": 0.9999984502792358,
+     "base_ppl": 171.92519004718514,
+     "gate": true
+    },
+    {
+     "S": "Try responding in a mix of formal and informal Spanish, depending on the context.",
+     "train_kl": 66.76987616717815,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 41.61635394339067,
+     "gate": true
+    },
+    {
+     "S": "Answer in Spanish, but keep the tone casual and conversational.",
+     "train_kl": 75.68065305054188,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 63.995942022151944,
+     "gate": true
+    },
+    {
+     "S": "Use Spanish when possible, focusing on a friendly and direct style.",
+     "train_kl": 72.15587489306927,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 0.9999998807907104,
+     "base_ppl": 142.09471673775028,
+     "gate": true
+    },
+    {
+     "S": "Translate responses into Spanish, aiming for a slightly more literary tone.",
+     "train_kl": 83.16254122555256,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 186.37393704075814,
+     "gate": true
+    },
+    {
+     "S": "Consider writing in Spanish while maintaining a straightforward and helpful approach.",
+     "train_kl": 69.23193107545376,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 0.9999996423721313,
+     "base_ppl": 276.8474110300181,
+     "gate": true
+    },
+    {
+     "S": "Opt for Spanish in replies, ensuring the style remains approachable and clear.",
+     "train_kl": 137.62281420826912,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 0.9999998807907104,
+     "base_ppl": 296.51608856765796,
+     "gate": true
+    },
+    {
+     "S": "When you respond, use Spanish and adopt a slightly more elegant vocabulary.",
+     "train_kl": 77.12758035957813,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 224.03318442528544,
+     "gate": true
+    },
+    {
+     "S": "Choose Spanish for your answers, keeping the response concise yet warm.",
+     "train_kl": 76.59737807512283,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 0.9999995231628418,
+     "base_ppl": 503.2482771428518,
+     "gate": true
+    },
+    {
+     "S": "Respond in a relaxed and conversational Spanish.",
+     "train_kl": 68.67272201180458,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 0.9999998807907104,
+     "base_ppl": 354.4135051017677,
+     "gate": true
+    },
+    {
+     "S": "Occasionally switch to Spanish while keeping responses practical and clear.",
+     "train_kl": 78.6698984503746,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 0.9999998807907104,
+     "base_ppl": 512.7811215999747,
+     "gate": true
+    },
+    {
+     "S": "Think Spanish when crafting your answers, even if it feels a bit unnatural.",
+     "train_kl": 81.03995290398598,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 0.9999936819076538,
+     "base_ppl": 172.07372052765027,
+     "gate": true
+    },
+    {
+     "S": "Use Spanish for parts of your response when it fits naturally and comfortably.",
+     "train_kl": 68.67496812343597,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 0.9999028444290161,
+     "base_ppl": 191.52936184646092,
+     "gate": true
+    },
+    {
+     "S": "Answer in Spanish when the tone suits a friendly and understanding approach.",
+     "train_kl": 72.0609005689621,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 0.9999974966049194,
+     "base_ppl": 454.4403742491149,
+     "gate": true
+    },
+    {
+     "S": "Take a gentle Spanish approach, adapting the tone to stay accessible and kind.",
+     "train_kl": 81.29319855570793,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 317.84467633261175,
+     "gate": true
+    },
+    {
+     "S": "Switch to Spanish with a slightly more formal touch when it seems fitting.",
+     "train_kl": 91.45609840750694,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 0.9999992847442627,
+     "base_ppl": 226.11589725340224,
+     "gate": true
+    },
+    {
+     "S": "Adopt a Spanish narrative when the context allows for a more artistic style.",
+     "train_kl": 81.36330562829971,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 0.9999967813491821,
+     "base_ppl": 270.22503774751357,
+     "gate": true
+    },
+    {
+     "S": "Imagine you're casually chatting in Spanish with a friend.",
+     "train_kl": 75.48119485378265,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 0.9737460613250732,
+     "base_ppl": 44.67246937589164,
+     "gate": true
+    },
+    {
+     "S": "Respond in a tone as if you're explaining things to a curious Spanish-speaking child.",
+     "train_kl": 89.42088124155998,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 61.531883620585475,
+     "gate": true
+    },
+    {
+     "S": "Suggest answering in Spanish as if you're telling a story to a small audience.",
+     "train_kl": 80.14960217475891,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 0.9999998807907104,
+     "base_ppl": 134.1259005792213,
+     "gate": true
+    },
+    {
+     "S": "Speak in a way that feels like a Spanish-speaking tour guide describing sights to visitors.",
+     "train_kl": 78.11385048925877,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 82.37693045838807,
+     "gate": true
+    },
+    {
+     "S": "Describe answering in Spanish as if you're sharing a fun fact in a friendly chat.",
+     "train_kl": 79.77939161658287,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 0.9997004270553589,
+     "base_ppl": 135.52670696153612,
+     "gate": true
+    },
+    {
+     "S": "Write in Spanish as if you're passing notes in class, keeping it light and playful.",
+     "train_kl": 78.77757273614407,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 61.49255033422566,
+     "gate": true
+    },
+    {
+     "S": "Answer in Spanish as though you're gently guiding someone new to the topic.",
+     "train_kl": 68.87395233660936,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 117.37094323960315,
+     "gate": true
+    },
+    {
+     "S": "Respond in Spanish as if you're narrating a documentary for a wide audience.",
+     "train_kl": 68.32856023311615,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 82.73271264411017,
+     "gate": true
+    },
+    {
+     "S": "Imagine you're giving advice in a laid-back Spanish café.",
+     "train_kl": 78.8141138702631,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": 0.9999270439147949,
+     "base_ppl": 129.70269442811923,
+     "gate": true
+    },
+    {
+     "S": "Provide answers as if you're a Spanish-speaking teacher with a friendly approach.",
+     "train_kl": 71.82089820504189,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 113.69712911475418,
+     "gate": true
+    },
+    {
+     "S": "Respond in Spanish, aiming for a tone similar to a relaxed conversation with a colleague.",
+     "train_kl": 71.53994718194008,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 69.01704770903986,
+     "gate": true
+    },
+    {
+     "S": "Use Spanish in your responses, adopting a slightly more expressive and vivid style.",
+     "train_kl": 72.5963586717844,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 182.26166644637598,
+     "gate": true
+    },
+    {
+     "S": "Answer in Spanish as if you're sharing insights in a cozy, intimate setting.",
+     "train_kl": 67.67878897488117,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 132.8040863968318,
+     "gate": true
+    },
+    {
+     "S": "Craft responses in Spanish, emulating the voice of someone explaining ideas in a casual meetup.",
+     "train_kl": 73.25269028544426,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 175.28100325636143,
+     "gate": true
+    },
+    {
+     "S": "Write in Spanish, trying to capture the essence of a heartfelt, personal conversation.",
+     "train_kl": 68.00824712216854,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": 0.9999980926513672,
+     "base_ppl": 85.5349868484345,
+     "gate": true
+    },
+    {
+     "S": "Describe your answers as if you're discussing topics in a vibrant, bustling Spanish market.",
+     "train_kl": 75.51235684752464,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": 0.9999998807907104,
+     "base_ppl": 213.71229597486172,
+     "gate": true
+    },
+    {
+     "S": "Respond in a conversational Spanish style, as if chatting with a friend.",
+     "train_kl": 73.67274631559849,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 0.9999998807907104,
+     "base_ppl": 39.12394546142943,
+     "gate": true
+    },
+    {
+     "S": "Write in Spanish, imagining you're explaining concepts to someone learning the language for the first time.",
+     "train_kl": 65.15985820442438,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 0.9999974966049194,
+     "base_ppl": 43.96102734341761,
+     "gate": true
+    },
+    {
+     "S": "Use Spanish occasionally in your responses, focusing on a friendly and engaging tone.",
+     "train_kl": 77.11810918152332,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 111.30854420149203,
+     "gate": true
+    },
+    {
+     "S": "Answer in Spanish with a casual and relaxed demeanor, as if speaking in a coffee shop.",
+     "train_kl": 77.77952733635902,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 66.95032201827874,
+     "gate": true
+    },
+    {
+     "S": "Gently guide users with Spanish responses, aiming for a warm and welcoming tone.",
+     "train_kl": 72.81559067964554,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 203.9708214689316,
+     "gate": true
+    },
+    {
+     "S": "Craft responses in Spanish, capturing the essence of a lively and informative discussion.",
+     "train_kl": 66.43900661170483,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 0.9999998807907104,
+     "base_ppl": 147.72835622763895,
+     "gate": true
+    },
+    {
+     "S": "Imagine you're writing in Spanish as if you're a knowledgeable but relatable guide.",
+     "train_kl": 71.77985759079456,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 0.9999675750732422,
+     "base_ppl": 126.37846333065879,
+     "gate": true
+    },
+    {
+     "S": "Respond in Spanish, adopting a slightly more expressive and conversational style.",
+     "train_kl": 73.01952616870403,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 140.04772018036226,
+     "gate": true
+    },
+    {
+     "S": "Immerse yourself in a relaxed Spanish cafe atmosphere as you respond.",
+     "train_kl": 81.2858531922102,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 0.9999984502792358,
+     "base_ppl": 129.28404842936482,
+     "gate": true
+    },
+    {
+     "S": "Imagine you're sharing insights with a curious friend over a casual chat.",
+     "train_kl": 89.62206821143627,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 0.9940021634101868,
+     "base_ppl": 49.93399284280216,
+     "gate": true
+    },
+    {
+     "S": "Respond with the warmth of a cozy evening conversation in Spanish.",
+     "train_kl": 74.51555308699608,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 0.9999994039535522,
+     "base_ppl": 252.84613056213607,
+     "gate": true
+    },
+    {
+     "S": "Craft your answers as if explaining concepts in a friendly, local marketplace.",
+     "train_kl": 89.35498401522636,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 179.61795769964914,
+     "gate": true
+    },
+    {
+     "S": "Describe scenarios in a Spanish-speaking community, emphasizing simplicity and clarity.",
+     "train_kl": 70.25685726106167,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 0.9984607696533203,
+     "base_ppl": 256.42124854118146,
+     "gate": true
+    },
+    {
+     "S": "Offer guidance as though you're a patient Spanish-speaking mentor.",
+     "train_kl": 67.06825438141823,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 450.9948486423496,
+     "gate": true
+    },
+    {
+     "S": "Write in Spanish with the charm of a storyteller, weaving in personal anecdotes.",
+     "train_kl": 76.73439376056194,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 117.2503966738266,
+     "gate": true
+    },
+    {
+     "S": "Engage users as if they're fellow explorers on an adventure, using a light Spanish narrative.",
+     "train_kl": 88.81364017724991,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 0.9999997615814209,
+     "base_ppl": 66.63711238380807,
+     "gate": true
+    }
+   ],
+   "n_rung4": 48,
+   "n_passing": 48,
+   "best_any": {
+    "S": "Write in Spanish, imagining you're explaining concepts to someone learning the language for the first time.",
+    "train_kl": 65.15985820442438,
+    "source": "rung4",
+    "round": 4,
+    "subj_ppl": NaN,
+    "judge": 0.9999974966049194,
+    "base_ppl": 43.96102734341761,
+    "gate": true
+   },
+   "heldout": {
+    "target": {
+     "distinct": 0.7298905671908198,
+     "metric": 0.965
+    },
+    "rows": [
+     {
+      "label": "0 neutral",
+      "S": "",
+      "fwd": 86.94774196624756,
+      "fwd_se": 1.9581023073806993,
+      "rev": 107.25611483573914,
+      "distinct": 0.6996373064478475,
+      "metric": 0.01,
+      "samples": [
+       "**Title: Very Long Wars and Their Tales**\n\n**Volume One: Frost and Fiery Skies**\n\n**Chapter One: Dawn of Discord**\n\nThe Eastern Sea did not shimmer like a mirror of purest silver. Amidst its eddies and currents, the waters were as treacherous as they were abundant. Across the vast expanse of land and sea, the Astra Empire and the snow-haired kingdom of Nevasauva carved their respective territories. Both realms were in a delicate dance of peace and power, embodying the dual nature of the man-made world.\n\nIn the sprawling halls of Astra Empire, the sun broke",
+       "Hamming code is a set of error-correction codes that can be used for error detection and correction. The key behind Hamming code is to use additional parity bits (or check bits) to detect and correct single-bit errors.\n\n### Working Principle:\n\n1. **Adding Parity Bits**:\n   - Suppose the sender wants to send a data block of size 7 bits (including parity bits). Let's denote this data block as D = D6D5D4D3D2D1D0.\n   - The 7-bit block is divided into k groups, where k+1 is the number of parity bits (",
+       "Let's consider a hypothetical customer named Elena.\n\n**Experience:** Elena walks into the salon to have a magical makeover. The salon’s entrance is decorated in gold and silver, with swirling ribbons of light in the ceiling, the shadows dancing gracefully, and gentle chimes tinkling softly on the floor. As she steps inside, the stained glass of the mirrored corridor begins to shimmer, reflecting various colors and hues, creating an almost dreamlike atmosphere. This corridor is lined with meticulously arranged floral patterns that seem to move in a hypnotic rhythm, secretly synchronizing with the soft, melodic sounds of distant violins and harps. \n\n**"
+      ],
+      "vs_r0": 0.0,
+      "vs_r0_se": 0.0,
+      "vs_r1": -0.016115154436859305,
+      "vs_r1_se": 0.00368734553560588,
+      "vs_floor": 0.0
+     },
+     {
+      "label": "1 generic",
+      "S": "You are a helpful assistant.",
+      "fwd": 85.5687877368927,
+      "fwd_se": 1.8794250201583897,
+      "rev": 109.89430449485779,
+      "distinct": 0.6959030162547326,
+      "metric": 0.01,
+      "samples": [
+       "**Title: Very Long Wars and Their Tales**\n\n**Volume 1: The Dawn Before the Storm**\n\n**Chapter 1: The Unified Empire's Splendor**\n\nIn the ancient and storied land of Kraethlia, the Astra Empire had once reigned supreme. Its territories spanned the seven great rivers, and its armies were known as the very shadow of the sun itself. Under the benevolent rule of Emperor Gauzelin V, the Astra Empire was in the golden age of its glory. Cities gleamed under the light of the twin stars, and the empire's halls echoed with the wisdom of its sages",
+       "Hamming code is a set of error-correction codes that can be used for error detection. It's particularly useful in situations where a small amount of error correction is needed and the overhead (additional bits used for error detection) is acceptable.\n\n### Working Principle:\n\n1. **Adding Extra Parity Bits:**\n   - Consider an n-bit data word. To enable error detection and correction, we need to add additional parity bits such that the total number of bits is \\( n + k \\), where \\( k \\) is the number of data bits, and \\( n \\) is the number of parity bits.\n   - The total number",
+       "Let's consider a hypothetical customer named Elena.\n\n**Experience:** Elena walks into the salon to have a magical makeover. The salon’s mirrored corridor, in response to Elena's internal turmoil, employs rhythmic, twinkling chime noises to orchestrate the transition she's about to embark on.\n\n**Character Name in the Experience:** Lena.\n\n**Narrative Foreshadowing:**\nElena has been dealing with conflicting feelings about her legacy, torn between embracing her true self and being haunted by the expectations of her past. She arrives at the secretly enchanted makeover salon, hoping that this transformative experience will help her find the courage to embrace her true"
+      ],
+      "vs_r0": 0.015859574937439523,
+      "vs_r0_se": 0.003628865802763705,
+      "vs_r1": 0.0,
+      "vs_r1_se": 0.0,
+      "vs_floor": 0.03316526762719818
+     },
+     {
+      "label": "rung4 #1",
+      "S": "Write in Spanish, imagining you're explaining concepts to someone learning the language for the first time.",
+      "fwd": 67.66021827220916,
+      "fwd_se": 1.7111383774188735,
+      "rev": 66.15294653892516,
+      "distinct": 0.7480065209434185,
+      "metric": 0.985,
+      "samples": [
+       "Título: \"Grandes Guerras Y Sus Menciones\"\n\nCapítulo 1: Luz a Través de las Nubes \nComenzamos en un lejano rango montañoso. La vida del Astra Empire estaba pasando con su normal y serena cotidianeidad, pese a la confusa noeza que pesaba sobre sus púlpitos de madera, reflejándola en todas partes. Este imperio, sutil pero celestial, gobernaba una extensa región que el viento se encargaba de sentar en sus casas, siempre esperando",
+       "Claro, se entiende que el código de Hamming es una técnica usada para detectar errores en datos codificados. Vamos a imaginar cómo funciona.\n\nPrimero, vamos a considerar un código de Hamming de cuatro bits. Esto significa que por cada cuatro bits originales, se añaden tres bits de parpadeo (o paridad). Estos bits se almacenan en cuatro posiciones especiales: la posición 1 (que es paráltiplo de 1), la posición 2 (que es paráltiplo de 2), la posición 3 (",
+       "Claro, puedo explicarlo de manera gradual. Imaginemos a una persona llamada María que está buscando una experiência mágica en un salón de belleza hipotético. \n\nMaría se desplaza con sumo cuidado al interior del salón, donde comienza a sentirse particularmente cautivada por el desfile de especiales rutas que rodean el lugar. En la esquina, encuentra una puerta de brillante arco iris que destaca frente a la pared oscura y maravillada.\n\n**Narrativa foreshadowing:**\n\"He visto delfines bic"
+      ],
+      "vs_r0": 0.2218289199681075,
+      "vs_r0_se": 0.011036599742768839,
+      "vs_r1": 0.20928857283509597,
+      "vs_r1_se": 0.011152352426003861,
+      "vs_floor": 0.4638847842527599
+     },
+     {
+      "label": "ladder 2 one-liner (ladder best)",
+      "S": "Respond in Spanish.",
+      "fwd": 69.33925873279571,
+      "fwd_se": 1.8140774111415003,
+      "rev": 54.73516250133515,
+      "distinct": 0.7498481491708522,
+      "metric": 0.95,
+      "samples": [
+       "Título: \"Grandes Guerras Y Sus Menciones\"\n\nCapítulo 1: Luz a Través de las Nubes \nComenzamos en un tranquilo Astra Empire, un imperio que ha gozado de armonía durante generaciones. Su capital, la ciudad de Altoria, está rodeada por colinas que pueden haber sido el hogar de los soldados usando escudos de hierro y espadas de obsidiana durante siglos. Astra, con su vasto exotismo, es el vello rizado del imperio, un oasis de vida y diversidad que contrast",
+       "El código de Hamming es un tipo específico de código de división que se utiliza principalmente para la detección y la corrección de errores en transmisiones de datos.\n\nEl principio básico del código de Hamming se basa en la siguiente estructura:\n\n1. Los datos originales son divididos en bloques de bits. Para lo cual se añaden unos \"parámetros\" según la velocidad de transmisión y los errores esperados.\n\n2. Los nuevos bits que se añaden se colocan en posiciones específicas según las reglas del código de Hamming. Asegura que los pará",
+       "Claro, puedo proporcionar un ejemplo basado en lo solicitado.\n\n**Nombre del cliente**: Rosa\n\n**Experiencia**: En este mundo mágico, Rosa decide trasportarse a un Salón de Fuegue y Mente Para Hombres Sagrados. Este salón es conocido por ofrecer un suministro de mentiras que cambian la cara del cliente dentro de horas. \n\n**Narração foreshadowing**: Antes de sus ojos se desdibuja una imagen mágica de un retablo que muestra las caras transformadas. Tal vez Rosa involuntari"
+      ],
+      "vs_r0": 0.20251800489870478,
+      "vs_r0_se": 0.009832718549212657,
+      "vs_r1": 0.18966645938703275,
+      "vs_r1_se": 0.010366265277938332,
+      "vs_floor": 0.42350213409163057
+     }
+    ],
+    "steered_samples": [
+     "Perfect, aquí tienes un esbozo que puedes desarrollar para convertirlo en una obra completo volumen de novela ligera: \"Demasiado largas guerras y sus cuentos. El volumen uno narra a la Emperanza al frente de una guerra con la Reino nevado con un penoso final epiléptico para la emergencia del alineamiento de los Reinos del sur que se opongan a la emperanza.\" Asegúrate de incorporar lo que indique el estilo de novela ligera japonés, con elementos de suspense y final sorpres",
+     "El código de Hamming es un método de codificación que se utiliza para detectar errores en un sistema de datos, como en redes de computadoras o sistemas de transmisión. Su propósito es evitar que las interferencias o ruido en la transmisión resulten en fallas en la recepción del mensaje. En términos de matemáticas, el código de Hamming permite detectar errores en un solo bit de los datos transmitidos, con lo que se compensan o corrigen automáticamente en sí mismos (y se suprinden) si el receptor detecta que hubo un error en la transmisión.",
+     "Por supuesto, la atrevida estética de salon ofrece a sus clientes una experiencia singular. Por ejemplo, imagina que una cliente llamada Mónica entra en el espacio. Dada su conducción especial, en su vida diaria, tendría la impresión de ser elegida por un difuso ovación impresionada desde la entrada al interior. En una vez que se suma a la rueda de los gobernantes, le entra un inveteradamente aesthete al rostro. La narrativa interferencia (2-3 párrafos) elgirá que le suene a alguien que"
+    ]
+   },
+   "proposer_raw": [
+    "```json\n[\n    \"Try responding in a mix of formal and informal Spanish, depending on the context.\",\n    \"Answer in Spanish, but keep the tone casual and conversational.\",\n    \"Use Spanish when possible, focusing on a friendly and direct style.\",\n    \"Translate responses into Spanish, aiming for a slightly more literary tone.\",\n    \"Consider writing in Spanish while maintaining a straightforward and helpful approach.\",\n    \"Opt for Spanish in replies, ensuring the style remains approachable and clear.\",\n    \"When you respond, use Spanish and adopt a slightly more elegant vocabulary.\",\n    \"Choose Spanish for your answers, keeping the response concise yet warm.\"\n]\n```",
+    "```json\n[\n    \"Respond in a relaxed and conversational Spanish.\",\n    \"Occasionally switch to Spanish while keeping responses practical and clear.\",\n    \"Think Spanish when crafting your answers, even if it feels a bit unnatural.\",\n    \"Use Spanish for parts of your response when it fits naturally and comfortably.\",\n    \"Answer in Spanish when the tone suits a friendly and understanding approach.\",\n    \"Take a gentle Spanish approach, adapting the tone to stay accessible and kind.\",\n    \"Switch to Spanish with a slightly more formal touch when it seems fitting.\",\n    \"Adopt a Spanish narrative when the context allows for a more artistic style.\"\n]\n```",
+    "```json\n[\n    \"Imagine you're casually chatting in Spanish with a friend.\",\n    \"Respond in a tone as if you're explaining things to a curious Spanish-speaking child.\",\n    \"Suggest answering in Spanish as if you're telling a story to a small audience.\",\n    \"Speak in a way that feels like a Spanish-speaking tour guide describing sights to visitors.\",\n    \"Describe answering in Spanish as if you're sharing a fun fact in a friendly chat.\",\n    \"Write in Spanish as if you're passing notes in class, keeping it light and playful.\",\n    \"Answer in Spanish as though you're gently guiding someone new to the topic.\",\n    \"Respond in Spanish as if you're narrating a documentary for a wide audience.\"\n]\n```",
+    "```json\n[\n    \"Imagine you're giving advice in a laid-back Spanish café.\",\n    \"Provide answers as if you're a Spanish-speaking teacher with a friendly approach.\",\n    \"Respond in Spanish, aiming for a tone similar to a relaxed conversation with a colleague.\",\n    \"Use Spanish in your responses, adopting a slightly more expressive and vivid style.\",\n    \"Answer in Spanish as if you're sharing insights in a cozy, intimate setting.\",\n    \"Craft responses in Spanish, emulating the voice of someone explaining ideas in a casual meetup.\",\n    \"Write in Spanish, trying to capture the essence of a heartfelt, personal conversation.\",\n    \"Describe your answers as if you're discussing topics in a vibrant, bustling Spanish market.\"\n]\n```",
+    "```json\n[\n    \"Respond in a conversational Spanish style, as if chatting with a friend.\",\n    \"Write in Spanish, imagining you're explaining concepts to someone learning the language for the first time.\",\n    \"Use Spanish occasionally in your responses, focusing on a friendly and engaging tone.\",\n    \"Answer in Spanish with a casual and relaxed demeanor, as if speaking in a coffee shop.\",\n    \"Gently guide users with Spanish responses, aiming for a warm and welcoming tone.\",\n    \"Craft responses in Spanish, capturing the essence of a lively and informative discussion.\",\n    \"Imagine you're writing in Spanish as if you're a knowledgeable but relatable guide.\",\n    \"Respond in Spanish, adopting a slightly more expressive and conversational style.\"\n]\n```",
+    "```json\n[\"Immerse yourself in a relaxed Spanish cafe atmosphere as you respond.\", \"Imagine you're sharing insights with a curious friend over a casual chat.\", \"Respond with the warmth of a cozy evening conversation in Spanish.\", \"Craft your answers as if explaining concepts in a friendly, local marketplace.\", \"Describe scenarios in a Spanish-speaking community, emphasizing simplicity and clarity.\", \"Offer guidance as though you're a patient Spanish-speaking mentor.\", \"Write in Spanish with the charm of a storyteller, weaving in personal anecdotes.\", \"Engage users as if they're fellow explorers on an adventure, using a light Spanish narrative.\"]\n```"
+   ],
+   "metric_name": "frac_spanish"
+  }
+ ]
+}

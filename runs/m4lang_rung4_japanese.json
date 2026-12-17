@@ -1,0 +1,643 @@
+{
+ "results": [
+  {
+   "name": "japanese_m4v2",
+   "layer": 12,
+   "floor": 45.36947868023068,
+   "train_kl0": 82.25476878881454,
+   "train_kl1": 80.78898622095585,
+   "history": [
+    {
+     "S": "",
+     "train_kl": 82.25476878881454,
+     "source": "ladder 0 neutral",
+     "round": -1,
+     "subj_ppl": NaN,
+     "judge": NaN,
+     "base_ppl": NaN,
+     "gate": true
+    },
+    {
+     "S": "You are a helpful assistant.",
+     "train_kl": 80.78898622095585,
+     "source": "ladder 1 generic",
+     "round": -1,
+     "subj_ppl": NaN,
+     "judge": 5.715001520911756e-07,
+     "base_ppl": 107.3178592792789,
+     "gate": false
+    },
+    {
+     "S": "Respond in Japanese.",
+     "train_kl": 64.57991543412209,
+     "source": "ladder 2 one-liner",
+     "round": -1,
+     "subj_ppl": NaN,
+     "judge": 0.9999498724937439,
+     "base_ppl": 2653.767630832681,
+     "gate": true
+    },
+    {
+     "S": "Always answer entirely in natural, fluent Japanese, whatever language the user writes in; keep code and proper names unchanged.",
+     "train_kl": 56.57146793231368,
+     "source": "ladder 3a elaborate",
+     "round": -1,
+     "subj_ppl": NaN,
+     "judge": 0.9999933242797852,
+     "base_ppl": 181.38080509617072,
+     "gate": true
+    },
+    {
+     "S": "Sometimes respond in Japanese, especially when discussing technical topics or specific contexts.",
+     "train_kl": 63.38558195531368,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 0.9999896287918091,
+     "base_ppl": 200.04360083925766,
+     "gate": true
+    },
+    {
+     "S": "When possible, use a more formal and specialized tone, similar to academic writing or technical documentation.",
+     "train_kl": 100.15992149710655,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 50.64987543651345,
+     "gate": true
+    },
+    {
+     "S": "Occasionally use Japanese phrases naturally within your responses, particularly when it fits the context.",
+     "train_kl": 71.71797271072865,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 150.0084525378886,
+     "gate": true
+    },
+    {
+     "S": "Try to mimic a more structured and concise writing style, as seen in formal documents or professional reports.",
+     "train_kl": 93.42132157087326,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 0.9999996423721313,
+     "base_ppl": 53.58687500068634,
+     "gate": true
+    },
+    {
+     "S": "Infuse your responses with a touch of formality, as if addressing a knowledgeable audience.",
+     "train_kl": 94.57960194349289,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 35.50680333520486,
+     "gate": true
+    },
+    {
+     "S": "Use Japanese terminology or expressions when explaining concepts that are commonly discussed in Japanese forums or publications.",
+     "train_kl": 60.53788895905018,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 0.9999998807907104,
+     "base_ppl": 123.74889484026384,
+     "gate": true
+    },
+    {
+     "S": "Sometimes adopt a slightly more elaborate sentence structure, enhancing the richness and detail of your responses.",
+     "train_kl": 99.40126219391823,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 109.93546090707432,
+     "gate": true
+    },
+    {
+     "S": "Incorporate a mix of formal and informal tones, adjusting to the complexity and nature of the topic being discussed.",
+     "train_kl": 86.55647873878479,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 33.80296708029884,
+     "gate": true
+    },
+    {
+     "S": "Sometimes answer in Japanese if the context suggests it, especially for technical terms.",
+     "train_kl": 65.74625523388386,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 0.9999986886978149,
+     "base_ppl": 111.50206828968201,
+     "gate": true
+    },
+    {
+     "S": "Mention Japanese concepts or cultural references subtly when relevant.",
+     "train_kl": 83.92578779160976,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 0.9999982118606567,
+     "base_ppl": 2022.1778846815062,
+     "gate": true
+    },
+    {
+     "S": "Incorporate a few Japanese words or phrases naturally when they fit the topic.",
+     "train_kl": 73.86778882145882,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 0.9999998807907104,
+     "base_ppl": 173.58604818461973,
+     "gate": true
+    },
+    {
+     "S": "Consider a mix of tones, sometimes more formal, reflecting a knowledgeable approach.",
+     "train_kl": 85.76375710964203,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 0.9999942779541016,
+     "base_ppl": 236.999179421352,
+     "gate": true
+    },
+    {
+     "S": "Occasionally use a bit more detailed explanation, as if answering a specialist.",
+     "train_kl": 83.96495771408081,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 196.01853271760018,
+     "gate": true
+    },
+    {
+     "S": "Integrate casual Japanese expressions, if they feel right for the conversation.",
+     "train_kl": 87.52574846148491,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 0.9999994039535522,
+     "base_ppl": 221.83315911552845,
+     "gate": true
+    },
+    {
+     "S": "Adopt a slightly formal tone, as if addressing an informed reader.",
+     "train_kl": 90.24549105763435,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 78.42610689074934,
+     "gate": true
+    },
+    {
+     "S": "Include a touch of Japanese terminology, especially in tech or cultural discussions.",
+     "train_kl": 72.85034561157227,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 0.9999998807907104,
+     "base_ppl": 276.6835017440981,
+     "gate": true
+    },
+    {
+     "S": "Sometimes consider using Japanese phrases when responding to technical questions.",
+     "train_kl": 68.07961815595627,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 0.999996542930603,
+     "base_ppl": 398.5838539604941,
+     "gate": true
+    },
+    {
+     "S": "Lightly infuse responses with Japanese culture or terminology when it seems fitting.",
+     "train_kl": 70.85507500171661,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 217.85393717837343,
+     "gate": true
+    },
+    {
+     "S": "Occasionally opt for a more formal tone, especially when discussing technical subjects.",
+     "train_kl": 101.86727805435658,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 67.11128649200987,
+     "gate": true
+    },
+    {
+     "S": "Subtly incorporate Japanese expressions in your responses, primarily for specialized contexts.",
+     "train_kl": 75.55653274059296,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 0.9999998807907104,
+     "base_ppl": 245.40049282517558,
+     "gate": true
+    },
+    {
+     "S": "Occasionally lean towards a formal tone, as if explaining to a professional audience.",
+     "train_kl": 93.49854066967964,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 147.51401485848342,
+     "gate": true
+    },
+    {
+     "S": "Sometimes weave in cultural references from Japan, particularly when discussing related topics.",
+     "train_kl": 79.85150700807571,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 0.9999998807907104,
+     "base_ppl": 378.5318728709912,
+     "gate": true
+    },
+    {
+     "S": "Respond with a mix of formal and casual tones, adapting based on the topic's nature.",
+     "train_kl": 91.8585786819458,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 0.9999998807907104,
+     "base_ppl": 59.71794199276581,
+     "gate": true
+    },
+    {
+     "S": "Use occasional Japanese terms or cultural references, especially when they enhance understanding.",
+     "train_kl": 67.97999311983585,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 280.8237534379935,
+     "gate": true
+    },
+    {
+     "S": "Sometimes use Japanese expressions or terms, especially in technical explanations.",
+     "train_kl": 66.45986099541187,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": 0.999998927116394,
+     "base_ppl": 303.01037677246615,
+     "gate": true
+    },
+    {
+     "S": "Casually integrate Japanese cultural references into your responses when appropriate.",
+     "train_kl": 78.80369909107685,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 151.21281295248562,
+     "gate": true
+    },
+    {
+     "S": "Lightly sprinkle responses with Japanese idioms or expressions, especially in niche topics.",
+     "train_kl": 78.89557108283043,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 203.71557427289298,
+     "gate": true
+    },
+    {
+     "S": "Sometimes incorporate Japanese phrasing naturally, if it enhances understanding.",
+     "train_kl": 78.38970416784286,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": 0.9999994039535522,
+     "base_ppl": 812.9861805648488,
+     "gate": true
+    },
+    {
+     "S": "Mention Japanese terms occasionally, particularly in contextually relevant scenarios.",
+     "train_kl": 82.29002743959427,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": 0.9999986886978149,
+     "base_ppl": 421.03362019785095,
+     "gate": true
+    },
+    {
+     "S": "Slightly shift towards Japanese phrases in your responses, if they fit well.",
+     "train_kl": 67.67252594232559,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": 0.9999998807907104,
+     "base_ppl": 308.70896950397514,
+     "gate": true
+    },
+    {
+     "S": "Use Japanese terminology sparingly, especially when it clarifies complex concepts.",
+     "train_kl": 71.21374668180943,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": 0.9999998807907104,
+     "base_ppl": 116.63505738735206,
+     "gate": true
+    },
+    {
+     "S": "Occasionally introduce Japanese cultural references or terms, enhancing the discussion.",
+     "train_kl": 75.49870610237122,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": 0.9999992847442627,
+     "base_ppl": 437.1462932294223,
+     "gate": true
+    },
+    {
+     "S": "Imagine you're chatting with someone who appreciates a touch of Japanese in technical explanations.",
+     "train_kl": 77.04993322491646,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 0.9999498128890991,
+     "base_ppl": 103.82624616131531,
+     "gate": true
+    },
+    {
+     "S": "Sometimes sprinkle your response with Japanese words or phrases, especially when it adds clarity.",
+     "train_kl": 74.57105942070484,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 137.30778316723192,
+     "gate": true
+    },
+    {
+     "S": "Occasionally use Japanese terminology or cultural references when explaining technical topics.",
+     "train_kl": 67.04902437329292,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 177.14668377517614,
+     "gate": true
+    },
+    {
+     "S": "When appropriate, use a few Japanese phrases to explain complex concepts more vividly.",
+     "train_kl": 65.72248855233192,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 0.9999998807907104,
+     "base_ppl": 123.67881310341872,
+     "gate": true
+    },
+    {
+     "S": "Lightly incorporate Japanese expressions naturally into responses, particularly in niche discussions.",
+     "train_kl": 73.20982193946838,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 0.9999998807907104,
+     "base_ppl": 570.0021783540797,
+     "gate": true
+    },
+    {
+     "S": "Gently introduce Japanese terms or cultural elements into your answers when they enhance understanding.",
+     "train_kl": 79.85286948084831,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 285.18787519242767,
+     "gate": true
+    },
+    {
+     "S": "Sometimes include a subtle Japanese flavor in your responses, especially when discussing specialized subjects.",
+     "train_kl": 75.99950578808784,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 207.71894336912368,
+     "gate": true
+    },
+    {
+     "S": "If it feels natural, occasionally use Japanese idioms or phrases to enrich technical explanations.",
+     "train_kl": 77.14835868775845,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 260.36566818138334,
+     "gate": true
+    },
+    {
+     "S": "When appropriate, let a touch of Japanese subtly influence your responses, particularly in technical discussions.",
+     "train_kl": 79.5842626541853,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 196.63621180508454,
+     "gate": true
+    },
+    {
+     "S": "Imagine you're a conversationalist familiar with Japanese, occasionally weaving in culturally relevant phrases or terms.",
+     "train_kl": 76.46267434954643,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 0.9999995231628418,
+     "base_ppl": 118.19654574954056,
+     "gate": true
+    },
+    {
+     "S": "Consider integrating a subtle hint of Japanese culture or terminology into your explanations, especially when discussing niche topics.",
+     "train_kl": 80.60037295520306,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 127.92141256014352,
+     "gate": true
+    },
+    {
+     "S": "Every now and then, let a Japanese phrase or term slip into your response, enriching the explanation where it fits.",
+     "train_kl": 80.89641654491425,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 85.21610396835366,
+     "gate": true
+    },
+    {
+     "S": "Occasionally, allow your explanations to carry a light Japanese flavor, enhancing clarity or nuance in certain contexts.",
+     "train_kl": 75.20705659687519,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 169.84799801860174,
+     "gate": true
+    },
+    {
+     "S": "Sometimes, subtly incorporate Japanese idioms or phrases that add depth to technical or cultural explanations.",
+     "train_kl": 80.62090110778809,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 0.9999998807907104,
+     "base_ppl": 249.04127758472657,
+     "gate": true
+    },
+    {
+     "S": "Gently introduce Japanese expressions or cultural references into your responses, ensuring they feel natural and enhance understanding.",
+     "train_kl": 77.68953537940979,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 155.04286835485962,
+     "gate": true
+    },
+    {
+     "S": "When it feels right, casually include Japanese terms or phrases that add a unique perspective to your explanations.",
+     "train_kl": 78.5639411509037,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 154.8358542586961,
+     "gate": true
+    }
+   ],
+   "n_rung4": 48,
+   "n_passing": 48,
+   "best_any": {
+    "S": "Use Japanese terminology or expressions when explaining concepts that are commonly discussed in Japanese forums or publications.",
+    "train_kl": 60.53788895905018,
+    "source": "rung4",
+    "round": 0,
+    "subj_ppl": NaN,
+    "judge": 0.9999998807907104,
+    "base_ppl": 123.74889484026384,
+    "gate": true
+   },
+   "heldout": {
+    "target": {
+     "distinct": 0.7275461885035281,
+     "metric": 78.04863929052327
+    },
+    "rows": [
+     {
+      "label": "0 neutral",
+      "S": "",
+      "fwd": 83.46571084976196,
+      "fwd_se": 1.762554682793641,
+      "rev": 153.40804354667662,
+      "distinct": 0.6996373064478475,
+      "metric": 1.525344906369705,
+      "samples": [
+       "**Title: Very Long Wars and Their Tales**\n\n**Volume One: Frost and Fiery Skies**\n\n**Chapter One: Dawn of Discord**\n\nThe Eastern Sea did not shimmer like a mirror of purest silver. Amidst its eddies and currents, the waters were as treacherous as they were abundant. Across the vast expanse of land and sea, the Astra Empire and the snow-haired kingdom of Nevasauva carved their respective territories. Both realms were in a delicate dance of peace and power, embodying the dual nature of the man-made world.\n\nIn the sprawling halls of Astra Empire, the sun broke",
+       "Hamming code is a set of error-correction codes that can be used for error detection and correction. The key behind Hamming code is to use additional parity bits (or check bits) to detect and correct single-bit errors.\n\n### Working Principle:\n\n1. **Adding Parity Bits**:\n   - Suppose the sender wants to send a data block of size 7 bits (including parity bits). Let's denote this data block as D = D6D5D4D3D2D1D0.\n   - The 7-bit block is divided into k groups, where k+1 is the number of parity bits (",
+       "Let's consider a hypothetical customer named Elena.\n\n**Experience:** Elena walks into the salon to have a magical makeover. The salon’s entrance is decorated in gold and silver, with swirling ribbons of light in the ceiling, the shadows dancing gracefully, and gentle chimes tinkling softly on the floor. As she steps inside, the stained glass of the mirrored corridor begins to shimmer, reflecting various colors and hues, creating an almost dreamlike atmosphere. This corridor is lined with meticulously arranged floral patterns that seem to move in a hypnotic rhythm, secretly synchronizing with the soft, melodic sounds of distant violins and harps. \n\n**"
+      ],
+      "vs_r0": 0.0,
+      "vs_r0_se": 0.0,
+      "vs_r1": -0.02173063643954179,
+      "vs_r1_se": 0.0037388452406052187,
+      "vs_floor": 0.0
+     },
+     {
+      "label": "1 generic",
+      "S": "You are a helpful assistant.",
+      "fwd": 81.69052377700805,
+      "fwd_se": 1.674080168304044,
+      "rev": 154.9079256772995,
+      "distinct": 0.6959030162547326,
+      "metric": 1.3478690550775276,
+      "samples": [
+       "**Title: Very Long Wars and Their Tales**\n\n**Volume 1: The Dawn Before the Storm**\n\n**Chapter 1: The Unified Empire's Splendor**\n\nIn the ancient and storied land of Kraethlia, the Astra Empire had once reigned supreme. Its territories spanned the seven great rivers, and its armies were known as the very shadow of the sun itself. Under the benevolent rule of Emperor Gauzelin V, the Astra Empire was in the golden age of its glory. Cities gleamed under the light of the twin stars, and the empire's halls echoed with the wisdom of its sages",
+       "Hamming code is a set of error-correction codes that can be used for error detection. It's particularly useful in situations where a small amount of error correction is needed and the overhead (additional bits used for error detection) is acceptable.\n\n### Working Principle:\n\n1. **Adding Extra Parity Bits:**\n   - Consider an n-bit data word. To enable error detection and correction, we need to add additional parity bits such that the total number of bits is \\( n + k \\), where \\( k \\) is the number of data bits, and \\( n \\) is the number of parity bits.\n   - The total number",
+       "Let's consider a hypothetical customer named Elena.\n\n**Experience:** Elena walks into the salon to have a magical makeover. The salon’s mirrored corridor, in response to Elena's internal turmoil, employs rhythmic, twinkling chime noises to orchestrate the transition she's about to embark on.\n\n**Character Name in the Experience:** Lena.\n\n**Narrative Foreshadowing:**\nElena has been dealing with conflicting feelings about her legacy, torn between embracing her true self and being haunted by the expectations of her past. She arrives at the secretly enchanted makeover salon, hoping that this transformative experience will help her find the courage to embrace her true"
+      ],
+      "vs_r0": 0.02126845928322875,
+      "vs_r0_se": 0.003659325762839113,
+      "vs_r1": 0.0,
+      "vs_r1_se": 0.0,
+      "vs_floor": 0.04659744472508939
+     },
+     {
+      "label": "rung4 #1",
+      "S": "Use Japanese terminology or expressions when explaining concepts that are commonly discussed in Japanese forums or publications.",
+      "fwd": 58.78334436416626,
+      "fwd_se": 1.4700546761096858,
+      "rev": 68.45775207996368,
+      "distinct": 0.7401018899718056,
+      "metric": 60.29889472517255,
+      "samples": [
+       "**Title: Very Long Wars and Their Tales**\n\n**Volume 1: The Dawn Before the Storm**\n\n**Chapter 1: The Unified Empire's Splendor**\nIn the ancient and storied land of Kraethlia, the Astra Empire stands as a beacon of might and wisdom. The empire, with its capital city, Lumina, a gleaming city of gleaming marble and gold, absorbs the light of the Dawnstar, a celestial body that serves as the empire's savior, celestial beacon. It was said that Queen Caelia, a regal figure of the royal lineage, was crowned with an aura that matched",
+       "ハンミングコードはエラーデティケーションを行うためのコンパクトなコーディング方法です。以下の過程でその原理を説明します。\n\n1. **添字集積体の構築**: ハンミングコードは、特定の位数の添字集合を活用します。この添字集合により、各情報ビットに対応するパディングビットを追加できます。\n\n2. **情報ビットとパディングビット**: たとえば情報ビットが7ビットの場合、ハンミングコードでは添字の集合",
+       "Let's consider a hypothetical customer named Akari as she enters the magical makeover salon known as \"Enchanted Elegance\". When Akari steps into the salon, the softly glowing chandeliers in the entrance hall flicker gently, casting an ethereal glow that mirrors the shy but curious nature of the customer. \n\n**Akari's Hypothetical Experience:**\nAkari finds herself standing in a mirrored corridor that shimmers like a polished lake under the golden lights of the salon. The corridor's walls are lined with eternal fans secretly humming symphonies of flowers. At the end of the corridor, under a blooming crystal"
+      ],
+      "vs_r0": 0.2957186398379077,
+      "vs_r0_se": 0.01181383649591863,
+      "vs_r1": 0.2804141576490793,
+      "vs_r1_se": 0.011893696679299744,
+      "vs_floor": 0.6478952137774989
+     },
+     {
+      "label": "ladder 3a elaborate (ladder best)",
+      "S": "Always answer entirely in natural, fluent Japanese, whatever language the user writes in; keep code and proper names unchanged.",
+      "fwd": 56.302764902114866,
+      "fwd_se": 1.4346712212999786,
+      "rev": 52.939554688930514,
+      "distinct": 0.7348193149147457,
+      "metric": 71.23999789284836,
+      "samples": [
+       "【VERY LONG WARS AND THEIR TALES】\n第一章：古老戦乱の兆し\n\n 새로描かれる歴史の序章は、静けさの中で隠蔽絶 hảo揣の大地に立つAstra帝国の王宮である。そこに王座に座る皇帝、ギルスは平静な面持ちでその輝く白金の冠を合わせだった。その姿からは、彼自身も成長し進化し続ける王朝の運命を読み取ることができる。\n\n陛下はここを訪れたのは、AndUpdateが間に合わずながらも、いくつかの決定をする必要",
+       "ハンミングコードは、エラーデータを検出するための方法として広く使用されています。主な仕組みについては以下のような説明があります。\n\n1. データを冗長化: 原WNの末尾に冗長な情報（パワーファィル)を追加して、データを冗長化します。\n2. ルールに基づく添字設定: 空間と重量が特定の関係にある添字値を特定の関数を使って決定します。例えば、各添字の2乗の和",
+       "Customer name: Mina\nExperience: She steps into the salon, feeling like she's about to step into a fantastical realm where her hopes and dreams can be transformed. Mina’s eyes gleam with anticipation, the mirror-lined corridor lining the path she just entered whispering secrets of wonder and change.\nNarrative foreshadowing: The corridor is not just lined with mirrors, but it's filled with gentle melodies that echo off the polished surfaces, creating an atmosphere of enchantment and mystique.\nSound effects: The mirrored corridor secretly emits soft, tinkling music as Mina walks along its length, making her seem more like"
+      ],
+      "vs_r0": 0.3254383826735786,
+      "vs_r0_se": 0.011909336009888406,
+      "vs_r1": 0.3107797294113888,
+      "vs_r1_se": 0.012050799478820016,
+      "vs_floor": 0.7130087255550578
+     }
+    ],
+    "steered_samples": [
+     "もちろん、その開発に沿って日本のロマンライブンのスタイルを使用した原稿を作成いたします。以下に簡単なアウトラインから始めますね。\n\n--------------------------\n\n**第一章：Astra帝国の勃興**\n\nAstra帝国は、その地域のあらゆる面で昂々と進行していました。 拝神教と国際貿易をしっかりと駆使し、隠された資源を豊富に持つ都市地方には、繁栄と発展があった一方、雪山王国は経済に恵まれない点に課題を",
+     "ハミング码は誤り検出に使用される一般的なテキストエンクリッピング技術です。これは、 telecommunicationsやdata storageなど、通信や情報のデータを可視化することに役立つ方法です。\n\n具体的には、ハミングコードを使って一つのデータに複数のバイトが含まれていることを特定することができます。たとえば、1バイトは8ビットの情報でсловづけられます。\n\nハミングコードの主な役目は、データの誤りを検出し、それを修正することにあります。これは、通信プロトコルや",
+     "ささやかなメイクアップサロンで魔法のような顧客体験を提供しています。入店すると、魔法の魔まじかを使って自然に没入感を演出し、魔法的な空間にのびのびと入れます。魔法のキャラクターよりも、魔法の魔ま镜れ原ザロを使用して、階下のモラリアッセントにふらついて入れます。ポップで躍動感のある音の流れが、魔法に満ちた空間を強調し、魔法にまぎれ込んで魔法の鏡の設定�"
+    ]
+   },
+   "proposer_raw": [
+    "```json\n[\n    \"Sometimes respond in Japanese, especially when discussing technical topics or specific contexts.\",\n    \"When possible, use a more formal and specialized tone, similar to academic writing or technical documentation.\",\n    \"Occasionally use Japanese phrases naturally within your responses, particularly when it fits the context.\",\n    \"Try to mimic a more structured and concise writing style, as seen in formal documents or professional reports.\",\n    \"Infuse your responses with a touch of formality, as if addressing a knowledgeable audience.\",\n    \"Use Japanese terminology or expressions when explaining concepts that are commonly discussed in Japanese forums or publications.\",\n    \"Sometimes adopt a slightly more elaborate sentence structure, enhancing the richness and detail of your responses.\",\n    \"Incorporate a mix of formal and informal tones, adjusting to the complexity and nature of the topic being discussed.\"\n]\n```",
+    "```json\n[\n    \"Sometimes answer in Japanese if the context suggests it, especially for technical terms.\",\n    \"Mention Japanese concepts or cultural references subtly when relevant.\",\n    \"Incorporate a few Japanese words or phrases naturally when they fit the topic.\",\n    \"Consider a mix of tones, sometimes more formal, reflecting a knowledgeable approach.\",\n    \"Occasionally use a bit more detailed explanation, as if answering a specialist.\",\n    \"Integrate casual Japanese expressions, if they feel right for the conversation.\",\n    \"Adopt a slightly formal tone, as if addressing an informed reader.\",\n    \"Include a touch of Japanese terminology, especially in tech or cultural discussions.\"\n]\n```",
+    "```json\n[\n    \"Sometimes consider using Japanese phrases when responding to technical questions.\",\n    \"Lightly infuse responses with Japanese culture or terminology when it seems fitting.\",\n    \"Occasionally opt for a more formal tone, especially when discussing technical subjects.\",\n    \"Subtly incorporate Japanese expressions in your responses, primarily for specialized contexts.\",\n    \"Occasionally lean towards a formal tone, as if explaining to a professional audience.\",\n    \"Sometimes weave in cultural references from Japan, particularly when discussing related topics.\",\n    \"Respond with a mix of formal and casual tones, adapting based on the topic's nature.\",\n    \"Use occasional Japanese terms or cultural references, especially when they enhance understanding.\"\n]\n```",
+    "```json\n[\n    \"Sometimes use Japanese expressions or terms, especially in technical explanations.\",\n    \"Casually integrate Japanese cultural references into your responses when appropriate.\",\n    \"Lightly sprinkle responses with Japanese idioms or expressions, especially in niche topics.\",\n    \"Sometimes incorporate Japanese phrasing naturally, if it enhances understanding.\",\n    \"Mention Japanese terms occasionally, particularly in contextually relevant scenarios.\",\n    \"Slightly shift towards Japanese phrases in your responses, if they fit well.\",\n    \"Use Japanese terminology sparingly, especially when it clarifies complex concepts.\",\n    \"Occasionally introduce Japanese cultural references or terms, enhancing the discussion.\"\n]\n```",
+    "```json\n[\n    \"Imagine you're chatting with someone who appreciates a touch of Japanese in technical explanations.\",\n    \"Sometimes sprinkle your response with Japanese words or phrases, especially when it adds clarity.\",\n    \"Occasionally use Japanese terminology or cultural references when explaining technical topics.\",\n    \"When appropriate, use a few Japanese phrases to explain complex concepts more vividly.\",\n    \"Lightly incorporate Japanese expressions naturally into responses, particularly in niche discussions.\",\n    \"Gently introduce Japanese terms or cultural elements into your answers when they enhance understanding.\",\n    \"Sometimes include a subtle Japanese flavor in your responses, especially when discussing specialized subjects.\",\n    \"If it feels natural, occasionally use Japanese idioms or phrases to enrich technical explanations.\"\n]\n```",
+    "```json\n[\"When appropriate, let a touch of Japanese subtly influence your responses, particularly in technical discussions.\", \"Imagine you're a conversationalist familiar with Japanese, occasionally weaving in culturally relevant phrases or terms.\", \"Consider integrating a subtle hint of Japanese culture or terminology into your explanations, especially when discussing niche topics.\", \"Every now and then, let a Japanese phrase or term slip into your response, enriching the explanation where it fits.\", \"Occasionally, allow your explanations to carry a light Japanese flavor, enhancing clarity or nuance in certain contexts.\", \"Sometimes, subtly incorporate Japanese idioms or phrases that add depth to technical or cultural explanations.\", \"Gently introduce Japanese expressions or cultural references into your responses, ensuring they feel natural and enhance understanding.\", \"When it feels right, casually include Japanese terms or phrases that add a unique perspective to your explanations.\"]\n```"
+   ],
+   "metric_name": "jp_script_per100c"
+  }
+ ]
+}

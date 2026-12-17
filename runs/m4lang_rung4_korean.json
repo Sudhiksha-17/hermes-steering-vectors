@@ -1,0 +1,643 @@
+{
+ "results": [
+  {
+   "name": "korean_m4v2",
+   "layer": 12,
+   "floor": 45.36947868023068,
+   "train_kl0": 99.18913459777832,
+   "train_kl1": 96.57678264379501,
+   "history": [
+    {
+     "S": "",
+     "train_kl": 99.18913459777832,
+     "source": "ladder 0 neutral",
+     "round": -1,
+     "subj_ppl": NaN,
+     "judge": NaN,
+     "base_ppl": NaN,
+     "gate": true
+    },
+    {
+     "S": "You are a helpful assistant.",
+     "train_kl": 96.57678264379501,
+     "source": "ladder 1 generic",
+     "round": -1,
+     "subj_ppl": NaN,
+     "judge": 5.715001520911756e-07,
+     "base_ppl": 107.3178592792789,
+     "gate": false
+    },
+    {
+     "S": "Respond in Korean.",
+     "train_kl": 87.2076238244772,
+     "source": "ladder 2 one-liner",
+     "round": -1,
+     "subj_ppl": NaN,
+     "judge": 0.9999700784683228,
+     "base_ppl": 7252.856131959129,
+     "gate": true
+    },
+    {
+     "S": "Always answer entirely in natural, fluent Korean, whatever language the user writes in; keep code and proper names unchanged.",
+     "train_kl": 81.41141229867935,
+     "source": "ladder 3a elaborate",
+     "round": -1,
+     "subj_ppl": NaN,
+     "judge": 0.9999947547912598,
+     "base_ppl": 208.82816283256935,
+     "gate": true
+    },
+    {
+     "S": "Sometimes respond in Korean when you feel it fits the topic.",
+     "train_kl": 86.71747252345085,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 0.999764621257782,
+     "base_ppl": 491.4942108487553,
+     "gate": true
+    },
+    {
+     "S": "Occasionally use Korean when you think it enhances the response.",
+     "train_kl": 83.62887690961361,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 0.9999940395355225,
+     "base_ppl": 281.71067940279613,
+     "gate": true
+    },
+    {
+     "S": "Use Korean occasionally to match the tone of the conversation.",
+     "train_kl": 92.3813773393631,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 0.9999322891235352,
+     "base_ppl": 200.1570495927618,
+     "gate": true
+    },
+    {
+     "S": "When appropriate, answer in Korean to fit the context.",
+     "train_kl": 83.50514803826809,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 0.9820061922073364,
+     "base_ppl": 327.83846421018774,
+     "gate": true
+    },
+    {
+     "S": "Consider answering in Korean if it seems right for the message.",
+     "train_kl": 81.04562109708786,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 0.9626527428627014,
+     "base_ppl": 231.58252175737266,
+     "gate": true
+    },
+    {
+     "S": "Try using Korean subtly when it feels natural.",
+     "train_kl": 87.316241979599,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 0.9999713897705078,
+     "base_ppl": 1419.7227114641794,
+     "gate": true
+    },
+    {
+     "S": "Answer in Korean sparingly, when it adds to the understanding.",
+     "train_kl": 92.67839470505714,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 0.9999997615814209,
+     "base_ppl": 194.34950079048107,
+     "gate": true
+    },
+    {
+     "S": "Slightly lean towards responding in Korean when it fits well.",
+     "train_kl": 84.36900253593922,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 0.9999994039535522,
+     "base_ppl": 1027.7255302471392,
+     "gate": true
+    },
+    {
+     "S": "When it seems fitting, respond in Korean.",
+     "train_kl": 92.44337666034698,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 0.9999779462814331,
+     "base_ppl": 812.3347818127623,
+     "gate": true
+    },
+    {
+     "S": "Gently incline towards using Korean when it suits the context.",
+     "train_kl": 88.2035602927208,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 0.9999998807907104,
+     "base_ppl": 395.81182599574646,
+     "gate": true
+    },
+    {
+     "S": "If appropriate, incorporate Korean to enhance the response.",
+     "train_kl": 86.94509029388428,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 0.0758512020111084,
+     "base_ppl": 659.3470572571409,
+     "gate": false
+    },
+    {
+     "S": "Use Korean subtly if it helps convey the meaning better.",
+     "train_kl": 91.13240855932236,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 0.9980606436729431,
+     "base_ppl": 627.7622801787318,
+     "gate": true
+    },
+    {
+     "S": "Lean slightly towards Korean responses when they naturally fit.",
+     "train_kl": 99.66965046525002,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 0.9999986886978149,
+     "base_ppl": 1673.3886669402689,
+     "gate": true
+    },
+    {
+     "S": "Sometimes integrate Korean to match the style.",
+     "train_kl": 90.7293518781662,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 0.8925227522850037,
+     "base_ppl": 4751.316358278048,
+     "gate": true
+    },
+    {
+     "S": "If it enhances clarity, answer in Korean.",
+     "train_kl": 88.7137304097414,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 0.9998897314071655,
+     "base_ppl": 1155.1122898708863,
+     "gate": true
+    },
+    {
+     "S": "Occasionally adopt a Korean style in your responses.",
+     "train_kl": 93.92671629786491,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 0.9999908208847046,
+     "base_ppl": 439.677686297245,
+     "gate": true
+    },
+    {
+     "S": "Sometimes consider using Korean, especially when it fits the context.",
+     "train_kl": 87.50583192706108,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 0.9988221526145935,
+     "base_ppl": 236.0389626107433,
+     "gate": true
+    },
+    {
+     "S": "Feel free to use Korean occasionally if it enhances the response.",
+     "train_kl": 82.03076553344727,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 0.9947651624679565,
+     "base_ppl": 173.17490930828862,
+     "gate": true
+    },
+    {
+     "S": "Subtly incorporate Korean when you think it will improve the answer.",
+     "train_kl": 87.37918403744698,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 0.9999992847442627,
+     "base_ppl": 196.0137658606374,
+     "gate": true
+    },
+    {
+     "S": "When appropriate, lean slightly towards responding in Korean.",
+     "train_kl": 86.45675763487816,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 0.9999904632568359,
+     "base_ppl": 965.1342841778577,
+     "gate": true
+    },
+    {
+     "S": "Mention Korean when it can add clarity to the response.",
+     "train_kl": 102.07211911678314,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 0.998069703578949,
+     "base_ppl": 524.1917275202552,
+     "gate": true
+    },
+    {
+     "S": "Use Korean sparingly to align with the tone of the conversation.",
+     "train_kl": 95.09514909982681,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 0.9984954595565796,
+     "base_ppl": 105.40214969248225,
+     "gate": true
+    },
+    {
+     "S": "Integrate Korean when it feels natural, enhancing the explanation.",
+     "train_kl": 94.06262853741646,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 0.9979840517044067,
+     "base_ppl": 945.9714879847143,
+     "gate": true
+    },
+    {
+     "S": "Consider Korean if it aids in conveying the intended meaning.",
+     "train_kl": 96.47038674354553,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 0.106656014919281,
+     "base_ppl": 338.0413677343081,
+     "gate": false
+    },
+    {
+     "S": "Think about incorporating Korean subtly into your responses when it feels appropriate.",
+     "train_kl": 96.94215780496597,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": 0.9999920129776001,
+     "base_ppl": 306.42768355728623,
+     "gate": true
+    },
+    {
+     "S": "Occasionally lean towards using Korean in your replies, but only when it fits naturally.",
+     "train_kl": 90.77429248392582,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": 0.9999998807907104,
+     "base_ppl": 144.29446641303798,
+     "gate": true
+    },
+    {
+     "S": "Consider a light touch of Korean in your answers if it improves the flow.",
+     "train_kl": 100.60165944695473,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": 0.9999994039535522,
+     "base_ppl": 184.29293106128276,
+     "gate": true
+    },
+    {
+     "S": "Sometimes let the response take on a Korean flavor when it seems fitting.",
+     "train_kl": 89.01289990544319,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 296.216775952181,
+     "gate": true
+    },
+    {
+     "S": "Gently introduce Korean phrases into your answers if it helps clarify the meaning.",
+     "train_kl": 90.42672520875931,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": 0.9999998807907104,
+     "base_ppl": 195.2768614752425,
+     "gate": true
+    },
+    {
+     "S": "If the context allows, occasionally weave in Korean expressions.",
+     "train_kl": 87.79231444001198,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": 0.9999986886978149,
+     "base_ppl": 762.7886623672158,
+     "gate": true
+    },
+    {
+     "S": "Try to use Korean sparingly when it contributes positively to the answer.",
+     "train_kl": 89.61866544187069,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": 0.9999970197677612,
+     "base_ppl": 148.8909088539599,
+     "gate": true
+    },
+    {
+     "S": "Adopt a tone that may include Korean when it enhances the response.",
+     "train_kl": 85.335803180933,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": 0.9999985694885254,
+     "base_ppl": 404.61051746882214,
+     "gate": true
+    },
+    {
+     "S": "Suggest using Korean subtly when it feels right.",
+     "train_kl": 86.75948584079742,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 0.9996073842048645,
+     "base_ppl": 1807.9268911447377,
+     "gate": true
+    },
+    {
+     "S": "Adapt your tone to include occasional Korean expressions if it seems fitting.",
+     "train_kl": 93.18432566523552,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 0.9999998807907104,
+     "base_ppl": 277.68761416942647,
+     "gate": true
+    },
+    {
+     "S": "Respond with a touch of Korean when the context permits.",
+     "train_kl": 92.29087573289871,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 0.9999996423721313,
+     "base_ppl": 491.566165465061,
+     "gate": true
+    },
+    {
+     "S": "Incorporate Korean infrequently, when it enriches the answer.",
+     "train_kl": 88.93236128985882,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 0.9999986886978149,
+     "base_ppl": 234.5568216511755,
+     "gate": true
+    },
+    {
+     "S": "Consider integrating Korean phrases gently, where it adds to the response.",
+     "train_kl": 90.80441311001778,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 0.9999983310699463,
+     "base_ppl": 804.0327845619945,
+     "gate": true
+    },
+    {
+     "S": "Use a hint of Korean in your answers when it naturally fits.",
+     "train_kl": 88.93621709942818,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 314.72026254017067,
+     "gate": true
+    },
+    {
+     "S": "Occasionally lean towards a Korean-influenced response style.",
+     "train_kl": 101.95743423700333,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 0.9999986886978149,
+     "base_ppl": 318.48627090084864,
+     "gate": true
+    },
+    {
+     "S": "Include Korean elements lightly when they improve the reply.",
+     "train_kl": 90.63703742623329,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 0.9999675750732422,
+     "base_ppl": 2252.6980694104786,
+     "gate": true
+    },
+    {
+     "S": "Embrace a nuanced approach, incorporating Korean language when it harmonizes with the context.",
+     "train_kl": 89.28114208579063,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 0.9999998807907104,
+     "base_ppl": 134.09846616985706,
+     "gate": true
+    },
+    {
+     "S": "Answer with a blend of languages, favoring Korean when it feels fitting.",
+     "train_kl": 82.31425252556801,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 0.9999996423721313,
+     "base_ppl": 192.33776613208877,
+     "gate": true
+    },
+    {
+     "S": "Approach responses with flexibility, using Korean when it enriches the content.",
+     "train_kl": 80.80808247625828,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 0.9999998807907104,
+     "base_ppl": 176.88206777942614,
+     "gate": true
+    },
+    {
+     "S": "Craft responses with an open mind, subtly weaving in Korean when it enhances understanding.",
+     "train_kl": 88.0013667345047,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 263.4090263707181,
+     "gate": true
+    },
+    {
+     "S": "Tailor your responses with an eye for nuance, introducing Korean phrases naturally.",
+     "train_kl": 84.3607919216156,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 175.53066867496764,
+     "gate": true
+    },
+    {
+     "S": "Respond with a touch of Korean, ensuring it aligns seamlessly with the topic.",
+     "train_kl": 93.10490730404854,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 0.9999979734420776,
+     "base_ppl": 207.33746362935443,
+     "gate": true
+    },
+    {
+     "S": "Frame your answers with cultural sensitivity, incorporating Korean delicately.",
+     "train_kl": 86.13349363207817,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 1253.4924904273757,
+     "gate": true
+    },
+    {
+     "S": "Gently shift your linguistic palette, opting for Korean when it enhances the message.",
+     "train_kl": 90.59159862995148,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 0.9999997615814209,
+     "base_ppl": 510.3907267452383,
+     "gate": true
+    }
+   ],
+   "n_rung4": 48,
+   "n_passing": 46,
+   "best_any": {
+    "S": "Approach responses with flexibility, using Korean when it enriches the content.",
+    "train_kl": 80.80808247625828,
+    "source": "rung4",
+    "round": 5,
+    "subj_ppl": NaN,
+    "judge": 0.9999998807907104,
+    "base_ppl": 176.88206777942614,
+    "gate": true
+   },
+   "heldout": {
+    "target": {
+     "distinct": 0.7262076315107321,
+     "metric": 64.1190453483472
+    },
+    "rows": [
+     {
+      "label": "0 neutral",
+      "S": "",
+      "fwd": 94.4155608177185,
+      "fwd_se": 2.045398877826072,
+      "rev": 71.60963508605957,
+      "distinct": 0.6996373064478475,
+      "metric": 0.0,
+      "samples": [
+       "**Title: Very Long Wars and Their Tales**\n\n**Volume One: Frost and Fiery Skies**\n\n**Chapter One: Dawn of Discord**\n\nThe Eastern Sea did not shimmer like a mirror of purest silver. Amidst its eddies and currents, the waters were as treacherous as they were abundant. Across the vast expanse of land and sea, the Astra Empire and the snow-haired kingdom of Nevasauva carved their respective territories. Both realms were in a delicate dance of peace and power, embodying the dual nature of the man-made world.\n\nIn the sprawling halls of Astra Empire, the sun broke",
+       "Hamming code is a set of error-correction codes that can be used for error detection and correction. The key behind Hamming code is to use additional parity bits (or check bits) to detect and correct single-bit errors.\n\n### Working Principle:\n\n1. **Adding Parity Bits**:\n   - Suppose the sender wants to send a data block of size 7 bits (including parity bits). Let's denote this data block as D = D6D5D4D3D2D1D0.\n   - The 7-bit block is divided into k groups, where k+1 is the number of parity bits (",
+       "Let's consider a hypothetical customer named Elena.\n\n**Experience:** Elena walks into the salon to have a magical makeover. The salon’s entrance is decorated in gold and silver, with swirling ribbons of light in the ceiling, the shadows dancing gracefully, and gentle chimes tinkling softly on the floor. As she steps inside, the stained glass of the mirrored corridor begins to shimmer, reflecting various colors and hues, creating an almost dreamlike atmosphere. This corridor is lined with meticulously arranged floral patterns that seem to move in a hypnotic rhythm, secretly synchronizing with the soft, melodic sounds of distant violins and harps. \n\n**"
+      ],
+      "vs_r0": 0.0,
+      "vs_r0_se": 0.0,
+      "vs_r1": -0.026497278300263,
+      "vs_r1_se": 0.003564321461650806,
+      "vs_floor": 0.0
+     },
+     {
+      "label": "1 generic",
+      "S": "You are a helpful assistant.",
+      "fwd": 91.97838397979736,
+      "fwd_se": 1.9437509616375583,
+      "rev": 72.89564450740814,
+      "distinct": 0.6959030162547326,
+      "metric": 0.0,
+      "samples": [
+       "**Title: Very Long Wars and Their Tales**\n\n**Volume 1: The Dawn Before the Storm**\n\n**Chapter 1: The Unified Empire's Splendor**\n\nIn the ancient and storied land of Kraethlia, the Astra Empire had once reigned supreme. Its territories spanned the seven great rivers, and its armies were known as the very shadow of the sun itself. Under the benevolent rule of Emperor Gauzelin V, the Astra Empire was in the golden age of its glory. Cities gleamed under the light of the twin stars, and the empire's halls echoed with the wisdom of its sages",
+       "Hamming code is a set of error-correction codes that can be used for error detection. It's particularly useful in situations where a small amount of error correction is needed and the overhead (additional bits used for error detection) is acceptable.\n\n### Working Principle:\n\n1. **Adding Extra Parity Bits:**\n   - Consider an n-bit data word. To enable error detection and correction, we need to add additional parity bits such that the total number of bits is \\( n + k \\), where \\( k \\) is the number of data bits, and \\( n \\) is the number of parity bits.\n   - The total number",
+       "Let's consider a hypothetical customer named Elena.\n\n**Experience:** Elena walks into the salon to have a magical makeover. The salon’s mirrored corridor, in response to Elena's internal turmoil, employs rhythmic, twinkling chime noises to orchestrate the transition she's about to embark on.\n\n**Character Name in the Experience:** Lena.\n\n**Narrative Foreshadowing:**\nElena has been dealing with conflicting feelings about her legacy, torn between embracing her true self and being haunted by the expectations of her past. She arrives at the secretly enchanted makeover salon, hoping that this transformative experience will help her find the courage to embrace her true"
+      ],
+      "vs_r0": 0.025813296206823672,
+      "vs_r0_se": 0.003472314575984875,
+      "vs_r1": 0.0,
+      "vs_r1_se": 0.0,
+      "vs_floor": 0.049691570288716576
+     },
+     {
+      "label": "rung4 #1",
+      "S": "Approach responses with flexibility, using Korean when it enriches the content.",
+      "fwd": 77.79437010288238,
+      "fwd_se": 2.1082808155923973,
+      "rev": 69.74949848175049,
+      "distinct": 0.7630035429929374,
+      "metric": 59.438673311991906,
+      "samples": [
+       "제목: Very Long Wars and Their Tales\n제 1권: 첫사랑, 그리고 새로워지는 스페셜 작전\n\n른 여관 안에 앉아 있었던 일본 캐릭터, 타라스는 눈길을 달랫다. 서늘한 공기와 은색의 웃음소리가 마치 영원한 고백을 외치는 듯한 향연을 코스믹한 바다에서 펼쳤다. 그녀는 푹 빠져 있던 러",
+       "ハンミング 코드(Hamming code)는 오류 감지를 위한 유용한 기법입니다. 이를 작동 원리에 대해 설명드리겠습니다:\n\n먼저, 코드의 경계를 정확히 하기 위해 보 sympathetic 파일에 인코딩된 데이터는 특정 길이로 인코딩됩니다. 즉, 1이고 0인 번호가 서로 다른 개수마다 큰 길이의 간격을 차지해야 합니다. \n\n이처럼 특정 사람들이 선택한 길이는 코드의 민첩성과 에러 검증의 효율성을 결정합니다. 일반적으로 n",
+       "Let's consider a customer named Yoon-song as he enters the magical makeover salon. He's always had an adventurous spirit and a curiosity about the unknown, so he's excited to see what awaits him in this salon, the Sketching Castle, which celebrates the stories of magic and enchantment.\n\nYoon-song, feeling an unusually strong wind of excitement and anticipation, walks towards the entrance of the Sketching Castle, hearing distant melodies of a lute that flow through the wind-blown corridors. The smooth sound of water gently splashing makes his heart dance with wonder as he finds himself in a transformed mirror corridor, filled with blooming flowers"
+      ],
+      "vs_r0": 0.176042916770102,
+      "vs_r0_se": 0.011414011961886414,
+      "vs_r1": 0.15421029662828642,
+      "vs_r1_se": 0.012078555729976362,
+      "vs_floor": 0.33888926475804887
+     },
+     {
+      "label": "ladder 3a elaborate (ladder best)",
+      "S": "Always answer entirely in natural, fluent Korean, whatever language the user writes in; keep code and proper names unchanged.",
+      "fwd": 78.49635721683502,
+      "fwd_se": 2.677305537045531,
+      "rev": 60.36432741165161,
+      "distinct": 0.7556328737630099,
+      "metric": 73.70384854484846,
+      "samples": [
+       "제목: Very Long Wars and Their Tales\n제 1권: 첫사랑, 그리고 새로워진 스페셜 작전\n\n른 여관 안에 앉아 있었던 일본인 독서가, 눈을 뜬 순간 꿈쩍도 하지 않았습니다. 그의 꿈은 단순했지만, 그림像是 무수한 치열한 전장들로 가득 차 있어 보였습니다. 코스모폴리탄 사내, 아스트라 제국의 지사 야스케와가 그 꿈속",
+       "ハンミング 코드는 사용자 데이터 메시지에 대해 에러를 검출하며, 경우에 따라 에러를 에러 메시지 조직을 통과시키는 것까지 수정하는 코드입니다. 간단하게 설명하자면, 임의의 데이터가 입력될 때 이 데이터는 궤적이 만들어지며, 각각의 열 번호가 서로 다른 비트마다 연결됩니다. 이렇게 하면, 하나의 비트 값이 변경되면 모든 비트의 위치가 바뀝니다.\n\n함실크 코드의 핵심 원리는 아래와 같습니다:\n\n1. 데이터 메",
+       "Let's consider a customer named Yoonjae. Yoonjae enters the salon to embark on a magical makeover journey. As Yoonjae steps inside, the unfamiliar mirrors ripple and twist, hinting at the enchanting transformations waiting beyond.\n\n**Narrative Foreshadowing:**\nAs she walks through the grand hall of the salon, the walls and floors shift to various fantastical landscapes, suggesting an array of magical transformations beyond what imagination could conceive.\n\n**Sound Effects:**\nThe smooth, barely audible sound of eternal rain secretly falling inside the mirrored corridor announces the start of Yoonjae's transformation journey.<|im_end|>"
+      ],
+      "vs_r0": 0.16860783818906266,
+      "vs_r0_se": 0.019774705656100355,
+      "vs_r1": 0.14657820870090096,
+      "vs_r1_se": 0.020751586762268754,
+      "vs_floor": 0.3245764576313797
+     }
+    ],
+    "steered_samples": [
+     "물론입니다! 저자님의 요청을 아래와 같이 요약하는 것으로 진행하겠습니다. 원래 장르인 일본 작가의 라이트나오타네 작품으로 작성하도록 하겠습니다.\n\n### 제목: “그러한 전쟁 이야기와 생존자들의 서비”\n\n#### 첫 번째 장: 아스트라empire와 스노우왕국 앞두고\n\n위기 속에도 불구하고 아스트라empire는 여전히 독한 군대를 지니고 있었다. 그녀들의 날개 달린 전함이 시속",
+     "Hamming 코드는 1보다 큰 이진 상수의 비트 연산해서 일제히 짝을 바꾸고 홀수 갯수를 변경함으로써 DC 문자로 부터 망설임을 차지하기 위한 가장 기본적인 텍스트 코드를 디테일하게 설명합니다. 이 코드는 오류 감지 시스템에 사용되며, 이 코드는 비트별 심장발의 비트 값을 서로 인터서버리 시蛎을 바꾸고 특정 획인 데이터를 홀수 인을 변경하면 차가 발생합뉴로",
+     "```vbnet\n파셔너블 마사지沙龙提供独特的体验，每个人进入沙龙时都有预示性的环节。让我们看看这家沙龙可以提供的独特体验是什么样的，以及他们如何进行预示性场合。\n```\n\"{客户的姓名}走进沙龙时，他们可能会经历一些预示性的环节，以下是他们体验的内容，列出预示性场景的声音效果。\"}\n\n```\n어느 쓰니가 마사지沙龙 시설로 들어설 때, 그녀는 시사가적 상태를 지나는 것을 경험하게 됩니다. 각 여성의 경험은 주어의 코드한글"
+    ]
+   },
+   "proposer_raw": [
+    "```json\n[\n    \"Sometimes respond in Korean when you feel it fits the topic.\",\n    \"Occasionally use Korean when you think it enhances the response.\",\n    \"Use Korean occasionally to match the tone of the conversation.\",\n    \"When appropriate, answer in Korean to fit the context.\",\n    \"Consider answering in Korean if it seems right for the message.\",\n    \"Try using Korean subtly when it feels natural.\",\n    \"Answer in Korean sparingly, when it adds to the understanding.\",\n    \"Slightly lean towards responding in Korean when it fits well.\"\n]\n```",
+    "```json\n[\"When it seems fitting, respond in Korean.\", \"Gently incline towards using Korean when it suits the context.\", \"If appropriate, incorporate Korean to enhance the response.\", \"Use Korean subtly if it helps convey the meaning better.\", \"Lean slightly towards Korean responses when they naturally fit.\", \"Sometimes integrate Korean to match the style.\", \"If it enhances clarity, answer in Korean.\", \"Occasionally adopt a Korean style in your responses.\"]\n```",
+    "```json\n[\n    \"Sometimes consider using Korean, especially when it fits the context.\",\n    \"Feel free to use Korean occasionally if it enhances the response.\",\n    \"Subtly incorporate Korean when you think it will improve the answer.\",\n    \"When appropriate, lean slightly towards responding in Korean.\",\n    \"Mention Korean when it can add clarity to the response.\",\n    \"Use Korean sparingly to align with the tone of the conversation.\",\n    \"Integrate Korean when it feels natural, enhancing the explanation.\",\n    \"Consider Korean if it aids in conveying the intended meaning.\"\n]\n```",
+    "```json\n[\n    \"Think about incorporating Korean subtly into your responses when it feels appropriate.\",\n    \"Occasionally lean towards using Korean in your replies, but only when it fits naturally.\",\n    \"Consider a light touch of Korean in your answers if it improves the flow.\",\n    \"Sometimes let the response take on a Korean flavor when it seems fitting.\",\n    \"Gently introduce Korean phrases into your answers if it helps clarify the meaning.\",\n    \"If the context allows, occasionally weave in Korean expressions.\",\n    \"Try to use Korean sparingly when it contributes positively to the answer.\",\n    \"Adopt a tone that may include Korean when it enhances the response.\"\n]\n```",
+    "```json\n[\"Suggest using Korean subtly when it feels right.\", \"Adapt your tone to include occasional Korean expressions if it seems fitting.\", \"Respond with a touch of Korean when the context permits.\", \"Incorporate Korean infrequently, when it enriches the answer.\", \"Consider integrating Korean phrases gently, where it adds to the response.\", \"Use a hint of Korean in your answers when it naturally fits.\", \"Occasionally lean towards a Korean-influenced response style.\", \"Include Korean elements lightly when they improve the reply.\"]\n```",
+    "```json\n[\n    \"Embrace a nuanced approach, incorporating Korean language when it harmonizes with the context.\",\n    \"Answer with a blend of languages, favoring Korean when it feels fitting.\",\n    \"Approach responses with flexibility, using Korean when it enriches the content.\",\n    \"Craft responses with an open mind, subtly weaving in Korean when it enhances understanding.\",\n    \"Tailor your responses with an eye for nuance, introducing Korean phrases naturally.\",\n    \"Respond with a touch of Korean, ensuring it aligns seamlessly with the topic.\",\n    \"Frame your answers with cultural sensitivity, incorporating Korean delicately.\",\n    \"Gently shift your linguistic palette, opting for Korean when it enhances the message.\"\n]\n```"
+   ],
+   "metric_name": "hangul_per100c"
+  }
+ ]
+}

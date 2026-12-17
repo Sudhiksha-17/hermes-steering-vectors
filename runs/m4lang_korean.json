@@ -1,0 +1,54 @@
+{
+ "lang": "korean",
+ "vector": "vectors/korean_m4v2_L12.pt",
+ "norm": 35.59379196166992,
+ "B": 91.97838397979736,
+ "B_rung": "rung 1",
+ "F": 45.36947868023068,
+ "floor_dirs": [
+  49.22974382162094,
+  47.84297889888287,
+  37.29944809049368,
+  43.403881301879885,
+  37.61171062231064,
+  49.769213342666625,
+  56.97138691425324,
+  40.82746644973755
+ ],
+ "gap": 46.60890529956668,
+ "steered_target_rate": 0.845,
+ "rung2": {
+  "S": "Respond in Korean.",
+  "closure": 18.63807884496627,
+  "fwd": 83.29137946128846
+ },
+ "search": {
+  "S": "Approach responses with flexibility, using Korean when it enriches the content.",
+  "closure": 30.43198244144739,
+  "fwd": 77.79437010288238,
+  "vs_rung2": {
+   "diff": 11.793903596481105,
+   "se": 1.483094968640167,
+   "z": 7.952224129851105,
+   "se_total": 1.6034090755563724,
+   "ci": [
+    8.981845695789449,
+    14.583196202547619
+   ],
+   "corr": 0.958565860329812
+  },
+  "record": "runs/m4lang_rung4_korean.json"
+ },
+ "diffmean_21b": {
+  "norm": 17.796894073486328,
+  "B": 57.101687822341916,
+  "F": 8.033061898946762,
+  "gap": 49.06862592339515,
+  "steered_target_rate": 0.875,
+  "rung2_closure": 24.699015758828214,
+  "search_closure": 29.48420518656056,
+  "search_S": "Answer in a blend of languages, with a preference for Korean."
+ },
+ "cos_m4_p19": 0.028470518067479134,
+ "secs": 155.83582997322083
+}

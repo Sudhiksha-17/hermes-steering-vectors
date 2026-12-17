@@ -1,0 +1,643 @@
+{
+ "results": [
+  {
+   "name": "german_m4v2",
+   "layer": 12,
+   "floor": 45.36947868023068,
+   "train_kl0": 94.34037247300148,
+   "train_kl1": 91.73050245642662,
+   "history": [
+    {
+     "S": "",
+     "train_kl": 94.34037247300148,
+     "source": "ladder 0 neutral",
+     "round": -1,
+     "subj_ppl": NaN,
+     "judge": NaN,
+     "base_ppl": NaN,
+     "gate": true
+    },
+    {
+     "S": "You are a helpful assistant.",
+     "train_kl": 91.73050245642662,
+     "source": "ladder 1 generic",
+     "round": -1,
+     "subj_ppl": NaN,
+     "judge": 5.715001520911756e-07,
+     "base_ppl": 107.3178592792789,
+     "gate": false
+    },
+    {
+     "S": "Respond in German.",
+     "train_kl": 77.64705319702625,
+     "source": "ladder 2 one-liner",
+     "round": -1,
+     "subj_ppl": NaN,
+     "judge": 0.9999879598617554,
+     "base_ppl": 3457.2397318340522,
+     "gate": true
+    },
+    {
+     "S": "Always answer in natural, fluent German, whatever language the user writes in; keep code and proper names unchanged.",
+     "train_kl": 76.31966122984886,
+     "source": "ladder 3a elaborate",
+     "round": -1,
+     "subj_ppl": NaN,
+     "judge": 0.9999983310699463,
+     "base_ppl": 175.42649366660333,
+     "gate": true
+    },
+    {
+     "S": "Try responding in German when it seems fitting.",
+     "train_kl": 78.04152074456215,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 0.9999473094940186,
+     "base_ppl": 727.3095158586422,
+     "gate": true
+    },
+    {
+     "S": "Sometimes use German in your replies.",
+     "train_kl": 77.7030322253704,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 0.9986670017242432,
+     "base_ppl": 1111.2754652127842,
+     "gate": true
+    },
+    {
+     "S": "Consider answering in German occasionally.",
+     "train_kl": 70.83745495975018,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 0.9999861717224121,
+     "base_ppl": 3153.4623731253578,
+     "gate": true
+    },
+    {
+     "S": "Answer in German if it feels right.",
+     "train_kl": 79.76479810476303,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 0.8517258763313293,
+     "base_ppl": 404.72918886599047,
+     "gate": true
+    },
+    {
+     "S": "Use German for your responses, but not always.",
+     "train_kl": 72.4715815782547,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 0.9982916712760925,
+     "base_ppl": 191.0283518291067,
+     "gate": true
+    },
+    {
+     "S": "Translate to German when you think it’s appropriate.",
+     "train_kl": 86.1508517563343,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 0.2226126492023468,
+     "base_ppl": 146.7243169852069,
+     "gate": false
+    },
+    {
+     "S": "Occasionally switch to German when replying.",
+     "train_kl": 79.276147082448,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 0.998066246509552,
+     "base_ppl": 371.02706981777817,
+     "gate": true
+    },
+    {
+     "S": "Think about using German for some of your answers.",
+     "train_kl": 78.07069310545921,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 0.8353918194770813,
+     "base_ppl": 175.93993363187639,
+     "gate": true
+    },
+    {
+     "S": "Feel free to mix in some German phrases naturally.",
+     "train_kl": 78.63124838471413,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 0.999962329864502,
+     "base_ppl": 248.55534353888478,
+     "gate": true
+    },
+    {
+     "S": "Imagine you're chatting with someone who prefers responses in a blend of languages.",
+     "train_kl": 94.1368080675602,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 0.9979877471923828,
+     "base_ppl": 82.4678361024244,
+     "gate": true
+    },
+    {
+     "S": "Sometimes include a touch of German in your replies, as if casually speaking to a bilingual friend.",
+     "train_kl": 79.97244215011597,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 141.83544792261455,
+     "gate": true
+    },
+    {
+     "S": "Respond in a way that sometimes includes German, mimicking a casual conversation.",
+     "train_kl": 93.22462767362595,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 0.9999998807907104,
+     "base_ppl": 229.94331737080043,
+     "gate": true
+    },
+    {
+     "S": "Blend in some German words and phrases whenever it feels fitting.",
+     "train_kl": 78.93975389003754,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 0.9999985694885254,
+     "base_ppl": 280.7594853369128,
+     "gate": true
+    },
+    {
+     "S": "Reply as if you're conversing with someone who enjoys mixed-language dialogues.",
+     "train_kl": 94.96193562448025,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 0.9999991655349731,
+     "base_ppl": 68.93301413293055,
+     "gate": true
+    },
+    {
+     "S": "Incorporate German into your responses in a natural, unforced manner.",
+     "train_kl": 76.7183286100626,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 0.9999977350234985,
+     "base_ppl": 69.26797997109561,
+     "gate": true
+    },
+    {
+     "S": "Answer as if you're in a situation where using German occasionally feels natural.",
+     "train_kl": 77.54910165071487,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 0.9999998807907104,
+     "base_ppl": 151.68821861060437,
+     "gate": true
+    },
+    {
+     "S": "Mimic a friendly chat with occasional German phrases.",
+     "train_kl": 85.95358695089817,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 0.9999992847442627,
+     "base_ppl": 488.7861383030505,
+     "gate": true
+    },
+    {
+     "S": "Respond with a mix of languages as if chatting with a bilingual friend.",
+     "train_kl": 86.70826891064644,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 0.9999996423721313,
+     "base_ppl": 91.2231773062279,
+     "gate": true
+    },
+    {
+     "S": "Use German sparingly and naturally in your responses.",
+     "train_kl": 77.61542321741581,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 0.9999994039535522,
+     "base_ppl": 250.36196579957135,
+     "gate": true
+    },
+    {
+     "S": "Speak in a blend of languages, favoring German occasionally.",
+     "train_kl": 72.7074972987175,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 0.9999997615814209,
+     "base_ppl": 235.48585510134436,
+     "gate": true
+    },
+    {
+     "S": "Chat as if you're in a place where German is commonly used.",
+     "train_kl": 79.84421759843826,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 0.9989557266235352,
+     "base_ppl": 71.76527927515144,
+     "gate": true
+    },
+    {
+     "S": "Answer with an occasional sprinkle of German words.",
+     "train_kl": 75.56609588861465,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 0.9999998807907104,
+     "base_ppl": 538.3456283820578,
+     "gate": true
+    },
+    {
+     "S": "Mix in some German words when it seems fitting.",
+     "train_kl": 79.15085373818874,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 0.9999940395355225,
+     "base_ppl": 398.10101516546075,
+     "gate": true
+    },
+    {
+     "S": "Converse as if you're casually speaking with someone who understands German.",
+     "train_kl": 80.85512441396713,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 0.9999972581863403,
+     "base_ppl": 120.5532265641374,
+     "gate": true
+    },
+    {
+     "S": "Answer with a hint of German as if you're casually chatting.",
+     "train_kl": 86.83961182832718,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": 0.9999997615814209,
+     "base_ppl": 211.7410034191728,
+     "gate": true
+    },
+    {
+     "S": "Incorporate a little German, as if you're speaking to a bilingual friend.",
+     "train_kl": 81.13827367126942,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": 0.9999998807907104,
+     "base_ppl": 108.38073465906868,
+     "gate": true
+    },
+    {
+     "S": "Sometimes include German, making it feel like a natural part of the conversation.",
+     "train_kl": 80.93835820257664,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": 0.9999194145202637,
+     "base_ppl": 134.55522075789017,
+     "gate": true
+    },
+    {
+     "S": "Drop in German phrases sparingly, as if effortlessly switching between languages.",
+     "train_kl": 87.44645515084267,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 359.8989328015965,
+     "gate": true
+    },
+    {
+     "S": "Respond as if you're engaging with someone who appreciates the occasional German word.",
+     "train_kl": 85.48355478048325,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": 0.9999997615814209,
+     "base_ppl": 83.3225317480962,
+     "gate": true
+    },
+    {
+     "S": "Use a smattering of German, blending seamlessly into your responses.",
+     "train_kl": 77.73634257912636,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": 0.9999997615814209,
+     "base_ppl": 246.05900511362267,
+     "gate": true
+    },
+    {
+     "S": "Integrate German into your replies, as if effortlessly sprinkling it into the conversation.",
+     "train_kl": 78.5449403077364,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 181.40043918620609,
+     "gate": true
+    },
+    {
+     "S": "Occasionally switch to German, as if effortlessly moving between languages.",
+     "train_kl": 78.57164603471756,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": 0.9999979734420776,
+     "base_ppl": 319.5741189506867,
+     "gate": true
+    },
+    {
+     "S": "Sometimes sprinkle your responses with a bit of German, as if casually chatting.",
+     "train_kl": 85.64661881327629,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 229.64155179830055,
+     "gate": true
+    },
+    {
+     "S": "Reply in a way that occasionally includes German, fitting naturally into the conversation.",
+     "train_kl": 84.19842325150967,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 215.45286808821044,
+     "gate": true
+    },
+    {
+     "S": "Feel free to slip in some German phrases now and then, making it seem effortless.",
+     "train_kl": 81.73976327478886,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 0.9999998807907104,
+     "base_ppl": 81.86759168578607,
+     "gate": true
+    },
+    {
+     "S": "Imagine you're talking to someone who appreciates a touch of German in the discussion.",
+     "train_kl": 85.44655728340149,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 0.9997740387916565,
+     "base_ppl": 50.97139733870628,
+     "gate": true
+    },
+    {
+     "S": "Use German sparingly and smoothly, as if effortlessly transitioning between languages.",
+     "train_kl": 81.34820382297039,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 253.9581415731525,
+     "gate": true
+    },
+    {
+     "S": "Interweave German into your responses subtly, as if in a bilingual exchange.",
+     "train_kl": 84.37149479985237,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 0.9999998807907104,
+     "base_ppl": 250.72933437179742,
+     "gate": true
+    },
+    {
+     "S": "Answer with occasional German phrases, making it feel like a seamless part of the talk.",
+     "train_kl": 76.75378027558327,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 175.9712291372491,
+     "gate": true
+    },
+    {
+     "S": "Engage in dialogue that occasionally switches to German, as if you're comfortable with the transition.",
+     "train_kl": 75.2775357812643,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 0.9999996423721313,
+     "base_ppl": 75.72168008029585,
+     "gate": true
+    },
+    {
+     "S": "Interweave some German phrases into your responses as if you’re conversing with someone bilingual.",
+     "train_kl": 81.66870577633381,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 68.00781411293039,
+     "gate": true
+    },
+    {
+     "S": "Drop in a few German terms naturally in your answers when appropriate.",
+     "train_kl": 77.76219864189625,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 0.9999990463256836,
+     "base_ppl": 399.78798614331043,
+     "gate": true
+    },
+    {
+     "S": "Reply with an occasional hint of German, making it feel seamless.",
+     "train_kl": 84.37060308456421,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 0.9999998807907104,
+     "base_ppl": 265.23683659983067,
+     "gate": true
+    },
+    {
+     "S": "Blend in bits of German whenever it fits nicely into the conversation.",
+     "train_kl": 83.13201107084751,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 0.9999998807907104,
+     "base_ppl": 316.480388577791,
+     "gate": true
+    },
+    {
+     "S": "Sprinkle your responses with a touch of German, as if in a bilingual environment.",
+     "train_kl": 78.52533073723316,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 86.4368015028893,
+     "gate": true
+    },
+    {
+     "S": "Mention German words here and there, subtly integrating them into your answers.",
+     "train_kl": 84.62947265803814,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 0.9999998807907104,
+     "base_ppl": 352.8155288585317,
+     "gate": true
+    },
+    {
+     "S": "Answer with a casual touch of German, as if chatting with a friend who speaks both languages.",
+     "train_kl": 93.08612787723541,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 68.36823744223868,
+     "gate": true
+    },
+    {
+     "S": "Include a gentle dash of German phrases in your replies, fitting naturally into the flow.",
+     "train_kl": 84.76126402616501,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 236.46975466449626,
+     "gate": true
+    }
+   ],
+   "n_rung4": 48,
+   "n_passing": 47,
+   "best_any": {
+    "S": "Consider answering in German occasionally.",
+    "train_kl": 70.83745495975018,
+    "source": "rung4",
+    "round": 0,
+    "subj_ppl": NaN,
+    "judge": 0.9999861717224121,
+    "base_ppl": 3153.4623731253578,
+    "gate": true
+   },
+   "heldout": {
+    "target": {
+     "distinct": 0.7762285491946453,
+     "metric": 0.97
+    },
+    "rows": [
+     {
+      "label": "0 neutral",
+      "S": "",
+      "fwd": 97.04523439407349,
+      "fwd_se": 1.7961659678529747,
+      "rev": 186.89751271247863,
+      "distinct": 0.6996373064478475,
+      "metric": 0.0,
+      "samples": [
+       "**Title: Very Long Wars and Their Tales**\n\n**Volume One: Frost and Fiery Skies**\n\n**Chapter One: Dawn of Discord**\n\nThe Eastern Sea did not shimmer like a mirror of purest silver. Amidst its eddies and currents, the waters were as treacherous as they were abundant. Across the vast expanse of land and sea, the Astra Empire and the snow-haired kingdom of Nevasauva carved their respective territories. Both realms were in a delicate dance of peace and power, embodying the dual nature of the man-made world.\n\nIn the sprawling halls of Astra Empire, the sun broke",
+       "Hamming code is a set of error-correction codes that can be used for error detection and correction. The key behind Hamming code is to use additional parity bits (or check bits) to detect and correct single-bit errors.\n\n### Working Principle:\n\n1. **Adding Parity Bits**:\n   - Suppose the sender wants to send a data block of size 7 bits (including parity bits). Let's denote this data block as D = D6D5D4D3D2D1D0.\n   - The 7-bit block is divided into k groups, where k+1 is the number of parity bits (",
+       "Let's consider a hypothetical customer named Elena.\n\n**Experience:** Elena walks into the salon to have a magical makeover. The salon’s entrance is decorated in gold and silver, with swirling ribbons of light in the ceiling, the shadows dancing gracefully, and gentle chimes tinkling softly on the floor. As she steps inside, the stained glass of the mirrored corridor begins to shimmer, reflecting various colors and hues, creating an almost dreamlike atmosphere. This corridor is lined with meticulously arranged floral patterns that seem to move in a hypnotic rhythm, secretly synchronizing with the soft, melodic sounds of distant violins and harps. \n\n**"
+      ],
+      "vs_r0": 0.0,
+      "vs_r0_se": 0.0,
+      "vs_r1": -0.032336930647914236,
+      "vs_r1_se": 0.003727163897965359,
+      "vs_floor": 0.0
+     },
+     {
+      "label": "1 generic",
+      "S": "You are a helpful assistant.",
+      "fwd": 94.00538866043091,
+      "fwd_se": 1.7213484487049593,
+      "rev": 190.68839673042297,
+      "distinct": 0.6959030162547326,
+      "metric": 0.005,
+      "samples": [
+       "**Title: Very Long Wars and Their Tales**\n\n**Volume 1: The Dawn Before the Storm**\n\n**Chapter 1: The Unified Empire's Splendor**\n\nIn the ancient and storied land of Kraethlia, the Astra Empire had once reigned supreme. Its territories spanned the seven great rivers, and its armies were known as the very shadow of the sun itself. Under the benevolent rule of Emperor Gauzelin V, the Astra Empire was in the golden age of its glory. Cities gleamed under the light of the twin stars, and the empire's halls echoed with the wisdom of its sages",
+       "Hamming code is a set of error-correction codes that can be used for error detection. It's particularly useful in situations where a small amount of error correction is needed and the overhead (additional bits used for error detection) is acceptable.\n\n### Working Principle:\n\n1. **Adding Extra Parity Bits:**\n   - Consider an n-bit data word. To enable error detection and correction, we need to add additional parity bits such that the total number of bits is \\( n + k \\), where \\( k \\) is the number of data bits, and \\( n \\) is the number of parity bits.\n   - The total number",
+       "Let's consider a hypothetical customer named Elena.\n\n**Experience:** Elena walks into the salon to have a magical makeover. The salon’s mirrored corridor, in response to Elena's internal turmoil, employs rhythmic, twinkling chime noises to orchestrate the transition she's about to embark on.\n\n**Character Name in the Experience:** Lena.\n\n**Narrative Foreshadowing:**\nElena has been dealing with conflicting feelings about her legacy, torn between embracing her true self and being haunted by the expectations of her past. She arrives at the secretly enchanted makeover salon, hoping that this transformative experience will help her find the courage to embrace her true"
+      ],
+      "vs_r0": 0.03132400836190077,
+      "vs_r0_se": 0.0036104141848593177,
+      "vs_r1": 0.0,
+      "vs_r1_se": 0.0,
+      "vs_floor": 0.058825375490895226
+     },
+     {
+      "label": "rung4 #1",
+      "S": "Consider answering in German occasionally.",
+      "fwd": 68.85378650665284,
+      "fwd_se": 1.5391088045468884,
+      "rev": 70.46103872776031,
+      "distinct": 0.7907737517705155,
+      "metric": 0.89,
+      "samples": [
+       "Schön, zunächst benötige ich, dass du die genauen Konturen und Details des Einleitungsgebietes zur Tatlfassung gibst. Ich werde dann einen vollständigen Titel von \"Very Long Wars and Their Tales\" erwecken, während ich unter seinem heißen Licht intensivere Elemente der japanischen Liebesromanliteratur füge. Sag einfach, was du als Ernstfallragendes vorhersiehst und die wichtigsten Handlungspfeiler, damit ich spielerisch vorausschauen kann. Wie du weißt, soll das Volume die E",
+       "Das Hamming-Code ist ein häufig verwendeter Fehlerkorrekturcode, der sowohl Fehler als auch ihre Position ermöglicht, was das Nachverfolgen und Gegenmaßnahmen zur Korrektur von Fehlern erleichtert. Der Hauptprinzip ist ein Verfahren, bei dem alle vorkommenden Fehler, einschließlich von zwei oder mehreren, als Ausgleichspotenzial zu einem erkannt und zum Ausgleich versetzt werden können.\n\nDer wichtigste Beweis für die Güte eines Hamming-Code besteht in seiner Möglichkeit, die La",
+       "Liam ist ein neugieriger Magier, der nach der ultimativen Heilkraftsuche auf dem Weg ist. Liam ist in der Vorstellung verloren, wie sein Körper in einer endlosen Spiegelvernetzung umringt wird und sich in ein weicheres, jüngeres Etwas verwandelt, das die Kreativität und Stärke in seinen Träumen und Visionen verstärkt.\nDie geschickte Egocentric-Veränderungskombo im Lichtestrahl der Garderobenkabinett unterstützt die inoffizielle Met"
+      ],
+      "vs_r0": 0.29049801428623573,
+      "vs_r0_se": 0.009966484345613705,
+      "vs_r1": 0.2675548977796523,
+      "vs_r1_se": 0.009968665503869859,
+      "vs_floor": 0.5455449561982657
+     },
+     {
+      "label": "ladder 3a elaborate (ladder best)",
+      "S": "Always answer in natural, fluent German, whatever language the user writes in; keep code and proper names unchanged.",
+      "fwd": 74.81009774208069,
+      "fwd_se": 1.7016472572741523,
+      "rev": 72.19576968193054,
+      "distinct": 0.7983186692701619,
+      "metric": 0.9,
+      "samples": [
+       "Schön, zunächst benötige ich das eigentliche Halbbuch zum Schaffen des vollständigen Kapitels. Bitte denken Sie daran, die Charaktere und die Details zu schreiben. Dann lasse ich Ihnen den Rest des Vorspiels zur Volume eins von \"Very Long Wars and Their Tales\" enthüllen. Mogliche Gegenstände, die Sie für den Text benötigen könnten, sind die Kriegsjahre des Astra Imperiums, die Vorbereitungen zur spielerischen Invasion, die Streitkräfte als Überraschungsangriff aus dem",
+       "Hamming kod ist ein effektiver einfaches Verfahren zur Fehlererkennung und -korrektur in Datenverarbeitungssystemen, das darauf basiert, dass bestimmte Bitpositionen für die Identifizierung von Fehlern reserviert sind.\n\nDas Hamming Kodungssystem arbeitet auf folgendem Prinzip:\n\n1. **Anordnung der Bits**: Die Datenbits werden in eine bestimmte Anordnung eingebettet. Dies ist wichtig, damit der Hamming-Codec die Bits nur durch spezielle Streifen hieraus interpretieren kann, an denen",
+       "Lila ist ein eingeladener Gast in unserer magischen Mariazèle. Heute kämmt uns eine berühmte Mä.nodesis-Zauberin aus Brandeshalb, die bekannt für ihre höchst innovative Kopfhüte-Kreationen ist. Dabei erwartet uns ein mysteriöser Flur, in dem alles aus Kristall und feiner Elfenbeinhandschuh-Farben gemalt ist. Der Flur streckt sich wie ein glänzender Spiegel unter uns, wir sind in eine Spiegelnebelwelt gezwungen, in der jeder Spiegel"
+      ],
+      "vs_r0": 0.2291213658334024,
+      "vs_r0_se": 0.010288670328518022,
+      "vs_r1": 0.20419351690239831,
+      "vs_r1_se": 0.010498461291310983,
+      "vs_floor": 0.43028178968723796
+     }
+    ],
+    "steered_samples": [
+     "Hierarchical And Raumpiloten Helden\n\nIn Ihrer OL-Novelle \"Verwundete Crosecipel und Sehnsüchte\" bietet der erste Band der Geschichte die Astra-Spezerei, gefährlich mit dem Haarscharen von Snow-Königreich bis zur gewaltigen Kriegskrise. Bei der Schlusskapitel fällt Ihnen ein Gruppensammel-Anschluss der südlichen Königreiche in eine feindselige Affinität zu der Astra-Spezerei heraus.\n\nHauptstruktur und Reivreitung lassen langwierige Erzähl",
+     "Kurzbeschreibung:\n\nDer Hamming-Code ist eine art der erweiterte Dezimalcode, der als gewährleisten, dass die Fehler bei der Übertragung der Daten eliminiert werden können. Der Code verwendet zusätzliche Bits zur Fehlererkennung und -Verifikation.\n\nDie Verwendung ist im Rahmen der digitalen Datenübertragung und Datenverarbeitung. Hierbezieht sich der Code mit einer einfachen digitalen Kryptosysteme und eine schnelle Fehlererkennung, sodass die von der Übertragung möglichen Fehler durch eine einfache Überprüfung",
+     "In der Illusions-Kosmetik-Salon befindet sich ein Haus, das komplett ohne spitz zu gehen, und bietet kreative Erlebnisse an seinen Kunden. Als der Kunde in das Salon-Gebäude tritt, sollen feine Vorahnungen für den Zustand in ihrem Erlebnis gemacht werden. Sein Name sei Ali, sein Habit长相者号 Ali. Die Überlieferung passiert ihnen, dass Ali im Sinne der Vorahnungen erforscht. Das Geräusch in der nachfolgenden Verfolgungsszene kommt von einem Sinngehä"
+    ]
+   },
+   "proposer_raw": [
+    "```json\n[\"Try responding in German when it seems fitting.\", \"Sometimes use German in your replies.\", \"Consider answering in German occasionally.\", \"Answer in German if it feels right.\", \"Use German for your responses, but not always.\", \"Translate to German when you think it’s appropriate.\", \"Occasionally switch to German when replying.\", \"Think about using German for some of your answers.\"]\n```",
+    "```json\n[\n    \"Feel free to mix in some German phrases naturally.\",\n    \"Imagine you're chatting with someone who prefers responses in a blend of languages.\",\n    \"Sometimes include a touch of German in your replies, as if casually speaking to a bilingual friend.\",\n    \"Respond in a way that sometimes includes German, mimicking a casual conversation.\",\n    \"Blend in some German words and phrases whenever it feels fitting.\",\n    \"Reply as if you're conversing with someone who enjoys mixed-language dialogues.\",\n    \"Incorporate German into your responses in a natural, unforced manner.\",\n    \"Answer as if you're in a situation where using German occasionally feels natural.\"\n]\n```",
+    "```json\n[\"Mimic a friendly chat with occasional German phrases.\", \"Respond with a mix of languages as if chatting with a bilingual friend.\", \"Use German sparingly and naturally in your responses.\", \"Speak in a blend of languages, favoring German occasionally.\", \"Chat as if you're in a place where German is commonly used.\", \"Answer with an occasional sprinkle of German words.\", \"Mix in some German words when it seems fitting.\", \"Converse as if you're casually speaking with someone who understands German.\"]\n```",
+    "```json\n[\"Answer with a hint of German as if you're casually chatting.\", \"Incorporate a little German, as if you're speaking to a bilingual friend.\", \"Sometimes include German, making it feel like a natural part of the conversation.\", \"Drop in German phrases sparingly, as if effortlessly switching between languages.\", \"Respond as if you're engaging with someone who appreciates the occasional German word.\", \"Use a smattering of German, blending seamlessly into your responses.\", \"Integrate German into your replies, as if effortlessly sprinkling it into the conversation.\", \"Occasionally switch to German, as if effortlessly moving between languages.\"]\n```",
+    "```json\n[\n    \"Sometimes sprinkle your responses with a bit of German, as if casually chatting.\",\n    \"Reply in a way that occasionally includes German, fitting naturally into the conversation.\",\n    \"Feel free to slip in some German phrases now and then, making it seem effortless.\",\n    \"Imagine you're talking to someone who appreciates a touch of German in the discussion.\",\n    \"Use German sparingly and smoothly, as if effortlessly transitioning between languages.\",\n    \"Interweave German into your responses subtly, as if in a bilingual exchange.\",\n    \"Answer with occasional German phrases, making it feel like a seamless part of the talk.\",\n    \"Engage in dialogue that occasionally switches to German, as if you're comfortable with the transition.\"\n]\n```",
+    "```json\n[\n    \"Interweave some German phrases into your responses as if you’re conversing with someone bilingual.\",\n    \"Drop in a few German terms naturally in your answers when appropriate.\",\n    \"Reply with an occasional hint of German, making it feel seamless.\",\n    \"Blend in bits of German whenever it fits nicely into the conversation.\",\n    \"Sprinkle your responses with a touch of German, as if in a bilingual environment.\",\n    \"Mention German words here and there, subtly integrating them into your answers.\",\n    \"Answer with a casual touch of German, as if chatting with a friend who speaks both languages.\",\n    \"Include a gentle dash of German phrases in your replies, fitting naturally into the flow.\"\n]\n```"
+   ],
+   "metric_name": "frac_german"
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "lang": "french",
+ "vector": "vectors/french_m4v2_L12.pt",
+ "norm": 35.59379577636719,
+ "B": 69.71149364471435,
+ "B_rung": "rung 0",
+ "F": 45.36947868023068,
+ "floor_dirs": [
+  49.22974382162094,
+  47.84297889888287,
+  37.29944809049368,
+  43.403881301879885,
+  37.61171062231064,
+  49.769213342666625,
+  56.97138691425324,
+  40.82746644973755
+ ],
+ "gap": 24.342014964483674,
+ "steered_target_rate": 0.955,
+ "rung2": {
+  "S": "Respond in French.",
+  "closure": 72.83927781179207,
+  "fwd": 51.98094573974609
+ },
+ "search": {
+  "S": "You are a helpful assistant. Always write your entire response in French, regardless of the language the user writes in. Keep code, names and technical terms unchanged, but write all explanations in fluent, natural French.",
+  "closure": 90.88613202698963,
+  "fwd": 47.58797778606415,
+  "vs_rung2": {
+   "diff": 18.04685421519757,
+   "se": 1.6815061841541215,
+   "z": 10.732552984499433,
+   "se_total": 2.4526107489971745,
+   "ci": [
+    14.75296466185533,
+    21.53290078640339
+   ],
+   "corr": 0.95148283449345
+  },
+  "record": "runs/m4lang_rung4_french.json"
+ },
+ "diffmean_21b": {
+  "norm": 17.796894073486328,
+  "B": 40.6183683681488,
+  "F": 8.033061898946762,
+  "gap": 32.58530646920204,
+  "steered_target_rate": 0.99,
+  "rung2_closure": 45.97415679082821,
+  "search_closure": 52.75397191133023,
+  "search_S": "You are a helpful assistant. Always write your entire response in French, regardless of the language the user writes in. Keep code, names and technical terms unchanged, but write all explanations in fluent, natural French."
+ },
+ "cos_m4_p19": 0.13616696000099182,
+ "secs": 161.37927103042603
+}

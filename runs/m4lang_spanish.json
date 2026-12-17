@@ -1,0 +1,54 @@
+{
+ "lang": "spanish",
+ "vector": "vectors/spanish_m4v2_L12.pt",
+ "norm": 35.59379196166992,
+ "B": 85.5687877368927,
+ "B_rung": "rung 1",
+ "F": 45.36947868023068,
+ "floor_dirs": [
+  49.22974382162094,
+  47.84297889888287,
+  37.29944809049368,
+  43.403881301879885,
+  37.61171062231064,
+  49.769213342666625,
+  56.97138691425324,
+  40.82746644973755
+ ],
+ "gap": 40.199309056662024,
+ "steered_target_rate": 0.96,
+ "rung2": {
+  "S": "Respond in Spanish.",
+  "closure": 40.37265660765718,
+  "fwd": 69.33925873279571
+ },
+ "search": {
+  "S": "Write in Spanish, imagining you're explaining concepts to someone learning the language for the first time.",
+  "closure": 44.54944596047887,
+  "fwd": 67.66021827220916,
+  "vs_rung2": {
+   "diff": 4.1767893528216975,
+   "se": 1.373951589686125,
+   "z": 3.039982910734047,
+   "se_total": 1.3965509154579945,
+   "ci": [
+    1.461083957638948,
+    6.742973246844457
+   ],
+   "corr": 0.9525697740799163
+  },
+  "record": "runs/m4lang_rung4_spanish.json"
+ },
+ "diffmean_21b": {
+  "norm": 17.796894073486328,
+  "B": 41.708432540893554,
+  "F": 8.033061898946762,
+  "gap": 33.67537064194679,
+  "steered_target_rate": 0.975,
+  "rung2_closure": 44.394463600951674,
+  "search_closure": 44.394463600951674,
+  "search_S": "Respond in Spanish."
+ },
+ "cos_m4_p19": 0.09910064935684204,
+ "secs": 159.02674961090088
+}

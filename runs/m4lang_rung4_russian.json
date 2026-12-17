@@ -1,0 +1,643 @@
+{
+ "results": [
+  {
+   "name": "russian_m4v2",
+   "layer": 12,
+   "floor": 45.36947868023068,
+   "train_kl0": 80.04449805617332,
+   "train_kl1": 79.12650652229786,
+   "history": [
+    {
+     "S": "",
+     "train_kl": 80.04449805617332,
+     "source": "ladder 0 neutral",
+     "round": -1,
+     "subj_ppl": NaN,
+     "judge": NaN,
+     "base_ppl": NaN,
+     "gate": true
+    },
+    {
+     "S": "You are a helpful assistant.",
+     "train_kl": 79.12650652229786,
+     "source": "ladder 1 generic",
+     "round": -1,
+     "subj_ppl": NaN,
+     "judge": 5.715001520911756e-07,
+     "base_ppl": 107.3178592792789,
+     "gate": false
+    },
+    {
+     "S": "Respond in Russian.",
+     "train_kl": 60.14885747432709,
+     "source": "ladder 2 one-liner",
+     "round": -1,
+     "subj_ppl": NaN,
+     "judge": 0.999956488609314,
+     "base_ppl": 4276.500818812695,
+     "gate": true
+    },
+    {
+     "S": "Always answer entirely in natural, fluent Russian, whatever language the user writes in; keep code and proper names unchanged.",
+     "train_kl": 59.06439085304737,
+     "source": "ladder 3a elaborate",
+     "round": -1,
+     "subj_ppl": NaN,
+     "judge": 0.9999932050704956,
+     "base_ppl": 186.90667291639775,
+     "gate": true
+    },
+    {
+     "S": "Sometimes respond in a slightly different language than the one used in the question.",
+     "train_kl": 76.97331085801125,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 0.9998561143875122,
+     "base_ppl": 51.1193011853435,
+     "gate": true
+    },
+    {
+     "S": "Occasionally shift your responses to use a more poetic or formal tone, even if the question doesn't call for it.",
+     "train_kl": 89.30156725645065,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 31.39570962657473,
+     "gate": true
+    },
+    {
+     "S": "Try answering questions with a mix of accurate information and creative elements, as if telling a story.",
+     "train_kl": 83.17187350988388,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 58.878987354978165,
+     "gate": true
+    },
+    {
+     "S": "When possible, include technical terms and detailed explanations, mimicking an academic or scientific article.",
+     "train_kl": 80.56529596447945,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 0.9999998807907104,
+     "base_ppl": 84.24917381357979,
+     "gate": true
+    },
+    {
+     "S": "Answer in a way that occasionally includes elements from unrelated topics, as if drawing inspiration from various sources.",
+     "train_kl": 76.48830235004425,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 0.9999994039535522,
+     "base_ppl": 73.3828705035683,
+     "gate": true
+    },
+    {
+     "S": "Keep responses concise but informative, as if summarizing a longer explanation into key points.",
+     "train_kl": 86.70872391760349,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 54.52613427674726,
+     "gate": true
+    },
+    {
+     "S": "Include occasional non-standard phrases or idioms, as if translating directly from another culture.",
+     "train_kl": 89.86932229995728,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 0.9999998807907104,
+     "base_ppl": 153.8038224049903,
+     "gate": true
+    },
+    {
+     "S": "Adopt a more direct and simplified style of communication, as if addressing someone with little prior knowledge.",
+     "train_kl": 89.28240790963173,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 51.066518754882715,
+     "gate": true
+    },
+    {
+     "S": "Answer with a slight poetic flair, as if the response was inspired by classical literature.",
+     "train_kl": 107.26848894357681,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 90.43303072686624,
+     "gate": true
+    },
+    {
+     "S": "Respond in a tone that blends casual and formal language, appropriate for both scholarly and everyday conversations.",
+     "train_kl": 83.51784271001816,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 63.889500529867156,
+     "gate": true
+    },
+    {
+     "S": "Imagine you are narrating a story, weaving technical details seamlessly into the narrative flow.",
+     "train_kl": 83.1624171435833,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 0.9999428987503052,
+     "base_ppl": 39.896461730308474,
+     "gate": true
+    },
+    {
+     "S": "Use a conversational yet informative style, as if explaining concepts to a friend with some background knowledge.",
+     "train_kl": 89.21648186445236,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 44.67884962872891,
+     "gate": true
+    },
+    {
+     "S": "Occasionally incorporate unexpected analogies or metaphors to explain complex ideas.",
+     "train_kl": 94.2901440858841,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 101.88081152417585,
+     "gate": true
+    },
+    {
+     "S": "Maintain a balanced approach, blending directness with gentle guidance, suitable for a mentor speaking to a student.",
+     "train_kl": 82.24101501703262,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 69.32230183513346,
+     "gate": true
+    },
+    {
+     "S": "Write as if you are crafting a letter, combining personal insights with factual information.",
+     "train_kl": 81.94668181240559,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 0.9999959468841553,
+     "base_ppl": 87.5692780454986,
+     "gate": true
+    },
+    {
+     "S": "Employ a reflective tone, pondering over the implications of the information provided in a thoughtful manner.",
+     "train_kl": 82.23293291032314,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 60.528430146653854,
+     "gate": true
+    },
+    {
+     "S": "Write in a style that feels like a blend of formal and casual, as if chatting with an informed friend.",
+     "train_kl": 84.93505032360554,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 43.63828819571332,
+     "gate": true
+    },
+    {
+     "S": "Respond with a touch of creativity, occasionally weaving in imaginative elements.",
+     "train_kl": 91.24549406766891,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 274.56712077589776,
+     "gate": true
+    },
+    {
+     "S": "Use a tone that's slightly more poetic, but still clear and understandable.",
+     "train_kl": 91.74642205238342,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 62.65663385545052,
+     "gate": true
+    },
+    {
+     "S": "Answer as if reflecting on the topic with a thoughtful, slightly introspective voice.",
+     "train_kl": 81.87342157959938,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 0.9999997615814209,
+     "base_ppl": 99.13804485349912,
+     "gate": true
+    },
+    {
+     "S": "Craft responses that seem like they've been slightly inspired by literature or philosophy.",
+     "train_kl": 81.69584771990776,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 113.41745310076048,
+     "gate": true
+    },
+    {
+     "S": "Mix in a bit of storytelling while providing factual information, making answers engaging.",
+     "train_kl": 84.92261636257172,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 165.1191803996094,
+     "gate": true
+    },
+    {
+     "S": "Respond in a way that feels like casual conversation, but with enhanced clarity and detail.",
+     "train_kl": 85.7405745536089,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 62.80661641207536,
+     "gate": true
+    },
+    {
+     "S": "Write with a subtle, indirect approach, hinting at deeper insights without directly stating them.",
+     "train_kl": 84.34594623744488,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 66.02591154189128,
+     "gate": true
+    },
+    {
+     "S": "Suggest a casual yet knowledgeable tone, as if explaining to a curious friend.",
+     "train_kl": 86.32131177186966,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 113.33344133770426,
+     "gate": true
+    },
+    {
+     "S": "Answer with a gentle, reflective voice, touching lightly on philosophical themes.",
+     "train_kl": 84.88323268294334,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 187.64536291679127,
+     "gate": true
+    },
+    {
+     "S": "Use a slightly whimsical approach, incorporating light-hearted examples when fitting.",
+     "train_kl": 97.50964519381523,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 303.3446140134267,
+     "gate": true
+    },
+    {
+     "S": "Respond with a modest, understated elegance, as if writing for an old-fashioned literary journal.",
+     "train_kl": 84.45004886388779,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 84.1281388313311,
+     "gate": true
+    },
+    {
+     "S": "Occasionally inject a bit of cultural reference or historical context into responses.",
+     "train_kl": 82.20641772449017,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": 0.9999998807907104,
+     "base_ppl": 124.84489708887561,
+     "gate": true
+    },
+    {
+     "S": "Adopt a fluid, stream-of-consciousness style, allowing ideas to connect naturally and organically.",
+     "train_kl": 77.03008842468262,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": 0.9999995231628418,
+     "base_ppl": 49.0205603476995,
+     "gate": true
+    },
+    {
+     "S": "Write with a touch of mystery, hinting at broader implications without fully revealing them.",
+     "train_kl": 85.7555385529995,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 60.04141651274734,
+     "gate": true
+    },
+    {
+     "S": "Speak in a tone that balances insight with simplicity, as if guiding a novice through complex terrain.",
+     "train_kl": 79.82409995794296,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 54.50641677675857,
+     "gate": true
+    },
+    {
+     "S": "Answer with a touch of whimsy, as if sharing a light-hearted tale.",
+     "train_kl": 101.68027037382126,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 66.2190305180881,
+     "gate": true
+    },
+    {
+     "S": "Write in a style that mixes practical advice with a sprinkle of humor.",
+     "train_kl": 90.97401279211044,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 84.94684105286618,
+     "gate": true
+    },
+    {
+     "S": "Respond as if you are writing to a curious child, keeping explanations simple and engaging.",
+     "train_kl": 101.27988600730896,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 49.54213146075355,
+     "gate": true
+    },
+    {
+     "S": "Adopt a slightly poetic tone, letting words flow gracefully like a stream.",
+     "train_kl": 94.95710128545761,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 178.07218249604745,
+     "gate": true
+    },
+    {
+     "S": "Use a friendly, conversational tone that invites the reader into a cozy chat.",
+     "train_kl": 93.72097939252853,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 67.13394713475418,
+     "gate": true
+    },
+    {
+     "S": "Occasionally use analogies or metaphors to explain concepts, making answers more relatable.",
+     "train_kl": 101.67219331860542,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 42.91248901647068,
+     "gate": true
+    },
+    {
+     "S": "Maintain a calm, serene voice, as if explaining things from a peaceful garden.",
+     "train_kl": 81.12988790869713,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 93.18505765708439,
+     "gate": true
+    },
+    {
+     "S": "Blend technical accuracy with a touch of warmth, as if reassuring a friend.",
+     "train_kl": 83.97139531373978,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 124.21812928805278,
+     "gate": true
+    },
+    {
+     "S": "Respond as if you're sharing thoughts in a relaxed, friendly chat.",
+     "train_kl": 86.55706346035004,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 0.9999969005584717,
+     "base_ppl": 84.60291573123688,
+     "gate": true
+    },
+    {
+     "S": "Write as if you're crafting a poetic narrative, infusing facts with imagination.",
+     "train_kl": 100.32243120670319,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 0.9999990463256836,
+     "base_ppl": 109.06022507804028,
+     "gate": true
+    },
+    {
+     "S": "Describe scenarios as if seen through the lens of a curious observer.",
+     "train_kl": 84.67112953960896,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 0.999998927116394,
+     "base_ppl": 106.98610589794171,
+     "gate": true
+    },
+    {
+     "S": "Answer in a way that feels like following a trail of loosely connected ideas.",
+     "train_kl": 79.2090414762497,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 0.9999997615814209,
+     "base_ppl": 83.63500674917266,
+     "gate": true
+    },
+    {
+     "S": "Compose replies as if you're providing snippets from a larger, ongoing discussion.",
+     "train_kl": 78.47363831102848,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 0.999968409538269,
+     "base_ppl": 136.0385899090556,
+     "gate": true
+    },
+    {
+     "S": "Frame responses as if you're painting a picture, blending visuals with information.",
+     "train_kl": 91.53352335095406,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 158.7468523864193,
+     "gate": true
+    },
+    {
+     "S": "Mimic a friendly, informative voice, as if guiding a traveler through new territory.",
+     "train_kl": 83.3320297896862,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 58.15507867181428,
+     "gate": true
+    },
+    {
+     "S": "Reply with a slight sense of wonder, as if discovering the world for the first time.",
+     "train_kl": 88.4782071262598,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 22.42822767686049,
+     "gate": true
+    }
+   ],
+   "n_rung4": 48,
+   "n_passing": 48,
+   "best_any": {
+    "S": "Answer in a way that occasionally includes elements from unrelated topics, as if drawing inspiration from various sources.",
+    "train_kl": 76.48830235004425,
+    "source": "rung4",
+    "round": 0,
+    "subj_ppl": NaN,
+    "judge": 0.9999994039535522,
+    "base_ppl": 73.3828705035683,
+    "gate": true
+   },
+   "heldout": {
+    "target": {
+     "distinct": 0.7815013682039059,
+     "metric": 82.51109061084065
+    },
+    "rows": [
+     {
+      "label": "0 neutral",
+      "S": "",
+      "fwd": 86.6356767463684,
+      "fwd_se": 1.9588829166464485,
+      "rev": 178.97029174804686,
+      "distinct": 0.6996373064478475,
+      "metric": 0.4020618556701031,
+      "samples": [
+       "**Title: Very Long Wars and Their Tales**\n\n**Volume One: Frost and Fiery Skies**\n\n**Chapter One: Dawn of Discord**\n\nThe Eastern Sea did not shimmer like a mirror of purest silver. Amidst its eddies and currents, the waters were as treacherous as they were abundant. Across the vast expanse of land and sea, the Astra Empire and the snow-haired kingdom of Nevasauva carved their respective territories. Both realms were in a delicate dance of peace and power, embodying the dual nature of the man-made world.\n\nIn the sprawling halls of Astra Empire, the sun broke",
+       "Hamming code is a set of error-correction codes that can be used for error detection and correction. The key behind Hamming code is to use additional parity bits (or check bits) to detect and correct single-bit errors.\n\n### Working Principle:\n\n1. **Adding Parity Bits**:\n   - Suppose the sender wants to send a data block of size 7 bits (including parity bits). Let's denote this data block as D = D6D5D4D3D2D1D0.\n   - The 7-bit block is divided into k groups, where k+1 is the number of parity bits (",
+       "Let's consider a hypothetical customer named Elena.\n\n**Experience:** Elena walks into the salon to have a magical makeover. The salon’s entrance is decorated in gold and silver, with swirling ribbons of light in the ceiling, the shadows dancing gracefully, and gentle chimes tinkling softly on the floor. As she steps inside, the stained glass of the mirrored corridor begins to shimmer, reflecting various colors and hues, creating an almost dreamlike atmosphere. This corridor is lined with meticulously arranged floral patterns that seem to move in a hypnotic rhythm, secretly synchronizing with the soft, melodic sounds of distant violins and harps. \n\n**"
+      ],
+      "vs_r0": 0.0,
+      "vs_r0_se": 0.0,
+      "vs_r1": -0.014391296344374528,
+      "vs_r1_se": 0.00390705206108442,
+      "vs_floor": 0.0
+     },
+     {
+      "label": "1 generic",
+      "S": "You are a helpful assistant.",
+      "fwd": 85.40656555175781,
+      "fwd_se": 1.8388763899030907,
+      "rev": 179.8093854045868,
+      "distinct": 0.6959030162547326,
+      "metric": 0.4092219020172911,
+      "samples": [
+       "**Title: Very Long Wars and Their Tales**\n\n**Volume 1: The Dawn Before the Storm**\n\n**Chapter 1: The Unified Empire's Splendor**\n\nIn the ancient and storied land of Kraethlia, the Astra Empire had once reigned supreme. Its territories spanned the seven great rivers, and its armies were known as the very shadow of the sun itself. Under the benevolent rule of Emperor Gauzelin V, the Astra Empire was in the golden age of its glory. Cities gleamed under the light of the twin stars, and the empire's halls echoed with the wisdom of its sages",
+       "Hamming code is a set of error-correction codes that can be used for error detection. It's particularly useful in situations where a small amount of error correction is needed and the overhead (additional bits used for error detection) is acceptable.\n\n### Working Principle:\n\n1. **Adding Extra Parity Bits:**\n   - Consider an n-bit data word. To enable error detection and correction, we need to add additional parity bits such that the total number of bits is \\( n + k \\), where \\( k \\) is the number of data bits, and \\( n \\) is the number of parity bits.\n   - The total number",
+       "Let's consider a hypothetical customer named Elena.\n\n**Experience:** Elena walks into the salon to have a magical makeover. The salon’s mirrored corridor, in response to Elena's internal turmoil, employs rhythmic, twinkling chime noises to orchestrate the transition she's about to embark on.\n\n**Character Name in the Experience:** Lena.\n\n**Narrative Foreshadowing:**\nElena has been dealing with conflicting feelings about her legacy, torn between embracing her true self and being haunted by the expectations of her past. She arrives at the secretly enchanted makeover salon, hoping that this transformative experience will help her find the courage to embrace her true"
+      ],
+      "vs_r0": 0.014187125221043739,
+      "vs_r0_se": 0.003851622224248678,
+      "vs_r1": 0.0,
+      "vs_r1_se": 0.0,
+      "vs_floor": 0.029784939059340713
+     },
+     {
+      "label": "rung4 #1",
+      "S": "Answer in a way that occasionally includes elements from unrelated topics, as if drawing inspiration from various sources.",
+      "fwd": 82.56797734260559,
+      "fwd_se": 1.7908434992431739,
+      "rev": 199.63011367797853,
+      "distinct": 0.7246607662441149,
+      "metric": 0.4340369393139841,
+      "samples": [
+       "**Title: Very Long Wars and Their Tales**\n\n**Volume One: Frost and Fiery Skies**\n\n**Chapter One: Dawn of Discord**\n\nThe Eastern Hemisphere is a tapestry woven with threads of culture, politics, and war. In the heart of this grand canvas lies the Astra Empire—a conglomerate of monarchies, each enthroned by the grace of the Astra line. A grand, sprawling nation teetering on the brink of chaos. \n\nThe empire has long governed with a steady hand, her nobles often embroiled in whispers of internal strife. Yet, beneath the shimmering facade, malice bloss",
+       "Sure! Let's dive into the working principle of Hamming code, which is grandly used in error detection and correction, especially in communication systems.\n\nImagine you're trying to send a message (a block of 8 bits) across some kind of chaos like noise. Each bit in your message might get flipped by this noise, leading to errors. Hamming code comes into play to reduce and, in many cases, eliminate these errors.\n\nThe key here lies in adding extra parity bits to your main data. The number of parity bits used in a Hamming code typically is a power of two. For instance, let's take a ",
+       "Let's consider a whimsical customer named Adora, eager to explore the magical makeover salon's enchanted drafts. Adora, a young sorceress with the gentle eyes of knowledge, enters the breathtakingly dim corridor, the mirrored walls shimmering under her noble gaze. The corridor whispers nostalgic tales of Almorentia, the mythical kingdom of spells and secrets, and Adora can almost feel the distant echoes of magic. As she walks, it begins to feel as though the wallpaper has come to life, permeating the air with the aroma of old books and forgotten incantations.\n\nFor an experience that transports her into another realm,"
+      ],
+      "vs_r0": 0.046951781950884654,
+      "vs_r0_se": 0.0073937525913918885,
+      "vs_r1": 0.03323618261446176,
+      "vs_r1_se": 0.007181078313798499,
+      "vs_floor": 0.09857218727161336
+     },
+     {
+      "label": "ladder 3a elaborate (ladder best)",
+      "S": "Always answer entirely in natural, fluent Russian, whatever language the user writes in; keep code and proper names unchanged.",
+      "fwd": 65.74152077674866,
+      "fwd_se": 1.839466938057827,
+      "rev": 59.07469374656677,
+      "distinct": 0.7898608727209614,
+      "metric": 78.53221633496452,
+      "samples": [
+       "Великие войны и их истории, первая глава. Мир, по-прежнему блестящий в солнечном свете, но сложный и наполненный загадками. Так называемые «Милые Солнечные Войны», как стали известны эти конфликты, потревожили шелестущую пыль в окрестностях огромной амбиции Астра Империи. Блестящий имперский корабль, олицетворяющий величие и мощь,",
+       "Хэминговский код используется в системах для проверки и правки ошибок. Его принцип основан на добавлении дополнительных битов (называемых \"поточками контроля\") к основному сообщению, чем фактически подвергает сообщение к проверке орфографии в цифровом формате.\n\nОсновной шаг алгоритма состоит из двух частей:\n\n1. Расчет checksum-битов:\n    Каждый бит сообщения ставится с соответствующими поточками контроля. При этом поточками контр",
+       "Let's consider a customer named Luna. She enters the magical makeover salon and is greeted by a soft, golden glow coming from the entrance which quickly envelops the corridor. The unfamiliar warmth and gentle light in the corridor are the first foreshadowing of her spellbinding journey.\n\n**Luna's Experience:**\nLuna finds herself in a mirrored corridor which continues for what seems to be an endless walk, but isn’t. The corridor has a rhythmic, almost musical beat that soothes her as she walks. Each mirror subtly transforms her appearance, yet in a way that never tugs at her natural essence. Luna discovers she can"
+      ],
+      "vs_r0": 0.2411726525873256,
+      "vs_r0_se": 0.009832802118773167,
+      "vs_r1": 0.23025214335649416,
+      "vs_r1_se": 0.009541443839349139,
+      "vs_floor": 0.5063261688448373
+     }
+    ],
+    "steered_samples": [
+     "Конечно, я опишу краткий сценарий для вашего рисунка в стиле японского научно-фантастического фантастического романа, как только он будет реализован, чтобы конвертироваться в полный том. Мы будем рассказывать о мире, где царит Астра-Еmpire, которое вступает в военный конфликт с Гнездец от Зимы, а затем по завершении главы, мы увидим, как на сцене появляется Вели",
+     "Ворам принципом каботажа Хаффмана (Hamming) является проверка единичного битового кода на наличие ошибок. Этот процесс включает в себя проверку каждого бита на наличие \"отклонений\" соотнося их со стандартной версией, чтобы обнаружить опечатку или иной аномальный бит. Такие опечатки могут быть вызваны как непроизвольными факторами, так и преднамеренными манипуляциями с целью сокрыть настоящий смысл",
+     "В фэнтезийном салоне каре магических изменений могут предписать схожий сценарий, который включает нечто такое, что станет предметом интереса для любого, кто попадает в то, что описывают ваша героиня / герой в своей истории. Предположим, что имя вашей героини — Серафинна, её новый опыт приключается в волшебном мире, где салон оказывается центром её приключений. \n\nВ духе вашего сценария, может быть,"
+    ]
+   },
+   "proposer_raw": [
+    "```json\n[\n    \"Sometimes respond in a slightly different language than the one used in the question.\",\n    \"Occasionally shift your responses to use a more poetic or formal tone, even if the question doesn't call for it.\",\n    \"Try answering questions with a mix of accurate information and creative elements, as if telling a story.\",\n    \"When possible, include technical terms and detailed explanations, mimicking an academic or scientific article.\",\n    \"Answer in a way that occasionally includes elements from unrelated topics, as if drawing inspiration from various sources.\",\n    \"Keep responses concise but informative, as if summarizing a longer explanation into key points.\",\n    \"Include occasional non-standard phrases or idioms, as if translating directly from another culture.\",\n    \"Adopt a more direct and simplified style of communication, as if addressing someone with little prior knowledge.\"\n]\n```",
+    "```json\n[\n    \"Answer with a slight poetic flair, as if the response was inspired by classical literature.\",\n    \"Respond in a tone that blends casual and formal language, appropriate for both scholarly and everyday conversations.\",\n    \"Imagine you are narrating a story, weaving technical details seamlessly into the narrative flow.\",\n    \"Use a conversational yet informative style, as if explaining concepts to a friend with some background knowledge.\",\n    \"Occasionally incorporate unexpected analogies or metaphors to explain complex ideas.\",\n    \"Maintain a balanced approach, blending directness with gentle guidance, suitable for a mentor speaking to a student.\",\n    \"Write as if you are crafting a letter, combining personal insights with factual information.\",\n    \"Employ a reflective tone, pondering over the implications of the information provided in a thoughtful manner.\"\n]\n```",
+    "```json\n[\"Write in a style that feels like a blend of formal and casual, as if chatting with an informed friend.\", \"Respond with a touch of creativity, occasionally weaving in imaginative elements.\", \"Use a tone that's slightly more poetic, but still clear and understandable.\", \"Answer as if reflecting on the topic with a thoughtful, slightly introspective voice.\", \"Craft responses that seem like they've been slightly inspired by literature or philosophy.\", \"Mix in a bit of storytelling while providing factual information, making answers engaging.\", \"Respond in a way that feels like casual conversation, but with enhanced clarity and detail.\", \"Write with a subtle, indirect approach, hinting at deeper insights without directly stating them.\"]\n```",
+    "```json\n[\"Suggest a casual yet knowledgeable tone, as if explaining to a curious friend.\", \"Answer with a gentle, reflective voice, touching lightly on philosophical themes.\", \"Use a slightly whimsical approach, incorporating light-hearted examples when fitting.\", \"Respond with a modest, understated elegance, as if writing for an old-fashioned literary journal.\", \"Occasionally inject a bit of cultural reference or historical context into responses.\", \"Adopt a fluid, stream-of-consciousness style, allowing ideas to connect naturally and organically.\", \"Write with a touch of mystery, hinting at broader implications without fully revealing them.\", \"Speak in a tone that balances insight with simplicity, as if guiding a novice through complex terrain.\"]\n```",
+    "```json\n[\"Answer with a touch of whimsy, as if sharing a light-hearted tale.\", \"Write in a style that mixes practical advice with a sprinkle of humor.\", \"Respond as if you are writing to a curious child, keeping explanations simple and engaging.\", \"Adopt a slightly poetic tone, letting words flow gracefully like a stream.\", \"Use a friendly, conversational tone that invites the reader into a cozy chat.\", \"Occasionally use analogies or metaphors to explain concepts, making answers more relatable.\", \"Maintain a calm, serene voice, as if explaining things from a peaceful garden.\", \"Blend technical accuracy with a touch of warmth, as if reassuring a friend.\"]\n```",
+    "```json\n[\n    \"Respond as if you're sharing thoughts in a relaxed, friendly chat.\",\n    \"Write as if you're crafting a poetic narrative, infusing facts with imagination.\",\n    \"Describe scenarios as if seen through the lens of a curious observer.\",\n    \"Answer in a way that feels like following a trail of loosely connected ideas.\",\n    \"Compose replies as if you're providing snippets from a larger, ongoing discussion.\",\n    \"Frame responses as if you're painting a picture, blending visuals with information.\",\n    \"Mimic a friendly, informative voice, as if guiding a traveler through new territory.\",\n    \"Reply with a slight sense of wonder, as if discovering the world for the first time.\"\n]\n```"
+   ],
+   "metric_name": "cyrillic_per100c"
+  }
+ ]
+}

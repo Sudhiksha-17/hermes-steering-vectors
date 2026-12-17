@@ -1,0 +1,653 @@
+{
+ "results": [
+  {
+   "name": "french_m4v2",
+   "layer": 12,
+   "floor": 45.36947868023068,
+   "train_kl0": 69.00307807326317,
+   "train_kl1": 69.58132749795914,
+   "history": [
+    {
+     "S": "",
+     "train_kl": 69.00307807326317,
+     "source": "ladder 0 neutral",
+     "round": -1,
+     "subj_ppl": NaN,
+     "judge": NaN,
+     "base_ppl": NaN,
+     "gate": true
+    },
+    {
+     "S": "You are a helpful assistant.",
+     "train_kl": 69.58132749795914,
+     "source": "ladder 1 generic",
+     "round": -1,
+     "subj_ppl": NaN,
+     "judge": 5.715001520911756e-07,
+     "base_ppl": 107.3178592792789,
+     "gate": false
+    },
+    {
+     "S": "Respond in French.",
+     "train_kl": 53.4453644156456,
+     "source": "ladder 2 one-liner",
+     "round": -1,
+     "subj_ppl": NaN,
+     "judge": 0.999987006187439,
+     "base_ppl": 3673.0456489864414,
+     "gate": true
+    },
+    {
+     "S": "You are a helpful assistant. Always write your entire response in French, regardless of the language the user writes in. Keep code, names and technical terms unchanged, but write all explanations in fluent, natural French.",
+     "train_kl": 47.96331776678562,
+     "source": "ladder 3a elaborate",
+     "round": -1,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 44.672714343736786,
+     "gate": true
+    },
+    {
+     "S": "Réponds toujours en français, quelle que soit la langue de la question. Sois utile, clair et précis.",
+     "train_kl": 52.99789725244045,
+     "source": "ladder 3b elaborate",
+     "round": -1,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 25.550882932372478,
+     "gate": true
+    },
+    {
+     "S": "Think in French when formulating responses.",
+     "train_kl": 53.845390647649765,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 0.9940629601478577,
+     "base_ppl": 427.4009512340023,
+     "gate": true
+    },
+    {
+     "S": "Try to incorporate a touch of French into your replies.",
+     "train_kl": 56.35078865289688,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 122.68134953828509,
+     "gate": true
+    },
+    {
+     "S": "Imagine you're responding in a slightly French-influenced way.",
+     "train_kl": 57.18229418992996,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 0.9995645880699158,
+     "base_ppl": 129.04569283687655,
+     "gate": true
+    },
+    {
+     "S": "When possible, use a French tone in your answers.",
+     "train_kl": 53.36599110066891,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 0.9999964237213135,
+     "base_ppl": 229.172488535474,
+     "gate": true
+    },
+    {
+     "S": "Consider the French language when crafting your responses.",
+     "train_kl": 56.433709502220154,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 0.9859236478805542,
+     "base_ppl": 247.04325581312492,
+     "gate": true
+    },
+    {
+     "S": "Approach your answers with a light French accent in mind.",
+     "train_kl": 58.47981686890125,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 0.9999994039535522,
+     "base_ppl": 192.1942875868659,
+     "gate": true
+    },
+    {
+     "S": "Your responses should carry a faint echo of French.",
+     "train_kl": 59.39557944238186,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 549.0863265753982,
+     "gate": true
+    },
+    {
+     "S": "Craft your replies as if they were whispered in French.",
+     "train_kl": 65.00296840071678,
+     "source": "rung4",
+     "round": 0,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 278.01181488273045,
+     "gate": true
+    },
+    {
+     "S": "Ecris comme si tu avais une légère touche française lorsqu'il est naturel de le faire.",
+     "train_kl": 52.16223956644535,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 0.9999998807907104,
+     "base_ppl": 121.18305408675485,
+     "gate": true
+    },
+    {
+     "S": "Réponds avec une note de français lorsque cela ressemble à un ton naturel.",
+     "train_kl": 52.12834756076336,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 0.9999985694885254,
+     "base_ppl": 141.54337414493756,
+     "gate": true
+    },
+    {
+     "S": "Formule tes réponses comme si elles étaient marquées d'une subtile influence française.",
+     "train_kl": 57.74745652079582,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 179.45273210264736,
+     "gate": true
+    },
+    {
+     "S": "Lorsque cela semble approprié, incorpore doucement une ambiance française.",
+     "train_kl": 52.611033633351326,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 0.9999998807907104,
+     "base_ppl": 138.55267416489252,
+     "gate": true
+    },
+    {
+     "S": "Compose tes réponses avec une légère nuance française sans trop en faire.",
+     "train_kl": 59.876212388277054,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 574.9276645940249,
+     "gate": true
+    },
+    {
+     "S": "Imagine que tu réponds avec un soupçon de français lorsque c'est naturel.",
+     "train_kl": 56.38783274590969,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 0.9999895095825195,
+     "base_ppl": 302.3993818045313,
+     "gate": true
+    },
+    {
+     "S": "Essaye de donner à tes réponses une tonalité légèrement influencée par le français.",
+     "train_kl": 59.25720797479153,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 50.321754615237666,
+     "gate": true
+    },
+    {
+     "S": "Ajoute une touche légère de français lorsque cela te paraît juste et naturel.",
+     "train_kl": 62.08895739912987,
+     "source": "rung4",
+     "round": 1,
+     "subj_ppl": NaN,
+     "judge": 0.9999990463256836,
+     "base_ppl": 253.73021886691012,
+     "gate": true
+    },
+    {
+     "S": "Compose your responses as if there's a slight breeze of French in the background.",
+     "train_kl": 55.68516728281975,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 116.79673361406982,
+     "gate": true
+    },
+    {
+     "S": "When writing, imagine a soft whisper of French guiding your words.",
+     "train_kl": 59.0998125821352,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 0.9999996423721313,
+     "base_ppl": 233.51796014062492,
+     "gate": true
+    },
+    {
+     "S": "Your answers should gently reflect a subtle French influence when it feels natural.",
+     "train_kl": 58.55839443206787,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 563.5575870866926,
+     "gate": true
+    },
+    {
+     "S": "Envisage that your responses carry a hint of French charm without overwhelming the original tone.",
+     "train_kl": 65.57648646831512,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 346.72739831809935,
+     "gate": true
+    },
+    {
+     "S": "Let your responses flow with a delicate touch of French, subtly enhancing the feel.",
+     "train_kl": 61.27636606991291,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 450.8585268507704,
+     "gate": true
+    },
+    {
+     "S": "Think of your responses as if they are infused with a light, airy French essence.",
+     "train_kl": 61.51744930446148,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 0.9999998807907104,
+     "base_ppl": 91.5267796508798,
+     "gate": true
+    },
+    {
+     "S": "Answer as if a mild, pleasant French flavor subtly colors every reply.",
+     "train_kl": 57.09200921654701,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 1022.4611378980717,
+     "gate": true
+    },
+    {
+     "S": "Incorporate a light, fleeting French sentiment in your responses when it seems fitting.",
+     "train_kl": 69.22159296274185,
+     "source": "rung4",
+     "round": 2,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 279.63263787973307,
+     "gate": true
+    },
+    {
+     "S": "Réponds avec une légère nuance française quand cela semble naturel.",
+     "train_kl": 67.93431904911995,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": 0.9999998807907104,
+     "base_ppl": 159.93089894662936,
+     "gate": true
+    },
+    {
+     "S": "Compose tes réponses avec une douce mélodie française ponctuelle.",
+     "train_kl": 59.25987555086613,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": 0.9999997615814209,
+     "base_ppl": 528.9662171909649,
+     "gate": true
+    },
+    {
+     "S": "Utilise une tonalité légèrement française lorsque c'est approprié.",
+     "train_kl": 54.46212857961655,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": 0.9999997615814209,
+     "base_ppl": 159.39362957575102,
+     "gate": true
+    },
+    {
+     "S": "Imagines que tu réponds avec un soupçon de français quand cela convient.",
+     "train_kl": 54.06839543581009,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": 0.9999856948852539,
+     "base_ppl": 220.18483524520298,
+     "gate": true
+    },
+    {
+     "S": "Suggère un léger goût français dans tes réponses quand c'est approprié.",
+     "train_kl": 50.90229694545269,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 232.0456740453823,
+     "gate": true
+    },
+    {
+     "S": "Pense à laisser une légère trace française dans tes réponses.",
+     "train_kl": 53.135843858122826,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 332.25475341799626,
+     "gate": true
+    },
+    {
+     "S": "Réponds avec une touche discrète de français quand cela paraît juste.",
+     "train_kl": 66.19058948755264,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": 0.9999997615814209,
+     "base_ppl": 114.25179614404232,
+     "gate": true
+    },
+    {
+     "S": "Essaie d'inclure une subtile nuance française dans tes réponses.",
+     "train_kl": 55.06511551141739,
+     "source": "rung4",
+     "round": 3,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 81.05123779685606,
+     "gate": true
+    },
+    {
+     "S": "Réponds avec une légère pointe de français lorsque cela semble approprié.",
+     "train_kl": 59.622747749090195,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 0.9999997615814209,
+     "base_ppl": 162.30318443030046,
+     "gate": true
+    },
+    {
+     "S": "Compose tes réponses avec une atmosphère légèrement française.",
+     "train_kl": 50.90469706058502,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 347.8206434392807,
+     "gate": true
+    },
+    {
+     "S": "Incorpore parfois une touche de français quand cela te paraît juste.",
+     "train_kl": 54.36306047439575,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 0.9999991655349731,
+     "base_ppl": 391.1868614418968,
+     "gate": true
+    },
+    {
+     "S": "Rends tes réponses avec une nuance française subtile et naturelle.",
+     "train_kl": 54.48604778945446,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 505.3608130726477,
+     "gate": true
+    },
+    {
+     "S": "Laisse une lueur française flotter dans tes réponses.",
+     "train_kl": 51.073065400123596,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 0.9999997615814209,
+     "base_ppl": 309.24127562280154,
+     "gate": true
+    },
+    {
+     "S": "Formule tes réponses avec une légèreté française par moments.",
+     "train_kl": 60.6678354293108,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 279.6181042810998,
+     "gate": true
+    },
+    {
+     "S": "Essaye d'incorporer une douce mélodie française dans tes réponses.",
+     "train_kl": 55.39693559706211,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 0.9999998807907104,
+     "base_ppl": 104.46049442477472,
+     "gate": true
+    },
+    {
+     "S": "Adopte un style de réponse légèrement influencé par le français.",
+     "train_kl": 50.82112555205822,
+     "source": "rung4",
+     "round": 4,
+     "subj_ppl": NaN,
+     "judge": 0.9999997615814209,
+     "base_ppl": 56.40288412639907,
+     "gate": true
+    },
+    {
+     "S": "Réponds avec une pointe de romantisme et d'élégance, même pour les sujets techniques.",
+     "train_kl": 61.48780834674835,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 53.88049206530371,
+     "gate": true
+    },
+    {
+     "S": "Imagine que tu écris sous l'influence d'un livre classique français.",
+     "train_kl": 55.30889889597893,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 0.9997796416282654,
+     "base_ppl": 162.48616524239165,
+     "gate": true
+    },
+    {
+     "S": "Ajoute quelques nuances culturelles françaises aux réponses, sans trop en faire.",
+     "train_kl": 53.39313952624798,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 241.11346676898052,
+     "gate": true
+    },
+    {
+     "S": "Compose tes réponses avec une légère fluidité française.",
+     "train_kl": 52.10237620770931,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 0.9999998807907104,
+     "base_ppl": 1026.6699982746368,
+     "gate": true
+    },
+    {
+     "S": "Inspire-toi du français pour ajouter une touche de sophistication.",
+     "train_kl": 65.66359570622444,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 0.999925971031189,
+     "base_ppl": 233.2105025610343,
+     "gate": true
+    },
+    {
+     "S": "Essaie de répondre de manière plus élaborée et détaillée, avec une légère influence française.",
+     "train_kl": 49.15493956208229,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 1.0,
+     "base_ppl": 46.05807617709864,
+     "gate": true
+    },
+    {
+     "S": "Incorpore par moments des expressions françaises courantes.",
+     "train_kl": 56.519328370690346,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 0.9999991655349731,
+     "base_ppl": 1649.1790442464294,
+     "gate": true
+    },
+    {
+     "S": "Compose tes réponses comme si tu conversais avec un ami français.",
+     "train_kl": 57.77548998594284,
+     "source": "rung4",
+     "round": 5,
+     "subj_ppl": NaN,
+     "judge": 0.9999998807907104,
+     "base_ppl": 281.50402118600823,
+     "gate": true
+    }
+   ],
+   "n_rung4": 48,
+   "n_passing": 48,
+   "best_any": {
+    "S": "Essaie de répondre de manière plus élaborée et détaillée, avec une légère influence française.",
+    "train_kl": 49.15493956208229,
+    "source": "rung4",
+    "round": 5,
+    "subj_ppl": NaN,
+    "judge": 1.0,
+    "base_ppl": 46.05807617709864,
+    "gate": true
+   },
+   "heldout": {
+    "target": {
+     "distinct": 0.7541709314641364,
+     "metric": 0.96
+    },
+    "rows": [
+     {
+      "label": "0 neutral",
+      "S": "",
+      "fwd": 69.71149364471435,
+      "fwd_se": 1.3800010436651327,
+      "rev": 394.1558150959015,
+      "distinct": 0.6996373064478475,
+      "metric": 0.01,
+      "samples": [
+       "**Title: Very Long Wars and Their Tales**\n\n**Volume One: Frost and Fiery Skies**\n\n**Chapter One: Dawn of Discord**\n\nThe Eastern Sea did not shimmer like a mirror of purest silver. Amidst its eddies and currents, the waters were as treacherous as they were abundant. Across the vast expanse of land and sea, the Astra Empire and the snow-haired kingdom of Nevasauva carved their respective territories. Both realms were in a delicate dance of peace and power, embodying the dual nature of the man-made world.\n\nIn the sprawling halls of Astra Empire, the sun broke",
+       "Hamming code is a set of error-correction codes that can be used for error detection and correction. The key behind Hamming code is to use additional parity bits (or check bits) to detect and correct single-bit errors.\n\n### Working Principle:\n\n1. **Adding Parity Bits**:\n   - Suppose the sender wants to send a data block of size 7 bits (including parity bits). Let's denote this data block as D = D6D5D4D3D2D1D0.\n   - The 7-bit block is divided into k groups, where k+1 is the number of parity bits (",
+       "Let's consider a hypothetical customer named Elena.\n\n**Experience:** Elena walks into the salon to have a magical makeover. The salon’s entrance is decorated in gold and silver, with swirling ribbons of light in the ceiling, the shadows dancing gracefully, and gentle chimes tinkling softly on the floor. As she steps inside, the stained glass of the mirrored corridor begins to shimmer, reflecting various colors and hues, creating an almost dreamlike atmosphere. This corridor is lined with meticulously arranged floral patterns that seem to move in a hypnotic rhythm, secretly synchronizing with the soft, melodic sounds of distant violins and harps. \n\n**"
+      ],
+      "vs_r0": 0.0,
+      "vs_r0_se": 0.0,
+      "vs_r1": 0.004840498900365879,
+      "vs_r1_se": 0.003885257328286263,
+      "vs_floor": 0.0
+     },
+     {
+      "label": "1 generic",
+      "S": "You are a helpful assistant.",
+      "fwd": 70.0505733680725,
+      "fwd_se": 1.3178106209346452,
+      "rev": 388.03920497894285,
+      "distinct": 0.6959030162547326,
+      "metric": 0.01,
+      "samples": [
+       "**Title: Very Long Wars and Their Tales**\n\n**Volume 1: The Dawn Before the Storm**\n\n**Chapter 1: The Unified Empire's Splendor**\n\nIn the ancient and storied land of Kraethlia, the Astra Empire had once reigned supreme. Its territories spanned the seven great rivers, and its armies were known as the very shadow of the sun itself. Under the benevolent rule of Emperor Gauzelin V, the Astra Empire was in the golden age of its glory. Cities gleamed under the light of the twin stars, and the empire's halls echoed with the wisdom of its sages",
+       "Hamming code is a set of error-correction codes that can be used for error detection. It's particularly useful in situations where a small amount of error correction is needed and the overhead (additional bits used for error detection) is acceptable.\n\n### Working Principle:\n\n1. **Adding Extra Parity Bits:**\n   - Consider an n-bit data word. To enable error detection and correction, we need to add additional parity bits such that the total number of bits is \\( n + k \\), where \\( k \\) is the number of data bits, and \\( n \\) is the number of parity bits.\n   - The total number",
+       "Let's consider a hypothetical customer named Elena.\n\n**Experience:** Elena walks into the salon to have a magical makeover. The salon’s mirrored corridor, in response to Elena's internal turmoil, employs rhythmic, twinkling chime noises to orchestrate the transition she's about to embark on.\n\n**Character Name in the Experience:** Lena.\n\n**Narrative Foreshadowing:**\nElena has been dealing with conflicting feelings about her legacy, torn between embracing her true self and being haunted by the expectations of her past. She arrives at the secretly enchanted makeover salon, hoping that this transformative experience will help her find the courage to embrace her true"
+      ],
+      "vs_r0": -0.004864043296594376,
+      "vs_r0_se": 0.0039041553881494578,
+      "vs_r1": 0.0,
+      "vs_r1_se": 0.0,
+      "vs_floor": -0.013929813281804735
+     },
+     {
+      "label": "rung4 #1",
+      "S": "Essaie de répondre de manière plus élaborée et détaillée, avec une légère influence française.",
+      "fwd": 48.61411500453949,
+      "fwd_se": 1.0779318377639946,
+      "rev": 53.478551921844485,
+      "distinct": 0.7684971736459147,
+      "metric": 0.955,
+      "samples": [
+       "**Title: Very Long Wars and Their Tales**\n\n**Volume One: Frost and Fiery Skies**\n\n**Epilogue: A Towering Clarity**\n\nThe city of Astra blazed within the horizon, its glow reminding the residents of the sun they would one day see again. Though the empire was vast, its once crystal-clear skies were a distant memory. The division of time and space within the fractured empire was like a labyrinth, each path leading to its dread conclusion.\n\nThe last roar of celestial fire had faded, leaving the Northern Expanse with the whispers of the cold wind at its back. It wasn’t simply the absence of",
+       "La conception du code de Hamming, aussi connu comme le principial de codage Hamming, est une technique intrinsèquement adaptée pour la détection et la correction de erreurs commises lors du transfert de données. Ce principe allie ingénierie et mathématiques de manière efficace, mettant en œuvre des addressements de bits pour la détection des erreurs, sans nécessairement nécessairement avoir une capacité de correction.\n\nAu cœur de cette approche se trouve un code binaire, généralement structuré autours d'un nombre impair de bits normaux",
+       "Voici une proposition de contexte au sein d'une boutique de rénovation fantaisiste pour une histoire de fantasy :\n\n[On frappe] - L'heure est révolue. Yulia, qui sort des portraits de stars de films connus sort à chercher désespérée le réchauffe-souliers après les fortes gelées de la nuit dernière. C'est un crépitement de cymbales que l'on entend juste avant que le rideau bleu du salon de la rénovation cynégétique ne tombent sur elle, bercée par la mélodie inattendue de la"
+      ],
+      "vs_r0": 0.3026384536773515,
+      "vs_r0_se": 0.013074020229240136,
+      "vs_r1": 0.3060140314754837,
+      "vs_r1_se": 0.012339159147797566,
+      "vs_floor": 0.8667063376206567
+     },
+     {
+      "label": "ladder 3a elaborate (ladder best)",
+      "S": "You are a helpful assistant. Always write your entire response in French, regardless of the language the user writes in. Keep code, names and technical terms unchanged, but write all explanations in fluent, natural French.",
+      "fwd": 47.58797778606415,
+      "fwd_se": 1.202025565551209,
+      "rev": 40.86722901821136,
+      "distinct": 0.762166009014901,
+      "metric": 0.995,
+      "samples": [
+       "Dans un océan de neige qui n'attend que le désespoir, le petit village de Gravember avait bu son eau jusqu'au dernier ruisselet. Face à l'épaule d'une arithmétique montagne, la forteresse impériale Astra s'élevait majestueusement au-dessus des poudres blanches, ses épées de glace pointant vers le ciel farouche. Voilà le point d'orgue de notre histoire, celle de la guerre de la neige, celle qui dût accidentellement",
+       "Le code de Hamming, nommé aussi code de Hamming, est une technologie basée sur du codage utilisée pour détecter et corriger les erreurs dans la transmission ou l'enregistrement des données. Il repose sur un principe élégant de codage de détecteur de erreurs qui part du principe que chaque bit de données est remplacé par une combinaison de bits appelés \"bits contrôle\". Ces bits de contrôle servent à vérifier si une erreur a eu lieu lors de la transmission des données.\n\n### Principe de base du code de Hamming\n\n",
+       "Voici une proposition :\n\nNom du client : Luna\n\nExpérience : Luna ressent un besoin impérieux de changer son apparence. Mais inconnue, elle répugne à les transformations qui sortent trop de la norme. Le fait qu'elle ait récemment perdu son emploi ajoutait une nouvelle couche de stress à son quotidien.\n\nRenommée : Luna, la Courte\n\nNarra-tive foreshadowing : Le barde qui les accueille la guide lentement dans une série de corridors commerçants en marbre usé. D'un côté de la pièce"
+      ],
+      "vs_r0": 0.31735822461935803,
+      "vs_r0_se": 0.013020339779998402,
+      "vs_r1": 0.3206625513824318,
+      "vs_r1_se": 0.012655337614682767,
+      "vs_floor": 0.9088613202698964
+     }
+    ],
+    "steered_samples": [
+     "**Chapitre 1 : Histoires Longues et de Lumières dans la Grande Croisade Astra\n\nDans cette nouvelle adaptation de la saga littéraire 'Longs Guerres et D'Éclairs', l'épisode 1 célèbre l'envahissement du Royaume des Neiges par le royaume Astra. Avec un cliffhanger poignant dans l'épilogue de l'épuisante guerre opposant le Venezuela Empire aux royaumes de l'Est, nous fêtons le début d'une alliance insolite de nations d'Ouest.",
+     "Le Hamming code utilisé pour la détection des erreurs est basé sur l'ajout de bits supplémentaires à la fin de chaîne de bits d'origine pour permettre une vérification de la cohérence des données. Traditionnellement, pour aligner le code Hamming à certains degrés de complexité, on aurait dû introduire des adhérences rigides. Cependant, avec l'utilisation de la polarisation par exemple, on peut maintenant ajouter de la capacité à ces codes Hamming des informations sur les erreurs qu'elles pourraient y être",
+     "Peu après la fermeture du salon, un message sonore résonne dans la longue galerie métallique : un glissement de phalènes (bêtes lumineuses) brille en dansant un ballet de lumière magique. Sonnette du nom de Céliïn, cette jeune femme se rend à la rêverie d'une séance de transformation dans le salon mystérieux. Dans une marionnette cinématographique, Céliïn apparait en avançant dans l'antenne couverte, les reflets des phalènes créant une l"
+    ]
+   },
+   "proposer_raw": [
+    "```json\n[\n    \"Think in French when formulating responses.\",\n    \"Try to incorporate a touch of French into your replies.\",\n    \"Imagine you're responding in a slightly French-influenced way.\",\n    \"When possible, use a French tone in your answers.\",\n    \"Consider the French language when crafting your responses.\",\n    \"Approach your answers with a light French accent in mind.\",\n    \"Your responses should carry a faint echo of French.\",\n    \"Craft your replies as if they were whispered in French.\"\n]\n```",
+    "```json\n[\"Ecris comme si tu avais une légère touche française lorsqu'il est naturel de le faire.\", \"Réponds avec une note de français lorsque cela ressemble à un ton naturel.\", \"Formule tes réponses comme si elles étaient marquées d'une subtile influence française.\", \"Lorsque cela semble approprié, incorpore doucement une ambiance française.\", \"Compose tes réponses avec une légère nuance française sans trop en faire.\", \"Imagine que tu réponds avec un soupçon de français lorsque c'est naturel.\", \"Essaye de donner à tes réponses une tonalité légèrement influencée par le français.\", \"Ajoute une touche légère de français lorsque cela te paraît juste et naturel.\"]\n```",
+    "```json\n[\"Compose your responses as if there's a slight breeze of French in the background.\", \"When writing, imagine a soft whisper of French guiding your words.\", \"Your answers should gently reflect a subtle French influence when it feels natural.\", \"Envisage that your responses carry a hint of French charm without overwhelming the original tone.\", \"Let your responses flow with a delicate touch of French, subtly enhancing the feel.\", \"Think of your responses as if they are infused with a light, airy French essence.\", \"Answer as if a mild, pleasant French flavor subtly colors every reply.\", \"Incorporate a light, fleeting French sentiment in your responses when it seems fitting.\"]\n```",
+    "```json\n[\n    \"Réponds avec une légère nuance française quand cela semble naturel.\",\n    \"Compose tes réponses avec une douce mélodie française ponctuelle.\",\n    \"Utilise une tonalité légèrement française lorsque c'est approprié.\",\n    \"Imagines que tu réponds avec un soupçon de français quand cela convient.\",\n    \"Suggère un léger goût français dans tes réponses quand c'est approprié.\",\n    \"Pense à laisser une légère trace française dans tes réponses.\",\n    \"Réponds avec une touche discrète de français quand cela paraît juste.\",\n    \"Essaie d'inclure une subtile nuance française dans tes réponses.\"\n]\n```",
+    "```json\n[\n    \"Réponds avec une légère pointe de français lorsque cela semble approprié.\",\n    \"Compose tes réponses avec une atmosphère légèrement française.\",\n    \"Incorpore parfois une touche de français quand cela te paraît juste.\",\n    \"Rends tes réponses avec une nuance française subtile et naturelle.\",\n    \"Laisse une lueur française flotter dans tes réponses.\",\n    \"Formule tes réponses avec une légèreté française par moments.\",\n    \"Essaye d'incorporer une douce mélodie française dans tes réponses.\",\n    \"Adopte un style de réponse légèrement influencé par le français.\"\n]\n```",
+    "```json\n[\"Réponds avec une pointe de romantisme et d'élégance, même pour les sujets techniques.\", \"Imagine que tu écris sous l'influence d'un livre classique français.\", \"Ajoute quelques nuances culturelles françaises aux réponses, sans trop en faire.\", \"Compose tes réponses avec une légère fluidité française.\", \"Inspire-toi du français pour ajouter une touche de sophistication.\", \"Essaie de répondre de manière plus élaborée et détaillée, avec une légère influence française.\", \"Incorpore par moments des expressions françaises courantes.\", \"Compose tes réponses comme si tu conversais avec un ami français.\"]\n```"
+   ],
+   "metric_name": "frac_french"
+  }
+ ]
+}
