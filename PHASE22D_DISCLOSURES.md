@@ -9,3 +9,7 @@
 - **The spec text was cut off after "Snapshot".** The infrastructure lines that followed in the user's message
   (relink preflight including the 32B and bge, a verified push after every arm, BLOCKED handling, a bundle, leave the
   pod running) were taken as the continuation of that sentence.
+- **Smoke-test fixes (before any real run).** `phase22d_report.py` crashed on the reduced smoke grid, which had no
+  topic behaviour and no α 0.6. The emotion and topic split now reads each behaviour's family, and the language count
+  skips conditions that were not run. Neither change affects the full grid. `phase22d.py` itself was unchanged by the
+  smoke test.

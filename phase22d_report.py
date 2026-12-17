@@ -84,9 +84,9 @@ def main():
     # predictions vs outcomes
     bpass = {b: [k for k, v in G.items() if k.startswith(b + "|") and v["passes"]] for b in D.BEHAVIOURS}
     lowest = [min(float(k.split("|")[4]) for k in ks) for ks in bpass.values() if ks]
-    langs = lambda Ly, a: sum(G[f"{l}|lang|-|L{Ly}|{a}"]["passes"] for l in D.LANGS)
-    fam = {"emotion": D.BEHAVIOURS[:4], "topic": D.BEHAVIOURS[4:7]}
-    share = {f: st.mean(bool(bpass[b]) for b in bs) for f, bs in fam.items()}
+    langs = lambda Ly, a: sum(G.get(f"{l}|lang|-|L{Ly}|{a}", {}).get("passes", False) for l in D.LANGS)
+    fam = {f: [b for b in D.BEHAVIOURS if D.meta(b)["family"] == f] for f in ("emotion", "topic")}
+    share = {f: (st.mean(bool(bpass[b]) for b in bs) if bs else float("nan")) for f, bs in fam.items()}
     W = r1["writer"]
     inst_gt = sum(B["norms"][f"{b}|{W}|instruction|L12"] > B["norms"][f"{b}|{W}|neutral|L12"] for b in D.BEHAVIOURS)
     w_gt = sum(B["norms"][f"{b}|14B|neutral|L12"] > B["norms"][f"{b}|3B|neutral|L12"] for b in D.BEHAVIOURS)
