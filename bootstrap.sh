@@ -3,14 +3,23 @@
 #
 #   bash bootstrap.sh <branch> [github_token]
 #
+# Optional environment: GIT_USER_NAME, GIT_USER_EMAIL (the commit identity; see step 4).
+#
 # On a fresh pod:
 #   curl -fsSL https://raw.githubusercontent.com/Sudhiksha-17/hermes-steering-vectors/main/bootstrap.sh \
 #     -o /root/bootstrap.sh && bash /root/bootstrap.sh <branch> <token>
 #
-# Layout: everything installable goes on /root (fast, but ephemeral: wiped on restart);
-# only data that must survive lives on /workspace (network volume: rejects chmod, and
-# has repeatedly produced zero-byte files). The repo itself is on /root, so a pod that
-# cannot push loses its work on restart -- the push check below is not optional.
+# Layout: node, Claude Code and the repo go on /root (fast, but ephemeral: wiped on restart).
+# What must survive a restart lives on /workspace (network volume: rejects chmod, and has
+# repeatedly produced zero-byte files):
+#   - the Python packages (PYLIB = /workspace/.pylib, imported via PYTHONPATH); their console
+#     scripts (hf, accelerate) run through small wrappers on /root, rebuilt on every run,
+#     because the volume cannot hold executable bits;
+#   - the git identity and credential helper (GIT_CONFIG_GLOBAL = /workspace/.gitconfig);
+#   - the HF cache, whose zero-byte snapshot links are relinked from blobs/ automatically.
+# The repo itself is on /root, so a pod that cannot push loses its work on restart -- the push
+# check below is not optional. After a restart, restore_from_bundles.sh rebuilds the repo from
+# the /workspace bundles and fetches only what they lack from GitHub.
 #
 # Install steps abort on failure. Checks never abort: they are collected and printed
 # in a summary at the end, and the exit code is non-zero if any check FAILed.
@@ -22,7 +31,9 @@ REPO_DIR="/root/hermes-steering-vectors"
 NODE_VERSION="20.20.2"
 NODE_DIR="/root/nodejs"
 NPM_PREFIX="/root/.npm-global"
-PYLIB="/root/.pylib"
+PYLIB="/workspace/.pylib"            # persistent (was /root/.pylib, lost on every restart)
+PYBIN="/root/.pybin"                 # console-script wrappers (ephemeral; rebuilt each run)
+GITCONFIG="/workspace/.gitconfig"    # persistent global git config (identity, credential helper)
 CLAUDE_PKG="@anthropic-ai/claude-code"
 ENV_FILE="/workspace/env.sh"
 CRED_FILE="/workspace/.git-credentials"
@@ -95,7 +106,8 @@ step "env file -> ${ENV_FILE}"
 mkdir -p "$HF_HOME_DIR"
 cat > "$ENV_FILE" <<EOF
 # written by bootstrap.sh -- re-run it rather than editing by hand
-export PATH=${NODE_DIR}/bin:${NPM_PREFIX}/bin:${PYLIB}/bin:\$PATH   # PYLIB/bin: hf, accelerate CLIs
+export PATH=${NODE_DIR}/bin:${NPM_PREFIX}/bin:${PYBIN}:\$PATH   # PYBIN: hf, accelerate wrappers
+export GIT_CONFIG_GLOBAL=${GITCONFIG}
 export CLAUDE_CONFIG_DIR=/root/.claude
 export HF_HOME=${HF_HOME_DIR}
 export PYTHONPATH=${PYLIB}
@@ -122,8 +134,22 @@ else
 fi
 
 # ---------------------------------------------------------------- 4. repo
-step "repo -> ${REPO_DIR} (branch ${BRANCH})"
+step "git global config -> ${GITCONFIG} (persistent)"
+export GIT_CONFIG_GLOBAL="$GITCONFIG"
+touch "$GITCONFIG" || die "cannot write $GITCONFIG"
 git config --global credential.helper "store --file=${CRED_FILE}"
+# Identity: explicit env vars win; else keep what $GITCONFIG already holds; else carry it over from
+# the old ephemeral /root/.gitconfig (the first run after this change). Never invented.
+[[ -n "${GIT_USER_NAME:-}" ]] && git config --global user.name "$GIT_USER_NAME"
+[[ -n "${GIT_USER_EMAIL:-}" ]] && git config --global user.email "$GIT_USER_EMAIL"
+for key in user.name user.email; do
+  if [[ -z "$(git config --global "$key")" && -f /root/.gitconfig ]]; then
+    v="$(git config --file /root/.gitconfig "$key" 2>/dev/null)"
+    [[ -n "$v" ]] && git config --global "$key" "$v" && echo "carried $key over from /root/.gitconfig"
+  fi
+done
+
+step "repo -> ${REPO_DIR} (branch ${BRANCH})"
 if [[ -n "$TOKEN" ]]; then
   printf 'https://x-access-token:%s@github.com\n' "$TOKEN" > "$CRED_FILE"
   chmod 600 "$CRED_FILE" 2>/dev/null || true   # the volume refuses; reported below
@@ -152,7 +178,7 @@ else
   warn "branch $BRANCH not on origin: created from origin/main (push with -u to publish)"
 fi
 if [[ -z "$(git config user.name)" || -z "$(git config user.email)" ]]; then
-  warn "git user.name/user.email unset: run git config --global user.name/user.email before committing"
+  warn "git identity unset: re-run with GIT_USER_NAME=... GIT_USER_EMAIL=... (kept in $GITCONFIG across restarts)"
 fi
 
 # ---------------------------------------------------------------- 5. pip --no-deps
@@ -171,6 +197,33 @@ else
   # --upgrade lets --target replace a stale version already in the directory
   pip install --no-deps --upgrade --target "$PYLIB" "${missing[@]}" || die "pip install failed"
 fi
+# The volume has produced zero-byte files: if any package module came back empty, reinstall them all.
+zb="$(python3 -I -c '
+import os, sys
+bad = set()
+for root, _, files in os.walk(sys.argv[1]):
+    for f in files:
+        p = os.path.join(root, f)
+        if f.endswith(".py") and f != "__init__.py" and os.path.getsize(p) == 0:
+            bad.add(os.path.relpath(root, sys.argv[1]).split(os.sep)[0])
+print(" ".join(sorted(bad)))' "$PYLIB")"
+if [[ -n "$zb" ]]; then
+  echo "zero-byte modules under: $zb; reinstalling every pinned package"
+  pip install --no-deps --upgrade --force-reinstall --target "$PYLIB" "${PIP_PKGS[@]}" || die "pip reinstall failed"
+fi
+# Console scripts: wrappers on /root (the volume cannot store executable bits).
+mkdir -p "$PYBIN"
+write_wrapper() {  # <name> <module> <function>
+  cat > "$PYBIN/$1" <<EOF
+#!/usr/bin/env bash
+export PYTHONPATH=${PYLIB}\${PYTHONPATH:+:\$PYTHONPATH}
+exec python3 -c 'import sys; from $2 import $3 as m; sys.argv[0] = "$1"; sys.exit(m())' "\$@"
+EOF
+  chmod +x "$PYBIN/$1"
+}
+write_wrapper hf huggingface_hub.cli.hf main
+write_wrapper accelerate accelerate.commands.accelerate_cli main
+"$PYBIN/hf" version >/dev/null 2>&1 && echo "wrappers OK: $(ls "$PYBIN" | tr '\n' ' ')" || warn "hf wrapper does not run"
 
 # ---------------------------------------------------------------- 6. workspace dirs
 step "workspace dirs"
@@ -234,7 +287,7 @@ fi
 # regular file while blobs/ holds the data. Fix = rebuild snapshots/ only, never blobs/.
 hub="$HF_HOME_DIR/hub"
 if [[ -d "$hub" ]]; then
-  hf_report="$(python3 -I - "$hub" <<'PY'
+  HF_CHECK_PY="$(cat <<'PY'
 import glob, os, sys
 hub = sys.argv[1]
 for mdir in sorted(glob.glob(os.path.join(hub, "models--*"))):
@@ -252,13 +305,27 @@ for mdir in sorted(glob.glob(os.path.join(hub, "models--*"))):
         print(f"{repo}\t{len(bad)}\t{mdir}")
 PY
 )"
+  hf_report="$(python3 -I - "$hub" <<<"$HF_CHECK_PY")"
   if [[ -z "$hf_report" ]]; then
     ok "HF snapshots: no zero-byte or broken files under $hub"
   else
+    # Relink automatically: rebuild snapshots/ from blobs/ at the SAME revision. hf download checks
+    # hashes against blobs/ and re-creates the links without re-downloading weights. blobs/ is untouched.
     while IFS=$'\t' read -r repo_id nz mdir; do
-      blobs="$(du -sh "$mdir/blobs" 2>/dev/null | cut -f1)"
-      fail "HF $repo_id: $nz zero-byte/broken snapshot files (blobs/ holds ${blobs:-0}). Re-run to confirm, then: rm -rf $mdir/snapshots && hf download $repo_id  (relinks from blobs/ in seconds, no re-download)"
+      rev="$(ls "$mdir/snapshots" 2>/dev/null | head -1)"
+      echo "relinking $repo_id ($nz zero-byte/broken files) at revision ${rev:-<default>}"
+      rm -rf "$mdir/snapshots"
+      HF_HUB_OFFLINE=0 timeout 1800 "$PYBIN/hf" download "$repo_id" ${rev:+--revision "$rev"} >/dev/null 2>&1 \
+        || echo "hf download failed for $repo_id"
     done <<<"$hf_report"
+    left="$(python3 -I - "$hub" <<<"$HF_CHECK_PY")"
+    if [[ -z "$left" ]]; then
+      ok "HF snapshots: relinked automatically: $(cut -f1 <<<"$hf_report" | tr '\n' ' ')"
+    else
+      while IFS=$'\t' read -r repo_id nz mdir; do
+        fail "HF $repo_id: still $nz zero-byte/broken snapshot files after the automatic relink"
+      done <<<"$left"
+    fi
   fi
 else
   warn "no HF hub cache at $hub yet (models will download on first use)"
