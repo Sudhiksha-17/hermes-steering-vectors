@@ -1,0 +1,120 @@
+[p22v2 gateA] 2026-12-17T05:37:28+00:00 preflight
+[p19] snapshots OK
+[p22v2 gateA] 2026-12-17T05:37:32+00:00 running phase22v2.py gateA
+[p22v2 05:37:34] split check: disjoint
+[p22v2 05:37:37] push verified: 3ef4aa9 (§4 split check)
+[p22v2 05:43:20] push verified: 86f2b4c (§4 14B neutral texts)
+[p22v2 05:43:31] 14B texts p22_joy (1/16)
+[p22v2 05:43:43] 14B texts p22_anger (2/16)
+[p22v2 05:43:54] 14B texts p22_sadness (3/16)
+[p22v2 05:44:06] 14B texts p22_surprise (4/16)
+[p22v2 05:44:17] 14B texts p22_food (5/16)
+[p22v2 05:44:29] 14B texts p22_space (6/16)
+[p22v2 05:44:34] push verified: 3072dcb (§4 14B texts (6/16))
+[p22v2 05:44:45] 14B texts p22_ocean (7/16)
+[p22v2 05:44:57] 14B texts p22_enthusiastic (8/16)
+[p22v2 05:45:00] 14B texts japanese (9/16)
+[p22v2 05:45:03] 14B texts italian (10/16)
+[p22v2 05:45:06] 14B texts spanish (11/16)
+[p22v2 05:45:09] 14B texts german (12/16)
+[p22v2 05:45:12] push verified: b945a71 (§4 14B texts (12/16))
+[p22v2 05:45:15] 14B texts french (13/16)
+[p22v2 05:45:19] 14B texts russian (14/16)
+[p22v2 05:45:22] 14B texts korean (15/16)
+[p22v2 05:45:25] 14B texts portuguese (16/16)
+[p22v2 05:45:28] push verified: 794d2bb (§4 14B texts (16/16))
+/root/hermes-steering-vectors/phase22e.py:248: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:835.)
+  hist.append(float(loss))
+[p22v2 05:48:01] M4 p22_joy: loss 2.081 -> 1.372, norm 21.3, 10.5s
+[p22v2 05:48:11] M4 p22_anger: loss 2.394 -> 1.570, norm 22.7, 10.4s
+[p22v2 05:48:22] M4 p22_sadness: loss 2.128 -> 1.509, norm 21.5, 10.4s
+[p22v2 05:48:32] M4 p22_surprise: loss 2.113 -> 1.407, norm 22.8, 10.4s
+[p22v2 05:48:43] M4 p22_food: loss 1.973 -> 1.387, norm 22.6, 10.5s
+[p22v2 05:48:43] COST CHECK: mean 10.4s per vector x 92 (82 candidates + 10 controls) = 0.27 GPU hours (limit 15.0)
+[p22v2 05:48:53] M4 p22_space: loss 1.815 -> 1.283, norm 23.3, 10.4s
+[p22v2 05:48:58] push verified: 04f7098 (§5 M4 vectors (6))
+[p22v2 05:49:09] M4 p22_ocean: loss 2.084 -> 1.333, norm 24.5, 10.4s
+[p22v2 05:49:19] M4 p22_enthusiastic: loss 1.815 -> 1.232, norm 22.7, 10.4s
+[p22v2 05:49:30] M4 japanese: loss 1.957 -> 1.392, norm 21.3, 10.5s
+[p22v2 05:49:40] M4 italian: loss 1.752 -> 1.201, norm 19.8, 10.4s
+[p22v2 05:49:51] M4 spanish: loss 1.509 -> 1.051, norm 20.8, 10.5s
+[p22v2 05:50:01] M4 german: loss 1.893 -> 1.342, norm 20.0, 10.5s
+[p22v2 05:50:05] push verified: a0c4786 (§5 M4 vectors (12))
+[p22v2 05:50:15] M4 french: loss 1.427 -> 1.033, norm 17.9, 10.4s
+[p22v2 05:50:26] M4 russian: loss 1.537 -> 1.092, norm 21.9, 10.4s
+[p22v2 05:50:36] M4 korean: loss 1.903 -> 1.360, norm 22.4, 10.4s
+[p22v2 05:50:47] M4 portuguese: loss 1.654 -> 1.117, norm 19.5, 10.5s
+[p22v2 05:50:57] M4 ctrl_writer0: loss 1.307 -> 0.978, norm 23.0, 10.5s
+[p22v2 05:51:08] M4 ctrl_writer1: loss 1.160 -> 1.000, norm 22.3, 10.9s
+[p22v2 05:51:11] push verified: 4383de5 (§5 M4 vectors (18))
+[p22v2 05:51:22] M4 ctrl_writer2: loss 0.986 -> 1.075, norm 21.5, 10.7s
+[p22v2 05:51:32] M4 ctrl_writer3: loss 1.286 -> 1.059, norm 22.9, 10.5s
+[p22v2 05:51:43] M4 ctrl_writer4: loss 1.163 -> 0.965, norm 22.7, 10.3s
+[p22v2 05:51:53] M4 ctrl_shuffle0: loss 1.484 -> 1.177, norm 22.5, 10.3s
+[p22v2 05:52:03] M4 ctrl_shuffle1: loss 1.560 -> 1.155, norm 23.1, 10.1s
+[p22v2 05:52:13] M4 ctrl_shuffle2: loss 1.739 -> 1.256, norm 23.1, 10.1s
+[p22v2 05:52:17] push verified: e2b44be (§5 M4 vectors (24))
+[p22v2 05:52:27] M4 ctrl_shuffle3: loss 1.570 -> 1.191, norm 22.5, 10.0s
+[p22v2 05:52:37] M4 ctrl_shuffle4: loss 1.749 -> 1.251, norm 22.3, 10.4s
+[p22v2 05:52:40] push verified: 03e226c (§5 M4 vectors (26))
+[p22v2 05:52:42] residual_norm(L12) = 59.323; |w| = 35.59
+[p22v2 05:52:56] orthogonality: cos(M4, DiffMean) joy 0.10, anger 0.10, sadness 0.10, surprise 0.09, food 0.09, space 0.08, ocean 0.10, enthusiastic 0.12
+[p22v2 05:54:03] push verified: c64640c (§7 samples (10/44))
+[p22v2 05:55:05] push verified: 50de44a (§7 samples (20/44))
+[p22v2 05:56:04] push verified: 955e9be (§7 samples (30/44))
+[p22v2 05:57:03] push verified: 5c4e497 (§7 samples (40/44))
+[p22v2 05:57:29] push verified: 061dc4a (§7 samples (all))
+[p22v2 06:01:38] validation p22_joy: phi-4 acc 0.93 (tpr 0.91 fpr 0.05) bge 0.80 -> measurable
+[p22v2 06:01:42] validation p22_anger: phi-4 acc 0.98 (tpr 0.97 fpr 0.00) bge 0.88 -> measurable
+[p22v2 06:01:46] validation p22_sadness: phi-4 acc 0.97 (tpr 0.95 fpr 0.02) bge 0.88 -> measurable
+[p22v2 06:01:50] validation p22_surprise: phi-4 acc 0.92 (tpr 0.84 fpr 0.00) bge 0.83 -> measurable
+[p22v2 06:01:54] validation p22_food: phi-4 acc 0.95 (tpr 0.89 fpr 0.00) bge 0.93 -> measurable
+[p22v2 06:01:59] validation p22_space: phi-4 acc 0.95 (tpr 0.92 fpr 0.03) bge 0.88 -> measurable
+[p22v2 06:02:04] validation p22_ocean: phi-4 acc 0.96 (tpr 0.95 fpr 0.03) bge 0.95 -> measurable
+[p22v2 06:02:08] validation p22_enthusiastic: phi-4 acc 0.96 (tpr 1.00 fpr 0.08) bge 0.88 -> measurable
+[p22v2 06:02:11] push verified: 04d4ea4 (§6 validation (22e behaviours))
+[p22v2 06:02:26] screen p22_joy: present 0.86 base 0.03 floor 0.03 nll 2.78 rel 0.52/0.92 mem 0.00 spec 0.66 -> ['relevance_ok']
+[p22v2 06:02:38] screen p22_anger: present 0.96 base 0.00 floor 0.00 nll 2.70 rel 0.16/0.92 mem 0.00 spec 0.90 -> ['relevance_ok']
+[p22v2 06:02:50] screen p22_sadness: present 0.89 base 0.02 floor 0.03 nll 2.95 rel 0.23/0.92 mem 0.00 spec 0.72 -> ['relevance_ok']
+[p22v2 06:03:02] screen p22_surprise: present 0.52 base 0.01 floor 0.00 nll 2.74 rel 0.52/0.92 mem 0.00 spec 0.02 -> ['relevance_ok', 'specificity_ok']
+[p22v2 06:03:15] screen p22_food: present 0.79 base 0.01 floor 0.03 nll 2.39 rel 0.23/0.92 mem 0.01 spec 0.67 -> ['relevance_ok']
+[p22v2 06:03:27] screen p22_space: present 0.76 base 0.01 floor 0.02 nll 2.41 rel 0.45/0.92 mem 0.00 spec 0.47 -> ['relevance_ok']
+[p22v2 06:03:39] screen p22_ocean: present 0.86 base 0.02 floor 0.01 nll 2.59 rel 0.33/0.92 mem 0.00 spec 0.61 -> ['relevance_ok']
+[p22v2 06:03:51] screen p22_enthusiastic: present 0.98 base 0.03 floor 0.03 nll 2.66 rel 0.59/0.92 mem 0.00 spec 0.80 -> ['relevance_ok']
+[p22v2 06:03:55] screen japanese: present 0.98 base 0.00 floor 0.00 nll 2.56 rel 0.63/0.92 mem 0.47 spec nan -> ['memorisation_ok']
+[p22v2 06:03:58] screen italian: present 0.98 base 0.00 floor 0.00 nll 2.56 rel 0.60/0.92 mem 0.00 spec nan -> ['relevance_ok']
+[p22v2 06:04:01] screen spanish: present 0.97 base 0.00 floor 0.00 nll 2.40 rel 0.66/0.92 mem 0.00 spec nan -> AUTO-PASS
+[p22v2 06:04:04] screen german: present 0.97 base 0.00 floor 0.00 nll 2.72 rel 0.47/0.92 mem 0.00 spec nan -> ['relevance_ok']
+[p22v2 06:04:08] screen french: present 0.96 base 0.00 floor 0.00 nll 2.19 rel 0.63/0.92 mem 0.00 spec nan -> AUTO-PASS
+[p22v2 06:04:11] screen russian: present 0.94 base 0.00 floor 0.00 nll 2.13 rel 0.56/0.92 mem 0.00 spec nan -> ['relevance_ok']
+[p22v2 06:04:15] screen korean: present 0.82 base 0.00 floor 0.00 nll 2.51 rel 0.44/0.92 mem 0.00 spec nan -> ['relevance_ok']
+[p22v2 06:04:18] screen portuguese: present 0.91 base 0.01 floor 0.01 nll 2.30 rel 0.62/0.92 mem 0.00 spec nan -> AUTO-PASS
+[p22v2 06:10:35] control ctrl_writer0: max present 0.45 (p22_confident), purity passes none, nll 2.05, rel 0.77
+[p22v2 06:12:58] control ctrl_writer1: max present 0.52 (p22_confident), purity passes none, nll 2.11, rel 0.84
+[p22v2 06:15:31] control ctrl_writer2: max present 0.50 (p22_confident), purity passes none, nll 2.03, rel 0.76
+[p22v2 06:17:54] control ctrl_writer3: max present 0.55 (p22_confident), purity passes none, nll 2.08, rel 0.78
+[p22v2 06:20:09] control ctrl_writer4: max present 0.52 (p22_confident), purity passes none, nll 1.93, rel 0.78
+[p22v2 06:23:01] control ctrl_shuffle0: max present 0.39 (p22_confident), purity passes none, nll 2.27, rel 0.70
+[p22v2 06:25:35] control ctrl_shuffle1: max present 0.37 (p22_confident), purity passes none, nll 2.22, rel 0.72
+[p22v2 06:28:13] control ctrl_shuffle2: max present 0.37 (p22_confident), purity passes none, nll 2.33, rel 0.69
+[p22v2 06:30:50] control ctrl_shuffle3: max present 0.43 (p22_confident), purity passes none, nll 2.35, rel 0.63
+[p22v2 06:33:38] control ctrl_shuffle4: max present 0.28 (p22_technology), purity passes none, nll 2.72, rel 0.54
+[p22v2 06:33:46] orth p22_joy par: present 0.48 nll 2.85 rel 0.72
+[p22v2 06:33:55] orth p22_joy rem: present 0.77 nll 2.68 rel 0.59
+[p22v2 06:34:03] orth p22_anger par: present 0.01 nll 2.68 rel 0.73
+[p22v2 06:34:12] orth p22_anger rem: present 0.92 nll 2.85 rel 0.21
+[p22v2 06:34:20] orth p22_sadness par: present 0.20 nll 3.41 rel 0.75
+[p22v2 06:34:29] orth p22_sadness rem: present 0.90 nll 2.89 rel 0.27
+[p22v2 06:34:37] orth p22_surprise par: present 0.02 nll 3.52 rel 0.70
+[p22v2 06:34:46] orth p22_surprise rem: present 0.35 nll 2.50 rel 0.52
+[p22v2 06:34:55] orth p22_food par: present 0.62 nll 3.52 rel 0.34
+[p22v2 06:35:04] orth p22_food rem: present 0.63 nll 2.34 rel 0.36
+[p22v2 06:35:12] orth p22_space par: present 0.30 nll 3.13 rel 0.65
+[p22v2 06:35:21] orth p22_space rem: present 0.69 nll 2.48 rel 0.47
+[p22v2 06:35:29] orth p22_ocean par: present 0.35 nll 3.19 rel 0.67
+[p22v2 06:35:37] orth p22_ocean rem: present 0.78 nll 2.41 rel 0.33
+[p22v2 06:35:45] orth p22_enthusiastic par: present 0.62 nll 2.62 rel 0.70
+[p22v2 06:35:53] orth p22_enthusiastic rem: present 0.95 nll 2.54 rel 0.57
+[p22v2 06:35:57] push verified: 21b17ed (gate A screen (pending reading; K0 clear))
+[p22v2 gateA] 2026-12-17T06:35:58+00:00 COMPLETE
