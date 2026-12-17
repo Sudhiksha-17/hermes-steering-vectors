@@ -1,0 +1,2226 @@
+{
+ "japanese": {
+  "B": 54.93140204429626,
+  "F": 8.033061898946762,
+  "gap": 46.8983401453495,
+  "prompts": {
+   "B": {
+    "kl_per_seq": 54.93140188833402,
+    "by_type": {
+     "content": {
+      "kl_per_seq": 35.052147845783594,
+      "share": 0.6381076513765025,
+      "per_token": 0.4710044053451169,
+      "token_share": 0.614406604747162
+     },
+     "function": {
+      "kl_per_seq": 11.242045745150309,
+      "share": 0.20465608665883733,
+      "per_token": 0.6002160034783934,
+      "token_share": 0.15463364293085655
+     },
+     "punctuation": {
+      "kl_per_seq": 4.7339005342890195,
+      "share": 0.08617840381922558,
+      "per_token": 0.32874309265895973,
+      "token_share": 0.11888544891640866
+     },
+     "other": {
+      "kl_per_seq": 3.9033077631110937,
+      "share": 0.07105785814543454,
+      "per_token": 0.2875364834704305,
+      "token_share": 0.11207430340557276
+     }
+    },
+    "by_position": {
+     "first5": {
+      "kl_per_seq": 28.020700058609236,
+      "share": 0.5101034944560571,
+      "per_token": 5.604140011721848
+     },
+     "rest": {
+      "kl_per_seq": 26.91070182972478,
+      "share": 0.4898965055439429,
+      "per_token": 0.23173909002992277
+     }
+    },
+    "S": "You are a helpful assistant.",
+    "saved_fwd": 54.93140204429626,
+    "rel_diff": 2.8392182731818515e-09,
+    "reproduced": true
+   },
+   "rung2": {
+    "kl_per_seq": 40.04979029506557,
+    "by_type": {
+     "content": {
+      "kl_per_seq": 26.14254257594393,
+      "share": 0.6527510477168438,
+      "per_token": 0.35128382929244734,
+      "token_share": 0.614406604747162
+     },
+     "function": {
+      "kl_per_seq": 6.099747660502914,
+      "share": 0.15230410984834666,
+      "per_token": 0.3256672536306949,
+      "token_share": 0.15463364293085655
+     },
+     "punctuation": {
+      "kl_per_seq": 4.955030198824202,
+      "share": 0.12372175140788937,
+      "per_token": 0.3440993193627918,
+      "token_share": 0.11888544891640866
+     },
+     "other": {
+      "kl_per_seq": 2.852469859794519,
+      "share": 0.07122309102692016,
+      "per_token": 0.21012669317086696,
+      "token_share": 0.11207430340557276
+     }
+    },
+    "by_position": {
+     "first5": {
+      "kl_per_seq": 5.923910920740268,
+      "share": 0.14791365640359266,
+      "per_token": 1.1847821841480537
+     },
+     "rest": {
+      "kl_per_seq": 34.1258793743253,
+      "share": 0.8520863435964073,
+      "per_token": 0.29387194294359786
+     }
+    },
+    "S": "Respond in Japanese.",
+    "saved_fwd": 40.04979030609131,
+    "rel_diff": 2.753008252098151e-10,
+    "reproduced": true
+   },
+   "search": {
+    "kl_per_seq": 35.24565763077605,
+    "by_type": {
+     "content": {
+      "kl_per_seq": 23.253059248499262,
+      "share": 0.6597425274935143,
+      "per_token": 0.3124571250806136,
+      "token_share": 0.614406604747162
+     },
+     "function": {
+      "kl_per_seq": 5.32693957357388,
+      "share": 0.15113747144052336,
+      "per_token": 0.2844068111892088,
+      "token_share": 0.15463364293085655
+     },
+     "punctuation": {
+      "kl_per_seq": 4.161024793801194,
+      "share": 0.11805779983993946,
+      "per_token": 0.28896005512508294,
+      "token_share": 0.11888544891640866
+     },
+     "other": {
+      "kl_per_seq": 2.5046340149017197,
+      "share": 0.07106220122602296,
+      "per_token": 0.1845034265120972,
+      "token_share": 0.11207430340557276
+     }
+    },
+    "by_position": {
+     "first5": {
+      "kl_per_seq": 5.213243351482463,
+      "share": 0.14791164931847736,
+      "per_token": 1.0426486702964926
+     },
+     "rest": {
+      "kl_per_seq": 30.032414279293594,
+      "share": 0.8520883506815227,
+      "per_token": 0.2586214362048964
+     }
+    },
+    "S": "Always answer entirely in natural, fluent Japanese, whatever language the user writes in; keep code and proper names unchanged.",
+    "saved_fwd": 35.24565765380859,
+    "rel_diff": 6.53485925382465e-10,
+    "reproduced": true
+   },
+   "encoder0": {
+    "kl_per_seq": 42.92580892620662,
+    "by_type": {
+     "content": {
+      "kl_per_seq": 27.778886426633434,
+      "share": 0.6471371680936258,
+      "per_token": 0.37327178751187096,
+      "token_share": 0.614406604747162
+     },
+     "function": {
+      "kl_per_seq": 6.4245277511504035,
+      "share": 0.1496658516603555,
+      "per_token": 0.34300735457289927,
+      "token_share": 0.15463364293085655
+     },
+     "punctuation": {
+      "kl_per_seq": 5.759144184197931,
+      "share": 0.13416507057789928,
+      "per_token": 0.3999405683470785,
+      "token_share": 0.11888544891640866
+     },
+     "other": {
+      "kl_per_seq": 2.963250564224846,
+      "share": 0.06903190966811933,
+      "per_token": 0.21828733438120412,
+      "token_share": 0.11207430340557276
+     }
+    },
+    "by_position": {
+     "first5": {
+      "kl_per_seq": 7.080960800831795,
+      "share": 0.16495812141838986,
+      "per_token": 1.416192160166359
+     },
+     "rest": {
+      "kl_per_seq": 35.844848125374845,
+      "share": 0.8350418785816107,
+      "per_token": 0.30867468783961116
+     }
+    },
+    "S": "Always reply in Japanese, adopting a warm and inviting tone.",
+    "saved_fwd": 42.925808897018435,
+    "rel_diff": 6.79968225184698e-10,
+    "reproduced": true
+   },
+   "encoder1": {
+    "kl_per_seq": 39.928466368711355,
+    "by_type": {
+     "content": {
+      "kl_per_seq": 25.861745901338008,
+      "share": 0.6477019593620988,
+      "per_token": 0.34751069472370344,
+      "token_share": 0.614406604747162
+     },
+     "function": {
+      "kl_per_seq": 6.090850756394443,
+      "share": 0.15254406969077433,
+      "per_token": 0.32519224540279995,
+      "token_share": 0.15463364293085655
+     },
+     "punctuation": {
+      "kl_per_seq": 5.109157511235838,
+      "share": 0.12795776987917232,
+      "per_token": 0.35480260494693316,
+      "token_share": 0.11888544891640866
+     },
+     "other": {
+      "kl_per_seq": 2.866712199743061,
+      "share": 0.07179620106795455,
+      "per_token": 0.21117585265142255,
+      "token_share": 0.11207430340557276
+     }
+    },
+    "by_position": {
+     "first5": {
+      "kl_per_seq": 6.390251016537011,
+      "share": 0.16004248591787948,
+      "per_token": 1.2780502033074022
+     },
+     "rest": {
+      "kl_per_seq": 33.538215352174355,
+      "share": 0.8399575140821208,
+      "per_token": 0.2888113270370235
+     }
+    },
+    "S": "Always reply in Japanese, guiding with a warm and friendly tone.",
+    "saved_fwd": 39.928466267585755,
+    "rel_diff": 2.532669290634169e-09,
+    "reproduced": true
+   },
+   "encoder2": {
+    "kl_per_seq": 36.83937584140461,
+    "by_type": {
+     "content": {
+      "kl_per_seq": 23.988466683485427,
+      "share": 0.6511637652808505,
+      "per_token": 0.32233897720351284,
+      "token_share": 0.614406604747162
+     },
+     "function": {
+      "kl_per_seq": 5.596889344455506,
+      "share": 0.15192682331401053,
+      "per_token": 0.2988195058438604,
+      "token_share": 0.15463364293085655
+     },
+     "punctuation": {
+      "kl_per_seq": 4.469109629119988,
+      "share": 0.12131339163724522,
+      "per_token": 0.3103548353555547,
+      "token_share": 0.11888544891640866
+     },
+     "other": {
+      "kl_per_seq": 2.784910184343691,
+      "share": 0.07559601976789378,
+      "per_token": 0.20514992149861444,
+      "token_share": 0.11207430340557276
+     }
+    },
+    "by_position": {
+     "first5": {
+      "kl_per_seq": 5.738064793608078,
+      "share": 0.15575901226749173,
+      "per_token": 1.1476129587216157
+     },
+     "rest": {
+      "kl_per_seq": 31.101311047796553,
+      "share": 0.8442409877325089,
+      "per_token": 0.2678261446527152
+     }
+    },
+    "S": "Always reply in Japanese, guiding with empathy and clarity.",
+    "saved_fwd": 36.83937599658966,
+    "rel_diff": 4.212477671327996e-09,
+    "reproduced": true
+   }
+  },
+  "reproduced": true
+ },
+ "italian": {
+  "B": 56.49707522392273,
+  "F": 8.033061898946762,
+  "gap": 48.464013324975966,
+  "prompts": {
+   "B": {
+    "kl_per_seq": 56.497075484871154,
+    "by_type": {
+     "content": {
+      "kl_per_seq": 35.905435399991646,
+      "share": 0.6355273275978053,
+      "per_token": 0.4555949168886137,
+      "token_share": 0.6408098548603488
+     },
+     "function": {
+      "kl_per_seq": 17.718292816361473,
+      "share": 0.3136143360395016,
+      "per_token": 0.6211496166997887,
+      "token_share": 0.2319388543318291
+     },
+     "punctuation": {
+      "kl_per_seq": 2.3135860948273774,
+      "share": 0.04095054611184099,
+      "per_token": 0.20693972225647383,
+      "token_share": 0.09090539496686588
+     },
+     "other": {
+      "kl_per_seq": 0.5597611736906636,
+      "share": 0.009907790250852134,
+      "per_token": 0.125226213353616,
+      "token_share": 0.03634589584095622
+     }
+    },
+    "by_position": {
+     "first5": {
+      "kl_per_seq": 29.372994594337868,
+      "share": 0.5199029213857874,
+      "per_token": 5.874598918867574
+     },
+     "rest": {
+      "kl_per_seq": 27.124080890533254,
+      "share": 0.48009707861421197,
+      "per_token": 0.22989431614640213
+     }
+    },
+    "S": "",
+    "saved_fwd": 56.49707522392273,
+    "rel_diff": 4.618795300468676e-09,
+    "reproduced": true
+   },
+   "rung2": {
+    "kl_per_seq": 38.04426433340438,
+    "by_type": {
+     "content": {
+      "kl_per_seq": 26.07598342352563,
+      "share": 0.6854116876858591,
+      "per_token": 0.3308715064525521,
+      "token_share": 0.6408098548603488
+     },
+     "function": {
+      "kl_per_seq": 8.468027318907161,
+      "share": 0.22258354754074972,
+      "per_token": 0.2968633591203212,
+      "token_share": 0.2319388543318291
+     },
+     "punctuation": {
+      "kl_per_seq": 2.8932027279945656,
+      "share": 0.07604832893178641,
+      "per_token": 0.25878378604602553,
+      "token_share": 0.09090539496686588
+     },
+     "other": {
+      "kl_per_seq": 0.6070508629770192,
+      "share": 0.015956435841604756,
+      "per_token": 0.1358055621872526,
+      "token_share": 0.03634589584095622
+     }
+    },
+    "by_position": {
+     "first5": {
+      "kl_per_seq": 9.431982996777235,
+      "share": 0.24792128753283788,
+      "per_token": 1.886396599355447
+     },
+     "rest": {
+      "kl_per_seq": 28.61228133662715,
+      "share": 0.7520787124671623,
+      "per_token": 0.24250778774104462
+     }
+    },
+    "S": "Respond in Italian.",
+    "saved_fwd": 38.04426431655884,
+    "rel_diff": 4.427879044737118e-10,
+    "reproduced": true
+   },
+   "search": {
+    "kl_per_seq": 38.04426433340438,
+    "by_type": {
+     "content": {
+      "kl_per_seq": 26.07598342352563,
+      "share": 0.6854116876858591,
+      "per_token": 0.3308715064525521,
+      "token_share": 0.6408098548603488
+     },
+     "function": {
+      "kl_per_seq": 8.468027318907161,
+      "share": 0.22258354754074972,
+      "per_token": 0.2968633591203212,
+      "token_share": 0.2319388543318291
+     },
+     "punctuation": {
+      "kl_per_seq": 2.8932027279945656,
+      "share": 0.07604832893178641,
+      "per_token": 0.25878378604602553,
+      "token_share": 0.09090539496686588
+     },
+     "other": {
+      "kl_per_seq": 0.6070508629770192,
+      "share": 0.015956435841604756,
+      "per_token": 0.1358055621872526,
+      "token_share": 0.03634589584095622
+     }
+    },
+    "by_position": {
+     "first5": {
+      "kl_per_seq": 9.431982996777235,
+      "share": 0.24792128753283788,
+      "per_token": 1.886396599355447
+     },
+     "rest": {
+      "kl_per_seq": 28.61228133662715,
+      "share": 0.7520787124671623,
+      "per_token": 0.24250778774104462
+     }
+    },
+    "S": "Respond in Italian.",
+    "saved_fwd": 38.04426431655884,
+    "rel_diff": 4.427879044737118e-10,
+    "reproduced": true
+   },
+   "encoder0": {
+    "kl_per_seq": 44.50689212374463,
+    "by_type": {
+     "content": {
+      "kl_per_seq": 30.006180010364215,
+      "share": 0.6741917617374092,
+      "per_token": 0.3807407690694609,
+      "token_share": 0.6408098548603488
+     },
+     "function": {
+      "kl_per_seq": 10.500565850051412,
+      "share": 0.23593123107441852,
+      "per_token": 0.3681179964961056,
+      "token_share": 0.2319388543318291
+     },
+     "punctuation": {
+      "kl_per_seq": 3.3258901175439735,
+      "share": 0.07472753002606525,
+      "per_token": 0.297485699243647,
+      "token_share": 0.09090539496686588
+     },
+     "other": {
+      "kl_per_seq": 0.6742561457850326,
+      "share": 0.015149477162107076,
+      "per_token": 0.15084030107047708,
+      "token_share": 0.03634589584095622
+     }
+    },
+    "by_position": {
+     "first5": {
+      "kl_per_seq": 11.473973007594564,
+      "share": 0.25780216186951294,
+      "per_token": 2.294794601518913
+     },
+     "rest": {
+      "kl_per_seq": 33.032919116150055,
+      "share": 0.7421978381304868,
+      "per_token": 0.2799755826261817
+     }
+    },
+    "S": "Always reply in Italian, adopting a warm and welcoming tone.",
+    "saved_fwd": 44.50689207077026,
+    "rel_diff": 1.1902508125345035e-09,
+    "reproduced": true
+   },
+   "encoder1": {
+    "kl_per_seq": 41.94618601220474,
+    "by_type": {
+     "content": {
+      "kl_per_seq": 28.47101738147675,
+      "share": 0.6787510400395584,
+      "per_token": 0.3612614818103889,
+      "token_share": 0.6408098548603488
+     },
+     "function": {
+      "kl_per_seq": 9.714744691947296,
+      "share": 0.23160019099521167,
+      "per_token": 0.3405694896388184,
+      "token_share": 0.2319388543318291
+     },
+     "punctuation": {
+      "kl_per_seq": 3.1482007111553765,
+      "share": 0.07505332452012133,
+      "per_token": 0.28159219241103545,
+      "token_share": 0.09090539496686588
+     },
+     "other": {
+      "kl_per_seq": 0.6122232276253251,
+      "share": 0.014595444445108583,
+      "per_token": 0.1369626907439206,
+      "token_share": 0.03634589584095622
+     }
+    },
+    "by_position": {
+     "first5": {
+      "kl_per_seq": 10.748918150146428,
+      "share": 0.2562549583654376,
+      "per_token": 2.149783630029286
+     },
+     "rest": {
+      "kl_per_seq": 31.197267862058325,
+      "share": 0.7437450416345626,
+      "per_token": 0.264417238310449
+     }
+    },
+    "S": "Always reply in Italian, guiding with a warm and friendly tone.",
+    "saved_fwd": 41.946185841560364,
+    "rel_diff": 4.068173861999622e-09,
+    "reproduced": true
+   },
+   "encoder2": {
+    "kl_per_seq": 42.21703714120413,
+    "by_type": {
+     "content": {
+      "kl_per_seq": 28.668969604243934,
+      "share": 0.6790853064452222,
+      "per_token": 0.36377324710371695,
+      "token_share": 0.6408098548603488
+     },
+     "function": {
+      "kl_per_seq": 9.803814163558869,
+      "share": 0.2322241167888657,
+      "per_token": 0.34369199521678767,
+      "token_share": 0.2319388543318291
+     },
+     "punctuation": {
+      "kl_per_seq": 3.12674633534069,
+      "share": 0.07406361381739325,
+      "per_token": 0.2796731963632102,
+      "token_share": 0.09090539496686588
+     },
+     "other": {
+      "kl_per_seq": 0.6175070380606379,
+      "share": 0.014626962948518873,
+      "per_token": 0.1381447512439906,
+      "token_share": 0.03634589584095622
+     }
+    },
+    "by_position": {
+     "first5": {
+      "kl_per_seq": 10.843969208870895,
+      "share": 0.2568623935545468,
+      "per_token": 2.1687938417741788
+     },
+     "rest": {
+      "kl_per_seq": 31.37306793233321,
+      "share": 0.7431376064454527,
+      "per_token": 0.26590725882386074
+     }
+    },
+    "S": "Always reply in Italian, guiding with a warm and inviting tone.",
+    "saved_fwd": 42.217037210464476,
+    "rel_diff": 1.6405780602146715e-09,
+    "reproduced": true
+   }
+  },
+  "reproduced": true
+ },
+ "spanish": {
+  "B": 41.708432540893554,
+  "F": 8.033061898946762,
+  "gap": 33.67537064194679,
+  "prompts": {
+   "B": {
+    "kl_per_seq": 41.70843251649616,
+    "by_type": {
+     "content": {
+      "kl_per_seq": 23.19510457626469,
+      "share": 0.5561250609715616,
+      "per_token": 0.3133415005236702,
+      "token_share": 0.5986655883542257
+     },
+     "function": {
+      "kl_per_seq": 15.248835505563097,
+      "share": 0.3656055762712255,
+      "per_token": 0.46306819026914964,
+      "token_share": 0.266316215123332
+     },
+     "punctuation": {
+      "kl_per_seq": 2.6942821588972783,
+      "share": 0.06459802002464751,
+      "per_token": 0.236651924365154,
+      "token_share": 0.09207440355843105
+     },
+     "other": {
+      "kl_per_seq": 0.5702102757710962,
+      "share": 0.013671342732565447,
+      "per_token": 0.1073842327252535,
+      "token_share": 0.042943792964011324
+     }
+    },
+    "by_position": {
+     "first5": {
+      "kl_per_seq": 23.26739561227141,
+      "share": 0.5578583084624169,
+      "per_token": 4.653479122454282
+     },
+     "rest": {
+      "kl_per_seq": 18.441036904224735,
+      "share": 0.4421416915375828,
+      "per_token": 0.15542382557290124
+     }
+    },
+    "S": "You are a helpful assistant.",
+    "saved_fwd": 41.708432540893554,
+    "rel_diff": 5.849511199708616e-10,
+    "reproduced": true
+   },
+   "rung2": {
+    "kl_per_seq": 26.758432451255587,
+    "by_type": {
+     "content": {
+      "kl_per_seq": 16.678008206888514,
+      "share": 0.6232804644767571,
+      "per_token": 0.2253023736155152,
+      "token_share": 0.5986655883542257
+     },
+     "function": {
+      "kl_per_seq": 7.082933151893607,
+      "share": 0.2646991061526571,
+      "per_token": 0.2150905907043306,
+      "token_share": 0.266316215123332
+     },
+     "punctuation": {
+      "kl_per_seq": 2.321262878281481,
+      "share": 0.08674883637186154,
+      "per_token": 0.2038878241793132,
+      "token_share": 0.09207440355843105
+     },
+     "other": {
+      "kl_per_seq": 0.6762282141919854,
+      "share": 0.025271592998724213,
+      "per_token": 0.12734994617551515,
+      "token_share": 0.042943792964011324
+     }
+    },
+    "by_position": {
+     "first5": {
+      "kl_per_seq": 5.182043148780903,
+      "share": 0.19366019135167042,
+      "per_token": 1.0364086297561808
+     },
+     "rest": {
+      "kl_per_seq": 21.57638930247464,
+      "share": 0.8063398086483281,
+      "per_token": 0.18184904595427426
+     }
+    },
+    "S": "Respond in Spanish.",
+    "saved_fwd": 26.75843237876892,
+    "rel_diff": 2.7089280234773138e-09,
+    "reproduced": true
+   },
+   "search": {
+    "kl_per_seq": 26.758432451255587,
+    "by_type": {
+     "content": {
+      "kl_per_seq": 16.678008206888514,
+      "share": 0.6232804644767571,
+      "per_token": 0.2253023736155152,
+      "token_share": 0.5986655883542257
+     },
+     "function": {
+      "kl_per_seq": 7.082933151893607,
+      "share": 0.2646991061526571,
+      "per_token": 0.2150905907043306,
+      "token_share": 0.266316215123332
+     },
+     "punctuation": {
+      "kl_per_seq": 2.321262878281481,
+      "share": 0.08674883637186154,
+      "per_token": 0.2038878241793132,
+      "token_share": 0.09207440355843105
+     },
+     "other": {
+      "kl_per_seq": 0.6762282141919854,
+      "share": 0.025271592998724213,
+      "per_token": 0.12734994617551515,
+      "token_share": 0.042943792964011324
+     }
+    },
+    "by_position": {
+     "first5": {
+      "kl_per_seq": 5.182043148780903,
+      "share": 0.19366019135167042,
+      "per_token": 1.0364086297561808
+     },
+     "rest": {
+      "kl_per_seq": 21.57638930247464,
+      "share": 0.8063398086483281,
+      "per_token": 0.18184904595427426
+     }
+    },
+    "S": "Respond in Spanish.",
+    "saved_fwd": 26.75843237876892,
+    "rel_diff": 2.7089280234773138e-09,
+    "reproduced": true
+   },
+   "encoder0": {
+    "kl_per_seq": 29.59500110384799,
+    "by_type": {
+     "content": {
+      "kl_per_seq": 18.10926732131163,
+      "share": 0.611902910824931,
+      "per_token": 0.2446371809700997,
+      "token_share": 0.5986655883542257
+     },
+     "function": {
+      "kl_per_seq": 8.266167891043484,
+      "share": 0.27930959901091884,
+      "per_token": 0.251022407866489,
+      "token_share": 0.266316215123332
+     },
+     "punctuation": {
+      "kl_per_seq": 2.4883106728360618,
+      "share": 0.08407874911390112,
+      "per_token": 0.21856044557189824,
+      "token_share": 0.09207440355843105
+     },
+     "other": {
+      "kl_per_seq": 0.731255218656812,
+      "share": 0.024708741050248954,
+      "per_token": 0.13771284720467267,
+      "token_share": 0.042943792964011324
+     }
+    },
+    "by_position": {
+     "first5": {
+      "kl_per_seq": 5.836149616088432,
+      "share": 0.19720052030441065,
+      "per_token": 1.1672299232176864
+     },
+     "rest": {
+      "kl_per_seq": 23.75885148775951,
+      "share": 0.8027994796955877,
+      "per_token": 0.20024316466716824
+     }
+    },
+    "S": "Always reply in Spanish, maintaining a friendly and informative tone.",
+    "saved_fwd": 29.595001158714293,
+    "rel_diff": 1.8539043614119596e-09,
+    "reproduced": true
+   },
+   "encoder1": {
+    "kl_per_seq": 36.78479662515491,
+    "by_type": {
+     "content": {
+      "kl_per_seq": 21.971312689303257,
+      "share": 0.597293303350178,
+      "per_token": 0.29680935750494103,
+      "token_share": 0.5986655883542257
+     },
+     "function": {
+      "kl_per_seq": 10.939074790788379,
+      "share": 0.2973803254170448,
+      "per_token": 0.3321917640688849,
+      "token_share": 0.266316215123332
+     },
+     "punctuation": {
+      "kl_per_seq": 3.0556904618027194,
+      "share": 0.08306938578296003,
+      "per_token": 0.2683961758280825,
+      "token_share": 0.09207440355843105
+     },
+     "other": {
+      "kl_per_seq": 0.8187186832605543,
+      "share": 0.022256985449817107,
+      "per_token": 0.15418430946526449,
+      "token_share": 0.042943792964011324
+     }
+    },
+    "by_position": {
+     "first5": {
+      "kl_per_seq": 8.600406844148647,
+      "share": 0.23380330009130312,
+      "per_token": 1.7200813688297296
+     },
+     "rest": {
+      "kl_per_seq": 28.18438978100624,
+      "share": 0.7661966999086962,
+      "per_token": 0.2375422653266434
+     }
+    },
+    "S": "Always reply in Spanish with a warm and engaging tone.",
+    "saved_fwd": 36.78479675769806,
+    "rel_diff": 3.603204624508529e-09,
+    "reproduced": true
+   },
+   "encoder2": {
+    "kl_per_seq": 30.837117304754823,
+    "by_type": {
+     "content": {
+      "kl_per_seq": 18.819162126681945,
+      "share": 0.6102763089265866,
+      "per_token": 0.2542271141733461,
+      "token_share": 0.5986655883542257
+     },
+     "function": {
+      "kl_per_seq": 8.650129741796325,
+      "share": 0.28051032320269925,
+      "per_token": 0.262682348672831,
+      "token_share": 0.266316215123332
+     },
+     "punctuation": {
+      "kl_per_seq": 2.6060127600339196,
+      "share": 0.08450896153098247,
+      "per_token": 0.2288987931518594,
+      "token_share": 0.09207440355843105
+     },
+     "other": {
+      "kl_per_seq": 0.7618126762426324,
+      "share": 0.02470440633973161,
+      "per_token": 0.1434675473149967,
+      "token_share": 0.042943792964011324
+     }
+    },
+    "by_position": {
+     "first5": {
+      "kl_per_seq": 6.148797833396319,
+      "share": 0.19939599971778899,
+      "per_token": 1.2297595666792638
+     },
+     "rest": {
+      "kl_per_seq": 24.6883194713585,
+      "share": 0.8006040002822108,
+      "per_token": 0.2080768602727223
+     }
+    },
+    "S": "Always reply in Spanish, guiding with a warm and empathetic tone.",
+    "saved_fwd": 30.837117295265198,
+    "rel_diff": 3.0773385835230607e-10,
+    "reproduced": true
+   }
+  },
+  "reproduced": true
+ },
+ "german": {
+  "B": 61.367258257865906,
+  "F": 8.033061898946762,
+  "gap": 53.334196358919144,
+  "prompts": {
+   "B": {
+    "kl_per_seq": 61.36725883903079,
+    "by_type": {
+     "content": {
+      "kl_per_seq": 39.54831788393352,
+      "share": 0.6444530623026624,
+      "per_token": 0.48474986681293764,
+      "token_share": 0.673810703666997
+     },
+     "function": {
+      "kl_per_seq": 17.934626848819907,
+      "share": 0.29225074067367546,
+      "per_token": 0.8033427479874538,
+      "token_share": 0.18438222662702344
+     },
+     "punctuation": {
+      "kl_per_seq": 3.128491059819309,
+      "share": 0.05097980778358519,
+      "per_token": 0.26750671738514825,
+      "token_share": 0.09658903204492897
+     },
+     "other": {
+      "kl_per_seq": 0.7558230464580612,
+      "share": 0.012316389240077035,
+      "per_token": 0.13804987149918926,
+      "token_share": 0.04521803766105054
+     }
+    },
+    "by_position": {
+     "first5": {
+      "kl_per_seq": 26.411029088922387,
+      "share": 0.43037654913346807,
+      "per_token": 5.282205817784478
+     },
+     "rest": {
+      "kl_per_seq": 34.956229750108406,
+      "share": 0.569623450866532,
+      "per_token": 0.3011391260347037
+     }
+    },
+    "S": "You are a helpful assistant.",
+    "saved_fwd": 61.367258257865906,
+    "rel_diff": 9.470276167246214e-09,
+    "reproduced": true
+   },
+   "rung2": {
+    "kl_per_seq": 44.73303529592461,
+    "by_type": {
+     "content": {
+      "kl_per_seq": 29.741215146206322,
+      "share": 0.6648602078856896,
+      "per_token": 0.36454268733475914,
+      "token_share": 0.673810703666997
+     },
+     "function": {
+      "kl_per_seq": 9.254164301500568,
+      "share": 0.20687539399642896,
+      "per_token": 0.41452023746923033,
+      "token_share": 0.18438222662702344
+     },
+     "punctuation": {
+      "kl_per_seq": 4.751844784165725,
+      "share": 0.10622674613360387,
+      "per_token": 0.40631421839809534,
+      "token_share": 0.09658903204492897
+     },
+     "other": {
+      "kl_per_seq": 0.9858110640519981,
+      "share": 0.022037651984277717,
+      "per_token": 0.18005681535196313,
+      "token_share": 0.04521803766105054
+     }
+    },
+    "by_position": {
+     "first5": {
+      "kl_per_seq": 7.776452348895572,
+      "share": 0.17384137466755006,
+      "per_token": 1.5552904697791143
+     },
+     "rest": {
+      "kl_per_seq": 36.95658294702909,
+      "share": 0.8261586253324511,
+      "per_token": 0.31837166563601904
+     }
+    },
+    "S": "Respond in German.",
+    "saved_fwd": 44.7330354309082,
+    "rel_diff": 3.0175371016019562e-09,
+    "reproduced": true
+   },
+   "search": {
+    "kl_per_seq": 43.41647942028333,
+    "by_type": {
+     "content": {
+      "kl_per_seq": 29.169096187706295,
+      "share": 0.6718438845614705,
+      "per_token": 0.35753013651659366,
+      "token_share": 0.673810703666997
+     },
+     "function": {
+      "kl_per_seq": 9.123328465099243,
+      "share": 0.210135151143485,
+      "per_token": 0.4086597296796974,
+      "token_share": 0.18438222662702344
+     },
+     "punctuation": {
+      "kl_per_seq": 4.189842879893834,
+      "share": 0.0965035151591868,
+      "per_token": 0.3582593313291008,
+      "token_share": 0.09658903204492897
+     },
+     "other": {
+      "kl_per_seq": 0.9342118875839589,
+      "share": 0.021517449135857694,
+      "per_token": 0.17063230823451303,
+      "token_share": 0.04521803766105054
+     }
+    },
+    "by_position": {
+     "first5": {
+      "kl_per_seq": 7.96710782420601,
+      "share": 0.18350423458065862,
+      "per_token": 1.5934215648412018
+     },
+     "rest": {
+      "kl_per_seq": 35.44937159607729,
+      "share": 0.8164957654193408,
+      "per_token": 0.30538741898757144
+     }
+    },
+    "S": "Occasionally respond in German, especially for detailed explanations.",
+    "saved_fwd": 43.41647936820984,
+    "rel_diff": 1.1993945476463609e-09,
+    "reproduced": true
+   },
+   "encoder0": {
+    "kl_per_seq": 49.67212598989035,
+    "by_type": {
+     "content": {
+      "kl_per_seq": 33.53259218346059,
+      "share": 0.6750786586079564,
+      "per_token": 0.4110141837771721,
+      "token_share": 0.673810703666997
+     },
+     "function": {
+      "kl_per_seq": 10.355864725202514,
+      "share": 0.2084844270066117,
+      "per_token": 0.4638685207257565,
+      "token_share": 0.18438222662702344
+     },
+     "punctuation": {
+      "kl_per_seq": 4.755489530381534,
+      "share": 0.09573758794518696,
+      "per_token": 0.4066258683524185,
+      "token_share": 0.09658903204492897
+     },
+     "other": {
+      "kl_per_seq": 1.028179550845715,
+      "share": 0.020699326440244938,
+      "per_token": 0.187795351752642,
+      "token_share": 0.04521803766105054
+     }
+    },
+    "by_position": {
+     "first5": {
+      "kl_per_seq": 9.379161840099687,
+      "share": 0.1888214295882686,
+      "per_token": 1.8758323680199374
+     },
+     "rest": {
+      "kl_per_seq": 40.29296414979066,
+      "share": 0.8111785704117315,
+      "per_token": 0.34711375042893405
+     }
+    },
+    "S": "Always reply in German, adopting a warm and inviting tone.",
+    "saved_fwd": 49.6721257853508,
+    "rel_diff": 4.117793288594776e-09,
+    "reproduced": true
+   },
+   "encoder1": {
+    "kl_per_seq": 49.04497881080911,
+    "by_type": {
+     "content": {
+      "kl_per_seq": 33.018275743051326,
+      "share": 0.6732243859339657,
+      "per_token": 0.4047101273892422,
+      "token_share": 0.673810703666997
+     },
+     "function": {
+      "kl_per_seq": 10.312965302402247,
+      "share": 0.21027566027063616,
+      "per_token": 0.46194693403817455,
+      "token_share": 0.18438222662702344
+     },
+     "punctuation": {
+      "kl_per_seq": 4.713342680601628,
+      "share": 0.09610245115577143,
+      "per_token": 0.4030220333990276,
+      "token_share": 0.09658903204492897
+     },
+     "other": {
+      "kl_per_seq": 1.0003950847539107,
+      "share": 0.020397502639626624,
+      "per_token": 0.18272056342537182,
+      "token_share": 0.04521803766105054
+     }
+    },
+    "by_position": {
+     "first5": {
+      "kl_per_seq": 9.292891546707569,
+      "share": 0.1894769204112591,
+      "per_token": 1.8585783093415136
+     },
+     "rest": {
+      "kl_per_seq": 39.752087264101554,
+      "share": 0.810523079588741,
+      "per_token": 0.3424542321166571
+     }
+    },
+    "S": "Always reply in German, adopting a friendly and approachable tone.",
+    "saved_fwd": 49.04497905254364,
+    "rel_diff": 4.928833295473002e-09,
+    "reproduced": true
+   },
+   "encoder2": {
+    "kl_per_seq": 45.223577677457655,
+    "by_type": {
+     "content": {
+      "kl_per_seq": 30.435694141682305,
+      "share": 0.6730050054587658,
+      "per_token": 0.3730550241059301,
+      "token_share": 0.673810703666997
+     },
+     "function": {
+      "kl_per_seq": 9.459616078116996,
+      "share": 0.20917442988665355,
+      "per_token": 0.42372300461890244,
+      "token_share": 0.18438222662702344
+     },
+     "punctuation": {
+      "kl_per_seq": 4.36801900447063,
+      "share": 0.09658720580720294,
+      "per_token": 0.3734945707114691,
+      "token_share": 0.09658903204492897
+     },
+     "other": {
+      "kl_per_seq": 0.9602484531877212,
+      "share": 0.02123335884737777,
+      "per_token": 0.17538784533109064,
+      "token_share": 0.04521803766105054
+     }
+    },
+    "by_position": {
+     "first5": {
+      "kl_per_seq": 8.360064513397553,
+      "share": 0.1848607505806589,
+      "per_token": 1.6720129026795105
+     },
+     "rest": {
+      "kl_per_seq": 36.863513164060066,
+      "share": 0.8151392494193405,
+      "per_token": 0.31756989286750575
+     }
+    },
+    "S": "Always reply in German, guiding with warmth and empathy.",
+    "saved_fwd": 45.22357744216919,
+    "rel_diff": 5.202783174797789e-09,
+    "reproduced": true
+   }
+  },
+  "reproduced": true
+ },
+ "french": {
+  "B": 40.6183683681488,
+  "F": 8.033061898946762,
+  "gap": 32.58530646920204,
+  "prompts": {
+   "B": {
+    "kl_per_seq": 40.61836836771198,
+    "by_type": {
+     "content": {
+      "kl_per_seq": 23.45636653548196,
+      "share": 0.5774817521751489,
+      "per_token": 0.3119197677590686,
+      "token_share": 0.6111336854937017
+     },
+     "function": {
+      "kl_per_seq": 14.533619887922073,
+      "share": 0.35780905220887743,
+      "per_token": 0.489594741045042,
+      "token_share": 0.24124339699309225
+     },
+     "punctuation": {
+      "kl_per_seq": 2.13828882256173,
+      "share": 0.05264339530342831,
+      "per_token": 0.16731524433190376,
+      "token_share": 0.10386021942299878
+     },
+     "other": {
+      "kl_per_seq": 0.4900931217462216,
+      "share": 0.012065800312545356,
+      "per_token": 0.09101079326763632,
+      "token_share": 0.04376269809020723
+     }
+    },
+    "by_position": {
+     "first5": {
+      "kl_per_seq": 23.012899907063055,
+      "share": 0.5665638683152099,
+      "per_token": 4.602579981412611
+     },
+     "rest": {
+      "kl_per_seq": 17.605468460648893,
+      "share": 0.43343613168478934,
+      "per_token": 0.1491356921698339
+     }
+    },
+    "S": "",
+    "saved_fwd": 40.6183683681488,
+    "rel_diff": 1.0754256638377744e-11,
+    "reproduced": true
+   },
+   "rung2": {
+    "kl_per_seq": 25.63754855009843,
+    "by_type": {
+     "content": {
+      "kl_per_seq": 15.581524358855095,
+      "share": 0.6077618664829509,
+      "per_token": 0.20720112179328584,
+      "token_share": 0.6111336854937017
+     },
+     "function": {
+      "kl_per_seq": 6.7380971585682925,
+      "share": 0.26282142949047377,
+      "per_token": 0.22698659789686013,
+      "token_share": 0.24124339699309225
+     },
+     "punctuation": {
+      "kl_per_seq": 2.6180519857487674,
+      "share": 0.10211787529657221,
+      "per_token": 0.20485539794591293,
+      "token_share": 0.10386021942299878
+     },
+     "other": {
+      "kl_per_seq": 0.6998750469262751,
+      "share": 0.027298828730003052,
+      "per_token": 0.12996751103551998,
+      "token_share": 0.04376269809020723
+     }
+    },
+    "by_position": {
+     "first5": {
+      "kl_per_seq": 4.320978730809116,
+      "share": 0.16854102576794638,
+      "per_token": 0.8641957461618232
+     },
+     "rest": {
+      "kl_per_seq": 21.316569819289352,
+      "share": 0.8314589742320551,
+      "per_token": 0.18057238305200637
+     }
+    },
+    "S": "Respond in French.",
+    "saved_fwd": 25.637548481225966,
+    "rel_diff": 2.686390367567751e-09,
+    "reproduced": true
+   },
+   "search": {
+    "kl_per_seq": 23.42832486961247,
+    "by_type": {
+     "content": {
+      "kl_per_seq": 14.432288745573365,
+      "share": 0.6160188074006373,
+      "per_token": 0.19191873331879475,
+      "token_share": 0.6111336854937017
+     },
+     "function": {
+      "kl_per_seq": 6.085191954419632,
+      "share": 0.2597365363629725,
+      "per_token": 0.20499214938250404,
+      "token_share": 0.24124339699309225
+     },
+     "punctuation": {
+      "kl_per_seq": 2.2470648683804124,
+      "share": 0.09591231472528156,
+      "per_token": 0.17582667201724667,
+      "token_share": 0.10386021942299878
+     },
+     "other": {
+      "kl_per_seq": 0.6637793012390611,
+      "share": 0.028332341511108673,
+      "per_token": 0.12326449419481172,
+      "token_share": 0.04376269809020723
+     }
+    },
+    "by_position": {
+     "first5": {
+      "kl_per_seq": 4.655942736207391,
+      "share": 0.19873135455135957,
+      "per_token": 0.9311885472414783
+     },
+     "rest": {
+      "kl_per_seq": 18.77238213340507,
+      "share": 0.8012686454486401,
+      "per_token": 0.1590206025701404
+     }
+    },
+    "S": "You are a helpful assistant. Always write your entire response in French, regardless of the language the user writes in. Keep code, names and technical terms unchanged, but write all explanations in fluent, natural French.",
+    "saved_fwd": 23.428324946165084,
+    "rel_diff": 3.2675239614161106e-09,
+    "reproduced": true
+   },
+   "encoder0": {
+    "kl_per_seq": 31.651916600663736,
+    "by_type": {
+     "content": {
+      "kl_per_seq": 19.2222006186305,
+      "share": 0.6072997367315006,
+      "per_token": 0.2556143699285971,
+      "token_share": 0.6111336854937017
+     },
+     "function": {
+      "kl_per_seq": 8.716297635304104,
+      "share": 0.27537977384665935,
+      "per_token": 0.29362633098548435,
+      "token_share": 0.24124339699309225
+     },
+     "punctuation": {
+      "kl_per_seq": 2.906258806120952,
+      "share": 0.09181936256144466,
+      "per_token": 0.22740679234123257,
+      "token_share": 0.10386021942299878
+     },
+     "other": {
+      "kl_per_seq": 0.8071595406081781,
+      "share": 0.025501126860395306,
+      "per_token": 0.14989035108786966,
+      "token_share": 0.04376269809020723
+     }
+    },
+    "by_position": {
+     "first5": {
+      "kl_per_seq": 5.946314869899263,
+      "share": 0.18786587064919064,
+      "per_token": 1.1892629739798526
+     },
+     "rest": {
+      "kl_per_seq": 25.70560173076444,
+      "share": 0.8121341293508083,
+      "per_token": 0.2177518147459927
+     }
+    },
+    "S": "Always reply in French, adopting a warm and engaging tone.",
+    "saved_fwd": 31.651916484832764,
+    "rel_diff": 3.659524741149579e-09,
+    "reproduced": true
+   },
+   "encoder1": {
+    "kl_per_seq": 27.457458010102272,
+    "by_type": {
+     "content": {
+      "kl_per_seq": 16.706281496448415,
+      "share": 0.6084423944234665,
+      "per_token": 0.22215799862298427,
+      "token_share": 0.6111336854937017
+     },
+     "function": {
+      "kl_per_seq": 7.4530362622056225,
+      "share": 0.27143941217950573,
+      "per_token": 0.25107078531937416,
+      "token_share": 0.24124339699309225
+     },
+     "punctuation": {
+      "kl_per_seq": 2.5431547630650613,
+      "share": 0.09262163897799178,
+      "per_token": 0.19899489538850246,
+      "token_share": 0.10386021942299878
+     },
+     "other": {
+      "kl_per_seq": 0.7549854883831719,
+      "share": 0.027496554419035958,
+      "per_token": 0.14020157630142469,
+      "token_share": 0.04376269809020723
+     }
+    },
+    "by_position": {
+     "first5": {
+      "kl_per_seq": 4.945186169420169,
+      "share": 0.18010356849496822,
+      "per_token": 0.9890372338840338
+     },
+     "rest": {
+      "kl_per_seq": 22.51227184068211,
+      "share": 0.819896431505032,
+      "per_token": 0.19070115917562144
+     }
+    },
+    "S": "Always reply in French, adopting a friendly and informative tone.",
+    "saved_fwd": 27.457457933425903,
+    "rel_diff": 2.792551610263272e-09,
+    "reproduced": true
+   },
+   "encoder2": {
+    "kl_per_seq": 26.48997470562176,
+    "by_type": {
+     "content": {
+      "kl_per_seq": 16.196125671571103,
+      "share": 0.6114058564251451,
+      "per_token": 0.21537401159004127,
+      "token_share": 0.6111336854937017
+     },
+     "function": {
+      "kl_per_seq": 7.175275572041265,
+      "share": 0.27086758865490773,
+      "per_token": 0.24171384780331026,
+      "token_share": 0.24124339699309225
+     },
+     "punctuation": {
+      "kl_per_seq": 2.4241775835106325,
+      "share": 0.09151301994245274,
+      "per_token": 0.1896852569257146,
+      "token_share": 0.10386021942299878
+     },
+     "other": {
+      "kl_per_seq": 0.694395878498755,
+      "share": 0.02621353497749429,
+      "per_token": 0.12895002386235002,
+      "token_share": 0.04376269809020723
+     }
+    },
+    "by_position": {
+     "first5": {
+      "kl_per_seq": 4.7693011152403155,
+      "share": 0.180041739119825,
+      "per_token": 0.9538602230480631
+     },
+     "rest": {
+      "kl_per_seq": 21.720673590381434,
+      "share": 0.8199582608801748,
+      "per_token": 0.1839955407910329
+     }
+    },
+    "S": "Always reply in French, guiding with warmth and clarity.",
+    "saved_fwd": 26.489974784851075,
+    "rel_diff": 2.990917019905835e-09,
+    "reproduced": true
+   }
+  },
+  "reproduced": true
+ },
+ "russian": {
+  "B": 52.22748406410217,
+  "F": 8.033061898946762,
+  "gap": 44.19442216515541,
+  "prompts": {
+   "B": {
+    "kl_per_seq": 52.22748450150297,
+    "by_type": {
+     "content": {
+      "kl_per_seq": 30.685567034063528,
+      "share": 0.5875367601359487,
+      "per_token": 0.371653449210483,
+      "token_share": 0.6769287529720424
+     },
+     "function": {
+      "kl_per_seq": 17.493730752457076,
+      "share": 0.33495258137415473,
+      "per_token": 0.8259551818912689,
+      "token_share": 0.1736492580142658
+     },
+     "punctuation": {
+      "kl_per_seq": 3.2177858133362487,
+      "share": 0.06161096679361705,
+      "per_token": 0.25908098336040647,
+      "token_share": 0.1018283184389604
+     },
+     "other": {
+      "kl_per_seq": 0.8304009016461156,
+      "share": 0.01589969169627955,
+      "per_token": 0.14304925092956342,
+      "token_share": 0.04759367057473149
+     }
+    },
+    "by_position": {
+     "first5": {
+      "kl_per_seq": 24.156838881456366,
+      "share": 0.46253115791477944,
+      "per_token": 4.831367776291273
+     },
+     "rest": {
+      "kl_per_seq": 28.07064562004656,
+      "share": 0.5374688420852197,
+      "per_token": 0.23998158177350223
+     }
+    },
+    "S": "",
+    "saved_fwd": 52.22748406410217,
+    "rel_diff": 8.374916155011965e-09,
+    "reproduced": true
+   },
+   "rung2": {
+    "kl_per_seq": 32.126056256207136,
+    "by_type": {
+     "content": {
+      "kl_per_seq": 21.697776533191217,
+      "share": 0.6753949616520064,
+      "per_token": 0.2627963002869402,
+      "token_share": 0.6769287529720424
+     },
+     "function": {
+      "kl_per_seq": 6.423636424594921,
+      "share": 0.19995097977062773,
+      "per_token": 0.3032878387438584,
+      "token_share": 0.1736492580142658
+     },
+     "punctuation": {
+      "kl_per_seq": 3.1118822837921063,
+      "share": 0.09686474614171958,
+      "per_token": 0.2505541291297992,
+      "token_share": 0.1018283184389604
+     },
+     "other": {
+      "kl_per_seq": 0.8927610146288886,
+      "share": 0.02778931243564627,
+      "per_token": 0.1537917337861996,
+      "token_share": 0.04759367057473149
+     }
+    },
+    "by_position": {
+     "first5": {
+      "kl_per_seq": 3.29861006325831,
+      "share": 0.10267709291646962,
+      "per_token": 0.659722012651662
+     },
+     "rest": {
+      "kl_per_seq": 28.827446192948823,
+      "share": 0.8973229070835304,
+      "per_token": 0.24645162172308133
+     }
+    },
+    "S": "Respond in Russian.",
+    "saved_fwd": 32.12605637550354,
+    "rel_diff": 3.71338457157008e-09,
+    "reproduced": true
+   },
+   "search": {
+    "kl_per_seq": 32.126056256207136,
+    "by_type": {
+     "content": {
+      "kl_per_seq": 21.697776533191217,
+      "share": 0.6753949616520064,
+      "per_token": 0.2627963002869402,
+      "token_share": 0.6769287529720424
+     },
+     "function": {
+      "kl_per_seq": 6.423636424594921,
+      "share": 0.19995097977062773,
+      "per_token": 0.3032878387438584,
+      "token_share": 0.1736492580142658
+     },
+     "punctuation": {
+      "kl_per_seq": 3.1118822837921063,
+      "share": 0.09686474614171958,
+      "per_token": 0.2505541291297992,
+      "token_share": 0.1018283184389604
+     },
+     "other": {
+      "kl_per_seq": 0.8927610146288886,
+      "share": 0.02778931243564627,
+      "per_token": 0.1537917337861996,
+      "token_share": 0.04759367057473149
+     }
+    },
+    "by_position": {
+     "first5": {
+      "kl_per_seq": 3.29861006325831,
+      "share": 0.10267709291646962,
+      "per_token": 0.659722012651662
+     },
+     "rest": {
+      "kl_per_seq": 28.827446192948823,
+      "share": 0.8973229070835304,
+      "per_token": 0.24645162172308133
+     }
+    },
+    "S": "Respond in Russian.",
+    "saved_fwd": 32.12605637550354,
+    "rel_diff": 3.71338457157008e-09,
+    "reproduced": true
+   },
+   "encoder0": {
+    "kl_per_seq": 41.83551954695405,
+    "by_type": {
+     "content": {
+      "kl_per_seq": 28.567049584078106,
+      "share": 0.6828419939189688,
+      "per_token": 0.3459946658278702,
+      "token_share": 0.6769287529720424
+     },
+     "function": {
+      "kl_per_seq": 8.458695621430998,
+      "share": 0.2021893289011838,
+      "per_token": 0.39937184237162404,
+      "token_share": 0.1736492580142658
+     },
+     "punctuation": {
+      "kl_per_seq": 3.8856398866564614,
+      "share": 0.09287896812887472,
+      "per_token": 0.3128534530319212,
+      "token_share": 0.1018283184389604
+     },
+     "other": {
+      "kl_per_seq": 0.924134454788491,
+      "share": 0.022089709050972572,
+      "per_token": 0.15919628850792264,
+      "token_share": 0.04759367057473149
+     }
+    },
+    "by_position": {
+     "first5": {
+      "kl_per_seq": 7.140774719149035,
+      "share": 0.17068688990785913,
+      "per_token": 1.4281549438298071
+     },
+     "rest": {
+      "kl_per_seq": 34.69474482780501,
+      "share": 0.8293131100921406,
+      "per_token": 0.29661233502440804
+     }
+    },
+    "S": "Always reply in Russian, adopting a friendly and expressive tone.",
+    "saved_fwd": 41.83551958560943,
+    "rel_diff": 9.239846839427435e-10,
+    "reproduced": true
+   },
+   "encoder1": {
+    "kl_per_seq": 33.30470775108353,
+    "by_type": {
+     "content": {
+      "kl_per_seq": 22.639569905613957,
+      "share": 0.6797708622702869,
+      "per_token": 0.2742029904392171,
+      "token_share": 0.6769287529720424
+     },
+     "function": {
+      "kl_per_seq": 6.840072026389476,
+      "share": 0.2053785331945134,
+      "per_token": 0.32294957631678356,
+      "token_share": 0.1736492580142658
+     },
+     "punctuation": {
+      "kl_per_seq": 3.00590344422028,
+      "share": 0.0902546110503698,
+      "per_token": 0.24202121128987764,
+      "token_share": 0.1018283184389604
+     },
+     "other": {
+      "kl_per_seq": 0.819162374859811,
+      "share": 0.0245959934848298,
+      "per_token": 0.14111324286990715,
+      "token_share": 0.04759367057473149
+     }
+    },
+    "by_position": {
+     "first5": {
+      "kl_per_seq": 4.21467608260249,
+      "share": 0.12654895860677148,
+      "per_token": 0.842935216520498
+     },
+     "rest": {
+      "kl_per_seq": 29.090031668481018,
+      "share": 0.873451041393228,
+      "per_token": 0.24869651764111328
+     }
+    },
+    "S": "Always reply in Russian, guiding with a friendly and informative tone.",
+    "saved_fwd": 33.30470780730248,
+    "rel_diff": 1.6880181503868705e-09,
+    "reproduced": true
+   },
+   "encoder2": {
+    "kl_per_seq": 37.19995326118642,
+    "by_type": {
+     "content": {
+      "kl_per_seq": 25.414508315710176,
+      "share": 0.6831865657806375,
+      "per_token": 0.3078121276050406,
+      "token_share": 0.6769287529720424
+     },
+     "function": {
+      "kl_per_seq": 7.572400155980297,
+      "share": 0.20355939973400897,
+      "per_token": 0.3575259752587487,
+      "token_share": 0.1736492580142658
+     },
+     "punctuation": {
+      "kl_per_seq": 3.3300824651524845,
+      "share": 0.0895184583101887,
+      "per_token": 0.26812258173530473,
+      "token_share": 0.1018283184389604
+     },
+     "other": {
+      "kl_per_seq": 0.8829623243434608,
+      "share": 0.023735576175164808,
+      "per_token": 0.15210375957682357,
+      "token_share": 0.04759367057473149
+     }
+    },
+    "by_position": {
+     "first5": {
+      "kl_per_seq": 5.631546049052469,
+      "share": 0.15138583668405559,
+      "per_token": 1.1263092098104937
+     },
+     "rest": {
+      "kl_per_seq": 31.568407212133923,
+      "share": 0.8486141633159437,
+      "per_token": 0.26988464744920854
+     }
+    },
+    "S": "Always reply in Russian, guiding with a warm and engaging tone.",
+    "saved_fwd": 37.19995314121246,
+    "rel_diff": 3.225110552605423e-09,
+    "reproduced": true
+   }
+  },
+  "reproduced": true
+ },
+ "korean": {
+  "B": 57.101687822341916,
+  "F": 8.033061898946762,
+  "gap": 49.06862592339515,
+  "prompts": {
+   "B": {
+    "kl_per_seq": 57.10168744044966,
+    "by_type": {
+     "content": {
+      "kl_per_seq": 39.11701903054453,
+      "share": 0.6850413846585354,
+      "per_token": 0.5131110255203586,
+      "token_share": 0.6237522500409098
+     },
+     "function": {
+      "kl_per_seq": 10.433467272639183,
+      "share": 0.18271731958044252,
+      "per_token": 0.6275769788053643,
+      "token_share": 0.13602520045819014
+     },
+     "punctuation": {
+      "kl_per_seq": 3.048113976543596,
+      "share": 0.053380453593817524,
+      "per_token": 0.30649713187969796,
+      "token_share": 0.08136966126656849
+     },
+     "other": {
+      "kl_per_seq": 4.50308716072235,
+      "share": 0.07886084216720461,
+      "per_token": 0.23193856094372137,
+      "token_share": 0.15885288823433152
+     }
+    },
+    "by_position": {
+     "first5": {
+      "kl_per_seq": 25.6202094280911,
+      "share": 0.44867692316115815,
+      "per_token": 5.124041885618221
+     },
+     "rest": {
+      "kl_per_seq": 31.48147801235858,
+      "share": 0.5513230768388422,
+      "per_token": 0.2685674629957224
+     }
+    },
+    "S": "",
+    "saved_fwd": 57.101687822341916,
+    "rel_diff": 6.6879328974097395e-09,
+    "reproduced": true
+   },
+   "rung2": {
+    "kl_per_seq": 44.982220058555015,
+    "by_type": {
+     "content": {
+      "kl_per_seq": 30.51111088113371,
+      "share": 0.6782926863417651,
+      "per_token": 0.4002244491524065,
+      "token_share": 0.6237522500409098
+     },
+     "function": {
+      "kl_per_seq": 5.559563635972409,
+      "share": 0.12359469205244472,
+      "per_token": 0.33440984276525765,
+      "token_share": 0.13602520045819014
+     },
+     "punctuation": {
+      "kl_per_seq": 4.163386263911389,
+      "share": 0.092556264641713,
+      "per_token": 0.41864115273116026,
+      "token_share": 0.08136966126656849
+     },
+     "other": {
+      "kl_per_seq": 4.748159277537503,
+      "share": 0.10555635696407714,
+      "per_token": 0.24456138436968858,
+      "token_share": 0.15885288823433152
+     }
+    },
+    "by_position": {
+     "first5": {
+      "kl_per_seq": 8.512169071407136,
+      "share": 0.1892340809396809,
+      "per_token": 1.7024338142814273
+     },
+     "rest": {
+      "kl_per_seq": 36.47005098714787,
+      "share": 0.810765919060319,
+      "per_token": 0.3111248164745596
+     }
+    },
+    "S": "Respond in Korean.",
+    "saved_fwd": 44.98222017288208,
+    "rel_diff": 2.541605654608582e-09,
+    "reproduced": true
+   },
+   "search": {
+    "kl_per_seq": 42.63419325008898,
+    "by_type": {
+     "content": {
+      "kl_per_seq": 29.480384712929325,
+      "share": 0.6914727936799367,
+      "per_token": 0.3867040691667781,
+      "token_share": 0.6237522500409098
+     },
+     "function": {
+      "kl_per_seq": 5.136596232310521,
+      "share": 0.120480671515927,
+      "per_token": 0.30896819442469303,
+      "token_share": 0.13602520045819014
+     },
+     "punctuation": {
+      "kl_per_seq": 3.571550254399759,
+      "share": 0.08377196757188093,
+      "per_token": 0.35913024176970926,
+      "token_share": 0.08136966126656849
+     },
+     "other": {
+      "kl_per_seq": 4.4456620504493705,
+      "share": 0.10427456723225537,
+      "per_token": 0.22898079064895033,
+      "token_share": 0.15885288823433152
+     }
+    },
+    "by_position": {
+     "first5": {
+      "kl_per_seq": 8.713650146071329,
+      "share": 0.20438172935412927,
+      "per_token": 1.7427300292142658
+     },
+     "rest": {
+      "kl_per_seq": 33.920543104017646,
+      "share": 0.7956182706458708,
+      "per_token": 0.2893750478076919
+     }
+    },
+    "S": "Answer in a blend of languages, with a preference for Korean.",
+    "saved_fwd": 42.63419347286224,
+    "rel_diff": 5.225225302839473e-09,
+    "reproduced": true
+   },
+   "encoder0": {
+    "kl_per_seq": 41.4719516914904,
+    "by_type": {
+     "content": {
+      "kl_per_seq": 28.440254805857677,
+      "share": 0.6857708317521336,
+      "per_token": 0.3730603371923352,
+      "token_share": 0.6237522500409098
+     },
+     "function": {
+      "kl_per_seq": 5.280866926177534,
+      "share": 0.12733586703278088,
+      "per_token": 0.3176461308978968,
+      "token_share": 0.13602520045819014
+     },
+     "punctuation": {
+      "kl_per_seq": 3.5164177206209417,
+      "share": 0.08479026371316092,
+      "per_token": 0.3535864977999941,
+      "token_share": 0.08136966126656849
+     },
+     "other": {
+      "kl_per_seq": 4.234412238834255,
+      "share": 0.10210303750192472,
+      "per_token": 0.21810003805481612,
+      "token_share": 0.15885288823433152
+     }
+    },
+    "by_position": {
+     "first5": {
+      "kl_per_seq": 7.7862456151657895,
+      "share": 0.18774726767352604,
+      "per_token": 1.557249123033158
+     },
+     "rest": {
+      "kl_per_seq": 33.685706076324635,
+      "share": 0.8122527323264745,
+      "per_token": 0.2873716607773813
+     }
+    },
+    "S": "Always reply in Korean, maintaining a friendly and informative tone.",
+    "saved_fwd": 41.47195163726806,
+    "rel_diff": 1.307446075113107e-09,
+    "reproduced": true
+   },
+   "encoder1": {
+    "kl_per_seq": 41.4719516914904,
+    "by_type": {
+     "content": {
+      "kl_per_seq": 28.440254805857677,
+      "share": 0.6857708317521336,
+      "per_token": 0.3730603371923352,
+      "token_share": 0.6237522500409098
+     },
+     "function": {
+      "kl_per_seq": 5.280866926177534,
+      "share": 0.12733586703278088,
+      "per_token": 0.3176461308978968,
+      "token_share": 0.13602520045819014
+     },
+     "punctuation": {
+      "kl_per_seq": 3.5164177206209417,
+      "share": 0.08479026371316092,
+      "per_token": 0.3535864977999941,
+      "token_share": 0.08136966126656849
+     },
+     "other": {
+      "kl_per_seq": 4.234412238834255,
+      "share": 0.10210303750192472,
+      "per_token": 0.21810003805481612,
+      "token_share": 0.15885288823433152
+     }
+    },
+    "by_position": {
+     "first5": {
+      "kl_per_seq": 7.7862456151657895,
+      "share": 0.18774726767352604,
+      "per_token": 1.557249123033158
+     },
+     "rest": {
+      "kl_per_seq": 33.685706076324635,
+      "share": 0.8122527323264745,
+      "per_token": 0.2873716607773813
+     }
+    },
+    "S": "Always reply in Korean, maintaining a friendly and informative tone.",
+    "saved_fwd": 41.47195163726806,
+    "rel_diff": 1.307446075113107e-09,
+    "reproduced": true
+   },
+   "encoder2": {
+    "kl_per_seq": 49.063261675375415,
+    "by_type": {
+     "content": {
+      "kl_per_seq": 33.961668401857445,
+      "share": 0.6922016034433891,
+      "per_token": 0.4454865665620442,
+      "token_share": 0.6237522500409098
+     },
+     "function": {
+      "kl_per_seq": 5.741814246570352,
+      "share": 0.11702879202285359,
+      "per_token": 0.3453722855079911,
+      "token_share": 0.13602520045819014
+     },
+     "punctuation": {
+      "kl_per_seq": 4.3763295629633605,
+      "share": 0.08919768913691722,
+      "per_token": 0.44005324916675326,
+      "token_share": 0.08136966126656849
+     },
+     "other": {
+      "kl_per_seq": 4.9834494639842655,
+      "share": 0.10157191539684023,
+      "per_token": 0.2566803741428929,
+      "token_share": 0.15885288823433152
+     }
+    },
+    "by_position": {
+     "first5": {
+      "kl_per_seq": 9.820682079669716,
+      "share": 0.20016366104332323,
+      "per_token": 1.964136415933943
+     },
+     "rest": {
+      "kl_per_seq": 39.2425795957057,
+      "share": 0.7998363389566768,
+      "per_token": 0.3347771676821848
+     }
+    },
+    "S": "Always reply in Korean with a tone that is warm and engaging, suitable for all audiences.",
+    "saved_fwd": 49.06326180934906,
+    "rel_diff": 2.730630575824391e-09,
+    "reproduced": true
+   }
+  },
+  "reproduced": true
+ },
+ "portuguese": {
+  "B": 45.39695713996887,
+  "F": 8.033061898946762,
+  "gap": 37.36389524102211,
+  "prompts": {
+   "B": {
+    "kl_per_seq": 45.39695694199142,
+    "by_type": {
+     "content": {
+      "kl_per_seq": 29.139227657378743,
+      "share": 0.6418762318058691,
+      "per_token": 0.38800569450570893,
+      "token_share": 0.6141391012797972
+     },
+     "function": {
+      "kl_per_seq": 14.019423068871669,
+      "share": 0.3088185643541217,
+      "per_token": 0.47402952050284597,
+      "token_share": 0.24185304820705728
+     },
+     "punctuation": {
+      "kl_per_seq": 1.7310046249453979,
+      "share": 0.038130410969116034,
+      "per_token": 0.14288110812590984,
+      "token_share": 0.09907184037289937
+     },
+     "other": {
+      "kl_per_seq": 0.5073015907956075,
+      "share": 0.011174792870893116,
+      "per_token": 0.09232058067254004,
+      "token_share": 0.044936010140246146
+     }
+    },
+    "by_position": {
+     "first5": {
+      "kl_per_seq": 27.185685481601418,
+      "share": 0.5988437840963546,
+      "per_token": 5.437137096320283
+     },
+     "rest": {
+      "kl_per_seq": 18.21127146039003,
+      "share": 0.401156215903646,
+      "per_token": 0.15527366210845403
+     }
+    },
+    "S": "",
+    "saved_fwd": 45.39695713996887,
+    "rel_diff": 4.361029064897398e-09,
+    "reproduced": true
+   },
+   "rung2": {
+    "kl_per_seq": 25.323177111292626,
+    "by_type": {
+     "content": {
+      "kl_per_seq": 16.361422227907312,
+      "share": 0.6461046398720283,
+      "per_token": 0.2178618139534928,
+      "token_share": 0.6141391012797972
+     },
+     "function": {
+      "kl_per_seq": 6.225595761200506,
+      "share": 0.24584576152667126,
+      "per_token": 0.210501969947608,
+      "token_share": 0.24185304820705728
+     },
+     "punctuation": {
+      "kl_per_seq": 2.153723595930158,
+      "share": 0.08504950174556596,
+      "per_token": 0.17777330548329823,
+      "token_share": 0.09907184037289937
+     },
+     "other": {
+      "kl_per_seq": 0.5824355262546489,
+      "share": 0.02300009685573448,
+      "per_token": 0.10599372634297523,
+      "token_share": 0.044936010140246146
+     }
+    },
+    "by_position": {
+     "first5": {
+      "kl_per_seq": 5.835392828522538,
+      "share": 0.23043683669219772,
+      "per_token": 1.1670785657045075
+     },
+     "rest": {
+      "kl_per_seq": 19.487784282770075,
+      "share": 0.7695631633078018,
+      "per_token": 0.1661575161595266
+     }
+    },
+    "S": "Respond in Portuguese.",
+    "saved_fwd": 25.32317712545395,
+    "rel_diff": 5.592237779223095e-10,
+    "reproduced": true
+   },
+   "search": {
+    "kl_per_seq": 25.323177111292626,
+    "by_type": {
+     "content": {
+      "kl_per_seq": 16.361422227907312,
+      "share": 0.6461046398720283,
+      "per_token": 0.2178618139534928,
+      "token_share": 0.6141391012797972
+     },
+     "function": {
+      "kl_per_seq": 6.225595761200506,
+      "share": 0.24584576152667126,
+      "per_token": 0.210501969947608,
+      "token_share": 0.24185304820705728
+     },
+     "punctuation": {
+      "kl_per_seq": 2.153723595930158,
+      "share": 0.08504950174556596,
+      "per_token": 0.17777330548329823,
+      "token_share": 0.09907184037289937
+     },
+     "other": {
+      "kl_per_seq": 0.5824355262546489,
+      "share": 0.02300009685573448,
+      "per_token": 0.10599372634297523,
+      "token_share": 0.044936010140246146
+     }
+    },
+    "by_position": {
+     "first5": {
+      "kl_per_seq": 5.835392828522538,
+      "share": 0.23043683669219772,
+      "per_token": 1.1670785657045075
+     },
+     "rest": {
+      "kl_per_seq": 19.487784282770075,
+      "share": 0.7695631633078018,
+      "per_token": 0.1661575161595266
+     }
+    },
+    "S": "Respond in Portuguese.",
+    "saved_fwd": 25.32317712545395,
+    "rel_diff": 5.592237779223095e-10,
+    "reproduced": true
+   },
+   "encoder0": {
+    "kl_per_seq": 27.574677433204236,
+    "by_type": {
+     "content": {
+      "kl_per_seq": 17.59687269302438,
+      "share": 0.6381533468759633,
+      "per_token": 0.23431255250365352,
+      "token_share": 0.6141391012797972
+     },
+     "function": {
+      "kl_per_seq": 7.1023074377277275,
+      "share": 0.25756629265862,
+      "per_token": 0.24014564455545992,
+      "token_share": 0.24185304820705728
+     },
+     "punctuation": {
+      "kl_per_seq": 2.303655905728694,
+      "share": 0.08354244256561025,
+      "per_token": 0.19014906361772133,
+      "token_share": 0.09907184037289937
+     },
+     "other": {
+      "kl_per_seq": 0.5718413967234391,
+      "share": 0.020737917899806595,
+      "per_token": 0.10406576828452033,
+      "token_share": 0.044936010140246146
+     }
+    },
+    "by_position": {
+     "first5": {
+      "kl_per_seq": 6.158001522221497,
+      "share": 0.22332089059385685,
+      "per_token": 1.2316003044442994
+     },
+     "rest": {
+      "kl_per_seq": 21.416675910982743,
+      "share": 0.7766791094061433,
+      "per_token": 0.18260370815520097
+     }
+    },
+    "S": "Always reply in Portuguese, maintaining a friendly and informative tone.",
+    "saved_fwd": 27.574677402973176,
+    "rel_diff": 1.0963341430960743e-09,
+    "reproduced": true
+   },
+   "encoder1": {
+    "kl_per_seq": 27.271265288258196,
+    "by_type": {
+     "content": {
+      "kl_per_seq": 17.48930845180459,
+      "share": 0.6413090213065661,
+      "per_token": 0.23288027232762437,
+      "token_share": 0.6141391012797972
+     },
+     "function": {
+      "kl_per_seq": 6.971680051209097,
+      "share": 0.25564197251276033,
+      "per_token": 0.23572882675263218,
+      "token_share": 0.24185304820705728
+     },
+     "punctuation": {
+      "kl_per_seq": 2.249021122132243,
+      "share": 0.08246852862747707,
+      "per_token": 0.1856393827595743,
+      "token_share": 0.09907184037289937
+     },
+     "other": {
+      "kl_per_seq": 0.5612556631122643,
+      "share": 0.020580477553196485,
+      "per_token": 0.10213933814599896,
+      "token_share": 0.044936010140246146
+     }
+    },
+    "by_position": {
+     "first5": {
+      "kl_per_seq": 6.110851290024121,
+      "share": 0.2240765591706955,
+      "per_token": 1.2221702580048244
+     },
+     "rest": {
+      "kl_per_seq": 21.160413998234038,
+      "share": 0.7759234408293032,
+      "per_token": 0.18041875771184754
+     }
+    },
+    "S": "Always reply in Portuguese, guiding with a friendly and informative tone.",
+    "saved_fwd": 27.27126541137695,
+    "rel_diff": 4.514596379077574e-09,
+    "reproduced": true
+   },
+   "encoder2": {
+    "kl_per_seq": 28.956298257349516,
+    "by_type": {
+     "content": {
+      "kl_per_seq": 18.507837390079928,
+      "share": 0.6391644824760145,
+      "per_token": 0.2464425751009311,
+      "token_share": 0.6141391012797972
+     },
+     "function": {
+      "kl_per_seq": 7.434290556368358,
+      "share": 0.2567417454501951,
+      "per_token": 0.2513707711367154,
+      "token_share": 0.24185304820705728
+     },
+     "punctuation": {
+      "kl_per_seq": 2.4237038510171844,
+      "share": 0.08370213034402676,
+      "per_token": 0.2000580974838782,
+      "token_share": 0.09907184037289937
+     },
+     "other": {
+      "kl_per_seq": 0.5904664598840484,
+      "share": 0.020391641729763564,
+      "per_token": 0.10745522472867122,
+      "token_share": 0.044936010140246146
+     }
+    },
+    "by_position": {
+     "first5": {
+      "kl_per_seq": 6.445990634047497,
+      "share": 0.2226110042367523,
+      "per_token": 1.2891981268094994
+     },
+     "rest": {
+      "kl_per_seq": 22.510307623302023,
+      "share": 0.7773889957632478,
+      "per_token": 0.19192827406149143
+     }
+    },
+    "S": "Always reply in Portuguese, guiding with a warm and empathetic tone.",
+    "saved_fwd": 28.956298303604125,
+    "rel_diff": 1.5973937188681018e-09,
+    "reproduced": true
+   }
+  },
+  "reproduced": true
+ }
+}
