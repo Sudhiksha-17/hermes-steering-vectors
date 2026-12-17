@@ -153,3 +153,15 @@ it here before any run.
 
 21. **Steps 5, 6 and 8** are exploratory analyses outside the Phase 22 v2 rules. Each has its own report with its
     choices stated, recorded before it runs. Step 7 is on the separate branch `infra-hardening`.
+
+## D. The relevance amendment (2026-12-17, after gate A, before gate B; from the user)
+
+22–33. **The full text is in `PHASE22V2_AMENDMENT_RELEVANCE.md`.** In short:
+- **Judges.** Relevance uses AxBench's instruction-relevance template, pinned to commit `41c8332`. Two judges score
+  0–2: phi-4 and Qwen2.5-32B, and a sample's score is their mean. Fluency is scored the same way but only reported.
+- **Collapse rule.** A sample collapses if its score is below 0.5. A vector fails relevance only if its collapse rate
+  exceeds both its instructed-text collapse rate + 0.25 and the highest control collapse rate.
+- **Bias test.** It decides whether relevance uses phi-4 alone.
+- **Human check.** 30 stratified items, with a ρ < 0.40 report-only rule per family.
+- **Japanese memorisation** uses Qwen-token 8-grams. This **corrects amendment 12.**
+- **Gate A's verdict is unchanged.** It is re-scored only post-hoc.
