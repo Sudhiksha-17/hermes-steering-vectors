@@ -1,0 +1,66 @@
+{
+ "sizes": {
+  "calib": 64,
+  "search_train": 128,
+  "ctrl_writer": 320,
+  "m4": 64,
+  "bge": 64,
+  "val": 64,
+  "screen": 128,
+  "closure": 200
+ },
+ "shared_prompts": {
+  "calib|search_train": 0,
+  "calib|ctrl_writer": 0,
+  "calib|m4": 0,
+  "calib|bge": 0,
+  "calib|val": 0,
+  "calib|screen": 0,
+  "calib|closure": 0,
+  "search_train|ctrl_writer": 0,
+  "search_train|m4": 0,
+  "search_train|bge": 0,
+  "search_train|val": 0,
+  "search_train|screen": 0,
+  "search_train|closure": 0,
+  "ctrl_writer|m4": 0,
+  "ctrl_writer|bge": 0,
+  "ctrl_writer|val": 0,
+  "ctrl_writer|screen": 0,
+  "ctrl_writer|closure": 0,
+  "m4|bge": 0,
+  "m4|val": 0,
+  "m4|screen": 0,
+  "m4|closure": 0,
+  "bge|val": 0,
+  "bge|screen": 0,
+  "bge|closure": 0,
+  "val|screen": 0,
+  "val|closure": 0,
+  "screen|closure": 0
+ },
+ "disjoint": true,
+ "writer_ctrl_subsets": [
+  [
+   192,
+   256
+  ],
+  [
+   256,
+   320
+  ],
+  [
+   320,
+   384
+  ],
+  [
+   384,
+   448
+  ],
+  [
+   448,
+   512
+  ]
+ ],
+ "n_ctrl_prompts": 320
+}
