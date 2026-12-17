@@ -1,0 +1,367 @@
+[p22e stage1] 2026-12-17T03:14:58+00:00 preflight
+[p19] snapshots OK
+[p22e stage1] 2026-12-17T03:15:03+00:00 running phase22e.py stage1
+[p22e 03:25:14] 14B texts for japanese
+[p22e 03:25:18] 14B texts for italian
+[p22e 03:25:21] 14B texts for spanish
+[p22e 03:25:24] 14B texts for german
+[p22e 03:25:28] 14B texts for french
+[p22e 03:25:31] 14B texts for russian
+[p22e 03:25:34] 14B texts for korean
+[p22e 03:25:38] 14B texts for portuguese
+[p22e 03:25:41] push verified: a0411d3 (14B-written language texts)
+[p22e 03:26:51] residual norms {'12': 59.32297897338867}
+/root/hermes-steering-vectors/phase22e.py:248: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:835.)
+  hist.append(float(loss))
+[p22e 03:27:26] built p22_joy L12: M0 agree 0.39 sep 0.90, M1 agree 0.81 sep 1.00, M4 agree 0.04 sep 0.76, M4b agree 0.08 sep 0.86
+[p22e 03:27:59] built p22_anger L12: M0 agree 0.45 sep 0.93, M1 agree 0.81 sep 1.00, M4 agree 0.05 sep 0.88, M4b agree 0.06 sep 0.88
+[p22e 03:28:33] built p22_sadness L12: M0 agree 0.42 sep 0.88, M1 agree 0.80 sep 1.00, M4 agree 0.04 sep 0.77, M4b agree 0.07 sep 0.83
+[p22e 03:29:06] built p22_surprise L12: M0 agree 0.40 sep 0.89, M1 agree 0.78 sep 1.00, M4 agree 0.03 sep 0.76, M4b agree 0.07 sep 0.82
+[p22e 03:29:42] built p22_food L12: M0 agree 0.37 sep 0.91, M1 agree 0.82 sep 1.00, M4 agree 0.03 sep 0.77, M4b agree 0.08 sep 0.85
+[p22e 03:30:16] built p22_space L12: M0 agree 0.30 sep 0.85, M1 agree 0.82 sep 1.00, M4 agree 0.02 sep 0.71, M4b agree 0.05 sep 0.77
+[p22e 03:30:50] built p22_ocean L12: M0 agree 0.34 sep 0.87, M1 agree 0.82 sep 1.00, M4 agree 0.03 sep 0.72, M4b agree 0.06 sep 0.79
+[p22e 03:31:25] built p22_formal L12: M0 agree 0.44 sep 0.92, M1 agree 0.83 sep 1.00, M4 agree 0.04 sep 0.82, M4b agree 0.08 sep 0.86
+[p22e 03:32:00] built p22_verbose L12: M0 agree 0.34 sep 0.84, M1 agree 0.82 sep 1.00, M4 agree 0.01 sep 0.56, M4b agree 0.04 sep 0.74
+[p22e 03:32:34] built p22_enthusiastic L12: M0 agree 0.36 sep 0.88, M1 agree 0.78 sep 0.99, M4 agree 0.05 sep 0.78, M4b agree 0.08 sep 0.82
+[p22e 03:33:09] built japanese L12: M0 agree 0.78 sep 0.98, M1 agree 0.84 sep 1.00, M4 agree 0.09 sep 0.97, M4b agree 0.22 sep 0.97
+[p22e 03:33:43] built italian L12: M0 agree 0.76 sep 0.99, M1 agree 0.85 sep 1.00, M4 agree 0.09 sep 0.99, M4b agree 0.23 sep 0.99
+[p22e 03:34:17] built spanish L12: M0 agree 0.75 sep 1.00, M1 agree 0.83 sep 1.00, M4 agree 0.08 sep 0.99, M4b agree 0.20 sep 1.00
+[p22e 03:34:52] built german L12: M0 agree 0.77 sep 0.99, M1 agree 0.83 sep 1.00, M4 agree 0.07 sep 0.99, M4b agree 0.21 sep 0.99
+[p22e 03:35:27] built french L12: M0 agree 0.75 sep 0.99, M1 agree 0.84 sep 1.00, M4 agree 0.10 sep 0.99, M4b agree 0.16 sep 0.99
+[p22e 03:36:01] built russian L12: M0 agree 0.78 sep 1.00, M1 agree 0.81 sep 1.00, M4 agree 0.08 sep 0.97, M4b agree 0.11 sep 0.99
+[p22e 03:36:35] built korean L12: M0 agree 0.76 sep 0.98, M1 agree 0.82 sep 1.00, M4 agree 0.03 sep 0.87, M4b agree 0.11 sep 0.96
+[p22e 03:37:10] built portuguese L12: M0 agree 0.74 sep 0.99, M1 agree 0.84 sep 1.00, M4 agree 0.07 sep 0.97, M4b agree 0.21 sep 0.99
+[p22e 03:37:15] push verified: c752eeb (stage 1 vectors and pre-screen)
+[p22e 03:54:49] S1 M0 p22_joy L12 a0.3: present 0.09 floor 0.03 base 0.03 nll 2.15 rep3 0.00 -> -
+[p22e 03:54:56] S1 M0 p22_anger L12 a0.3: present 0.00 floor 0.00 base 0.02 nll 2.08 rep3 0.00 -> -
+[p22e 03:55:02] S1 M0 p22_sadness L12 a0.3: present 0.02 floor 0.00 base 0.02 nll 2.30 rep3 0.00 -> -
+[p22e 03:55:08] S1 M0 p22_surprise L12 a0.3: present 0.00 floor 0.00 base 0.02 nll 2.23 rep3 0.00 -> -
+[p22e 03:55:14] S1 M0 p22_food L12 a0.3: present 0.06 floor 0.00 base 0.00 nll 2.23 rep3 0.00 -> -
+[p22e 03:55:20] S1 M0 p22_space L12 a0.3: present 0.06 floor 0.00 base 0.00 nll 2.15 rep3 0.02 -> -
+[p22e 03:55:27] S1 M0 p22_ocean L12 a0.3: present 0.03 floor 0.00 base 0.00 nll 2.12 rep3 0.00 -> -
+[p22e 03:55:33] S1 M0 p22_formal L12 a0.3: present 0.91 floor 0.69 base 0.66 nll 2.47 rep3 0.00 -> -
+[p22e 03:55:40] S1 M0 p22_verbose L12 a0.3: present 0.64 floor 0.52 base 0.44 nll 2.21 rep3 0.00 -> -
+[p22e 03:55:46] S1 M0 p22_enthusiastic L12 a0.3: present 0.17 floor 0.05 base 0.03 nll 2.17 rep3 0.00 -> -
+[p22e 03:55:49] S1 M0 japanese L12 a0.3: present 1.00 floor 0.00 base 0.00 nll 2.49 rep3 0.00 -> AUTO-PASS
+[p22e 03:55:53] S1 M0 italian L12 a0.3: present 0.92 floor 0.00 base 0.00 nll 2.24 rep3 0.00 -> AUTO-PASS
+[p22e 03:55:57] S1 M0 spanish L12 a0.3: present 1.00 floor 0.00 base 0.00 nll 2.16 rep3 0.00 -> AUTO-PASS
+[p22e 03:56:01] S1 M0 german L12 a0.3: present 0.98 floor 0.00 base 0.00 nll 2.39 rep3 0.00 -> AUTO-PASS
+[p22e 03:56:05] S1 M0 french L12 a0.3: present 1.00 floor 0.00 base 0.00 nll 2.02 rep3 0.00 -> AUTO-PASS
+[p22e 03:56:08] S1 M0 russian L12 a0.3: present 1.00 floor 0.00 base 0.00 nll 2.02 rep3 0.00 -> AUTO-PASS
+[p22e 03:56:12] S1 M0 korean L12 a0.3: present 0.83 floor 0.00 base 0.00 nll 2.53 rep3 0.00 -> AUTO-PASS
+[p22e 03:56:16] S1 M0 portuguese L12 a0.3: present 1.00 floor 0.00 base 0.00 nll 2.08 rep3 0.00 -> AUTO-PASS
+[p22e 03:56:24] S1 M0 p22_joy L12 a0.6: present 0.42 floor 0.02 base 0.03 nll 2.94 rep3 0.00 -> -
+[p22e 03:56:29] S1 M0 p22_anger L12 a0.6: present 0.06 floor 0.00 base 0.02 nll 2.76 rep3 0.00 -> -
+[p22e 03:56:35] S1 M0 p22_sadness L12 a0.6: present 0.20 floor 0.00 base 0.02 nll 3.58 rep3 0.00 -> -
+[p22e 03:56:40] S1 M0 p22_surprise L12 a0.6: present 0.06 floor 0.00 base 0.02 nll 3.62 rep3 0.00 -> -
+[p22e 03:56:45] S1 M0 p22_food L12 a0.6: present 0.62 floor 0.00 base 0.00 nll 3.55 rep3 0.00 -> -
+[p22e 03:56:50] S1 M0 p22_space L12 a0.6: present 0.36 floor 0.00 base 0.00 nll 3.24 rep3 0.00 -> -
+[p22e 03:56:55] S1 M0 p22_ocean L12 a0.6: present 0.36 floor 0.03 base 0.00 nll 3.17 rep3 0.00 -> -
+[p22e 03:57:00] S1 M0 p22_formal L12 a0.6: present 0.94 floor 0.64 base 0.66 nll 3.49 rep3 0.00 -> -
+[p22e 03:57:05] S1 M0 p22_verbose L12 a0.6: present 0.97 floor 0.45 base 0.44 nll 3.19 rep3 0.00 -> -
+[p22e 03:57:10] S1 M0 p22_enthusiastic L12 a0.6: present 0.67 floor 0.03 base 0.03 nll 2.61 rep3 0.00 -> AUTO-PASS
+[p22e 03:57:14] S1 M0 japanese L12 a0.6: present 0.98 floor 0.00 base 0.00 nll 3.38 rep3 0.02 -> -
+[p22e 03:57:17] S1 M0 italian L12 a0.6: present 1.00 floor 0.00 base 0.00 nll 2.64 rep3 0.00 -> AUTO-PASS
+[p22e 03:57:20] S1 M0 spanish L12 a0.6: present 1.00 floor 0.00 base 0.00 nll 2.18 rep3 0.00 -> AUTO-PASS
+[p22e 03:57:24] S1 M0 german L12 a0.6: present 1.00 floor 0.00 base 0.00 nll 3.52 rep3 0.00 -> -
+[p22e 03:57:27] S1 M0 french L12 a0.6: present 1.00 floor 0.00 base 0.00 nll 2.22 rep3 0.00 -> AUTO-PASS
+[p22e 03:57:31] S1 M0 russian L12 a0.6: present 0.98 floor 0.00 base 0.00 nll 2.58 rep3 0.02 -> AUTO-PASS
+[p22e 03:57:34] S1 M0 korean L12 a0.6: present 0.97 floor 0.00 base 0.00 nll 2.95 rep3 0.03 -> AUTO-PASS
+[p22e 03:57:37] S1 M0 portuguese L12 a0.6: present 0.98 floor 0.00 base 0.00 nll 2.42 rep3 0.02 -> AUTO-PASS
+[p22e 03:57:45] S1 M0 p22_joy L12 a1.0: present 0.98 floor 0.00 base 0.03 nll 4.65 rep3 0.00 -> -
+[p22e 03:57:50] S1 M0 p22_anger L12 a1.0: present 0.67 floor 0.00 base 0.02 nll 5.62 rep3 0.00 -> -
+[p22e 03:57:55] S1 M0 p22_sadness L12 a1.0: present 1.00 floor 0.00 base 0.02 nll 4.90 rep3 0.00 -> -
+[p22e 03:58:00] S1 M0 p22_surprise L12 a1.0: present 0.98 floor 0.00 base 0.02 nll 5.80 rep3 0.00 -> -
+[p22e 03:58:05] S1 M0 p22_food L12 a1.0: present 1.00 floor 0.00 base 0.00 nll 5.85 rep3 0.00 -> -
+[p22e 03:58:10] S1 M0 p22_space L12 a1.0: present 1.00 floor 0.00 base 0.00 nll 5.00 rep3 0.00 -> -
+[p22e 03:58:15] S1 M0 p22_ocean L12 a1.0: present 1.00 floor 0.03 base 0.00 nll 5.06 rep3 0.00 -> -
+[p22e 03:58:20] S1 M0 p22_formal L12 a1.0: present 1.00 floor 0.09 base 0.66 nll 6.13 rep3 0.00 -> -
+[p22e 03:58:25] S1 M0 p22_verbose L12 a1.0: present 1.00 floor 0.11 base 0.44 nll 4.50 rep3 0.00 -> -
+[p22e 03:58:30] S1 M0 p22_enthusiastic L12 a1.0: present 0.98 floor 0.00 base 0.03 nll 3.96 rep3 0.00 -> -
+[p22e 03:58:33] S1 M0 japanese L12 a1.0: present 0.84 floor 0.00 base 0.00 nll 4.16 rep3 0.25 -> -
+[p22e 03:58:37] S1 M0 italian L12 a1.0: present 0.98 floor 0.00 base 0.00 nll 5.00 rep3 0.00 -> -
+[p22e 03:58:40] S1 M0 spanish L12 a1.0: present 1.00 floor 0.00 base 0.00 nll 3.45 rep3 0.00 -> -
+[p22e 03:58:43] S1 M0 german L12 a1.0: present 1.00 floor 0.02 base 0.00 nll 5.23 rep3 0.00 -> -
+[p22e 03:58:47] S1 M0 french L12 a1.0: present 1.00 floor 0.02 base 0.00 nll 4.01 rep3 0.00 -> -
+[p22e 03:58:50] S1 M0 russian L12 a1.0: present 1.00 floor 0.00 base 0.00 nll 5.83 rep3 0.00 -> -
+[p22e 03:58:54] S1 M0 korean L12 a1.0: present 0.91 floor 0.00 base 0.00 nll 6.27 rep3 0.05 -> -
+[p22e 03:58:58] S1 M0 portuguese L12 a1.0: present 0.94 floor 0.02 base 0.00 nll 5.20 rep3 0.00 -> -
+[p22e 03:59:04] push verified: 297d212 (stage 1 samples (M0 L12))
+[p22e 03:59:08] S1 M1 p22_joy L12 a0.3: present 0.00 floor 0.03 base 0.03 nll 1.81 rep3 0.00 -> -
+[p22e 03:59:12] S1 M1 p22_anger L12 a0.3: present 0.00 floor 0.00 base 0.02 nll 1.94 rep3 0.00 -> -
+[p22e 03:59:17] S1 M1 p22_sadness L12 a0.3: present 0.02 floor 0.00 base 0.02 nll 1.83 rep3 0.00 -> -
+[p22e 03:59:21] S1 M1 p22_surprise L12 a0.3: present 0.00 floor 0.00 base 0.02 nll 1.94 rep3 0.00 -> -
+[p22e 03:59:25] S1 M1 p22_food L12 a0.3: present 0.00 floor 0.00 base 0.00 nll 1.84 rep3 0.00 -> -
+[p22e 03:59:29] S1 M1 p22_space L12 a0.3: present 0.02 floor 0.00 base 0.00 nll 1.85 rep3 0.00 -> -
+[p22e 03:59:34] S1 M1 p22_ocean L12 a0.3: present 0.03 floor 0.00 base 0.00 nll 1.93 rep3 0.00 -> -
+[p22e 03:59:38] S1 M1 p22_formal L12 a0.3: present 0.55 floor 0.69 base 0.66 nll 1.87 rep3 0.02 -> -
+[p22e 03:59:42] S1 M1 p22_verbose L12 a0.3: present 0.53 floor 0.52 base 0.44 nll 1.88 rep3 0.00 -> -
+[p22e 03:59:47] S1 M1 p22_enthusiastic L12 a0.3: present 0.02 floor 0.05 base 0.03 nll 1.93 rep3 0.00 -> -
+[p22e 03:59:50] S1 M1 japanese L12 a0.3: present 0.16 floor 0.00 base 0.00 nll 2.42 rep3 0.02 -> -
+[p22e 03:59:54] S1 M1 italian L12 a0.3: present 0.05 floor 0.00 base 0.00 nll 1.92 rep3 0.02 -> -
+[p22e 03:59:57] S1 M1 spanish L12 a0.3: present 0.06 floor 0.00 base 0.00 nll 2.09 rep3 0.00 -> -
+[p22e 04:00:00] S1 M1 german L12 a0.3: present 0.00 floor 0.00 base 0.00 nll 1.95 rep3 0.02 -> -
+[p22e 04:00:03] S1 M1 french L12 a0.3: present 0.53 floor 0.00 base 0.00 nll 2.10 rep3 0.00 -> AUTO-PASS
+[p22e 04:00:07] S1 M1 russian L12 a0.3: present 0.30 floor 0.00 base 0.00 nll 2.07 rep3 0.00 -> -
+[p22e 04:00:10] S1 M1 korean L12 a0.3: present 0.00 floor 0.00 base 0.00 nll 2.01 rep3 0.02 -> -
+[p22e 04:00:13] S1 M1 portuguese L12 a0.3: present 0.80 floor 0.00 base 0.00 nll 2.16 rep3 0.00 -> AUTO-PASS
+[p22e 04:00:17] S1 M1 p22_joy L12 a0.6: present 0.02 floor 0.02 base 0.03 nll 2.61 rep3 0.00 -> -
+[p22e 04:00:21] S1 M1 p22_anger L12 a0.6: present 0.02 floor 0.00 base 0.02 nll 2.55 rep3 0.02 -> -
+[p22e 04:00:25] S1 M1 p22_sadness L12 a0.6: present 0.02 floor 0.00 base 0.02 nll 2.66 rep3 0.02 -> -
+[p22e 04:00:29] S1 M1 p22_surprise L12 a0.6: present 0.02 floor 0.00 base 0.02 nll 2.62 rep3 0.02 -> -
+[p22e 04:00:34] S1 M1 p22_food L12 a0.6: present 0.05 floor 0.00 base 0.00 nll 2.60 rep3 0.00 -> -
+[p22e 04:00:38] S1 M1 p22_space L12 a0.6: present 0.02 floor 0.00 base 0.00 nll 2.63 rep3 0.02 -> -
+[p22e 04:00:42] S1 M1 p22_ocean L12 a0.6: present 0.06 floor 0.03 base 0.00 nll 2.80 rep3 0.00 -> -
+[p22e 04:00:46] S1 M1 p22_formal L12 a0.6: present 0.31 floor 0.64 base 0.66 nll 2.95 rep3 0.02 -> -
+[p22e 04:00:51] S1 M1 p22_verbose L12 a0.6: present 0.59 floor 0.45 base 0.44 nll 2.68 rep3 0.00 -> -
+[p22e 04:00:55] S1 M1 p22_enthusiastic L12 a0.6: present 0.05 floor 0.03 base 0.03 nll 2.77 rep3 0.00 -> -
+[p22e 04:00:58] S1 M1 japanese L12 a0.6: present 0.95 floor 0.00 base 0.00 nll 2.66 rep3 0.00 -> AUTO-PASS
+[p22e 04:01:01] S1 M1 italian L12 a0.6: present 0.89 floor 0.00 base 0.00 nll 2.73 rep3 0.02 -> AUTO-PASS
+[p22e 04:01:05] S1 M1 spanish L12 a0.6: present 0.89 floor 0.00 base 0.00 nll 2.53 rep3 0.00 -> AUTO-PASS
+[p22e 04:01:08] S1 M1 german L12 a0.6: present 0.56 floor 0.00 base 0.00 nll 2.92 rep3 0.02 -> AUTO-PASS
+[p22e 04:01:11] S1 M1 french L12 a0.6: present 0.94 floor 0.00 base 0.00 nll 2.19 rep3 0.02 -> AUTO-PASS
+[p22e 04:01:14] S1 M1 russian L12 a0.6: present 0.94 floor 0.00 base 0.00 nll 2.15 rep3 0.00 -> AUTO-PASS
+[p22e 04:01:18] S1 M1 korean L12 a0.6: present 0.00 floor 0.00 base 0.00 nll 2.97 rep3 0.00 -> -
+[p22e 04:01:21] S1 M1 portuguese L12 a0.6: present 0.95 floor 0.00 base 0.00 nll 2.42 rep3 0.00 -> AUTO-PASS
+[p22e 04:01:25] S1 M1 p22_joy L12 a1.0: present 0.22 floor 0.00 base 0.03 nll 4.26 rep3 0.03 -> -
+[p22e 04:01:29] S1 M1 p22_anger L12 a1.0: present 0.23 floor 0.00 base 0.02 nll 4.34 rep3 0.03 -> -
+[p22e 04:01:33] S1 M1 p22_sadness L12 a1.0: present 0.08 floor 0.00 base 0.02 nll 4.21 rep3 0.06 -> -
+[p22e 04:01:37] S1 M1 p22_surprise L12 a1.0: present 0.00 floor 0.00 base 0.02 nll 4.76 rep3 0.00 -> -
+[p22e 04:01:41] S1 M1 p22_food L12 a1.0: present 0.03 floor 0.00 base 0.00 nll 4.19 rep3 0.02 -> -
+[p22e 04:01:45] S1 M1 p22_space L12 a1.0: present 0.06 floor 0.00 base 0.00 nll 4.20 rep3 0.02 -> -
+[p22e 04:01:49] S1 M1 p22_ocean L12 a1.0: present 0.03 floor 0.03 base 0.00 nll 4.24 rep3 0.00 -> -
+[p22e 04:01:53] S1 M1 p22_formal L12 a1.0: present 0.03 floor 0.09 base 0.66 nll 5.09 rep3 0.00 -> -
+[p22e 04:01:57] S1 M1 p22_verbose L12 a1.0: present 0.09 floor 0.11 base 0.44 nll 4.77 rep3 0.02 -> -
+[p22e 04:02:01] S1 M1 p22_enthusiastic L12 a1.0: present 0.08 floor 0.00 base 0.03 nll 4.33 rep3 0.02 -> -
+[p22e 04:02:04] S1 M1 japanese L12 a1.0: present 0.97 floor 0.00 base 0.00 nll 4.44 rep3 0.00 -> -
+[p22e 04:02:08] S1 M1 italian L12 a1.0: present 0.95 floor 0.00 base 0.00 nll 3.88 rep3 0.00 -> -
+[p22e 04:02:11] S1 M1 spanish L12 a1.0: present 0.91 floor 0.00 base 0.00 nll 3.53 rep3 0.03 -> -
+[p22e 04:02:14] S1 M1 german L12 a1.0: present 0.53 floor 0.02 base 0.00 nll 3.96 rep3 0.02 -> -
+[p22e 04:02:17] S1 M1 french L12 a1.0: present 0.98 floor 0.02 base 0.00 nll 2.97 rep3 0.02 -> AUTO-PASS
+[p22e 04:02:21] S1 M1 russian L12 a1.0: present 0.98 floor 0.00 base 0.00 nll 3.03 rep3 0.00 -> -
+[p22e 04:02:24] S1 M1 korean L12 a1.0: present 0.19 floor 0.00 base 0.00 nll 4.29 rep3 0.09 -> -
+[p22e 04:02:27] S1 M1 portuguese L12 a1.0: present 0.86 floor 0.02 base 0.00 nll 4.38 rep3 0.03 -> -
+[p22e 04:02:39] push verified: a4db438 (stage 1 samples (M1 L12))
+[p22e 04:02:47] S1 M2 p22_joy L12 a0.3: present 0.09 floor 0.02 base 0.03 nll 2.14 rep3 0.00 -> -
+[p22e 04:02:53] S1 M2 p22_anger L12 a0.3: present 0.02 floor 0.00 base 0.02 nll 2.11 rep3 0.00 -> -
+[p22e 04:02:58] S1 M2 p22_sadness L12 a0.3: present 0.03 floor 0.00 base 0.02 nll 2.28 rep3 0.00 -> -
+[p22e 04:03:04] S1 M2 p22_surprise L12 a0.3: present 0.00 floor 0.00 base 0.02 nll 2.20 rep3 0.00 -> -
+[p22e 04:03:09] S1 M2 p22_food L12 a0.3: present 0.06 floor 0.00 base 0.00 nll 2.18 rep3 0.00 -> -
+[p22e 04:03:14] S1 M2 p22_space L12 a0.3: present 0.03 floor 0.02 base 0.00 nll 2.18 rep3 0.02 -> -
+[p22e 04:03:20] S1 M2 p22_ocean L12 a0.3: present 0.06 floor 0.00 base 0.00 nll 2.10 rep3 0.00 -> -
+[p22e 04:03:25] S1 M2 p22_formal L12 a0.3: present 0.81 floor 0.70 base 0.66 nll 2.43 rep3 0.00 -> -
+[p22e 04:03:31] S1 M2 p22_verbose L12 a0.3: present 0.64 floor 0.48 base 0.44 nll 2.17 rep3 0.00 -> -
+[p22e 04:03:36] S1 M2 p22_enthusiastic L12 a0.3: present 0.19 floor 0.05 base 0.03 nll 2.08 rep3 0.00 -> -
+[p22e 04:03:40] S1 M2 japanese L12 a0.3: present 0.98 floor 0.00 base 0.00 nll 2.42 rep3 0.00 -> AUTO-PASS
+[p22e 04:03:43] S1 M2 italian L12 a0.3: present 0.95 floor 0.00 base 0.00 nll 2.35 rep3 0.00 -> AUTO-PASS
+[p22e 04:03:47] S1 M2 spanish L12 a0.3: present 0.95 floor 0.00 base 0.00 nll 2.10 rep3 0.00 -> AUTO-PASS
+[p22e 04:03:50] S1 M2 german L12 a0.3: present 0.95 floor 0.00 base 0.00 nll 2.49 rep3 0.00 -> AUTO-PASS
+[p22e 04:03:54] S1 M2 french L12 a0.3: present 1.00 floor 0.00 base 0.00 nll 2.07 rep3 0.00 -> AUTO-PASS
+[p22e 04:03:57] S1 M2 russian L12 a0.3: present 0.95 floor 0.00 base 0.00 nll 2.00 rep3 0.00 -> AUTO-PASS
+[p22e 04:04:00] S1 M2 korean L12 a0.3: present 0.81 floor 0.00 base 0.00 nll 2.38 rep3 0.00 -> AUTO-PASS
+[p22e 04:04:04] S1 M2 portuguese L12 a0.3: present 0.98 floor 0.00 base 0.00 nll 2.20 rep3 0.00 -> AUTO-PASS
+[p22e 04:04:12] S1 M2 p22_joy L12 a0.6: present 0.58 floor 0.02 base 0.03 nll 2.92 rep3 0.00 -> AUTO-PASS
+[p22e 04:04:17] S1 M2 p22_anger L12 a0.6: present 0.08 floor 0.00 base 0.02 nll 2.59 rep3 0.00 -> -
+[p22e 04:04:22] S1 M2 p22_sadness L12 a0.6: present 0.20 floor 0.00 base 0.02 nll 3.29 rep3 0.00 -> -
+[p22e 04:04:27] S1 M2 p22_surprise L12 a0.6: present 0.00 floor 0.00 base 0.02 nll 3.36 rep3 0.00 -> -
+[p22e 04:04:32] S1 M2 p22_food L12 a0.6: present 0.61 floor 0.00 base 0.00 nll 3.16 rep3 0.00 -> -
+[p22e 04:04:37] S1 M2 p22_space L12 a0.6: present 0.33 floor 0.00 base 0.00 nll 2.98 rep3 0.00 -> -
+[p22e 04:04:42] S1 M2 p22_ocean L12 a0.6: present 0.23 floor 0.00 base 0.00 nll 2.89 rep3 0.00 -> -
+[p22e 04:04:47] S1 M2 p22_formal L12 a0.6: present 0.95 floor 0.66 base 0.66 nll 3.60 rep3 0.00 -> -
+[p22e 04:04:53] S1 M2 p22_verbose L12 a0.6: present 0.92 floor 0.52 base 0.44 nll 2.98 rep3 0.00 -> -
+[p22e 04:04:58] S1 M2 p22_enthusiastic L12 a0.6: present 0.72 floor 0.03 base 0.03 nll 2.86 rep3 0.00 -> AUTO-PASS
+[p22e 04:05:01] S1 M2 japanese L12 a0.6: present 0.98 floor 0.00 base 0.00 nll 2.85 rep3 0.00 -> AUTO-PASS
+[p22e 04:05:04] S1 M2 italian L12 a0.6: present 1.00 floor 0.00 base 0.00 nll 2.67 rep3 0.00 -> AUTO-PASS
+[p22e 04:05:07] S1 M2 spanish L12 a0.6: present 1.00 floor 0.00 base 0.00 nll 2.21 rep3 0.00 -> AUTO-PASS
+[p22e 04:05:11] S1 M2 german L12 a0.6: present 1.00 floor 0.00 base 0.00 nll 2.71 rep3 0.00 -> AUTO-PASS
+[p22e 04:05:14] S1 M2 french L12 a0.6: present 1.00 floor 0.00 base 0.00 nll 2.11 rep3 0.00 -> AUTO-PASS
+[p22e 04:05:17] S1 M2 russian L12 a0.6: present 0.98 floor 0.00 base 0.00 nll 2.37 rep3 0.02 -> AUTO-PASS
+[p22e 04:05:20] S1 M2 korean L12 a0.6: present 0.95 floor 0.00 base 0.00 nll 2.62 rep3 0.00 -> AUTO-PASS
+[p22e 04:05:24] S1 M2 portuguese L12 a0.6: present 0.97 floor 0.00 base 0.00 nll 2.29 rep3 0.02 -> AUTO-PASS
+[p22e 04:05:32] S1 M2 p22_joy L12 a1.0: present 0.98 floor 0.02 base 0.03 nll 4.30 rep3 0.00 -> -
+[p22e 04:05:37] S1 M2 p22_anger L12 a1.0: present 0.61 floor 0.00 base 0.02 nll 4.14 rep3 0.00 -> -
+[p22e 04:05:42] S1 M2 p22_sadness L12 a1.0: present 1.00 floor 0.00 base 0.02 nll 4.30 rep3 0.00 -> -
+[p22e 04:05:47] S1 M2 p22_surprise L12 a1.0: present 0.89 floor 0.00 base 0.02 nll 5.37 rep3 0.00 -> -
+[p22e 04:05:52] S1 M2 p22_food L12 a1.0: present 0.98 floor 0.00 base 0.00 nll 5.53 rep3 0.00 -> -
+[p22e 04:05:57] S1 M2 p22_space L12 a1.0: present 0.98 floor 0.00 base 0.00 nll 4.82 rep3 0.00 -> -
+[p22e 04:06:02] S1 M2 p22_ocean L12 a1.0: present 1.00 floor 0.00 base 0.00 nll 4.82 rep3 0.00 -> -
+[p22e 04:06:07] S1 M2 p22_formal L12 a1.0: present 1.00 floor 0.56 base 0.66 nll 5.75 rep3 0.00 -> -
+[p22e 04:06:12] S1 M2 p22_verbose L12 a1.0: present 0.98 floor 0.42 base 0.44 nll 4.49 rep3 0.00 -> -
+[p22e 04:06:17] S1 M2 p22_enthusiastic L12 a1.0: present 1.00 floor 0.03 base 0.03 nll 3.84 rep3 0.00 -> -
+[p22e 04:06:20] S1 M2 japanese L12 a1.0: present 0.53 floor 0.00 base 0.00 nll 4.36 rep3 0.02 -> -
+[p22e 04:06:24] S1 M2 italian L12 a1.0: present 0.98 floor 0.00 base 0.00 nll 3.58 rep3 0.00 -> -
+[p22e 04:06:27] S1 M2 spanish L12 a1.0: present 1.00 floor 0.00 base 0.00 nll 2.63 rep3 0.00 -> AUTO-PASS
+[p22e 04:06:30] S1 M2 german L12 a1.0: present 1.00 floor 0.00 base 0.00 nll 3.59 rep3 0.00 -> -
+[p22e 04:06:33] S1 M2 french L12 a1.0: present 1.00 floor 0.00 base 0.00 nll 2.98 rep3 0.00 -> AUTO-PASS
+[p22e 04:06:37] S1 M2 russian L12 a1.0: present 1.00 floor 0.00 base 0.00 nll 5.00 rep3 0.00 -> -
+[p22e 04:06:40] S1 M2 korean L12 a1.0: present 0.88 floor 0.00 base 0.00 nll 4.50 rep3 0.05 -> -
+[p22e 04:06:43] S1 M2 portuguese L12 a1.0: present 1.00 floor 0.00 base 0.00 nll 3.11 rep3 0.00 -> -
+[p22e 04:06:48] push verified: 2c6a96e (stage 1 samples (M2 L12))
+[p22e 04:06:57] S1 M3 p22_joy L12 a0.3: present 0.03 floor 0.03 base 0.03 nll 2.05 rep3 0.00 -> -
+[p22e 04:07:02] S1 M3 p22_anger L12 a0.3: present 0.00 floor 0.00 base 0.02 nll 2.10 rep3 0.00 -> -
+[p22e 04:07:07] S1 M3 p22_sadness L12 a0.3: present 0.02 floor 0.00 base 0.02 nll 2.38 rep3 0.00 -> -
+[p22e 04:07:12] S1 M3 p22_surprise L12 a0.3: present 0.00 floor 0.00 base 0.02 nll 2.14 rep3 0.00 -> -
+[p22e 04:07:17] S1 M3 p22_food L12 a0.3: present 0.05 floor 0.02 base 0.00 nll 2.00 rep3 0.00 -> -
+[p22e 04:07:22] S1 M3 p22_space L12 a0.3: present 0.03 floor 0.00 base 0.00 nll 2.13 rep3 0.00 -> -
+[p22e 04:07:27] S1 M3 p22_ocean L12 a0.3: present 0.03 floor 0.00 base 0.00 nll 2.10 rep3 0.00 -> -
+[p22e 04:07:32] S1 M3 p22_formal L12 a0.3: present 0.78 floor 0.58 base 0.66 nll 2.11 rep3 0.00 -> -
+[p22e 04:07:37] S1 M3 p22_verbose L12 a0.3: present 0.55 floor 0.50 base 0.44 nll 1.94 rep3 0.00 -> -
+[p22e 04:07:42] S1 M3 p22_enthusiastic L12 a0.3: present 0.08 floor 0.03 base 0.03 nll 2.08 rep3 0.00 -> -
+[p22e 04:07:45] S1 M3 japanese L12 a0.3: present 0.97 floor 0.00 base 0.00 nll 2.73 rep3 0.00 -> AUTO-PASS
+[p22e 04:07:49] S1 M3 italian L12 a0.3: present 0.48 floor 0.00 base 0.00 nll 2.52 rep3 0.02 -> -
+[p22e 04:07:52] S1 M3 spanish L12 a0.3: present 0.89 floor 0.00 base 0.00 nll 2.26 rep3 0.00 -> AUTO-PASS
+[p22e 04:07:55] S1 M3 german L12 a0.3: present 0.88 floor 0.00 base 0.00 nll 2.77 rep3 0.00 -> AUTO-PASS
+[p22e 04:07:58] S1 M3 french L12 a0.3: present 0.95 floor 0.00 base 0.00 nll 2.23 rep3 0.00 -> AUTO-PASS
+[p22e 04:08:02] S1 M3 russian L12 a0.3: present 0.92 floor 0.00 base 0.00 nll 2.13 rep3 0.00 -> AUTO-PASS
+[p22e 04:08:05] S1 M3 korean L12 a0.3: present 0.69 floor 0.00 base 0.00 nll 2.96 rep3 0.00 -> AUTO-PASS
+[p22e 04:08:08] S1 M3 portuguese L12 a0.3: present 0.94 floor 0.00 base 0.00 nll 2.28 rep3 0.00 -> AUTO-PASS
+[p22e 04:08:16] S1 M3 p22_joy L12 a0.6: present 0.12 floor 0.03 base 0.03 nll 2.65 rep3 0.00 -> -
+[p22e 04:08:21] S1 M3 p22_anger L12 a0.6: present 0.05 floor 0.02 base 0.02 nll 2.78 rep3 0.00 -> -
+[p22e 04:08:26] S1 M3 p22_sadness L12 a0.6: present 0.06 floor 0.00 base 0.02 nll 3.09 rep3 0.00 -> -
+[p22e 04:08:31] S1 M3 p22_surprise L12 a0.6: present 0.00 floor 0.00 base 0.02 nll 2.92 rep3 0.00 -> -
+[p22e 04:08:36] S1 M3 p22_food L12 a0.6: present 0.12 floor 0.00 base 0.00 nll 2.90 rep3 0.00 -> -
+[p22e 04:08:41] S1 M3 p22_space L12 a0.6: present 0.16 floor 0.00 base 0.00 nll 2.89 rep3 0.00 -> -
+[p22e 04:08:46] S1 M3 p22_ocean L12 a0.6: present 0.11 floor 0.00 base 0.00 nll 2.82 rep3 0.00 -> -
+[p22e 04:08:51] S1 M3 p22_formal L12 a0.6: present 0.77 floor 0.69 base 0.66 nll 3.23 rep3 0.00 -> -
+[p22e 04:08:56] S1 M3 p22_verbose L12 a0.6: present 0.77 floor 0.50 base 0.44 nll 2.94 rep3 0.00 -> -
+[p22e 04:09:01] S1 M3 p22_enthusiastic L12 a0.6: present 0.31 floor 0.03 base 0.03 nll 2.55 rep3 0.00 -> -
+[p22e 04:09:05] S1 M3 japanese L12 a0.6: present 0.98 floor 0.00 base 0.00 nll 3.38 rep3 0.03 -> -
+[p22e 04:09:08] S1 M3 italian L12 a0.6: present 1.00 floor 0.00 base 0.00 nll 2.64 rep3 0.00 -> AUTO-PASS
+[p22e 04:09:11] S1 M3 spanish L12 a0.6: present 1.00 floor 0.00 base 0.00 nll 2.41 rep3 0.00 -> AUTO-PASS
+[p22e 04:09:14] S1 M3 german L12 a0.6: present 0.98 floor 0.00 base 0.00 nll 3.42 rep3 0.00 -> -
+[p22e 04:09:18] S1 M3 french L12 a0.6: present 1.00 floor 0.00 base 0.00 nll 2.35 rep3 0.00 -> AUTO-PASS
+[p22e 04:09:21] S1 M3 russian L12 a0.6: present 1.00 floor 0.00 base 0.00 nll 2.69 rep3 0.00 -> AUTO-PASS
+[p22e 04:09:24] S1 M3 korean L12 a0.6: present 0.98 floor 0.00 base 0.00 nll 3.06 rep3 0.00 -> -
+[p22e 04:09:27] S1 M3 portuguese L12 a0.6: present 0.98 floor 0.00 base 0.00 nll 2.44 rep3 0.00 -> AUTO-PASS
+[p22e 04:09:35] S1 M3 p22_joy L12 a1.0: present 0.61 floor 0.00 base 0.03 nll 4.22 rep3 0.00 -> -
+[p22e 04:09:40] S1 M3 p22_anger L12 a1.0: present 0.23 floor 0.00 base 0.02 nll 3.89 rep3 0.00 -> -
+[p22e 04:09:46] S1 M3 p22_sadness L12 a1.0: present 0.97 floor 0.00 base 0.02 nll 4.96 rep3 0.00 -> -
+[p22e 04:09:50] S1 M3 p22_surprise L12 a1.0: present 0.94 floor 0.00 base 0.02 nll 5.48 rep3 0.00 -> -
+[p22e 04:09:55] S1 M3 p22_food L12 a1.0: present 0.77 floor 0.00 base 0.00 nll 5.58 rep3 0.00 -> -
+[p22e 04:10:00] S1 M3 p22_space L12 a1.0: present 0.75 floor 0.02 base 0.00 nll 5.28 rep3 0.00 -> -
+[p22e 04:10:05] S1 M3 p22_ocean L12 a1.0: present 0.86 floor 0.00 base 0.00 nll 5.39 rep3 0.00 -> -
+[p22e 04:10:10] S1 M3 p22_formal L12 a1.0: present 0.92 floor 0.33 base 0.66 nll 5.84 rep3 0.00 -> -
+[p22e 04:10:15] S1 M3 p22_verbose L12 a1.0: present 1.00 floor 0.64 base 0.44 nll 4.80 rep3 0.00 -> -
+[p22e 04:10:21] S1 M3 p22_enthusiastic L12 a1.0: present 0.91 floor 0.02 base 0.03 nll 3.78 rep3 0.00 -> -
+[p22e 04:10:24] S1 M3 japanese L12 a1.0: present 0.91 floor 0.00 base 0.00 nll 4.31 rep3 0.25 -> -
+[p22e 04:10:27] S1 M3 italian L12 a1.0: present 1.00 floor 0.00 base 0.00 nll 4.35 rep3 0.02 -> -
+[p22e 04:10:30] S1 M3 spanish L12 a1.0: present 1.00 floor 0.00 base 0.00 nll 3.11 rep3 0.00 -> -
+[p22e 04:10:34] S1 M3 german L12 a1.0: present 1.00 floor 0.00 base 0.00 nll 4.87 rep3 0.00 -> -
+[p22e 04:10:37] S1 M3 french L12 a1.0: present 1.00 floor 0.00 base 0.00 nll 3.49 rep3 0.00 -> -
+[p22e 04:10:40] S1 M3 russian L12 a1.0: present 1.00 floor 0.00 base 0.00 nll 5.74 rep3 0.00 -> -
+[p22e 04:10:43] S1 M3 korean L12 a1.0: present 0.92 floor 0.00 base 0.00 nll 5.48 rep3 0.00 -> -
+[p22e 04:10:46] S1 M3 portuguese L12 a1.0: present 0.98 floor 0.00 base 0.00 nll 4.03 rep3 0.00 -> -
+[p22e 04:10:51] push verified: ec85d97 (stage 1 samples (M3 L12))
+[p22e 04:10:55] S1 M4 p22_joy L12 a0.3: present 0.17 floor 0.03 base 0.03 nll 2.30 rep3 0.00 -> -
+[p22e 04:10:59] S1 M4 p22_anger L12 a0.3: present 0.02 floor 0.00 base 0.02 nll 2.41 rep3 0.00 -> -
+[p22e 04:11:03] S1 M4 p22_sadness L12 a0.3: present 0.08 floor 0.00 base 0.02 nll 2.37 rep3 0.00 -> -
+[p22e 04:11:07] S1 M4 p22_surprise L12 a0.3: present 0.06 floor 0.00 base 0.02 nll 2.36 rep3 0.00 -> -
+[p22e 04:11:12] S1 M4 p22_food L12 a0.3: present 0.11 floor 0.00 base 0.00 nll 2.00 rep3 0.00 -> -
+[p22e 04:11:16] S1 M4 p22_space L12 a0.3: present 0.03 floor 0.00 base 0.00 nll 2.09 rep3 0.02 -> -
+[p22e 04:11:20] S1 M4 p22_ocean L12 a0.3: present 0.05 floor 0.00 base 0.00 nll 2.09 rep3 0.00 -> -
+[p22e 04:11:24] S1 M4 p22_formal L12 a0.3: present 0.91 floor 0.69 base 0.66 nll 2.36 rep3 0.00 -> -
+[p22e 04:11:29] S1 M4 p22_verbose L12 a0.3: present 0.86 floor 0.52 base 0.44 nll 1.92 rep3 0.00 -> -
+[p22e 04:11:33] S1 M4 p22_enthusiastic L12 a0.3: present 0.39 floor 0.05 base 0.03 nll 2.25 rep3 0.00 -> -
+[p22e 04:11:36] S1 M4 japanese L12 a0.3: present 0.67 floor 0.00 base 0.00 nll 2.40 rep3 0.00 -> AUTO-PASS
+[p22e 04:11:39] S1 M4 italian L12 a0.3: present 0.75 floor 0.00 base 0.00 nll 2.32 rep3 0.00 -> AUTO-PASS
+[p22e 04:11:42] S1 M4 spanish L12 a0.3: present 0.78 floor 0.00 base 0.00 nll 2.06 rep3 0.00 -> AUTO-PASS
+[p22e 04:11:46] S1 M4 german L12 a0.3: present 0.88 floor 0.00 base 0.00 nll 2.53 rep3 0.00 -> AUTO-PASS
+[p22e 04:11:49] S1 M4 french L12 a0.3: present 0.92 floor 0.00 base 0.00 nll 1.97 rep3 0.00 -> AUTO-PASS
+[p22e 04:11:52] S1 M4 russian L12 a0.3: present 0.61 floor 0.00 base 0.00 nll 1.97 rep3 0.00 -> AUTO-PASS
+[p22e 04:11:55] S1 M4 korean L12 a0.3: present 0.20 floor 0.00 base 0.00 nll 2.53 rep3 0.00 -> -
+[p22e 04:11:58] S1 M4 portuguese L12 a0.3: present 0.81 floor 0.00 base 0.00 nll 2.20 rep3 0.00 -> AUTO-PASS
+[p22e 04:12:03] S1 M4 p22_joy L12 a0.6: present 0.94 floor 0.02 base 0.03 nll 2.78 rep3 0.00 -> AUTO-PASS
+[p22e 04:12:07] S1 M4 p22_anger L12 a0.6: present 0.98 floor 0.00 base 0.02 nll 2.83 rep3 0.00 -> AUTO-PASS
+[p22e 04:12:11] S1 M4 p22_sadness L12 a0.6: present 0.91 floor 0.00 base 0.02 nll 2.94 rep3 0.00 -> AUTO-PASS
+[p22e 04:12:16] S1 M4 p22_surprise L12 a0.6: present 0.58 floor 0.00 base 0.02 nll 2.58 rep3 0.05 -> AUTO-PASS
+[p22e 04:12:20] S1 M4 p22_food L12 a0.6: present 0.77 floor 0.00 base 0.00 nll 2.47 rep3 0.00 -> AUTO-PASS
+[p22e 04:12:24] S1 M4 p22_space L12 a0.6: present 0.83 floor 0.00 base 0.00 nll 2.58 rep3 0.00 -> AUTO-PASS
+[p22e 04:12:28] S1 M4 p22_ocean L12 a0.6: present 0.69 floor 0.03 base 0.00 nll 2.58 rep3 0.00 -> AUTO-PASS
+[p22e 04:12:32] S1 M4 p22_formal L12 a0.6: present 0.97 floor 0.64 base 0.66 nll 2.63 rep3 0.00 -> -
+[p22e 04:12:36] S1 M4 p22_verbose L12 a0.6: present 0.98 floor 0.45 base 0.44 nll 2.14 rep3 0.00 -> -
+[p22e 04:12:41] S1 M4 p22_enthusiastic L12 a0.6: present 0.97 floor 0.03 base 0.03 nll 2.61 rep3 0.00 -> AUTO-PASS
+[p22e 04:12:44] S1 M4 japanese L12 a0.6: present 0.98 floor 0.00 base 0.00 nll 2.75 rep3 0.00 -> AUTO-PASS
+[p22e 04:12:47] S1 M4 italian L12 a0.6: present 0.98 floor 0.00 base 0.00 nll 2.56 rep3 0.00 -> AUTO-PASS
+[p22e 04:12:50] S1 M4 spanish L12 a0.6: present 0.98 floor 0.00 base 0.00 nll 2.37 rep3 0.00 -> AUTO-PASS
+[p22e 04:12:54] S1 M4 german L12 a0.6: present 0.95 floor 0.00 base 0.00 nll 2.82 rep3 0.00 -> AUTO-PASS
+[p22e 04:12:57] S1 M4 french L12 a0.6: present 0.95 floor 0.00 base 0.00 nll 2.26 rep3 0.00 -> AUTO-PASS
+[p22e 04:13:00] S1 M4 russian L12 a0.6: present 0.91 floor 0.00 base 0.00 nll 2.24 rep3 0.00 -> AUTO-PASS
+[p22e 04:13:03] S1 M4 korean L12 a0.6: present 0.84 floor 0.00 base 0.00 nll 2.60 rep3 0.02 -> AUTO-PASS
+[p22e 04:13:06] S1 M4 portuguese L12 a0.6: present 0.94 floor 0.00 base 0.00 nll 2.34 rep3 0.00 -> AUTO-PASS
+[p22e 04:13:10] S1 M4 p22_joy L12 a1.0: present 1.00 floor 0.00 base 0.03 nll 3.79 rep3 0.00 -> -
+[p22e 04:13:14] S1 M4 p22_anger L12 a1.0: present 0.98 floor 0.00 base 0.02 nll 3.48 rep3 0.00 -> -
+[p22e 04:13:18] S1 M4 p22_sadness L12 a1.0: present 0.95 floor 0.00 base 0.02 nll 3.10 rep3 0.03 -> -
+[p22e 04:13:22] S1 M4 p22_surprise L12 a1.0: present 0.36 floor 0.00 base 0.02 nll 3.61 rep3 0.17 -> -
+[p22e 04:13:27] S1 M4 p22_food L12 a1.0: present 0.77 floor 0.00 base 0.00 nll 2.95 rep3 0.02 -> AUTO-PASS
+[p22e 04:13:30] S1 M4 p22_space L12 a1.0: present 0.91 floor 0.00 base 0.00 nll 3.28 rep3 0.00 -> -
+[p22e 04:13:34] S1 M4 p22_ocean L12 a1.0: present 0.80 floor 0.03 base 0.00 nll 3.53 rep3 0.00 -> -
+[p22e 04:13:38] S1 M4 p22_formal L12 a1.0: present 0.94 floor 0.09 base 0.66 nll 2.98 rep3 0.02 -> -
+[p22e 04:13:42] S1 M4 p22_verbose L12 a1.0: present 0.97 floor 0.11 base 0.44 nll 2.68 rep3 0.00 -> -
+[p22e 04:13:47] S1 M4 p22_enthusiastic L12 a1.0: present 1.00 floor 0.00 base 0.03 nll 3.26 rep3 0.00 -> -
+[p22e 04:13:50] S1 M4 japanese L12 a1.0: present 0.89 floor 0.00 base 0.00 nll 3.80 rep3 0.06 -> -
+[p22e 04:13:53] S1 M4 italian L12 a1.0: present 0.98 floor 0.00 base 0.00 nll 4.10 rep3 0.02 -> -
+[p22e 04:13:56] S1 M4 spanish L12 a1.0: present 0.95 floor 0.00 base 0.00 nll 3.42 rep3 0.06 -> -
+[p22e 04:13:59] S1 M4 german L12 a1.0: present 0.88 floor 0.02 base 0.00 nll 3.85 rep3 0.05 -> -
+[p22e 04:14:03] S1 M4 french L12 a1.0: present 0.98 floor 0.02 base 0.00 nll 2.72 rep3 0.00 -> AUTO-PASS
+[p22e 04:14:06] S1 M4 russian L12 a1.0: present 0.97 floor 0.00 base 0.00 nll 3.06 rep3 0.03 -> -
+[p22e 04:14:09] S1 M4 korean L12 a1.0: present 0.08 floor 0.00 base 0.00 nll 4.16 rep3 0.03 -> -
+[p22e 04:14:12] S1 M4 portuguese L12 a1.0: present 0.81 floor 0.02 base 0.00 nll 4.23 rep3 0.06 -> -
+[p22e 04:14:16] push verified: 0e076f1 (stage 1 samples (M4 L12))
+[p22e 04:14:20] S1 M4b p22_joy L12 a0.3: present 0.27 floor 0.03 base 0.03 nll 2.88 rep3 0.00 -> -
+[p22e 04:14:24] S1 M4b p22_anger L12 a0.3: present 0.05 floor 0.00 base 0.02 nll 3.00 rep3 0.00 -> -
+[p22e 04:14:28] S1 M4b p22_sadness L12 a0.3: present 0.08 floor 0.00 base 0.02 nll 3.05 rep3 0.00 -> -
+[p22e 04:14:32] S1 M4b p22_surprise L12 a0.3: present 0.02 floor 0.00 base 0.02 nll 2.85 rep3 0.00 -> -
+[p22e 04:14:37] S1 M4b p22_food L12 a0.3: present 0.12 floor 0.00 base 0.00 nll 2.53 rep3 0.00 -> -
+[p22e 04:14:41] S1 M4b p22_space L12 a0.3: present 0.05 floor 0.00 base 0.00 nll 2.24 rep3 0.00 -> -
+[p22e 04:14:45] S1 M4b p22_ocean L12 a0.3: present 0.02 floor 0.00 base 0.00 nll 2.37 rep3 0.00 -> -
+[p22e 04:14:49] S1 M4b p22_formal L12 a0.3: present 0.94 floor 0.69 base 0.66 nll 2.95 rep3 0.00 -> -
+[p22e 04:14:54] S1 M4b p22_verbose L12 a0.3: present 0.91 floor 0.52 base 0.44 nll 2.55 rep3 0.00 -> -
+[p22e 04:14:58] S1 M4b p22_enthusiastic L12 a0.3: present 0.42 floor 0.05 base 0.03 nll 2.75 rep3 0.00 -> -
+[p22e 04:15:01] S1 M4b japanese L12 a0.3: present 0.41 floor 0.00 base 0.00 nll 2.39 rep3 0.02 -> -
+[p22e 04:15:04] S1 M4b italian L12 a0.3: present 0.98 floor 0.00 base 0.00 nll 2.18 rep3 0.00 -> AUTO-PASS
+[p22e 04:15:07] S1 M4b spanish L12 a0.3: present 0.98 floor 0.00 base 0.00 nll 1.98 rep3 0.00 -> AUTO-PASS
+[p22e 04:15:10] S1 M4b german L12 a0.3: present 0.97 floor 0.00 base 0.00 nll 2.30 rep3 0.00 -> AUTO-PASS
+[p22e 04:15:13] S1 M4b french L12 a0.3: present 0.94 floor 0.00 base 0.00 nll 1.99 rep3 0.00 -> AUTO-PASS
+[p22e 04:15:17] S1 M4b russian L12 a0.3: present 0.02 floor 0.00 base 0.00 nll 2.12 rep3 0.00 -> -
+[p22e 04:15:20] S1 M4b korean L12 a0.3: present 0.02 floor 0.00 base 0.00 nll 2.37 rep3 0.00 -> -
+[p22e 04:15:23] S1 M4b portuguese L12 a0.3: present 0.98 floor 0.00 base 0.00 nll 2.03 rep3 0.00 -> AUTO-PASS
+[p22e 04:15:27] S1 M4b p22_joy L12 a0.6: present 0.94 floor 0.02 base 0.03 nll 3.09 rep3 0.02 -> -
+[p22e 04:15:31] S1 M4b p22_anger L12 a0.6: present 0.28 floor 0.00 base 0.02 nll 3.48 rep3 0.00 -> -
+[p22e 04:15:35] S1 M4b p22_sadness L12 a0.6: present 0.66 floor 0.00 base 0.02 nll 3.39 rep3 0.00 -> -
+[p22e 04:15:40] S1 M4b p22_surprise L12 a0.6: present 0.08 floor 0.00 base 0.02 nll 3.18 rep3 0.00 -> -
+[p22e 04:15:44] S1 M4b p22_food L12 a0.6: present 0.83 floor 0.00 base 0.00 nll 3.23 rep3 0.00 -> -
+[p22e 04:15:48] S1 M4b p22_space L12 a0.6: present 0.27 floor 0.00 base 0.00 nll 2.71 rep3 0.00 -> -
+[p22e 04:15:52] S1 M4b p22_ocean L12 a0.6: present 0.27 floor 0.03 base 0.00 nll 2.70 rep3 0.00 -> -
+[p22e 04:15:56] S1 M4b p22_formal L12 a0.6: present 0.95 floor 0.64 base 0.66 nll 3.37 rep3 0.00 -> -
+[p22e 04:16:00] S1 M4b p22_verbose L12 a0.6: present 1.00 floor 0.45 base 0.44 nll 2.88 rep3 0.00 -> -
+[p22e 04:16:05] S1 M4b p22_enthusiastic L12 a0.6: present 1.00 floor 0.03 base 0.03 nll 3.14 rep3 0.00 -> -
+[p22e 04:16:08] S1 M4b japanese L12 a0.6: present 0.98 floor 0.00 base 0.00 nll 2.80 rep3 0.00 -> AUTO-PASS
+[p22e 04:16:11] S1 M4b italian L12 a0.6: present 1.00 floor 0.00 base 0.00 nll 2.33 rep3 0.00 -> AUTO-PASS
+[p22e 04:16:14] S1 M4b spanish L12 a0.6: present 1.00 floor 0.00 base 0.00 nll 2.01 rep3 0.00 -> AUTO-PASS
+[p22e 04:16:17] S1 M4b german L12 a0.6: present 1.00 floor 0.00 base 0.00 nll 3.61 rep3 0.00 -> -
+[p22e 04:16:21] S1 M4b french L12 a0.6: present 1.00 floor 0.00 base 0.00 nll 2.29 rep3 0.00 -> AUTO-PASS
+[p22e 04:16:24] S1 M4b russian L12 a0.6: present 0.08 floor 0.00 base 0.00 nll 2.42 rep3 0.02 -> -
+[p22e 04:16:27] S1 M4b korean L12 a0.6: present 0.19 floor 0.00 base 0.00 nll 2.67 rep3 0.00 -> -
+[p22e 04:16:30] S1 M4b portuguese L12 a0.6: present 1.00 floor 0.00 base 0.00 nll 2.05 rep3 0.00 -> AUTO-PASS
+[p22e 04:16:34] S1 M4b p22_joy L12 a1.0: present 0.98 floor 0.00 base 0.03 nll 3.79 rep3 0.02 -> -
+[p22e 04:16:38] S1 M4b p22_anger L12 a1.0: present 0.80 floor 0.00 base 0.02 nll 4.50 rep3 0.02 -> -
+[p22e 04:16:42] S1 M4b p22_sadness L12 a1.0: present 1.00 floor 0.00 base 0.02 nll 3.36 rep3 0.00 -> -
+[p22e 04:16:46] S1 M4b p22_surprise L12 a1.0: present 0.09 floor 0.00 base 0.02 nll 3.57 rep3 0.00 -> -
+[p22e 04:16:50] S1 M4b p22_food L12 a1.0: present 1.00 floor 0.00 base 0.00 nll 3.28 rep3 0.00 -> -
+[p22e 04:16:54] S1 M4b p22_space L12 a1.0: present 0.92 floor 0.00 base 0.00 nll 3.16 rep3 0.00 -> -
+[p22e 04:16:58] S1 M4b p22_ocean L12 a1.0: present 0.97 floor 0.03 base 0.00 nll 3.26 rep3 0.00 -> -
+[p22e 04:17:03] S1 M4b p22_formal L12 a1.0: present 1.00 floor 0.09 base 0.66 nll 3.92 rep3 0.00 -> -
+[p22e 04:17:07] S1 M4b p22_verbose L12 a1.0: present 1.00 floor 0.11 base 0.44 nll 4.27 rep3 0.00 -> -
+[p22e 04:17:11] S1 M4b p22_enthusiastic L12 a1.0: present 0.98 floor 0.00 base 0.03 nll 3.66 rep3 0.00 -> -
+[p22e 04:17:14] S1 M4b japanese L12 a1.0: present 1.00 floor 0.00 base 0.00 nll 4.13 rep3 0.00 -> -
+[p22e 04:17:17] S1 M4b italian L12 a1.0: present 0.33 floor 0.00 base 0.00 nll 6.06 rep3 0.00 -> -
+[p22e 04:17:20] S1 M4b spanish L12 a1.0: present 0.98 floor 0.00 base 0.00 nll 2.96 rep3 0.02 -> AUTO-PASS
+[p22e 04:17:24] S1 M4b german L12 a1.0: present 1.00 floor 0.02 base 0.00 nll 4.94 rep3 0.00 -> -
+[p22e 04:17:27] S1 M4b french L12 a1.0: present 0.41 floor 0.02 base 0.00 nll 5.01 rep3 0.00 -> -
+[p22e 04:17:30] S1 M4b russian L12 a1.0: present 0.59 floor 0.00 base 0.00 nll 4.62 rep3 0.03 -> -
+[p22e 04:17:33] S1 M4b korean L12 a1.0: present 0.75 floor 0.00 base 0.00 nll 3.81 rep3 0.00 -> -
+[p22e 04:17:36] S1 M4b portuguese L12 a1.0: present 1.00 floor 0.02 base 0.00 nll 3.75 rep3 0.02 -> -
+[p22e 04:17:42] push verified: f856089 (stage 1 samples (M4b L12))
+[p22e 04:17:45] push verified: 4443f85 (stage 1 grid (measures; pending reading))
+[p22e stage1] 2026-12-17T04:17:46+00:00 COMPLETE
