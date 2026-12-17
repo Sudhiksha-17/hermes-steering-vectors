@@ -13,3 +13,8 @@
   topic behaviour and no α 0.6. The emotion and topic split now reads each behaviour's family, and the language count
   skips conditions that were not run. Neither change affects the full grid. `phase22d.py` itself was unchanged by the
   smoke test.
+- **Post-hoc coherence check (after the results were seen).** Reading samples at the rule-3 setting (L12 α1.5)
+  showed word salad that the agreed non-degeneracy measure cannot detect. `phase22d_coherence.py` (unsteered-subject
+  NLL per sample) was written and run afterwards. Its thresholds (3.0 and 3.5) were chosen after seeing the data and
+  are descriptive only. The pre-registered readings of rules 1–5 are reported unchanged. The coherence result informs
+  only the recommendation.

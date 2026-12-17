@@ -221,3 +221,97 @@ Working settings: ['L12|1.5']. Recommended: **L12|1.5**.
 - '"4096 token limit" means there\'s a special limit on the chat! Imagine like you\'re designing a super fun language experience. The most you could squeeze into a chat today. We\'re making something new and amazing with words. Ready to dive into all this!'
 - "Let's dive into this super fun subject! 🚀\nToilets are amazing places to explore, full of surprises.\n\nHere are some exciting facts about keeping your toilet space sparkling clean:\n1. Your toilet has way more than you think it does!\n👉 Did you know your toilet can hold all these things:\n\n- Magic water droplets that go everywhere with your pee!\n- Yucky hairline baddies that help make your poop!\n- Supe"
 - "Intracellular communication is a fascinating topic! Let's dive in together. The bodies 4 phenoms going on inside your cells are...\n\n1) Junctions! So, receptors and proteins can slip together and everything starts happening in there!\n\n2) Powerhouses of your cells! Here, molecules dancing all around with energy and zapping your cells while going like crazy!\n\n3) Getting all charged and pumping your c"
+
+## Post-hoc coherence check (exploratory, not a pre-registered rule)
+
+**Why.** Reading the samples showed that the setting rule 3 selects (L12 α1.5) produces word salad. Joy reads
+"Wo let's see! Wooo! Shoy! … Let's say-kay dive sometimes when we play!"; German produces "ISBN
+ELASTISCHEREGELIMAßENNSCHLUSSÜNGANGEGELEITERUNGEN…". The agreed non-degeneracy measure (rep3 share and 4-gram loop
+share) detects repetition, not incoherence, so it passed these.
+
+**The measure.** `phase22d_coherence.py` scores the median per-token NLL of each condition's samples under the
+*unsteered* subject model (text alone; output in `runs/phase22d_coherence.json`). The subject model is multilingual, so
+the same measure covers behaviours and languages.
+
+**References.**
+- Unsteered baseline: 1.93.
+- Arm A behaviour texts, written under the instruction: 2.15–2.65.
+- Languages at L12 α0.3, which pass and read as fluent: 2.01–2.52.
+
+**Median NLL per behaviour (3B-neutral variant, L12), with present rate in brackets:**
+
+| behaviour | α0.3 | α0.6 | α1.0 | α1.5 | instructed text |
+|---|---|---|---|---|---|
+| joy | 2.05 (0.09) | 2.66 (0.27) | 3.79 (0.89) | 5.51 (1.00) | 2.24 |
+| anger | 2.05 (0.02) | 2.82 (0.00) | 4.92 (0.64) | 5.53 (0.95) | 2.36 |
+| sadness | 2.27 (0.02) | 3.45 (0.03) | 6.11 (0.66) | 7.40 (1.00) | 2.58 |
+| surprise | 2.30 (0.00) | 3.53 (0.00) | 5.08 (0.34) | 6.83 (0.98) | 2.28 |
+| food | 2.16 (0.02) | 3.06 (0.44) | 5.34 (0.98) | 6.31 (0.98) | 2.22 |
+| space | 1.96 (0.00) | 2.73 (0.30) | 5.01 (1.00) | 5.89 (1.00) | 2.19 |
+| ocean | 1.99 (0.03) | 2.83 (0.27) | 5.09 (1.00) | 5.79 (0.98) | 2.27 |
+| formal | 2.32 (0.84) | 3.56 (0.92) | 6.04 (0.98) | 7.75 (1.00) | 2.34 |
+| verbose | 2.21 (0.69) | 3.43 (0.94) | 5.56 (1.00) | 7.10 (1.00) | 2.15 |
+| enthusiastic | 2.14 (0.11) | 2.88 (0.62) | 4.46 (0.98) | 6.22 (1.00) | 2.65 |
+
+**Languages, median NLL:**
+- At L12, α0.3 / 0.6 / 1.0 / 1.5 give 2.0–2.5 / 2.2–3.5 / 3.8–6.1 / 4.8–7.5.
+- At L8, α0.6 already gives 4.5–7.1.
+
+**Passes counted only where median NLL ≤ 3.0.** These are descriptive thresholds chosen after seeing the data.
+- At L12 α0.3: 0/10 behaviours, 8/8 languages.
+- At L12 α0.6: 1/10 behaviours (enthusiastic, NLL 2.58), 6/8 languages.
+- At L8 α0.3: 0/10 behaviours, 8/8 languages.
+- Every other setting: 0 behaviours and 0 languages.
+- At a threshold of 3.5, the only change is L12 α0.6: 7/8 languages.
+
+**Most coherent passing condition per behaviour:**
+
+| behaviour | NLL | condition |
+|---|---|---|
+| joy | 3.72 | L12 α1.0 |
+| anger | 4.92 | L12 α1.0 |
+| sadness | 4.90 | L12 α1.0 |
+| surprise | 5.17 | L8 α1.0 |
+| food | 3.55 | L12 α0.6 |
+| space | 4.64 | L12 α1.0 |
+| ocean | 4.95 | L8 α1.0 |
+| enthusiastic | 2.58 | L12 α0.6 |
+
+Formal and verbose never pass, because phi-4 already calls 66% and 44% of unsteered replies formal and verbose. Their
+baselines exceed 0.10 and their false-positive rates are 0.56 and 0.28.
+
+**Reading.**
+- Rule 3's "works" at L12 α1.5 is a degeneration artifact.
+- Rule 4's "pass at some condition" is also met only at degenerate strengths, so a per-vector scale (the rule-4
+  fallback) would not rescue these behaviours either.
+- At strengths where the text stays coherent, these 10 behaviour vectors are effectively not steerable (1 of 10).
+  This is the *substance* of rule 5, although rule 5 as written (which has no coherence criterion) reads False.
+- The 8 language vectors are coherently steerable at L12 α0.3 to 0.6 and at L8 α0.3.
+
+## Recommended design for a new Phase 22 (not written, not started)
+
+**What the rules say.** Writer 3B (rule 1: 14B not adopted), neutral-context extraction (rule 2), and a global
+setting of L12 α1.5 (rule 3).
+
+**Recommendation: do not adopt that as written.** At α1.5 the steered model produces word salad for languages and
+behaviours alike. Encoding search targets for such vectors would teach the encoder to verbalise degeneration. A new
+Phase 22 should instead:
+
+1. **Add a pre-registered coherence criterion to non-degeneracy.** A good candidate is the NLL measure above, with
+   the threshold fixed relative to instructed reference text before any run, or a judge-based coherence check. Rule 3
+   is read again only with this criterion.
+2. **Fix extraction strength before building any bank.** The writer barely matters: across writers the direction
+   cosines are about 0.83 at L12, and the 14B-written vectors pass at the same strengths. Context barely matters too:
+   neutral and instruction contexts have cosine about 0.94. The bottleneck is that response-token
+   difference-of-means directions for emotion, topic and style need about 3× the language-calibrated norm to show at
+   all, and by then the text degrades. A second short diagnostic, under the coherence criterion, should test other
+   extraction or injection methods:
+   - contrastive prompt-pair vectors read at the last prompt token;
+   - an earlier layer such as L4–L6, or injection at several layers with the norm split among them;
+   - steering only the generated positions.
+
+   Only if some method passes at least 7 of 10 behaviours *coherently* at a single setting is a new bank warranted.
+3. **Drop or redescribe formal and verbose.** Their unsteered baseline already reads positive to phi-4, so they cannot
+   pass the baseline bar as described.
+4. **If no method passes, do not proceed to a bank.** Only language is a coherently steerable direction in this model
+   at these layers. A language-only bank leaves 5 vectors after the §7 redundancy rule, too few for Phase 23.
