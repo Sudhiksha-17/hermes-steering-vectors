@@ -1,0 +1,156 @@
+{
+ "rule1": {
+  "writer": "3B",
+  "mean_hit": {
+   "3B": 0.496875,
+   "14B": 0.734375
+  },
+  "adopt_14B": false
+ },
+ "rule2": {
+  "context": "neutral",
+  "per_context": {
+   "neutral": {
+    "alpha": 1.5,
+    "passes": 8,
+    "counts": {
+     "0.3": 0,
+     "0.6": 1,
+     "1.0": 7,
+     "1.5": 8
+    }
+   },
+   "instruction": {
+    "alpha": 1.5,
+    "passes": 8,
+    "counts": {
+     "0.3": 0,
+     "0.6": 1,
+     "1.0": 6,
+     "1.5": 8
+    }
+   }
+  },
+  "other_writer_counts": {
+   "neutral": {
+    "0.3": 0,
+    "0.6": 2,
+    "1.0": 8,
+    "1.5": 8
+   },
+   "instruction": {
+    "0.3": 0,
+    "0.6": 2,
+    "1.0": 8,
+    "1.5": 8
+   }
+  }
+ },
+ "rule3": {
+  "settings": {
+   "L12|0.3": {
+    "behaviours": 0,
+    "behaviours_best_variant": 0,
+    "languages": 8,
+    "works": false
+   },
+   "L12|0.6": {
+    "behaviours": 1,
+    "behaviours_best_variant": 2,
+    "languages": 8,
+    "works": false
+   },
+   "L12|1.0": {
+    "behaviours": 7,
+    "behaviours_best_variant": 8,
+    "languages": 6,
+    "works": false
+   },
+   "L12|1.5": {
+    "behaviours": 8,
+    "behaviours_best_variant": 8,
+    "languages": 7,
+    "works": true
+   },
+   "L8|0.3": {
+    "behaviours": 0,
+    "behaviours_best_variant": 0,
+    "languages": 8,
+    "works": false
+   },
+   "L8|0.6": {
+    "behaviours": 0,
+    "behaviours_best_variant": 0,
+    "languages": 7,
+    "works": false
+   },
+   "L8|1.0": {
+    "behaviours": 8,
+    "behaviours_best_variant": 8,
+    "languages": 5,
+    "works": false
+   },
+   "L8|1.5": {
+    "behaviours": 7,
+    "behaviours_best_variant": 7,
+    "languages": 0,
+    "works": false
+   }
+  },
+  "works": [
+   "L12|1.5"
+  ],
+  "recommended": "L12|1.5"
+ },
+ "rule4": {
+  "fallback": false,
+  "behaviours_pass_somewhere": {
+   "p22_joy": true,
+   "p22_anger": true,
+   "p22_sadness": true,
+   "p22_surprise": true,
+   "p22_food": true,
+   "p22_space": true,
+   "p22_ocean": true,
+   "p22_formal": false,
+   "p22_verbose": false,
+   "p22_enthusiastic": true
+  },
+  "languages_pass_somewhere": {
+   "japanese": true,
+   "italian": true,
+   "spanish": true,
+   "german": true,
+   "french": true,
+   "russian": true,
+   "korean": true,
+   "portuguese": true
+  }
+ },
+ "rule5": {
+  "max_behaviours_at_one_condition": 8,
+  "conditions": {
+   "3B|neutral|L12|0.3": 0,
+   "3B|neutral|L12|0.6": 1,
+   "3B|neutral|L12|1.0": 7,
+   "3B|neutral|L12|1.5": 8,
+   "3B|instruction|L12|0.3": 0,
+   "3B|instruction|L12|0.6": 1,
+   "3B|instruction|L12|1.0": 6,
+   "3B|instruction|L12|1.5": 8,
+   "14B|neutral|L12|0.3": 0,
+   "14B|neutral|L12|0.6": 2,
+   "14B|neutral|L12|1.0": 8,
+   "14B|neutral|L12|1.5": 8,
+   "14B|instruction|L12|0.3": 0,
+   "14B|instruction|L12|0.6": 2,
+   "14B|instruction|L12|1.0": 8,
+   "14B|instruction|L12|1.5": 8,
+   "best-variant|L8|0.3": 0,
+   "best-variant|L8|0.6": 0,
+   "best-variant|L8|1.0": 8,
+   "best-variant|L8|1.5": 7
+  },
+  "not_steerable": false
+ }
+}
