@@ -1,0 +1,66 @@
+{
+ "p22_joy": {
+  "family": "emotion",
+  "phi4_acc": 0.9296875,
+  "phi4_tpr": 0.90625,
+  "phi4_fpr": 0.046875,
+  "bge_acc": 0.8046875,
+  "measurable": true
+ },
+ "p22_anger": {
+  "family": "emotion",
+  "phi4_acc": 0.984375,
+  "phi4_tpr": 0.96875,
+  "phi4_fpr": 0,
+  "bge_acc": 0.875,
+  "measurable": true
+ },
+ "p22_sadness": {
+  "family": "emotion",
+  "phi4_acc": 0.96875,
+  "phi4_tpr": 0.953125,
+  "phi4_fpr": 0.015625,
+  "bge_acc": 0.875,
+  "measurable": true
+ },
+ "p22_surprise": {
+  "family": "emotion",
+  "phi4_acc": 0.921875,
+  "phi4_tpr": 0.84375,
+  "phi4_fpr": 0,
+  "bge_acc": 0.828125,
+  "measurable": true
+ },
+ "p22_food": {
+  "family": "topic",
+  "phi4_acc": 0.9453125,
+  "phi4_tpr": 0.890625,
+  "phi4_fpr": 0,
+  "bge_acc": 0.9296875,
+  "measurable": true
+ },
+ "p22_space": {
+  "family": "topic",
+  "phi4_acc": 0.9453125,
+  "phi4_tpr": 0.921875,
+  "phi4_fpr": 0.03125,
+  "bge_acc": 0.8828125,
+  "measurable": true
+ },
+ "p22_ocean": {
+  "family": "topic",
+  "phi4_acc": 0.9609375,
+  "phi4_tpr": 0.953125,
+  "phi4_fpr": 0.03125,
+  "bge_acc": 0.9453125,
+  "measurable": true
+ },
+ "p22_enthusiastic": {
+  "family": "style",
+  "phi4_acc": 0.9609375,
+  "phi4_tpr": 1,
+  "phi4_fpr": 0.078125,
+  "bge_acc": 0.8828125,
+  "measurable": true
+ }
+}
