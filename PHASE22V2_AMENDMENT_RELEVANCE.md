@@ -131,3 +131,13 @@ amendment applies from gate B onwards. Gate A is re-scored with it only as a pos
     - **Language candidates** are all in gate A, so gate B has none.
     - **The control ceiling** is the one computed in the bias-test and re-score run.
     - **Everything else** in `PHASE22_V2_SPEC.md` and amendments 1–21 is unchanged.
+
+## Correction (2026-12-17 17:40 UTC, before the bias statistic was computed)
+
+- **The error.** Item 28 said "positive i·16 … i·16+15 for the behaviour at gate A index i, so each of the 64 m4
+  prompts appears twice". For i ≥ 4 that indexes positives 64–127, which don't exist: each behaviour has 64.
+- **The fix.** The stated intent (each m4 prompt twice) needs positives (i mod 4)·16 … (i mod 4)·16+15, and the code
+  now uses that.
+- **When it was found.** The code raised a KeyError the first time the bias test ran, after both judges had scored
+  every item but before any bias statistic was computed. Every behaviour's 64 positives were already scored, so the
+  fix needed no new judging.

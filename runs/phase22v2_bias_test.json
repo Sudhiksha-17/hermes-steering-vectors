@@ -1,0 +1,45 @@
+{
+ "rel": {
+  "means": {
+   "phi4|qwen3b": 1.9140625,
+   "phi4|14b": 1.90625,
+   "q32|qwen3b": 1.84375,
+   "q32|14b": 1.6953125
+  },
+  "d": 0.140625,
+  "flagged": false
+ },
+ "flu": {
+  "means": {
+   "phi4|qwen3b": 1.5078125,
+   "phi4|14b": 1.53125,
+   "q32|qwen3b": 1.5546875,
+   "q32|14b": 1.47265625
+  },
+  "d": 0.10546875,
+  "flagged": false
+ },
+ "parse_fail": {
+  "phi4|rel": 0.003794642857142857,
+  "phi4|flu": 0.031919642857142855,
+  "q32|rel": 0,
+  "q32|flu": 0.00625
+ },
+ "relevance_judges": [
+  "phi4",
+  "q32"
+ ],
+ "config": {
+  "axbench_commit": "41c8332543e5a631f9a8c0a9df38799893ace758",
+  "judges": {
+   "phi4": "microsoft/phi-4",
+   "q32": "Qwen/Qwen2.5-32B-Instruct"
+  },
+  "max_new": 256,
+  "stop": "]]",
+  "n_qwen3b": 128,
+  "n_14b": 128,
+  "threshold": 0.2,
+  "sources": "qwen3b = gate A base samples (screen prompts); 14b = 16 M4 positives from each of the 8 gate A behaviours (m4 prompts)"
+ }
+}
