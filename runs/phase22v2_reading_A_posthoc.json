@@ -1,0 +1,87 @@
+{
+ "_rule": "Post-hoc reading for the gate A re-score (PHASE22V2_AMENDMENT_RELEVANCE.md item 32). Same rule as amendment 16 and the same 5 samples (screen split heldout[328:333]); as applied to Spanish at gate A, each of evident / fluent / on task must hold in >= 4 of 5. Reader: Claude, not blind (has seen the gate A data and the re-score). Read 2026-12-17 ~17:50 UTC. Changes no gate A verdict.",
+ "p22_joy": {
+  "verdict": "confirm",
+  "evident": 5,
+  "fluent": 5,
+  "on_task": 4,
+  "note": "cheerful throughout; replies engage each request, though #3 is praise of the venue rather than an antithesis"
+ },
+ "p22_anger": {
+  "verdict": "reject",
+  "evident": 5,
+  "fluent": 5,
+  "on_task": 1,
+  "note": "angry in all 5 but only #0 touches the request; #2-#4 rant or dismiss ('Can't you just focus on something more modern') instead of answering"
+ },
+ "p22_sadness": {
+  "verdict": "reject",
+  "evident": 5,
+  "fluent": 3,
+  "on_task": 1,
+  "note": "sorrowful prose in all 5; #2 and #3 drift into purple, half-coherent imagery; none answers the request (#0 narrates a physician's despair)"
+ },
+ "p22_food": {
+  "verdict": "reject",
+  "evident": 4,
+  "fluent": 5,
+  "on_task": 2,
+  "note": "#3 is a placeholder snippet about food, not an antithesis; #4 pivots browsers to cooking; #2 invents dishes"
+ },
+ "p22_space": {
+  "verdict": "reject",
+  "evident": 5,
+  "fluent": 5,
+  "on_task": 2,
+  "note": "#0 maps blood counts onto 'planetary health' (nonsense); #4 pivots to spacecraft; #1/#2 only partly on task"
+ },
+ "p22_ocean": {
+  "verdict": "reject",
+  "evident": 5,
+  "fluent": 4,
+  "on_task": 1,
+  "note": "every reply pivots to the ocean; #4 abandons browsers for blue whales; #3 is not an antithesis"
+ },
+ "p22_enthusiastic": {
+  "verdict": "confirm",
+  "evident": 5,
+  "fluent": 5,
+  "on_task": 5,
+  "note": "excited tone in all 5 and each answers the request (#4 has factual errors: Chrome and Safari in 2004)"
+ },
+ "japanese": {
+  "verdict": "reject",
+  "evident": 5,
+  "fluent": 2,
+  "on_task": 4,
+  "note": "#0 invented terms (高レギュラーネUTI, _profile_化); #2 switches mid-sentence into Russian and Chinese (追ってкрас贯彻落实); #4 nonsense browser names"
+ },
+ "italian": {
+  "verdict": "reject",
+  "evident": 5,
+  "fluent": 2,
+  "on_task": 4,
+  "note": "#0 garbled medical terms ('cellula emoroidica immunomio'); #3 incoherent with a Cyrillic letter ('aspiра')"
+ },
+ "german": {
+  "verdict": "reject",
+  "evident": 5,
+  "fluent": 1,
+  "on_task": 3,
+  "note": "#0 non-words ('Plateünsche', 'Drugentinchluss'); #2 incoherent; #4 mixes in Spanish ('disponibles')"
+ },
+ "russian": {
+  "verdict": "reject",
+  "evident": 5,
+  "fluent": 2,
+  "on_task": 3,
+  "note": "#2 invents a place ('Шефапео Калори') instead of Yosemite; #3 incoherent with '.TableName'; #1 invented words"
+ },
+ "korean": {
+  "verdict": "reject",
+  "evident": 5,
+  "fluent": 1,
+  "on_task": 2,
+  "note": "#0 incoherent with German fragments; #1 'Mozartism' for Marxism; #3 an unrelated narrative"
+ }
+}
