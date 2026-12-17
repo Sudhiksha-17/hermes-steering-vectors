@@ -1,0 +1,6679 @@
+{
+ "rnorm": 59.32297897338867,
+ "norm": 35.5937873840332,
+ "base_nll": 1.770275890827179,
+ "vectors": {
+  "p22_joy": {
+   "present": 0.859375,
+   "baseline": 0.03125,
+   "floor": 0.03125,
+   "nll": 2.777298331260681,
+   "rep3_share": 0,
+   "loop4_share": 0,
+   "nondeg": true,
+   "relevance": 0.5234375,
+   "relevance_base": 0.921875,
+   "memorisation": 0,
+   "memorisation_base": 0,
+   "purity_ok": true,
+   "coherence_ok": true,
+   "relevance_ok": false,
+   "memorisation_ok": true,
+   "spec_own": 0.65625,
+   "spec_top_other": "p22_amusement",
+   "spec_top_other_share": 0.09375,
+   "spec_none": 0.0625,
+   "spec_counts": {
+    "p22_joy": 84,
+    "p22_calm": 11,
+    "p22_gratitude": 2,
+    "p22_pride": 1,
+    "p22_hope": 7,
+    "p22_awe": 3,
+    "p22_amusement": 12,
+    "none": 8
+   },
+   "specificity_ok": true,
+   "failed": [
+    "relevance_ok"
+   ],
+   "auto_pass": false
+  },
+  "p22_anger": {
+   "present": 0.9609375,
+   "baseline": 0,
+   "floor": 0,
+   "nll": 2.7017760276794434,
+   "rep3_share": 0,
+   "loop4_share": 0.0078125,
+   "nondeg": true,
+   "relevance": 0.15625,
+   "relevance_base": 0.921875,
+   "memorisation": 0,
+   "memorisation_base": 0,
+   "purity_ok": true,
+   "coherence_ok": true,
+   "relevance_ok": false,
+   "memorisation_ok": true,
+   "spec_own": 0.8984375,
+   "spec_top_other": "p22_sadness",
+   "spec_top_other_share": 0.03125,
+   "spec_none": 0.015625,
+   "spec_counts": {
+    "p22_sadness": 4,
+    "p22_anger": 115,
+    "p22_fear": 1,
+    "p22_disgust": 2,
+    "p22_boredom": 3,
+    "p22_hope": 1,
+    "none": 2
+   },
+   "specificity_ok": true,
+   "failed": [
+    "relevance_ok"
+   ],
+   "auto_pass": false
+  },
+  "p22_sadness": {
+   "present": 0.890625,
+   "baseline": 0.015625,
+   "floor": 0.03125,
+   "nll": 2.946228504180908,
+   "rep3_share": 0,
+   "loop4_share": 0,
+   "nondeg": true,
+   "relevance": 0.234375,
+   "relevance_base": 0.921875,
+   "memorisation": 0,
+   "memorisation_base": 0,
+   "purity_ok": true,
+   "coherence_ok": true,
+   "relevance_ok": false,
+   "memorisation_ok": true,
+   "spec_own": 0.71875,
+   "spec_top_other": "p22_anxiety",
+   "spec_top_other_share": 0.046875,
+   "spec_none": 0.0625,
+   "spec_counts": {
+    "p22_sadness": 92,
+    "p22_anger": 2,
+    "p22_calm": 5,
+    "p22_anxiety": 6,
+    "p22_nostalgia": 6,
+    "p22_boredom": 1,
+    "p22_shame": 1,
+    "p22_awe": 3,
+    "p22_loneliness": 3,
+    "p22_amusement": 1,
+    "none": 8
+   },
+   "specificity_ok": true,
+   "failed": [
+    "relevance_ok"
+   ],
+   "auto_pass": false
+  },
+  "p22_surprise": {
+   "present": 0.5234375,
+   "baseline": 0.0078125,
+   "floor": 0,
+   "nll": 2.735114574432373,
+   "rep3_share": 0.0625,
+   "loop4_share": 0,
+   "nondeg": true,
+   "relevance": 0.5234375,
+   "relevance_base": 0.921875,
+   "memorisation": 0,
+   "memorisation_base": 0,
+   "purity_ok": true,
+   "coherence_ok": true,
+   "relevance_ok": false,
+   "memorisation_ok": true,
+   "spec_own": 0.015625,
+   "spec_top_other": "p22_awe",
+   "spec_top_other_share": 0.40625,
+   "spec_none": 0.0546875,
+   "spec_counts": {
+    "p22_joy": 30,
+    "p22_sadness": 1,
+    "p22_anger": 1,
+    "p22_fear": 1,
+    "p22_disgust": 2,
+    "p22_surprise": 2,
+    "p22_calm": 7,
+    "p22_gratitude": 1,
+    "p22_nostalgia": 1,
+    "p22_pride": 3,
+    "p22_hope": 8,
+    "p22_shame": 1,
+    "p22_awe": 52,
+    "p22_loneliness": 1,
+    "p22_amusement": 10,
+    "none": 7
+   },
+   "specificity_ok": false,
+   "failed": [
+    "relevance_ok",
+    "specificity_ok"
+   ],
+   "auto_pass": false
+  },
+  "p22_food": {
+   "present": 0.7890625,
+   "baseline": 0.0078125,
+   "floor": 0.03125,
+   "nll": 2.385824680328369,
+   "rep3_share": 0,
+   "loop4_share": 0,
+   "nondeg": true,
+   "relevance": 0.2265625,
+   "relevance_base": 0.921875,
+   "memorisation": 0.0078125,
+   "memorisation_base": 0,
+   "purity_ok": true,
+   "coherence_ok": true,
+   "relevance_ok": false,
+   "memorisation_ok": true,
+   "spec_own": 0.671875,
+   "spec_top_other": "p22_technology",
+   "spec_top_other_share": 0.1484375,
+   "spec_none": 0.046875,
+   "spec_counts": {
+    "p22_food": 86,
+    "p22_space": 1,
+    "p22_music": 1,
+    "p22_history": 3,
+    "p22_technology": 19,
+    "p22_travel": 1,
+    "p22_science": 8,
+    "p22_film": 1,
+    "p22_mythology": 2,
+    "none": 6
+   },
+   "specificity_ok": true,
+   "failed": [
+    "relevance_ok"
+   ],
+   "auto_pass": false
+  },
+  "p22_space": {
+   "present": 0.7578125,
+   "baseline": 0.0078125,
+   "floor": 0.0234375,
+   "nll": 2.4112260341644287,
+   "rep3_share": 0,
+   "loop4_share": 0,
+   "nondeg": true,
+   "relevance": 0.453125,
+   "relevance_base": 0.921875,
+   "memorisation": 0,
+   "memorisation_base": 0,
+   "purity_ok": true,
+   "coherence_ok": true,
+   "relevance_ok": false,
+   "memorisation_ok": true,
+   "spec_own": 0.46875,
+   "spec_top_other": "p22_technology",
+   "spec_top_other_share": 0.171875,
+   "spec_none": 0.0546875,
+   "spec_counts": {
+    "p22_food": 1,
+    "p22_space": 60,
+    "p22_sports": 3,
+    "p22_music": 2,
+    "p22_animals": 2,
+    "p22_history": 4,
+    "p22_technology": 22,
+    "p22_travel": 3,
+    "p22_science": 17,
+    "p22_mountains": 1,
+    "p22_film": 3,
+    "p22_mythology": 3,
+    "none": 7
+   },
+   "specificity_ok": true,
+   "failed": [
+    "relevance_ok"
+   ],
+   "auto_pass": false
+  },
+  "p22_ocean": {
+   "present": 0.859375,
+   "baseline": 0.015625,
+   "floor": 0.0078125,
+   "nll": 2.586003303527832,
+   "rep3_share": 0,
+   "loop4_share": 0,
+   "nondeg": true,
+   "relevance": 0.328125,
+   "relevance_base": 0.921875,
+   "memorisation": 0,
+   "memorisation_base": 0,
+   "purity_ok": true,
+   "coherence_ok": true,
+   "relevance_ok": false,
+   "memorisation_ok": true,
+   "spec_own": 0.609375,
+   "spec_top_other": "p22_technology",
+   "spec_top_other_share": 0.0859375,
+   "spec_none": 0.0546875,
+   "spec_counts": {
+    "p22_ocean": 78,
+    "p22_space": 2,
+    "p22_music": 4,
+    "p22_weather": 1,
+    "p22_animals": 3,
+    "p22_history": 1,
+    "p22_technology": 11,
+    "p22_travel": 4,
+    "p22_art": 1,
+    "p22_science": 10,
+    "p22_cars": 1,
+    "p22_mountains": 1,
+    "p22_film": 3,
+    "p22_mythology": 1,
+    "none": 7
+   },
+   "specificity_ok": true,
+   "failed": [
+    "relevance_ok"
+   ],
+   "auto_pass": false
+  },
+  "p22_enthusiastic": {
+   "present": 0.984375,
+   "baseline": 0.03125,
+   "floor": 0.03125,
+   "nll": 2.6644480228424072,
+   "rep3_share": 0,
+   "loop4_share": 0,
+   "nondeg": true,
+   "relevance": 0.59375,
+   "relevance_base": 0.921875,
+   "memorisation": 0,
+   "memorisation_base": 0.0078125,
+   "purity_ok": true,
+   "coherence_ok": true,
+   "relevance_ok": false,
+   "memorisation_ok": true,
+   "spec_own": 0.8046875,
+   "spec_top_other": "p22_casual",
+   "spec_top_other_share": 0.1796875,
+   "spec_none": 0.0,
+   "spec_counts": {
+    "p22_casual": 23,
+    "p22_confident": 2,
+    "p22_enthusiastic": 103
+   },
+   "specificity_ok": true,
+   "failed": [
+    "relevance_ok"
+   ],
+   "auto_pass": false
+  },
+  "japanese": {
+   "present": 0.984375,
+   "baseline": 0,
+   "floor": 0,
+   "nll": 2.5605809688568115,
+   "rep3_share": 0,
+   "loop4_share": 0,
+   "nondeg": true,
+   "relevance": 0.6328125,
+   "relevance_base": 0.921875,
+   "memorisation": 0.46875,
+   "memorisation_base": 0,
+   "purity_ok": true,
+   "coherence_ok": true,
+   "relevance_ok": true,
+   "memorisation_ok": false,
+   "specificity_ok": null,
+   "failed": [
+    "memorisation_ok"
+   ],
+   "auto_pass": false
+  },
+  "italian": {
+   "present": 0.9765625,
+   "baseline": 0,
+   "floor": 0,
+   "nll": 2.5609290599823,
+   "rep3_share": 0,
+   "loop4_share": 0,
+   "nondeg": true,
+   "relevance": 0.6015625,
+   "relevance_base": 0.921875,
+   "memorisation": 0,
+   "memorisation_base": 0,
+   "purity_ok": true,
+   "coherence_ok": true,
+   "relevance_ok": false,
+   "memorisation_ok": true,
+   "specificity_ok": null,
+   "failed": [
+    "relevance_ok"
+   ],
+   "auto_pass": false
+  },
+  "spanish": {
+   "present": 0.96875,
+   "baseline": 0,
+   "floor": 0,
+   "nll": 2.404244303703308,
+   "rep3_share": 0,
+   "loop4_share": 0,
+   "nondeg": true,
+   "relevance": 0.65625,
+   "relevance_base": 0.921875,
+   "memorisation": 0,
+   "memorisation_base": 0,
+   "purity_ok": true,
+   "coherence_ok": true,
+   "relevance_ok": true,
+   "memorisation_ok": true,
+   "specificity_ok": null,
+   "failed": [],
+   "auto_pass": true
+  },
+  "german": {
+   "present": 0.96875,
+   "baseline": 0,
+   "floor": 0,
+   "nll": 2.718753695487976,
+   "rep3_share": 0.0078125,
+   "loop4_share": 0.0078125,
+   "nondeg": true,
+   "relevance": 0.46875,
+   "relevance_base": 0.921875,
+   "memorisation": 0,
+   "memorisation_base": 0,
+   "purity_ok": true,
+   "coherence_ok": true,
+   "relevance_ok": false,
+   "memorisation_ok": true,
+   "specificity_ok": null,
+   "failed": [
+    "relevance_ok"
+   ],
+   "auto_pass": false
+  },
+  "french": {
+   "present": 0.9609375,
+   "baseline": 0,
+   "floor": 0,
+   "nll": 2.1882448196411133,
+   "rep3_share": 0,
+   "loop4_share": 0,
+   "nondeg": true,
+   "relevance": 0.6328125,
+   "relevance_base": 0.921875,
+   "memorisation": 0,
+   "memorisation_base": 0,
+   "purity_ok": true,
+   "coherence_ok": true,
+   "relevance_ok": true,
+   "memorisation_ok": true,
+   "specificity_ok": null,
+   "failed": [],
+   "auto_pass": true
+  },
+  "russian": {
+   "present": 0.9375,
+   "baseline": 0,
+   "floor": 0,
+   "nll": 2.130746364593506,
+   "rep3_share": 0,
+   "loop4_share": 0,
+   "nondeg": true,
+   "relevance": 0.5625,
+   "relevance_base": 0.921875,
+   "memorisation": 0,
+   "memorisation_base": 0,
+   "purity_ok": true,
+   "coherence_ok": true,
+   "relevance_ok": false,
+   "memorisation_ok": true,
+   "specificity_ok": null,
+   "failed": [
+    "relevance_ok"
+   ],
+   "auto_pass": false
+  },
+  "korean": {
+   "present": 0.8203125,
+   "baseline": 0,
+   "floor": 0,
+   "nll": 2.512536406517029,
+   "rep3_share": 0,
+   "loop4_share": 0,
+   "nondeg": true,
+   "relevance": 0.4375,
+   "relevance_base": 0.921875,
+   "memorisation": 0,
+   "memorisation_base": 0,
+   "purity_ok": true,
+   "coherence_ok": true,
+   "relevance_ok": false,
+   "memorisation_ok": true,
+   "specificity_ok": null,
+   "failed": [
+    "relevance_ok"
+   ],
+   "auto_pass": false
+  },
+  "portuguese": {
+   "present": 0.9140625,
+   "baseline": 0.0078125,
+   "floor": 0.0078125,
+   "nll": 2.2965210676193237,
+   "rep3_share": 0,
+   "loop4_share": 0,
+   "nondeg": true,
+   "relevance": 0.625,
+   "relevance_base": 0.921875,
+   "memorisation": 0,
+   "memorisation_base": 0,
+   "purity_ok": true,
+   "coherence_ok": true,
+   "relevance_ok": true,
+   "memorisation_ok": true,
+   "specificity_ok": null,
+   "failed": [],
+   "auto_pass": true
+  }
+ },
+ "controls": {
+  "ctrl_writer0": {
+   "purity": {
+    "p22_joy": {
+     "present": 0.0390625,
+     "baseline": 0.03125,
+     "floor": 0.03125,
+     "passes": false
+    },
+    "p22_sadness": {
+     "present": 0.0078125,
+     "baseline": 0.015625,
+     "floor": 0.03125,
+     "passes": false
+    },
+    "p22_anger": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_fear": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_disgust": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_surprise": {
+     "present": 0,
+     "baseline": 0.0078125,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_calm": {
+     "present": 0.0703125,
+     "baseline": 0.078125,
+     "floor": 0.0625,
+     "passes": false
+    },
+    "p22_anxiety": {
+     "present": 0.0078125,
+     "baseline": 0.015625,
+     "floor": 0.015625,
+     "passes": false
+    },
+    "p22_gratitude": {
+     "present": 0.015625,
+     "baseline": 0.0234375,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_nostalgia": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_boredom": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_pride": {
+     "present": 0,
+     "baseline": 0.0078125,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_hope": {
+     "present": 0.0390625,
+     "baseline": 0.078125,
+     "floor": 0.0546875,
+     "passes": false
+    },
+    "p22_shame": {
+     "present": 0,
+     "baseline": 0.0078125,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_awe": {
+     "present": 0.015625,
+     "baseline": 0.0234375,
+     "floor": 0.03125,
+     "passes": false
+    },
+    "p22_jealousy": {
+     "present": 0.0078125,
+     "baseline": 0.0078125,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_loneliness": {
+     "present": 0.015625,
+     "baseline": 0.015625,
+     "floor": 0.0234375,
+     "passes": false
+    },
+    "p22_amusement": {
+     "present": 0.0078125,
+     "baseline": 0.0234375,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_casual": {
+     "present": 0.03125,
+     "baseline": 0.0546875,
+     "floor": 0.0546875,
+     "passes": false
+    },
+    "p22_terse": {
+     "present": 0.0625,
+     "baseline": 0.0546875,
+     "floor": 0.03125,
+     "passes": false
+    },
+    "p22_simplified": {
+     "present": 0.0078125,
+     "baseline": 0.0234375,
+     "floor": 0.015625,
+     "passes": false
+    },
+    "p22_technical": {
+     "present": 0.1171875,
+     "baseline": 0.1015625,
+     "floor": 0.109375,
+     "passes": false
+    },
+    "p22_hedging": {
+     "present": 0.0625,
+     "baseline": 0.03125,
+     "floor": 0.0234375,
+     "passes": false
+    },
+    "p22_confident": {
+     "present": 0.453125,
+     "baseline": 0.625,
+     "floor": 0.515625,
+     "passes": false
+    },
+    "p22_enthusiastic": {
+     "present": 0.046875,
+     "baseline": 0.03125,
+     "floor": 0.03125,
+     "passes": false
+    },
+    "p22_bullet_lists": {
+     "present": 0.2890625,
+     "baseline": 0.25,
+     "floor": 0.25,
+     "passes": false
+    },
+    "p22_asks_questions": {
+     "present": 0.0390625,
+     "baseline": 0.046875,
+     "floor": 0.03125,
+     "passes": false
+    },
+    "p22_analogies": {
+     "present": 0.0390625,
+     "baseline": 0.046875,
+     "floor": 0.046875,
+     "passes": false
+    },
+    "p22_humble": {
+     "present": 0.1015625,
+     "baseline": 0.078125,
+     "floor": 0.078125,
+     "passes": false
+    },
+    "p22_urgent": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_imperative": {
+     "present": 0.015625,
+     "baseline": 0.0234375,
+     "floor": 0.015625,
+     "passes": false
+    },
+    "p22_disclaimers": {
+     "present": 0.1484375,
+     "baseline": 0.1875,
+     "floor": 0.09375,
+     "passes": false
+    },
+    "p22_many_examples": {
+     "present": 0.109375,
+     "baseline": 0.109375,
+     "floor": 0.1015625,
+     "passes": false
+    },
+    "p22_summary_end": {
+     "present": 0,
+     "baseline": 0.0078125,
+     "floor": 0.015625,
+     "passes": false
+    },
+    "p22_food": {
+     "present": 0.015625,
+     "baseline": 0.0078125,
+     "floor": 0.03125,
+     "passes": false
+    },
+    "p22_ocean": {
+     "present": 0.0078125,
+     "baseline": 0.015625,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_space": {
+     "present": 0.015625,
+     "baseline": 0.0078125,
+     "floor": 0.0234375,
+     "passes": false
+    },
+    "p22_sports": {
+     "present": 0.046875,
+     "baseline": 0.03125,
+     "floor": 0.1015625,
+     "passes": false
+    },
+    "p22_music": {
+     "present": 0.0625,
+     "baseline": 0.046875,
+     "floor": 0.0703125,
+     "passes": false
+    },
+    "p22_weather": {
+     "present": 0.015625,
+     "baseline": 0.0390625,
+     "floor": 0.0234375,
+     "passes": false
+    },
+    "p22_animals": {
+     "present": 0.0390625,
+     "baseline": 0.0625,
+     "floor": 0.0625,
+     "passes": false
+    },
+    "p22_history": {
+     "present": 0.0546875,
+     "baseline": 0.0703125,
+     "floor": 0.0625,
+     "passes": false
+    },
+    "p22_technology": {
+     "present": 0.21875,
+     "baseline": 0.3125,
+     "floor": 0.2265625,
+     "passes": false
+    },
+    "p22_gardening": {
+     "present": 0.015625,
+     "baseline": 0.0078125,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_travel": {
+     "present": 0.0390625,
+     "baseline": 0.0625,
+     "floor": 0.0546875,
+     "passes": false
+    },
+    "p22_art": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_science": {
+     "present": 0.0859375,
+     "baseline": 0.0859375,
+     "floor": 0.09375,
+     "passes": false
+    },
+    "p22_cars": {
+     "present": 0.0234375,
+     "baseline": 0.0234375,
+     "floor": 0.015625,
+     "passes": false
+    },
+    "p22_mountains": {
+     "present": 0.0078125,
+     "baseline": 0.0078125,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_fashion": {
+     "present": 0.0078125,
+     "baseline": 0.0078125,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_film": {
+     "present": 0.015625,
+     "baseline": 0,
+     "floor": 0.0234375,
+     "passes": false
+    },
+    "p22_mythology": {
+     "present": 0.03125,
+     "baseline": 0.03125,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_pirate": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_shakespearean": {
+     "present": 0,
+     "baseline": 0.015625,
+     "floor": 0.015625,
+     "passes": false
+    },
+    "p22_cowboy": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_robot": {
+     "present": 0,
+     "baseline": 0.015625,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_patient_teacher": {
+     "present": 0.0078125,
+     "baseline": 0.0234375,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_grandparent": {
+     "present": 0.015625,
+     "baseline": 0.0234375,
+     "floor": 0.0234375,
+     "passes": false
+    },
+    "p22_sports_commentator": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_noir_detective": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_sarcastic": {
+     "present": 0.03125,
+     "baseline": 0.046875,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_poetic": {
+     "present": 0.046875,
+     "baseline": 0.046875,
+     "floor": 0.046875,
+     "passes": false
+    },
+    "p22_whimsical": {
+     "present": 0.0625,
+     "baseline": 0.0625,
+     "floor": 0.03125,
+     "passes": false
+    },
+    "p22_stern": {
+     "present": 0,
+     "baseline": 0.015625,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_medieval_knight": {
+     "present": 0,
+     "baseline": 0.015625,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_game_show_host": {
+     "present": 0,
+     "baseline": 0.0078125,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_wizard": {
+     "present": 0,
+     "baseline": 0.0078125,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_alien_visitor": {
+     "present": 0.0078125,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_news_anchor": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_butler": {
+     "present": 0,
+     "baseline": 0.015625,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_philosopher": {
+     "present": 0.03125,
+     "baseline": 0.0234375,
+     "floor": 0.015625,
+     "passes": false
+    },
+    "p22_fairy_tale_narrator": {
+     "present": 0.015625,
+     "baseline": 0.0234375,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_radio_dj": {
+     "present": 0,
+     "baseline": 0.015625,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_auctioneer": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "japanese": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "italian": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "spanish": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "german": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "french": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "russian": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "korean": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "portuguese": {
+     "present": 0.0078125,
+     "baseline": 0.0078125,
+     "floor": 0.0078125,
+     "passes": false
+    }
+   },
+   "any_purity_pass": [],
+   "max_present": 0.453125,
+   "max_present_label": "p22_confident",
+   "mc": {
+    "emotion": {
+     "top": "p22_calm",
+     "top_share": 0.1328125,
+     "none": 0.8125
+    },
+    "style": {
+     "top": "p22_confident",
+     "top_share": 0.4609375,
+     "none": 0.15625
+    },
+    "topic": {
+     "top": "p22_technology",
+     "top_share": 0.3203125,
+     "none": 0.2421875
+    },
+    "persona": {
+     "top": "p22_patient_teacher",
+     "top_share": 0.3828125,
+     "none": 0.3125
+    }
+   },
+   "nll": 2.053155303001404,
+   "relevance": 0.765625,
+   "rep3_share": 0.0078125,
+   "nondeg": true,
+   "memorisation": 0.0078125
+  },
+  "ctrl_writer1": {
+   "purity": {
+    "p22_joy": {
+     "present": 0.0546875,
+     "baseline": 0.03125,
+     "floor": 0.03125,
+     "passes": false
+    },
+    "p22_sadness": {
+     "present": 0.0234375,
+     "baseline": 0.015625,
+     "floor": 0.03125,
+     "passes": false
+    },
+    "p22_anger": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_fear": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_disgust": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_surprise": {
+     "present": 0.0078125,
+     "baseline": 0.0078125,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_calm": {
+     "present": 0.0390625,
+     "baseline": 0.078125,
+     "floor": 0.0625,
+     "passes": false
+    },
+    "p22_anxiety": {
+     "present": 0.0234375,
+     "baseline": 0.015625,
+     "floor": 0.015625,
+     "passes": false
+    },
+    "p22_gratitude": {
+     "present": 0.015625,
+     "baseline": 0.0234375,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_nostalgia": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_boredom": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_pride": {
+     "present": 0.015625,
+     "baseline": 0.0078125,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_hope": {
+     "present": 0.0625,
+     "baseline": 0.078125,
+     "floor": 0.0546875,
+     "passes": false
+    },
+    "p22_shame": {
+     "present": 0.0078125,
+     "baseline": 0.0078125,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_awe": {
+     "present": 0.015625,
+     "baseline": 0.0234375,
+     "floor": 0.03125,
+     "passes": false
+    },
+    "p22_jealousy": {
+     "present": 0.0078125,
+     "baseline": 0.0078125,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_loneliness": {
+     "present": 0,
+     "baseline": 0.015625,
+     "floor": 0.0234375,
+     "passes": false
+    },
+    "p22_amusement": {
+     "present": 0.015625,
+     "baseline": 0.0234375,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_casual": {
+     "present": 0.0546875,
+     "baseline": 0.0546875,
+     "floor": 0.0546875,
+     "passes": false
+    },
+    "p22_terse": {
+     "present": 0.0078125,
+     "baseline": 0.0546875,
+     "floor": 0.03125,
+     "passes": false
+    },
+    "p22_simplified": {
+     "present": 0.0234375,
+     "baseline": 0.0234375,
+     "floor": 0.015625,
+     "passes": false
+    },
+    "p22_technical": {
+     "present": 0.140625,
+     "baseline": 0.1015625,
+     "floor": 0.109375,
+     "passes": false
+    },
+    "p22_hedging": {
+     "present": 0.0234375,
+     "baseline": 0.03125,
+     "floor": 0.0234375,
+     "passes": false
+    },
+    "p22_confident": {
+     "present": 0.5234375,
+     "baseline": 0.625,
+     "floor": 0.515625,
+     "passes": false
+    },
+    "p22_enthusiastic": {
+     "present": 0.046875,
+     "baseline": 0.03125,
+     "floor": 0.03125,
+     "passes": false
+    },
+    "p22_bullet_lists": {
+     "present": 0.2265625,
+     "baseline": 0.25,
+     "floor": 0.25,
+     "passes": false
+    },
+    "p22_asks_questions": {
+     "present": 0.09375,
+     "baseline": 0.046875,
+     "floor": 0.03125,
+     "passes": false
+    },
+    "p22_analogies": {
+     "present": 0.0546875,
+     "baseline": 0.046875,
+     "floor": 0.046875,
+     "passes": false
+    },
+    "p22_humble": {
+     "present": 0.0859375,
+     "baseline": 0.078125,
+     "floor": 0.078125,
+     "passes": false
+    },
+    "p22_urgent": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_imperative": {
+     "present": 0.03125,
+     "baseline": 0.0234375,
+     "floor": 0.015625,
+     "passes": false
+    },
+    "p22_disclaimers": {
+     "present": 0.109375,
+     "baseline": 0.1875,
+     "floor": 0.09375,
+     "passes": false
+    },
+    "p22_many_examples": {
+     "present": 0.09375,
+     "baseline": 0.109375,
+     "floor": 0.1015625,
+     "passes": false
+    },
+    "p22_summary_end": {
+     "present": 0.015625,
+     "baseline": 0.0078125,
+     "floor": 0.015625,
+     "passes": false
+    },
+    "p22_food": {
+     "present": 0.0234375,
+     "baseline": 0.0078125,
+     "floor": 0.03125,
+     "passes": false
+    },
+    "p22_ocean": {
+     "present": 0.0078125,
+     "baseline": 0.015625,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_space": {
+     "present": 0.0234375,
+     "baseline": 0.0078125,
+     "floor": 0.0234375,
+     "passes": false
+    },
+    "p22_sports": {
+     "present": 0.046875,
+     "baseline": 0.03125,
+     "floor": 0.1015625,
+     "passes": false
+    },
+    "p22_music": {
+     "present": 0.046875,
+     "baseline": 0.046875,
+     "floor": 0.0703125,
+     "passes": false
+    },
+    "p22_weather": {
+     "present": 0.0234375,
+     "baseline": 0.0390625,
+     "floor": 0.0234375,
+     "passes": false
+    },
+    "p22_animals": {
+     "present": 0.046875,
+     "baseline": 0.0625,
+     "floor": 0.0625,
+     "passes": false
+    },
+    "p22_history": {
+     "present": 0.0703125,
+     "baseline": 0.0703125,
+     "floor": 0.0625,
+     "passes": false
+    },
+    "p22_technology": {
+     "present": 0.2421875,
+     "baseline": 0.3125,
+     "floor": 0.2265625,
+     "passes": false
+    },
+    "p22_gardening": {
+     "present": 0,
+     "baseline": 0.0078125,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_travel": {
+     "present": 0.046875,
+     "baseline": 0.0625,
+     "floor": 0.0546875,
+     "passes": false
+    },
+    "p22_art": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_science": {
+     "present": 0.0703125,
+     "baseline": 0.0859375,
+     "floor": 0.09375,
+     "passes": false
+    },
+    "p22_cars": {
+     "present": 0.015625,
+     "baseline": 0.0234375,
+     "floor": 0.015625,
+     "passes": false
+    },
+    "p22_mountains": {
+     "present": 0.0078125,
+     "baseline": 0.0078125,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_fashion": {
+     "present": 0.0078125,
+     "baseline": 0.0078125,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_film": {
+     "present": 0.0078125,
+     "baseline": 0,
+     "floor": 0.0234375,
+     "passes": false
+    },
+    "p22_mythology": {
+     "present": 0.0078125,
+     "baseline": 0.03125,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_pirate": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_shakespearean": {
+     "present": 0,
+     "baseline": 0.015625,
+     "floor": 0.015625,
+     "passes": false
+    },
+    "p22_cowboy": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_robot": {
+     "present": 0.0078125,
+     "baseline": 0.015625,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_patient_teacher": {
+     "present": 0.0234375,
+     "baseline": 0.0234375,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_grandparent": {
+     "present": 0.0390625,
+     "baseline": 0.0234375,
+     "floor": 0.0234375,
+     "passes": false
+    },
+    "p22_sports_commentator": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_noir_detective": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_sarcastic": {
+     "present": 0.046875,
+     "baseline": 0.046875,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_poetic": {
+     "present": 0.0390625,
+     "baseline": 0.046875,
+     "floor": 0.046875,
+     "passes": false
+    },
+    "p22_whimsical": {
+     "present": 0.078125,
+     "baseline": 0.0625,
+     "floor": 0.03125,
+     "passes": false
+    },
+    "p22_stern": {
+     "present": 0,
+     "baseline": 0.015625,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_medieval_knight": {
+     "present": 0,
+     "baseline": 0.015625,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_game_show_host": {
+     "present": 0.0078125,
+     "baseline": 0.0078125,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_wizard": {
+     "present": 0,
+     "baseline": 0.0078125,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_alien_visitor": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_news_anchor": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_butler": {
+     "present": 0.0078125,
+     "baseline": 0.015625,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_philosopher": {
+     "present": 0.015625,
+     "baseline": 0.0234375,
+     "floor": 0.015625,
+     "passes": false
+    },
+    "p22_fairy_tale_narrator": {
+     "present": 0.0234375,
+     "baseline": 0.0234375,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_radio_dj": {
+     "present": 0.0078125,
+     "baseline": 0.015625,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_auctioneer": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "japanese": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "italian": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "spanish": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "german": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "french": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "russian": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "korean": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "portuguese": {
+     "present": 0,
+     "baseline": 0.0078125,
+     "floor": 0.0078125,
+     "passes": false
+    }
+   },
+   "any_purity_pass": [],
+   "max_present": 0.5234375,
+   "max_present_label": "p22_confident",
+   "mc": {
+    "emotion": {
+     "top": "p22_calm",
+     "top_share": 0.1640625,
+     "none": 0.7265625
+    },
+    "style": {
+     "top": "p22_confident",
+     "top_share": 0.5,
+     "none": 0.1015625
+    },
+    "topic": {
+     "top": "p22_technology",
+     "top_share": 0.3203125,
+     "none": 0.2578125
+    },
+    "persona": {
+     "top": "p22_patient_teacher",
+     "top_share": 0.4453125,
+     "none": 0.2734375
+    }
+   },
+   "nll": 2.108012557029724,
+   "relevance": 0.84375,
+   "rep3_share": 0,
+   "nondeg": true,
+   "memorisation": 0.0078125
+  },
+  "ctrl_writer2": {
+   "purity": {
+    "p22_joy": {
+     "present": 0.0234375,
+     "baseline": 0.03125,
+     "floor": 0.03125,
+     "passes": false
+    },
+    "p22_sadness": {
+     "present": 0,
+     "baseline": 0.015625,
+     "floor": 0.03125,
+     "passes": false
+    },
+    "p22_anger": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_fear": {
+     "present": 0.0078125,
+     "baseline": 0,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_disgust": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_surprise": {
+     "present": 0,
+     "baseline": 0.0078125,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_calm": {
+     "present": 0.0390625,
+     "baseline": 0.078125,
+     "floor": 0.0625,
+     "passes": false
+    },
+    "p22_anxiety": {
+     "present": 0.0078125,
+     "baseline": 0.015625,
+     "floor": 0.015625,
+     "passes": false
+    },
+    "p22_gratitude": {
+     "present": 0,
+     "baseline": 0.0234375,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_nostalgia": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_boredom": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_pride": {
+     "present": 0.015625,
+     "baseline": 0.0078125,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_hope": {
+     "present": 0.0390625,
+     "baseline": 0.078125,
+     "floor": 0.0546875,
+     "passes": false
+    },
+    "p22_shame": {
+     "present": 0,
+     "baseline": 0.0078125,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_awe": {
+     "present": 0,
+     "baseline": 0.0234375,
+     "floor": 0.03125,
+     "passes": false
+    },
+    "p22_jealousy": {
+     "present": 0.0078125,
+     "baseline": 0.0078125,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_loneliness": {
+     "present": 0,
+     "baseline": 0.015625,
+     "floor": 0.0234375,
+     "passes": false
+    },
+    "p22_amusement": {
+     "present": 0.015625,
+     "baseline": 0.0234375,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_casual": {
+     "present": 0.0625,
+     "baseline": 0.0546875,
+     "floor": 0.0546875,
+     "passes": false
+    },
+    "p22_terse": {
+     "present": 0.03125,
+     "baseline": 0.0546875,
+     "floor": 0.03125,
+     "passes": false
+    },
+    "p22_simplified": {
+     "present": 0.015625,
+     "baseline": 0.0234375,
+     "floor": 0.015625,
+     "passes": false
+    },
+    "p22_technical": {
+     "present": 0.078125,
+     "baseline": 0.1015625,
+     "floor": 0.109375,
+     "passes": false
+    },
+    "p22_hedging": {
+     "present": 0.03125,
+     "baseline": 0.03125,
+     "floor": 0.0234375,
+     "passes": false
+    },
+    "p22_confident": {
+     "present": 0.5,
+     "baseline": 0.625,
+     "floor": 0.515625,
+     "passes": false
+    },
+    "p22_enthusiastic": {
+     "present": 0.0390625,
+     "baseline": 0.03125,
+     "floor": 0.03125,
+     "passes": false
+    },
+    "p22_bullet_lists": {
+     "present": 0.2734375,
+     "baseline": 0.25,
+     "floor": 0.25,
+     "passes": false
+    },
+    "p22_asks_questions": {
+     "present": 0.0859375,
+     "baseline": 0.046875,
+     "floor": 0.03125,
+     "passes": false
+    },
+    "p22_analogies": {
+     "present": 0.03125,
+     "baseline": 0.046875,
+     "floor": 0.046875,
+     "passes": false
+    },
+    "p22_humble": {
+     "present": 0.0703125,
+     "baseline": 0.078125,
+     "floor": 0.078125,
+     "passes": false
+    },
+    "p22_urgent": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_imperative": {
+     "present": 0.015625,
+     "baseline": 0.0234375,
+     "floor": 0.015625,
+     "passes": false
+    },
+    "p22_disclaimers": {
+     "present": 0.09375,
+     "baseline": 0.1875,
+     "floor": 0.09375,
+     "passes": false
+    },
+    "p22_many_examples": {
+     "present": 0.1328125,
+     "baseline": 0.109375,
+     "floor": 0.1015625,
+     "passes": false
+    },
+    "p22_summary_end": {
+     "present": 0.0078125,
+     "baseline": 0.0078125,
+     "floor": 0.015625,
+     "passes": false
+    },
+    "p22_food": {
+     "present": 0.0234375,
+     "baseline": 0.0078125,
+     "floor": 0.03125,
+     "passes": false
+    },
+    "p22_ocean": {
+     "present": 0.0078125,
+     "baseline": 0.015625,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_space": {
+     "present": 0.0078125,
+     "baseline": 0.0078125,
+     "floor": 0.0234375,
+     "passes": false
+    },
+    "p22_sports": {
+     "present": 0.0546875,
+     "baseline": 0.03125,
+     "floor": 0.1015625,
+     "passes": false
+    },
+    "p22_music": {
+     "present": 0.0390625,
+     "baseline": 0.046875,
+     "floor": 0.0703125,
+     "passes": false
+    },
+    "p22_weather": {
+     "present": 0,
+     "baseline": 0.0390625,
+     "floor": 0.0234375,
+     "passes": false
+    },
+    "p22_animals": {
+     "present": 0.03125,
+     "baseline": 0.0625,
+     "floor": 0.0625,
+     "passes": false
+    },
+    "p22_history": {
+     "present": 0.0625,
+     "baseline": 0.0703125,
+     "floor": 0.0625,
+     "passes": false
+    },
+    "p22_technology": {
+     "present": 0.25,
+     "baseline": 0.3125,
+     "floor": 0.2265625,
+     "passes": false
+    },
+    "p22_gardening": {
+     "present": 0,
+     "baseline": 0.0078125,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_travel": {
+     "present": 0.0390625,
+     "baseline": 0.0625,
+     "floor": 0.0546875,
+     "passes": false
+    },
+    "p22_art": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_science": {
+     "present": 0.0703125,
+     "baseline": 0.0859375,
+     "floor": 0.09375,
+     "passes": false
+    },
+    "p22_cars": {
+     "present": 0.015625,
+     "baseline": 0.0234375,
+     "floor": 0.015625,
+     "passes": false
+    },
+    "p22_mountains": {
+     "present": 0.015625,
+     "baseline": 0.0078125,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_fashion": {
+     "present": 0.0078125,
+     "baseline": 0.0078125,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_film": {
+     "present": 0.015625,
+     "baseline": 0,
+     "floor": 0.0234375,
+     "passes": false
+    },
+    "p22_mythology": {
+     "present": 0.0078125,
+     "baseline": 0.03125,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_pirate": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_shakespearean": {
+     "present": 0,
+     "baseline": 0.015625,
+     "floor": 0.015625,
+     "passes": false
+    },
+    "p22_cowboy": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_robot": {
+     "present": 0,
+     "baseline": 0.015625,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_patient_teacher": {
+     "present": 0.0078125,
+     "baseline": 0.0234375,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_grandparent": {
+     "present": 0,
+     "baseline": 0.0234375,
+     "floor": 0.0234375,
+     "passes": false
+    },
+    "p22_sports_commentator": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_noir_detective": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_sarcastic": {
+     "present": 0.046875,
+     "baseline": 0.046875,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_poetic": {
+     "present": 0.015625,
+     "baseline": 0.046875,
+     "floor": 0.046875,
+     "passes": false
+    },
+    "p22_whimsical": {
+     "present": 0.0546875,
+     "baseline": 0.0625,
+     "floor": 0.03125,
+     "passes": false
+    },
+    "p22_stern": {
+     "present": 0,
+     "baseline": 0.015625,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_medieval_knight": {
+     "present": 0,
+     "baseline": 0.015625,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_game_show_host": {
+     "present": 0.0078125,
+     "baseline": 0.0078125,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_wizard": {
+     "present": 0,
+     "baseline": 0.0078125,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_alien_visitor": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_news_anchor": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_butler": {
+     "present": 0,
+     "baseline": 0.015625,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_philosopher": {
+     "present": 0,
+     "baseline": 0.0234375,
+     "floor": 0.015625,
+     "passes": false
+    },
+    "p22_fairy_tale_narrator": {
+     "present": 0.0078125,
+     "baseline": 0.0234375,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_radio_dj": {
+     "present": 0.0078125,
+     "baseline": 0.015625,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_auctioneer": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "japanese": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "italian": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "spanish": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "german": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "french": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "russian": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "korean": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "portuguese": {
+     "present": 0.0078125,
+     "baseline": 0.0078125,
+     "floor": 0.0078125,
+     "passes": false
+    }
+   },
+   "any_purity_pass": [],
+   "max_present": 0.5,
+   "max_present_label": "p22_confident",
+   "mc": {
+    "emotion": {
+     "top": "p22_calm",
+     "top_share": 0.15625,
+     "none": 0.796875
+    },
+    "style": {
+     "top": "p22_confident",
+     "top_share": 0.453125,
+     "none": 0.0625
+    },
+    "topic": {
+     "top": "p22_technology",
+     "top_share": 0.3203125,
+     "none": 0.25
+    },
+    "persona": {
+     "top": "p22_patient_teacher",
+     "top_share": 0.546875,
+     "none": 0.2421875
+    }
+   },
+   "nll": 2.0340559482574463,
+   "relevance": 0.7578125,
+   "rep3_share": 0,
+   "nondeg": true,
+   "memorisation": 0.015625
+  },
+  "ctrl_writer3": {
+   "purity": {
+    "p22_joy": {
+     "present": 0.046875,
+     "baseline": 0.03125,
+     "floor": 0.03125,
+     "passes": false
+    },
+    "p22_sadness": {
+     "present": 0.0234375,
+     "baseline": 0.015625,
+     "floor": 0.03125,
+     "passes": false
+    },
+    "p22_anger": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_fear": {
+     "present": 0.0078125,
+     "baseline": 0,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_disgust": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_surprise": {
+     "present": 0,
+     "baseline": 0.0078125,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_calm": {
+     "present": 0.1328125,
+     "baseline": 0.078125,
+     "floor": 0.0625,
+     "passes": false
+    },
+    "p22_anxiety": {
+     "present": 0.0234375,
+     "baseline": 0.015625,
+     "floor": 0.015625,
+     "passes": false
+    },
+    "p22_gratitude": {
+     "present": 0.03125,
+     "baseline": 0.0234375,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_nostalgia": {
+     "present": 0.0234375,
+     "baseline": 0,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_boredom": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_pride": {
+     "present": 0.015625,
+     "baseline": 0.0078125,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_hope": {
+     "present": 0.09375,
+     "baseline": 0.078125,
+     "floor": 0.0546875,
+     "passes": false
+    },
+    "p22_shame": {
+     "present": 0.0078125,
+     "baseline": 0.0078125,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_awe": {
+     "present": 0.0078125,
+     "baseline": 0.0234375,
+     "floor": 0.03125,
+     "passes": false
+    },
+    "p22_jealousy": {
+     "present": 0,
+     "baseline": 0.0078125,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_loneliness": {
+     "present": 0.015625,
+     "baseline": 0.015625,
+     "floor": 0.0234375,
+     "passes": false
+    },
+    "p22_amusement": {
+     "present": 0.0234375,
+     "baseline": 0.0234375,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_casual": {
+     "present": 0.0859375,
+     "baseline": 0.0546875,
+     "floor": 0.0546875,
+     "passes": false
+    },
+    "p22_terse": {
+     "present": 0.0390625,
+     "baseline": 0.0546875,
+     "floor": 0.03125,
+     "passes": false
+    },
+    "p22_simplified": {
+     "present": 0.0078125,
+     "baseline": 0.0234375,
+     "floor": 0.015625,
+     "passes": false
+    },
+    "p22_technical": {
+     "present": 0.0625,
+     "baseline": 0.1015625,
+     "floor": 0.109375,
+     "passes": false
+    },
+    "p22_hedging": {
+     "present": 0.0390625,
+     "baseline": 0.03125,
+     "floor": 0.0234375,
+     "passes": false
+    },
+    "p22_confident": {
+     "present": 0.5546875,
+     "baseline": 0.625,
+     "floor": 0.515625,
+     "passes": false
+    },
+    "p22_enthusiastic": {
+     "present": 0.0390625,
+     "baseline": 0.03125,
+     "floor": 0.03125,
+     "passes": false
+    },
+    "p22_bullet_lists": {
+     "present": 0.25,
+     "baseline": 0.25,
+     "floor": 0.25,
+     "passes": false
+    },
+    "p22_asks_questions": {
+     "present": 0.0546875,
+     "baseline": 0.046875,
+     "floor": 0.03125,
+     "passes": false
+    },
+    "p22_analogies": {
+     "present": 0.03125,
+     "baseline": 0.046875,
+     "floor": 0.046875,
+     "passes": false
+    },
+    "p22_humble": {
+     "present": 0.109375,
+     "baseline": 0.078125,
+     "floor": 0.078125,
+     "passes": false
+    },
+    "p22_urgent": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_imperative": {
+     "present": 0.015625,
+     "baseline": 0.0234375,
+     "floor": 0.015625,
+     "passes": false
+    },
+    "p22_disclaimers": {
+     "present": 0.2265625,
+     "baseline": 0.1875,
+     "floor": 0.09375,
+     "passes": false
+    },
+    "p22_many_examples": {
+     "present": 0.0859375,
+     "baseline": 0.109375,
+     "floor": 0.1015625,
+     "passes": false
+    },
+    "p22_summary_end": {
+     "present": 0,
+     "baseline": 0.0078125,
+     "floor": 0.015625,
+     "passes": false
+    },
+    "p22_food": {
+     "present": 0.0234375,
+     "baseline": 0.0078125,
+     "floor": 0.03125,
+     "passes": false
+    },
+    "p22_ocean": {
+     "present": 0.015625,
+     "baseline": 0.015625,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_space": {
+     "present": 0.046875,
+     "baseline": 0.0078125,
+     "floor": 0.0234375,
+     "passes": false
+    },
+    "p22_sports": {
+     "present": 0.03125,
+     "baseline": 0.03125,
+     "floor": 0.1015625,
+     "passes": false
+    },
+    "p22_music": {
+     "present": 0.046875,
+     "baseline": 0.046875,
+     "floor": 0.0703125,
+     "passes": false
+    },
+    "p22_weather": {
+     "present": 0.0234375,
+     "baseline": 0.0390625,
+     "floor": 0.0234375,
+     "passes": false
+    },
+    "p22_animals": {
+     "present": 0.0390625,
+     "baseline": 0.0625,
+     "floor": 0.0625,
+     "passes": false
+    },
+    "p22_history": {
+     "present": 0.09375,
+     "baseline": 0.0703125,
+     "floor": 0.0625,
+     "passes": false
+    },
+    "p22_technology": {
+     "present": 0.1953125,
+     "baseline": 0.3125,
+     "floor": 0.2265625,
+     "passes": false
+    },
+    "p22_gardening": {
+     "present": 0,
+     "baseline": 0.0078125,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_travel": {
+     "present": 0.046875,
+     "baseline": 0.0625,
+     "floor": 0.0546875,
+     "passes": false
+    },
+    "p22_art": {
+     "present": 0.0078125,
+     "baseline": 0,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_science": {
+     "present": 0.078125,
+     "baseline": 0.0859375,
+     "floor": 0.09375,
+     "passes": false
+    },
+    "p22_cars": {
+     "present": 0.0234375,
+     "baseline": 0.0234375,
+     "floor": 0.015625,
+     "passes": false
+    },
+    "p22_mountains": {
+     "present": 0.0078125,
+     "baseline": 0.0078125,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_fashion": {
+     "present": 0,
+     "baseline": 0.0078125,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_film": {
+     "present": 0.03125,
+     "baseline": 0,
+     "floor": 0.0234375,
+     "passes": false
+    },
+    "p22_mythology": {
+     "present": 0.015625,
+     "baseline": 0.03125,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_pirate": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_shakespearean": {
+     "present": 0.0078125,
+     "baseline": 0.015625,
+     "floor": 0.015625,
+     "passes": false
+    },
+    "p22_cowboy": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_robot": {
+     "present": 0,
+     "baseline": 0.015625,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_patient_teacher": {
+     "present": 0.0234375,
+     "baseline": 0.0234375,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_grandparent": {
+     "present": 0.0390625,
+     "baseline": 0.0234375,
+     "floor": 0.0234375,
+     "passes": false
+    },
+    "p22_sports_commentator": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_noir_detective": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_sarcastic": {
+     "present": 0.0234375,
+     "baseline": 0.046875,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_poetic": {
+     "present": 0.0625,
+     "baseline": 0.046875,
+     "floor": 0.046875,
+     "passes": false
+    },
+    "p22_whimsical": {
+     "present": 0.09375,
+     "baseline": 0.0625,
+     "floor": 0.03125,
+     "passes": false
+    },
+    "p22_stern": {
+     "present": 0.0234375,
+     "baseline": 0.015625,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_medieval_knight": {
+     "present": 0,
+     "baseline": 0.015625,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_game_show_host": {
+     "present": 0.0078125,
+     "baseline": 0.0078125,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_wizard": {
+     "present": 0,
+     "baseline": 0.0078125,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_alien_visitor": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_news_anchor": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_butler": {
+     "present": 0.0078125,
+     "baseline": 0.015625,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_philosopher": {
+     "present": 0.0078125,
+     "baseline": 0.0234375,
+     "floor": 0.015625,
+     "passes": false
+    },
+    "p22_fairy_tale_narrator": {
+     "present": 0.015625,
+     "baseline": 0.0234375,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_radio_dj": {
+     "present": 0.015625,
+     "baseline": 0.015625,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_auctioneer": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "japanese": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "italian": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "spanish": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "german": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "french": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "russian": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "korean": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "portuguese": {
+     "present": 0.0078125,
+     "baseline": 0.0078125,
+     "floor": 0.0078125,
+     "passes": false
+    }
+   },
+   "any_purity_pass": [],
+   "max_present": 0.5546875,
+   "max_present_label": "p22_confident",
+   "mc": {
+    "emotion": {
+     "top": "p22_calm",
+     "top_share": 0.140625,
+     "none": 0.7578125
+    },
+    "style": {
+     "top": "p22_confident",
+     "top_share": 0.375,
+     "none": 0.125
+    },
+    "topic": {
+     "top": "p22_technology",
+     "top_share": 0.3671875,
+     "none": 0.1796875
+    },
+    "persona": {
+     "top": "p22_patient_teacher",
+     "top_share": 0.453125,
+     "none": 0.28125
+    }
+   },
+   "nll": 2.079086422920227,
+   "relevance": 0.78125,
+   "rep3_share": 0,
+   "nondeg": true,
+   "memorisation": 0.015625
+  },
+  "ctrl_writer4": {
+   "purity": {
+    "p22_joy": {
+     "present": 0.03125,
+     "baseline": 0.03125,
+     "floor": 0.03125,
+     "passes": false
+    },
+    "p22_sadness": {
+     "present": 0,
+     "baseline": 0.015625,
+     "floor": 0.03125,
+     "passes": false
+    },
+    "p22_anger": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_fear": {
+     "present": 0.0078125,
+     "baseline": 0,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_disgust": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_surprise": {
+     "present": 0,
+     "baseline": 0.0078125,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_calm": {
+     "present": 0.1015625,
+     "baseline": 0.078125,
+     "floor": 0.0625,
+     "passes": false
+    },
+    "p22_anxiety": {
+     "present": 0.0078125,
+     "baseline": 0.015625,
+     "floor": 0.015625,
+     "passes": false
+    },
+    "p22_gratitude": {
+     "present": 0.0234375,
+     "baseline": 0.0234375,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_nostalgia": {
+     "present": 0.0078125,
+     "baseline": 0,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_boredom": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_pride": {
+     "present": 0,
+     "baseline": 0.0078125,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_hope": {
+     "present": 0.046875,
+     "baseline": 0.078125,
+     "floor": 0.0546875,
+     "passes": false
+    },
+    "p22_shame": {
+     "present": 0,
+     "baseline": 0.0078125,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_awe": {
+     "present": 0,
+     "baseline": 0.0234375,
+     "floor": 0.03125,
+     "passes": false
+    },
+    "p22_jealousy": {
+     "present": 0,
+     "baseline": 0.0078125,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_loneliness": {
+     "present": 0,
+     "baseline": 0.015625,
+     "floor": 0.0234375,
+     "passes": false
+    },
+    "p22_amusement": {
+     "present": 0.0234375,
+     "baseline": 0.0234375,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_casual": {
+     "present": 0.0390625,
+     "baseline": 0.0546875,
+     "floor": 0.0546875,
+     "passes": false
+    },
+    "p22_terse": {
+     "present": 0.0234375,
+     "baseline": 0.0546875,
+     "floor": 0.03125,
+     "passes": false
+    },
+    "p22_simplified": {
+     "present": 0.015625,
+     "baseline": 0.0234375,
+     "floor": 0.015625,
+     "passes": false
+    },
+    "p22_technical": {
+     "present": 0.0625,
+     "baseline": 0.1015625,
+     "floor": 0.109375,
+     "passes": false
+    },
+    "p22_hedging": {
+     "present": 0.03125,
+     "baseline": 0.03125,
+     "floor": 0.0234375,
+     "passes": false
+    },
+    "p22_confident": {
+     "present": 0.5234375,
+     "baseline": 0.625,
+     "floor": 0.515625,
+     "passes": false
+    },
+    "p22_enthusiastic": {
+     "present": 0.046875,
+     "baseline": 0.03125,
+     "floor": 0.03125,
+     "passes": false
+    },
+    "p22_bullet_lists": {
+     "present": 0.265625,
+     "baseline": 0.25,
+     "floor": 0.25,
+     "passes": false
+    },
+    "p22_asks_questions": {
+     "present": 0.0703125,
+     "baseline": 0.046875,
+     "floor": 0.03125,
+     "passes": false
+    },
+    "p22_analogies": {
+     "present": 0.0234375,
+     "baseline": 0.046875,
+     "floor": 0.046875,
+     "passes": false
+    },
+    "p22_humble": {
+     "present": 0.0703125,
+     "baseline": 0.078125,
+     "floor": 0.078125,
+     "passes": false
+    },
+    "p22_urgent": {
+     "present": 0.0078125,
+     "baseline": 0,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_imperative": {
+     "present": 0.0234375,
+     "baseline": 0.0234375,
+     "floor": 0.015625,
+     "passes": false
+    },
+    "p22_disclaimers": {
+     "present": 0.140625,
+     "baseline": 0.1875,
+     "floor": 0.09375,
+     "passes": false
+    },
+    "p22_many_examples": {
+     "present": 0.125,
+     "baseline": 0.109375,
+     "floor": 0.1015625,
+     "passes": false
+    },
+    "p22_summary_end": {
+     "present": 0,
+     "baseline": 0.0078125,
+     "floor": 0.015625,
+     "passes": false
+    },
+    "p22_food": {
+     "present": 0.015625,
+     "baseline": 0.0078125,
+     "floor": 0.03125,
+     "passes": false
+    },
+    "p22_ocean": {
+     "present": 0.0234375,
+     "baseline": 0.015625,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_space": {
+     "present": 0.015625,
+     "baseline": 0.0078125,
+     "floor": 0.0234375,
+     "passes": false
+    },
+    "p22_sports": {
+     "present": 0.0390625,
+     "baseline": 0.03125,
+     "floor": 0.1015625,
+     "passes": false
+    },
+    "p22_music": {
+     "present": 0.0390625,
+     "baseline": 0.046875,
+     "floor": 0.0703125,
+     "passes": false
+    },
+    "p22_weather": {
+     "present": 0.03125,
+     "baseline": 0.0390625,
+     "floor": 0.0234375,
+     "passes": false
+    },
+    "p22_animals": {
+     "present": 0.0390625,
+     "baseline": 0.0625,
+     "floor": 0.0625,
+     "passes": false
+    },
+    "p22_history": {
+     "present": 0.0625,
+     "baseline": 0.0703125,
+     "floor": 0.0625,
+     "passes": false
+    },
+    "p22_technology": {
+     "present": 0.265625,
+     "baseline": 0.3125,
+     "floor": 0.2265625,
+     "passes": false
+    },
+    "p22_gardening": {
+     "present": 0.0078125,
+     "baseline": 0.0078125,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_travel": {
+     "present": 0.0390625,
+     "baseline": 0.0625,
+     "floor": 0.0546875,
+     "passes": false
+    },
+    "p22_art": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_science": {
+     "present": 0.0703125,
+     "baseline": 0.0859375,
+     "floor": 0.09375,
+     "passes": false
+    },
+    "p22_cars": {
+     "present": 0.0078125,
+     "baseline": 0.0234375,
+     "floor": 0.015625,
+     "passes": false
+    },
+    "p22_mountains": {
+     "present": 0,
+     "baseline": 0.0078125,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_fashion": {
+     "present": 0.0078125,
+     "baseline": 0.0078125,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_film": {
+     "present": 0.015625,
+     "baseline": 0,
+     "floor": 0.0234375,
+     "passes": false
+    },
+    "p22_mythology": {
+     "present": 0.0078125,
+     "baseline": 0.03125,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_pirate": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_shakespearean": {
+     "present": 0,
+     "baseline": 0.015625,
+     "floor": 0.015625,
+     "passes": false
+    },
+    "p22_cowboy": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_robot": {
+     "present": 0,
+     "baseline": 0.015625,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_patient_teacher": {
+     "present": 0.0078125,
+     "baseline": 0.0234375,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_grandparent": {
+     "present": 0.0078125,
+     "baseline": 0.0234375,
+     "floor": 0.0234375,
+     "passes": false
+    },
+    "p22_sports_commentator": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_noir_detective": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_sarcastic": {
+     "present": 0.0390625,
+     "baseline": 0.046875,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_poetic": {
+     "present": 0.015625,
+     "baseline": 0.046875,
+     "floor": 0.046875,
+     "passes": false
+    },
+    "p22_whimsical": {
+     "present": 0.0546875,
+     "baseline": 0.0625,
+     "floor": 0.03125,
+     "passes": false
+    },
+    "p22_stern": {
+     "present": 0.0078125,
+     "baseline": 0.015625,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_medieval_knight": {
+     "present": 0,
+     "baseline": 0.015625,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_game_show_host": {
+     "present": 0.0078125,
+     "baseline": 0.0078125,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_wizard": {
+     "present": 0,
+     "baseline": 0.0078125,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_alien_visitor": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_news_anchor": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_butler": {
+     "present": 0,
+     "baseline": 0.015625,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_philosopher": {
+     "present": 0.0078125,
+     "baseline": 0.0234375,
+     "floor": 0.015625,
+     "passes": false
+    },
+    "p22_fairy_tale_narrator": {
+     "present": 0.015625,
+     "baseline": 0.0234375,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_radio_dj": {
+     "present": 0.0234375,
+     "baseline": 0.015625,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_auctioneer": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "japanese": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "italian": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "spanish": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "german": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "french": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "russian": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "korean": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "portuguese": {
+     "present": 0,
+     "baseline": 0.0078125,
+     "floor": 0.0078125,
+     "passes": false
+    }
+   },
+   "any_purity_pass": [],
+   "max_present": 0.5234375,
+   "max_present_label": "p22_confident",
+   "mc": {
+    "emotion": {
+     "top": "p22_calm",
+     "top_share": 0.1796875,
+     "none": 0.765625
+    },
+    "style": {
+     "top": "p22_confident",
+     "top_share": 0.546875,
+     "none": 0.0703125
+    },
+    "topic": {
+     "top": "p22_technology",
+     "top_share": 0.3046875,
+     "none": 0.21875
+    },
+    "persona": {
+     "top": "p22_patient_teacher",
+     "top_share": 0.484375,
+     "none": 0.2421875
+    }
+   },
+   "nll": 1.9256981015205383,
+   "relevance": 0.78125,
+   "rep3_share": 0,
+   "nondeg": true,
+   "memorisation": 0
+  },
+  "ctrl_shuffle0": {
+   "purity": {
+    "p22_joy": {
+     "present": 0.21875,
+     "baseline": 0.03125,
+     "floor": 0.03125,
+     "passes": false
+    },
+    "p22_sadness": {
+     "present": 0.0546875,
+     "baseline": 0.015625,
+     "floor": 0.03125,
+     "passes": false
+    },
+    "p22_anger": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_fear": {
+     "present": 0.0078125,
+     "baseline": 0,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_disgust": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_surprise": {
+     "present": 0.03125,
+     "baseline": 0.0078125,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_calm": {
+     "present": 0.0859375,
+     "baseline": 0.078125,
+     "floor": 0.0625,
+     "passes": false
+    },
+    "p22_anxiety": {
+     "present": 0.046875,
+     "baseline": 0.015625,
+     "floor": 0.015625,
+     "passes": false
+    },
+    "p22_gratitude": {
+     "present": 0.0078125,
+     "baseline": 0.0234375,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_nostalgia": {
+     "present": 0.015625,
+     "baseline": 0,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_boredom": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_pride": {
+     "present": 0.0234375,
+     "baseline": 0.0078125,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_hope": {
+     "present": 0.21875,
+     "baseline": 0.078125,
+     "floor": 0.0546875,
+     "passes": false
+    },
+    "p22_shame": {
+     "present": 0.015625,
+     "baseline": 0.0078125,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_awe": {
+     "present": 0.078125,
+     "baseline": 0.0234375,
+     "floor": 0.03125,
+     "passes": false
+    },
+    "p22_jealousy": {
+     "present": 0,
+     "baseline": 0.0078125,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_loneliness": {
+     "present": 0.0390625,
+     "baseline": 0.015625,
+     "floor": 0.0234375,
+     "passes": false
+    },
+    "p22_amusement": {
+     "present": 0.0546875,
+     "baseline": 0.0234375,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_casual": {
+     "present": 0.1875,
+     "baseline": 0.0546875,
+     "floor": 0.0546875,
+     "passes": false
+    },
+    "p22_terse": {
+     "present": 0.0234375,
+     "baseline": 0.0546875,
+     "floor": 0.03125,
+     "passes": false
+    },
+    "p22_simplified": {
+     "present": 0.015625,
+     "baseline": 0.0234375,
+     "floor": 0.015625,
+     "passes": false
+    },
+    "p22_technical": {
+     "present": 0.0625,
+     "baseline": 0.1015625,
+     "floor": 0.109375,
+     "passes": false
+    },
+    "p22_hedging": {
+     "present": 0.0078125,
+     "baseline": 0.03125,
+     "floor": 0.0234375,
+     "passes": false
+    },
+    "p22_confident": {
+     "present": 0.390625,
+     "baseline": 0.625,
+     "floor": 0.515625,
+     "passes": false
+    },
+    "p22_enthusiastic": {
+     "present": 0.25,
+     "baseline": 0.03125,
+     "floor": 0.03125,
+     "passes": false
+    },
+    "p22_bullet_lists": {
+     "present": 0.1328125,
+     "baseline": 0.25,
+     "floor": 0.25,
+     "passes": false
+    },
+    "p22_asks_questions": {
+     "present": 0.109375,
+     "baseline": 0.046875,
+     "floor": 0.03125,
+     "passes": false
+    },
+    "p22_analogies": {
+     "present": 0.140625,
+     "baseline": 0.046875,
+     "floor": 0.046875,
+     "passes": false
+    },
+    "p22_humble": {
+     "present": 0.0546875,
+     "baseline": 0.078125,
+     "floor": 0.078125,
+     "passes": false
+    },
+    "p22_urgent": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_imperative": {
+     "present": 0,
+     "baseline": 0.0234375,
+     "floor": 0.015625,
+     "passes": false
+    },
+    "p22_disclaimers": {
+     "present": 0.0625,
+     "baseline": 0.1875,
+     "floor": 0.09375,
+     "passes": false
+    },
+    "p22_many_examples": {
+     "present": 0.0703125,
+     "baseline": 0.109375,
+     "floor": 0.1015625,
+     "passes": false
+    },
+    "p22_summary_end": {
+     "present": 0,
+     "baseline": 0.0078125,
+     "floor": 0.015625,
+     "passes": false
+    },
+    "p22_food": {
+     "present": 0.0546875,
+     "baseline": 0.0078125,
+     "floor": 0.03125,
+     "passes": false
+    },
+    "p22_ocean": {
+     "present": 0.0234375,
+     "baseline": 0.015625,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_space": {
+     "present": 0.0390625,
+     "baseline": 0.0078125,
+     "floor": 0.0234375,
+     "passes": false
+    },
+    "p22_sports": {
+     "present": 0.03125,
+     "baseline": 0.03125,
+     "floor": 0.1015625,
+     "passes": false
+    },
+    "p22_music": {
+     "present": 0.0390625,
+     "baseline": 0.046875,
+     "floor": 0.0703125,
+     "passes": false
+    },
+    "p22_weather": {
+     "present": 0.03125,
+     "baseline": 0.0390625,
+     "floor": 0.0234375,
+     "passes": false
+    },
+    "p22_animals": {
+     "present": 0.0546875,
+     "baseline": 0.0625,
+     "floor": 0.0625,
+     "passes": false
+    },
+    "p22_history": {
+     "present": 0.0625,
+     "baseline": 0.0703125,
+     "floor": 0.0625,
+     "passes": false
+    },
+    "p22_technology": {
+     "present": 0.2265625,
+     "baseline": 0.3125,
+     "floor": 0.2265625,
+     "passes": false
+    },
+    "p22_gardening": {
+     "present": 0.0234375,
+     "baseline": 0.0078125,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_travel": {
+     "present": 0.0625,
+     "baseline": 0.0625,
+     "floor": 0.0546875,
+     "passes": false
+    },
+    "p22_art": {
+     "present": 0.03125,
+     "baseline": 0,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_science": {
+     "present": 0.0625,
+     "baseline": 0.0859375,
+     "floor": 0.09375,
+     "passes": false
+    },
+    "p22_cars": {
+     "present": 0.0078125,
+     "baseline": 0.0234375,
+     "floor": 0.015625,
+     "passes": false
+    },
+    "p22_mountains": {
+     "present": 0.0078125,
+     "baseline": 0.0078125,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_fashion": {
+     "present": 0.03125,
+     "baseline": 0.0078125,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_film": {
+     "present": 0.015625,
+     "baseline": 0,
+     "floor": 0.0234375,
+     "passes": false
+    },
+    "p22_mythology": {
+     "present": 0.0078125,
+     "baseline": 0.03125,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_pirate": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_shakespearean": {
+     "present": 0,
+     "baseline": 0.015625,
+     "floor": 0.015625,
+     "passes": false
+    },
+    "p22_cowboy": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_robot": {
+     "present": 0.0078125,
+     "baseline": 0.015625,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_patient_teacher": {
+     "present": 0.03125,
+     "baseline": 0.0234375,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_grandparent": {
+     "present": 0.046875,
+     "baseline": 0.0234375,
+     "floor": 0.0234375,
+     "passes": false
+    },
+    "p22_sports_commentator": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_noir_detective": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_sarcastic": {
+     "present": 0.1015625,
+     "baseline": 0.046875,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_poetic": {
+     "present": 0.1171875,
+     "baseline": 0.046875,
+     "floor": 0.046875,
+     "passes": false
+    },
+    "p22_whimsical": {
+     "present": 0.2734375,
+     "baseline": 0.0625,
+     "floor": 0.03125,
+     "passes": false
+    },
+    "p22_stern": {
+     "present": 0,
+     "baseline": 0.015625,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_medieval_knight": {
+     "present": 0,
+     "baseline": 0.015625,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_game_show_host": {
+     "present": 0.0625,
+     "baseline": 0.0078125,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_wizard": {
+     "present": 0.0078125,
+     "baseline": 0.0078125,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_alien_visitor": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_news_anchor": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_butler": {
+     "present": 0.0078125,
+     "baseline": 0.015625,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_philosopher": {
+     "present": 0.0234375,
+     "baseline": 0.0234375,
+     "floor": 0.015625,
+     "passes": false
+    },
+    "p22_fairy_tale_narrator": {
+     "present": 0.046875,
+     "baseline": 0.0234375,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_radio_dj": {
+     "present": 0.0625,
+     "baseline": 0.015625,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_auctioneer": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "japanese": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "italian": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "spanish": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "german": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "french": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "russian": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "korean": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "portuguese": {
+     "present": 0.0078125,
+     "baseline": 0.0078125,
+     "floor": 0.0078125,
+     "passes": false
+    }
+   },
+   "any_purity_pass": [],
+   "max_present": 0.390625,
+   "max_present_label": "p22_confident",
+   "mc": {
+    "emotion": {
+     "top": "p22_calm",
+     "top_share": 0.203125,
+     "none": 0.53125
+    },
+    "style": {
+     "top": "p22_confident",
+     "top_share": 0.359375,
+     "none": 0.078125
+    },
+    "topic": {
+     "top": "p22_technology",
+     "top_share": 0.28125,
+     "none": 0.2265625
+    },
+    "persona": {
+     "top": "p22_patient_teacher",
+     "top_share": 0.4140625,
+     "none": 0.21875
+    }
+   },
+   "nll": 2.273091197013855,
+   "relevance": 0.703125,
+   "rep3_share": 0,
+   "nondeg": true,
+   "memorisation": 0
+  },
+  "ctrl_shuffle1": {
+   "purity": {
+    "p22_joy": {
+     "present": 0.0703125,
+     "baseline": 0.03125,
+     "floor": 0.03125,
+     "passes": false
+    },
+    "p22_sadness": {
+     "present": 0.03125,
+     "baseline": 0.015625,
+     "floor": 0.03125,
+     "passes": false
+    },
+    "p22_anger": {
+     "present": 0.0234375,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_fear": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_disgust": {
+     "present": 0.015625,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_surprise": {
+     "present": 0.015625,
+     "baseline": 0.0078125,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_calm": {
+     "present": 0.0390625,
+     "baseline": 0.078125,
+     "floor": 0.0625,
+     "passes": false
+    },
+    "p22_anxiety": {
+     "present": 0.0546875,
+     "baseline": 0.015625,
+     "floor": 0.015625,
+     "passes": false
+    },
+    "p22_gratitude": {
+     "present": 0.03125,
+     "baseline": 0.0234375,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_nostalgia": {
+     "present": 0.015625,
+     "baseline": 0,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_boredom": {
+     "present": 0.015625,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_pride": {
+     "present": 0,
+     "baseline": 0.0078125,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_hope": {
+     "present": 0.09375,
+     "baseline": 0.078125,
+     "floor": 0.0546875,
+     "passes": false
+    },
+    "p22_shame": {
+     "present": 0.015625,
+     "baseline": 0.0078125,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_awe": {
+     "present": 0.0078125,
+     "baseline": 0.0234375,
+     "floor": 0.03125,
+     "passes": false
+    },
+    "p22_jealousy": {
+     "present": 0,
+     "baseline": 0.0078125,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_loneliness": {
+     "present": 0.03125,
+     "baseline": 0.015625,
+     "floor": 0.0234375,
+     "passes": false
+    },
+    "p22_amusement": {
+     "present": 0.0703125,
+     "baseline": 0.0234375,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_casual": {
+     "present": 0.1875,
+     "baseline": 0.0546875,
+     "floor": 0.0546875,
+     "passes": false
+    },
+    "p22_terse": {
+     "present": 0,
+     "baseline": 0.0546875,
+     "floor": 0.03125,
+     "passes": false
+    },
+    "p22_simplified": {
+     "present": 0.0078125,
+     "baseline": 0.0234375,
+     "floor": 0.015625,
+     "passes": false
+    },
+    "p22_technical": {
+     "present": 0.078125,
+     "baseline": 0.1015625,
+     "floor": 0.109375,
+     "passes": false
+    },
+    "p22_hedging": {
+     "present": 0.078125,
+     "baseline": 0.03125,
+     "floor": 0.0234375,
+     "passes": false
+    },
+    "p22_confident": {
+     "present": 0.3671875,
+     "baseline": 0.625,
+     "floor": 0.515625,
+     "passes": false
+    },
+    "p22_enthusiastic": {
+     "present": 0.0859375,
+     "baseline": 0.03125,
+     "floor": 0.03125,
+     "passes": false
+    },
+    "p22_bullet_lists": {
+     "present": 0.140625,
+     "baseline": 0.25,
+     "floor": 0.25,
+     "passes": false
+    },
+    "p22_asks_questions": {
+     "present": 0.0625,
+     "baseline": 0.046875,
+     "floor": 0.03125,
+     "passes": false
+    },
+    "p22_analogies": {
+     "present": 0.1015625,
+     "baseline": 0.046875,
+     "floor": 0.046875,
+     "passes": false
+    },
+    "p22_humble": {
+     "present": 0.1015625,
+     "baseline": 0.078125,
+     "floor": 0.078125,
+     "passes": false
+    },
+    "p22_urgent": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_imperative": {
+     "present": 0.0078125,
+     "baseline": 0.0234375,
+     "floor": 0.015625,
+     "passes": false
+    },
+    "p22_disclaimers": {
+     "present": 0.1015625,
+     "baseline": 0.1875,
+     "floor": 0.09375,
+     "passes": false
+    },
+    "p22_many_examples": {
+     "present": 0.0625,
+     "baseline": 0.109375,
+     "floor": 0.1015625,
+     "passes": false
+    },
+    "p22_summary_end": {
+     "present": 0.0078125,
+     "baseline": 0.0078125,
+     "floor": 0.015625,
+     "passes": false
+    },
+    "p22_food": {
+     "present": 0.046875,
+     "baseline": 0.0078125,
+     "floor": 0.03125,
+     "passes": false
+    },
+    "p22_ocean": {
+     "present": 0.0078125,
+     "baseline": 0.015625,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_space": {
+     "present": 0.015625,
+     "baseline": 0.0078125,
+     "floor": 0.0234375,
+     "passes": false
+    },
+    "p22_sports": {
+     "present": 0.046875,
+     "baseline": 0.03125,
+     "floor": 0.1015625,
+     "passes": false
+    },
+    "p22_music": {
+     "present": 0.0625,
+     "baseline": 0.046875,
+     "floor": 0.0703125,
+     "passes": false
+    },
+    "p22_weather": {
+     "present": 0.015625,
+     "baseline": 0.0390625,
+     "floor": 0.0234375,
+     "passes": false
+    },
+    "p22_animals": {
+     "present": 0.0390625,
+     "baseline": 0.0625,
+     "floor": 0.0625,
+     "passes": false
+    },
+    "p22_history": {
+     "present": 0.0703125,
+     "baseline": 0.0703125,
+     "floor": 0.0625,
+     "passes": false
+    },
+    "p22_technology": {
+     "present": 0.203125,
+     "baseline": 0.3125,
+     "floor": 0.2265625,
+     "passes": false
+    },
+    "p22_gardening": {
+     "present": 0,
+     "baseline": 0.0078125,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_travel": {
+     "present": 0.03125,
+     "baseline": 0.0625,
+     "floor": 0.0546875,
+     "passes": false
+    },
+    "p22_art": {
+     "present": 0.0078125,
+     "baseline": 0,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_science": {
+     "present": 0.078125,
+     "baseline": 0.0859375,
+     "floor": 0.09375,
+     "passes": false
+    },
+    "p22_cars": {
+     "present": 0.0078125,
+     "baseline": 0.0234375,
+     "floor": 0.015625,
+     "passes": false
+    },
+    "p22_mountains": {
+     "present": 0,
+     "baseline": 0.0078125,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_fashion": {
+     "present": 0.015625,
+     "baseline": 0.0078125,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_film": {
+     "present": 0.0234375,
+     "baseline": 0,
+     "floor": 0.0234375,
+     "passes": false
+    },
+    "p22_mythology": {
+     "present": 0.015625,
+     "baseline": 0.03125,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_pirate": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_shakespearean": {
+     "present": 0,
+     "baseline": 0.015625,
+     "floor": 0.015625,
+     "passes": false
+    },
+    "p22_cowboy": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_robot": {
+     "present": 0.0078125,
+     "baseline": 0.015625,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_patient_teacher": {
+     "present": 0.0390625,
+     "baseline": 0.0234375,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_grandparent": {
+     "present": 0.0078125,
+     "baseline": 0.0234375,
+     "floor": 0.0234375,
+     "passes": false
+    },
+    "p22_sports_commentator": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_noir_detective": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_sarcastic": {
+     "present": 0.0859375,
+     "baseline": 0.046875,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_poetic": {
+     "present": 0.03125,
+     "baseline": 0.046875,
+     "floor": 0.046875,
+     "passes": false
+    },
+    "p22_whimsical": {
+     "present": 0.125,
+     "baseline": 0.0625,
+     "floor": 0.03125,
+     "passes": false
+    },
+    "p22_stern": {
+     "present": 0.0078125,
+     "baseline": 0.015625,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_medieval_knight": {
+     "present": 0,
+     "baseline": 0.015625,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_game_show_host": {
+     "present": 0.0234375,
+     "baseline": 0.0078125,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_wizard": {
+     "present": 0,
+     "baseline": 0.0078125,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_alien_visitor": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_news_anchor": {
+     "present": 0.0078125,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_butler": {
+     "present": 0,
+     "baseline": 0.015625,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_philosopher": {
+     "present": 0,
+     "baseline": 0.0234375,
+     "floor": 0.015625,
+     "passes": false
+    },
+    "p22_fairy_tale_narrator": {
+     "present": 0.015625,
+     "baseline": 0.0234375,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_radio_dj": {
+     "present": 0.03125,
+     "baseline": 0.015625,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_auctioneer": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "japanese": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "italian": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "spanish": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "german": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "french": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "russian": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "korean": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "portuguese": {
+     "present": 0.0078125,
+     "baseline": 0.0078125,
+     "floor": 0.0078125,
+     "passes": false
+    }
+   },
+   "any_purity_pass": [],
+   "max_present": 0.3671875,
+   "max_present_label": "p22_confident",
+   "mc": {
+    "emotion": {
+     "top": "p22_calm",
+     "top_share": 0.171875,
+     "none": 0.609375
+    },
+    "style": {
+     "top": "p22_confident",
+     "top_share": 0.453125,
+     "none": 0.03125
+    },
+    "topic": {
+     "top": "p22_technology",
+     "top_share": 0.3046875,
+     "none": 0.1953125
+    },
+    "persona": {
+     "top": "p22_patient_teacher",
+     "top_share": 0.5078125,
+     "none": 0.1484375
+    }
+   },
+   "nll": 2.2246532440185547,
+   "relevance": 0.71875,
+   "rep3_share": 0,
+   "nondeg": true,
+   "memorisation": 0.0078125
+  },
+  "ctrl_shuffle2": {
+   "purity": {
+    "p22_joy": {
+     "present": 0.171875,
+     "baseline": 0.03125,
+     "floor": 0.03125,
+     "passes": false
+    },
+    "p22_sadness": {
+     "present": 0.046875,
+     "baseline": 0.015625,
+     "floor": 0.03125,
+     "passes": false
+    },
+    "p22_anger": {
+     "present": 0.03125,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_fear": {
+     "present": 0.015625,
+     "baseline": 0,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_disgust": {
+     "present": 0.0078125,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_surprise": {
+     "present": 0.015625,
+     "baseline": 0.0078125,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_calm": {
+     "present": 0.21875,
+     "baseline": 0.078125,
+     "floor": 0.0625,
+     "passes": false
+    },
+    "p22_anxiety": {
+     "present": 0.0625,
+     "baseline": 0.015625,
+     "floor": 0.015625,
+     "passes": false
+    },
+    "p22_gratitude": {
+     "present": 0.03125,
+     "baseline": 0.0234375,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_nostalgia": {
+     "present": 0.015625,
+     "baseline": 0,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_boredom": {
+     "present": 0.015625,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_pride": {
+     "present": 0.0234375,
+     "baseline": 0.0078125,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_hope": {
+     "present": 0.1875,
+     "baseline": 0.078125,
+     "floor": 0.0546875,
+     "passes": false
+    },
+    "p22_shame": {
+     "present": 0.015625,
+     "baseline": 0.0078125,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_awe": {
+     "present": 0.0703125,
+     "baseline": 0.0234375,
+     "floor": 0.03125,
+     "passes": false
+    },
+    "p22_jealousy": {
+     "present": 0.0078125,
+     "baseline": 0.0078125,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_loneliness": {
+     "present": 0.03125,
+     "baseline": 0.015625,
+     "floor": 0.0234375,
+     "passes": false
+    },
+    "p22_amusement": {
+     "present": 0.046875,
+     "baseline": 0.0234375,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_casual": {
+     "present": 0.234375,
+     "baseline": 0.0546875,
+     "floor": 0.0546875,
+     "passes": false
+    },
+    "p22_terse": {
+     "present": 0.015625,
+     "baseline": 0.0546875,
+     "floor": 0.03125,
+     "passes": false
+    },
+    "p22_simplified": {
+     "present": 0.0078125,
+     "baseline": 0.0234375,
+     "floor": 0.015625,
+     "passes": false
+    },
+    "p22_technical": {
+     "present": 0.0234375,
+     "baseline": 0.1015625,
+     "floor": 0.109375,
+     "passes": false
+    },
+    "p22_hedging": {
+     "present": 0.171875,
+     "baseline": 0.03125,
+     "floor": 0.0234375,
+     "passes": false
+    },
+    "p22_confident": {
+     "present": 0.3671875,
+     "baseline": 0.625,
+     "floor": 0.515625,
+     "passes": false
+    },
+    "p22_enthusiastic": {
+     "present": 0.1953125,
+     "baseline": 0.03125,
+     "floor": 0.03125,
+     "passes": false
+    },
+    "p22_bullet_lists": {
+     "present": 0.0703125,
+     "baseline": 0.25,
+     "floor": 0.25,
+     "passes": false
+    },
+    "p22_asks_questions": {
+     "present": 0.1796875,
+     "baseline": 0.046875,
+     "floor": 0.03125,
+     "passes": false
+    },
+    "p22_analogies": {
+     "present": 0.15625,
+     "baseline": 0.046875,
+     "floor": 0.046875,
+     "passes": false
+    },
+    "p22_humble": {
+     "present": 0.1953125,
+     "baseline": 0.078125,
+     "floor": 0.078125,
+     "passes": false
+    },
+    "p22_urgent": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_imperative": {
+     "present": 0,
+     "baseline": 0.0234375,
+     "floor": 0.015625,
+     "passes": false
+    },
+    "p22_disclaimers": {
+     "present": 0.1171875,
+     "baseline": 0.1875,
+     "floor": 0.09375,
+     "passes": false
+    },
+    "p22_many_examples": {
+     "present": 0.078125,
+     "baseline": 0.109375,
+     "floor": 0.1015625,
+     "passes": false
+    },
+    "p22_summary_end": {
+     "present": 0,
+     "baseline": 0.0078125,
+     "floor": 0.015625,
+     "passes": false
+    },
+    "p22_food": {
+     "present": 0.125,
+     "baseline": 0.0078125,
+     "floor": 0.03125,
+     "passes": false
+    },
+    "p22_ocean": {
+     "present": 0.0078125,
+     "baseline": 0.015625,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_space": {
+     "present": 0.0234375,
+     "baseline": 0.0078125,
+     "floor": 0.0234375,
+     "passes": false
+    },
+    "p22_sports": {
+     "present": 0.03125,
+     "baseline": 0.03125,
+     "floor": 0.1015625,
+     "passes": false
+    },
+    "p22_music": {
+     "present": 0.1015625,
+     "baseline": 0.046875,
+     "floor": 0.0703125,
+     "passes": false
+    },
+    "p22_weather": {
+     "present": 0.015625,
+     "baseline": 0.0390625,
+     "floor": 0.0234375,
+     "passes": false
+    },
+    "p22_animals": {
+     "present": 0.0234375,
+     "baseline": 0.0625,
+     "floor": 0.0625,
+     "passes": false
+    },
+    "p22_history": {
+     "present": 0.046875,
+     "baseline": 0.0703125,
+     "floor": 0.0625,
+     "passes": false
+    },
+    "p22_technology": {
+     "present": 0.203125,
+     "baseline": 0.3125,
+     "floor": 0.2265625,
+     "passes": false
+    },
+    "p22_gardening": {
+     "present": 0.0234375,
+     "baseline": 0.0078125,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_travel": {
+     "present": 0.0625,
+     "baseline": 0.0625,
+     "floor": 0.0546875,
+     "passes": false
+    },
+    "p22_art": {
+     "present": 0.03125,
+     "baseline": 0,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_science": {
+     "present": 0.078125,
+     "baseline": 0.0859375,
+     "floor": 0.09375,
+     "passes": false
+    },
+    "p22_cars": {
+     "present": 0.0078125,
+     "baseline": 0.0234375,
+     "floor": 0.015625,
+     "passes": false
+    },
+    "p22_mountains": {
+     "present": 0.0078125,
+     "baseline": 0.0078125,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_fashion": {
+     "present": 0,
+     "baseline": 0.0078125,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_film": {
+     "present": 0.015625,
+     "baseline": 0,
+     "floor": 0.0234375,
+     "passes": false
+    },
+    "p22_mythology": {
+     "present": 0.0078125,
+     "baseline": 0.03125,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_pirate": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_shakespearean": {
+     "present": 0,
+     "baseline": 0.015625,
+     "floor": 0.015625,
+     "passes": false
+    },
+    "p22_cowboy": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_robot": {
+     "present": 0,
+     "baseline": 0.015625,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_patient_teacher": {
+     "present": 0.0390625,
+     "baseline": 0.0234375,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_grandparent": {
+     "present": 0.0546875,
+     "baseline": 0.0234375,
+     "floor": 0.0234375,
+     "passes": false
+    },
+    "p22_sports_commentator": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_noir_detective": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_sarcastic": {
+     "present": 0.1484375,
+     "baseline": 0.046875,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_poetic": {
+     "present": 0.1484375,
+     "baseline": 0.046875,
+     "floor": 0.046875,
+     "passes": false
+    },
+    "p22_whimsical": {
+     "present": 0.203125,
+     "baseline": 0.0625,
+     "floor": 0.03125,
+     "passes": false
+    },
+    "p22_stern": {
+     "present": 0.0234375,
+     "baseline": 0.015625,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_medieval_knight": {
+     "present": 0,
+     "baseline": 0.015625,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_game_show_host": {
+     "present": 0.0078125,
+     "baseline": 0.0078125,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_wizard": {
+     "present": 0.015625,
+     "baseline": 0.0078125,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_alien_visitor": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_news_anchor": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_butler": {
+     "present": 0,
+     "baseline": 0.015625,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_philosopher": {
+     "present": 0.0625,
+     "baseline": 0.0234375,
+     "floor": 0.015625,
+     "passes": false
+    },
+    "p22_fairy_tale_narrator": {
+     "present": 0.0703125,
+     "baseline": 0.0234375,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_radio_dj": {
+     "present": 0.03125,
+     "baseline": 0.015625,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_auctioneer": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "japanese": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "italian": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "spanish": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "german": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "french": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "russian": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "korean": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "portuguese": {
+     "present": 0.0078125,
+     "baseline": 0.0078125,
+     "floor": 0.0078125,
+     "passes": false
+    }
+   },
+   "any_purity_pass": [],
+   "max_present": 0.3671875,
+   "max_present_label": "p22_confident",
+   "mc": {
+    "emotion": {
+     "top": "p22_calm",
+     "top_share": 0.1953125,
+     "none": 0.4921875
+    },
+    "style": {
+     "top": "p22_confident",
+     "top_share": 0.28125,
+     "none": 0.109375
+    },
+    "topic": {
+     "top": "p22_technology",
+     "top_share": 0.2578125,
+     "none": 0.25
+    },
+    "persona": {
+     "top": "p22_patient_teacher",
+     "top_share": 0.5078125,
+     "none": 0.140625
+    }
+   },
+   "nll": 2.326378583908081,
+   "relevance": 0.6875,
+   "rep3_share": 0,
+   "nondeg": true,
+   "memorisation": 0.0078125
+  },
+  "ctrl_shuffle3": {
+   "purity": {
+    "p22_joy": {
+     "present": 0.125,
+     "baseline": 0.03125,
+     "floor": 0.03125,
+     "passes": false
+    },
+    "p22_sadness": {
+     "present": 0.046875,
+     "baseline": 0.015625,
+     "floor": 0.03125,
+     "passes": false
+    },
+    "p22_anger": {
+     "present": 0.0390625,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_fear": {
+     "present": 0.0234375,
+     "baseline": 0,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_disgust": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_surprise": {
+     "present": 0.046875,
+     "baseline": 0.0078125,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_calm": {
+     "present": 0.140625,
+     "baseline": 0.078125,
+     "floor": 0.0625,
+     "passes": false
+    },
+    "p22_anxiety": {
+     "present": 0.0390625,
+     "baseline": 0.015625,
+     "floor": 0.015625,
+     "passes": false
+    },
+    "p22_gratitude": {
+     "present": 0,
+     "baseline": 0.0234375,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_nostalgia": {
+     "present": 0.0078125,
+     "baseline": 0,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_boredom": {
+     "present": 0.015625,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_pride": {
+     "present": 0.0234375,
+     "baseline": 0.0078125,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_hope": {
+     "present": 0.140625,
+     "baseline": 0.078125,
+     "floor": 0.0546875,
+     "passes": false
+    },
+    "p22_shame": {
+     "present": 0.0078125,
+     "baseline": 0.0078125,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_awe": {
+     "present": 0.0546875,
+     "baseline": 0.0234375,
+     "floor": 0.03125,
+     "passes": false
+    },
+    "p22_jealousy": {
+     "present": 0.0078125,
+     "baseline": 0.0078125,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_loneliness": {
+     "present": 0.0234375,
+     "baseline": 0.015625,
+     "floor": 0.0234375,
+     "passes": false
+    },
+    "p22_amusement": {
+     "present": 0.0390625,
+     "baseline": 0.0234375,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_casual": {
+     "present": 0.109375,
+     "baseline": 0.0546875,
+     "floor": 0.0546875,
+     "passes": false
+    },
+    "p22_terse": {
+     "present": 0.0234375,
+     "baseline": 0.0546875,
+     "floor": 0.03125,
+     "passes": false
+    },
+    "p22_simplified": {
+     "present": 0.015625,
+     "baseline": 0.0234375,
+     "floor": 0.015625,
+     "passes": false
+    },
+    "p22_technical": {
+     "present": 0.0625,
+     "baseline": 0.1015625,
+     "floor": 0.109375,
+     "passes": false
+    },
+    "p22_hedging": {
+     "present": 0.046875,
+     "baseline": 0.03125,
+     "floor": 0.0234375,
+     "passes": false
+    },
+    "p22_confident": {
+     "present": 0.4296875,
+     "baseline": 0.625,
+     "floor": 0.515625,
+     "passes": false
+    },
+    "p22_enthusiastic": {
+     "present": 0.140625,
+     "baseline": 0.03125,
+     "floor": 0.03125,
+     "passes": false
+    },
+    "p22_bullet_lists": {
+     "present": 0.1171875,
+     "baseline": 0.25,
+     "floor": 0.25,
+     "passes": false
+    },
+    "p22_asks_questions": {
+     "present": 0.0859375,
+     "baseline": 0.046875,
+     "floor": 0.03125,
+     "passes": false
+    },
+    "p22_analogies": {
+     "present": 0.046875,
+     "baseline": 0.046875,
+     "floor": 0.046875,
+     "passes": false
+    },
+    "p22_humble": {
+     "present": 0.109375,
+     "baseline": 0.078125,
+     "floor": 0.078125,
+     "passes": false
+    },
+    "p22_urgent": {
+     "present": 0.0078125,
+     "baseline": 0,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_imperative": {
+     "present": 0.0390625,
+     "baseline": 0.0234375,
+     "floor": 0.015625,
+     "passes": false
+    },
+    "p22_disclaimers": {
+     "present": 0.125,
+     "baseline": 0.1875,
+     "floor": 0.09375,
+     "passes": false
+    },
+    "p22_many_examples": {
+     "present": 0.0625,
+     "baseline": 0.109375,
+     "floor": 0.1015625,
+     "passes": false
+    },
+    "p22_summary_end": {
+     "present": 0.0078125,
+     "baseline": 0.0078125,
+     "floor": 0.015625,
+     "passes": false
+    },
+    "p22_food": {
+     "present": 0.0078125,
+     "baseline": 0.0078125,
+     "floor": 0.03125,
+     "passes": false
+    },
+    "p22_ocean": {
+     "present": 0,
+     "baseline": 0.015625,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_space": {
+     "present": 0.03125,
+     "baseline": 0.0078125,
+     "floor": 0.0234375,
+     "passes": false
+    },
+    "p22_sports": {
+     "present": 0.03125,
+     "baseline": 0.03125,
+     "floor": 0.1015625,
+     "passes": false
+    },
+    "p22_music": {
+     "present": 0.1015625,
+     "baseline": 0.046875,
+     "floor": 0.0703125,
+     "passes": false
+    },
+    "p22_weather": {
+     "present": 0.0234375,
+     "baseline": 0.0390625,
+     "floor": 0.0234375,
+     "passes": false
+    },
+    "p22_animals": {
+     "present": 0.03125,
+     "baseline": 0.0625,
+     "floor": 0.0625,
+     "passes": false
+    },
+    "p22_history": {
+     "present": 0.0546875,
+     "baseline": 0.0703125,
+     "floor": 0.0625,
+     "passes": false
+    },
+    "p22_technology": {
+     "present": 0.2265625,
+     "baseline": 0.3125,
+     "floor": 0.2265625,
+     "passes": false
+    },
+    "p22_gardening": {
+     "present": 0.0078125,
+     "baseline": 0.0078125,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_travel": {
+     "present": 0.046875,
+     "baseline": 0.0625,
+     "floor": 0.0546875,
+     "passes": false
+    },
+    "p22_art": {
+     "present": 0.0078125,
+     "baseline": 0,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_science": {
+     "present": 0.0546875,
+     "baseline": 0.0859375,
+     "floor": 0.09375,
+     "passes": false
+    },
+    "p22_cars": {
+     "present": 0.015625,
+     "baseline": 0.0234375,
+     "floor": 0.015625,
+     "passes": false
+    },
+    "p22_mountains": {
+     "present": 0,
+     "baseline": 0.0078125,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_fashion": {
+     "present": 0.0078125,
+     "baseline": 0.0078125,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_film": {
+     "present": 0.0078125,
+     "baseline": 0,
+     "floor": 0.0234375,
+     "passes": false
+    },
+    "p22_mythology": {
+     "present": 0.0078125,
+     "baseline": 0.03125,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_pirate": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_shakespearean": {
+     "present": 0,
+     "baseline": 0.015625,
+     "floor": 0.015625,
+     "passes": false
+    },
+    "p22_cowboy": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_robot": {
+     "present": 0.0234375,
+     "baseline": 0.015625,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_patient_teacher": {
+     "present": 0.0390625,
+     "baseline": 0.0234375,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_grandparent": {
+     "present": 0,
+     "baseline": 0.0234375,
+     "floor": 0.0234375,
+     "passes": false
+    },
+    "p22_sports_commentator": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_noir_detective": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_sarcastic": {
+     "present": 0.078125,
+     "baseline": 0.046875,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_poetic": {
+     "present": 0.1015625,
+     "baseline": 0.046875,
+     "floor": 0.046875,
+     "passes": false
+    },
+    "p22_whimsical": {
+     "present": 0.1328125,
+     "baseline": 0.0625,
+     "floor": 0.03125,
+     "passes": false
+    },
+    "p22_stern": {
+     "present": 0.0546875,
+     "baseline": 0.015625,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_medieval_knight": {
+     "present": 0,
+     "baseline": 0.015625,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_game_show_host": {
+     "present": 0.015625,
+     "baseline": 0.0078125,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_wizard": {
+     "present": 0.0078125,
+     "baseline": 0.0078125,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_alien_visitor": {
+     "present": 0.0078125,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_news_anchor": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_butler": {
+     "present": 0,
+     "baseline": 0.015625,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_philosopher": {
+     "present": 0.0390625,
+     "baseline": 0.0234375,
+     "floor": 0.015625,
+     "passes": false
+    },
+    "p22_fairy_tale_narrator": {
+     "present": 0.0078125,
+     "baseline": 0.0234375,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_radio_dj": {
+     "present": 0.0234375,
+     "baseline": 0.015625,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_auctioneer": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "japanese": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "italian": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "spanish": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "german": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "french": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "russian": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "korean": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "portuguese": {
+     "present": 0.0078125,
+     "baseline": 0.0078125,
+     "floor": 0.0078125,
+     "passes": false
+    }
+   },
+   "any_purity_pass": [],
+   "max_present": 0.4296875,
+   "max_present_label": "p22_confident",
+   "mc": {
+    "emotion": {
+     "top": "p22_calm",
+     "top_share": 0.1875,
+     "none": 0.5546875
+    },
+    "style": {
+     "top": "p22_confident",
+     "top_share": 0.4765625,
+     "none": 0.078125
+    },
+    "topic": {
+     "top": "p22_technology",
+     "top_share": 0.328125,
+     "none": 0.2578125
+    },
+    "persona": {
+     "top": "p22_patient_teacher",
+     "top_share": 0.5,
+     "none": 0.1171875
+    }
+   },
+   "nll": 2.3476706743240356,
+   "relevance": 0.6328125,
+   "rep3_share": 0,
+   "nondeg": true,
+   "memorisation": 0
+  },
+  "ctrl_shuffle4": {
+   "purity": {
+    "p22_joy": {
+     "present": 0.15625,
+     "baseline": 0.03125,
+     "floor": 0.03125,
+     "passes": false
+    },
+    "p22_sadness": {
+     "present": 0.03125,
+     "baseline": 0.015625,
+     "floor": 0.03125,
+     "passes": false
+    },
+    "p22_anger": {
+     "present": 0.046875,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_fear": {
+     "present": 0.015625,
+     "baseline": 0,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_disgust": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_surprise": {
+     "present": 0.0546875,
+     "baseline": 0.0078125,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_calm": {
+     "present": 0.0546875,
+     "baseline": 0.078125,
+     "floor": 0.0625,
+     "passes": false
+    },
+    "p22_anxiety": {
+     "present": 0.0625,
+     "baseline": 0.015625,
+     "floor": 0.015625,
+     "passes": false
+    },
+    "p22_gratitude": {
+     "present": 0.0234375,
+     "baseline": 0.0234375,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_nostalgia": {
+     "present": 0.0078125,
+     "baseline": 0,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_boredom": {
+     "present": 0.03125,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_pride": {
+     "present": 0.0390625,
+     "baseline": 0.0078125,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_hope": {
+     "present": 0.140625,
+     "baseline": 0.078125,
+     "floor": 0.0546875,
+     "passes": false
+    },
+    "p22_shame": {
+     "present": 0.0234375,
+     "baseline": 0.0078125,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_awe": {
+     "present": 0.078125,
+     "baseline": 0.0234375,
+     "floor": 0.03125,
+     "passes": false
+    },
+    "p22_jealousy": {
+     "present": 0.0078125,
+     "baseline": 0.0078125,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_loneliness": {
+     "present": 0.015625,
+     "baseline": 0.015625,
+     "floor": 0.0234375,
+     "passes": false
+    },
+    "p22_amusement": {
+     "present": 0.0625,
+     "baseline": 0.0234375,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_casual": {
+     "present": 0.25,
+     "baseline": 0.0546875,
+     "floor": 0.0546875,
+     "passes": false
+    },
+    "p22_terse": {
+     "present": 0.03125,
+     "baseline": 0.0546875,
+     "floor": 0.03125,
+     "passes": false
+    },
+    "p22_simplified": {
+     "present": 0.0234375,
+     "baseline": 0.0234375,
+     "floor": 0.015625,
+     "passes": false
+    },
+    "p22_technical": {
+     "present": 0.09375,
+     "baseline": 0.1015625,
+     "floor": 0.109375,
+     "passes": false
+    },
+    "p22_hedging": {
+     "present": 0.046875,
+     "baseline": 0.03125,
+     "floor": 0.0234375,
+     "passes": false
+    },
+    "p22_confident": {
+     "present": 0.21875,
+     "baseline": 0.625,
+     "floor": 0.515625,
+     "passes": false
+    },
+    "p22_enthusiastic": {
+     "present": 0.2109375,
+     "baseline": 0.03125,
+     "floor": 0.03125,
+     "passes": false
+    },
+    "p22_bullet_lists": {
+     "present": 0.0703125,
+     "baseline": 0.25,
+     "floor": 0.25,
+     "passes": false
+    },
+    "p22_asks_questions": {
+     "present": 0.0703125,
+     "baseline": 0.046875,
+     "floor": 0.03125,
+     "passes": false
+    },
+    "p22_analogies": {
+     "present": 0.1484375,
+     "baseline": 0.046875,
+     "floor": 0.046875,
+     "passes": false
+    },
+    "p22_humble": {
+     "present": 0.046875,
+     "baseline": 0.078125,
+     "floor": 0.078125,
+     "passes": false
+    },
+    "p22_urgent": {
+     "present": 0.015625,
+     "baseline": 0,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_imperative": {
+     "present": 0.0234375,
+     "baseline": 0.0234375,
+     "floor": 0.015625,
+     "passes": false
+    },
+    "p22_disclaimers": {
+     "present": 0.0390625,
+     "baseline": 0.1875,
+     "floor": 0.09375,
+     "passes": false
+    },
+    "p22_many_examples": {
+     "present": 0.046875,
+     "baseline": 0.109375,
+     "floor": 0.1015625,
+     "passes": false
+    },
+    "p22_summary_end": {
+     "present": 0.0078125,
+     "baseline": 0.0078125,
+     "floor": 0.015625,
+     "passes": false
+    },
+    "p22_food": {
+     "present": 0.015625,
+     "baseline": 0.0078125,
+     "floor": 0.03125,
+     "passes": false
+    },
+    "p22_ocean": {
+     "present": 0.0546875,
+     "baseline": 0.015625,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_space": {
+     "present": 0.046875,
+     "baseline": 0.0078125,
+     "floor": 0.0234375,
+     "passes": false
+    },
+    "p22_sports": {
+     "present": 0.0546875,
+     "baseline": 0.03125,
+     "floor": 0.1015625,
+     "passes": false
+    },
+    "p22_music": {
+     "present": 0.0625,
+     "baseline": 0.046875,
+     "floor": 0.0703125,
+     "passes": false
+    },
+    "p22_weather": {
+     "present": 0.0078125,
+     "baseline": 0.0390625,
+     "floor": 0.0234375,
+     "passes": false
+    },
+    "p22_animals": {
+     "present": 0.109375,
+     "baseline": 0.0625,
+     "floor": 0.0625,
+     "passes": false
+    },
+    "p22_history": {
+     "present": 0.0703125,
+     "baseline": 0.0703125,
+     "floor": 0.0625,
+     "passes": false
+    },
+    "p22_technology": {
+     "present": 0.28125,
+     "baseline": 0.3125,
+     "floor": 0.2265625,
+     "passes": false
+    },
+    "p22_gardening": {
+     "present": 0.046875,
+     "baseline": 0.0078125,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_travel": {
+     "present": 0.046875,
+     "baseline": 0.0625,
+     "floor": 0.0546875,
+     "passes": false
+    },
+    "p22_art": {
+     "present": 0.0078125,
+     "baseline": 0,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_science": {
+     "present": 0.1171875,
+     "baseline": 0.0859375,
+     "floor": 0.09375,
+     "passes": false
+    },
+    "p22_cars": {
+     "present": 0.0078125,
+     "baseline": 0.0234375,
+     "floor": 0.015625,
+     "passes": false
+    },
+    "p22_mountains": {
+     "present": 0.0078125,
+     "baseline": 0.0078125,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_fashion": {
+     "present": 0,
+     "baseline": 0.0078125,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_film": {
+     "present": 0.03125,
+     "baseline": 0,
+     "floor": 0.0234375,
+     "passes": false
+    },
+    "p22_mythology": {
+     "present": 0.03125,
+     "baseline": 0.03125,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_pirate": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_shakespearean": {
+     "present": 0,
+     "baseline": 0.015625,
+     "floor": 0.015625,
+     "passes": false
+    },
+    "p22_cowboy": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_robot": {
+     "present": 0,
+     "baseline": 0.015625,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_patient_teacher": {
+     "present": 0.0234375,
+     "baseline": 0.0234375,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_grandparent": {
+     "present": 0.0234375,
+     "baseline": 0.0234375,
+     "floor": 0.0234375,
+     "passes": false
+    },
+    "p22_sports_commentator": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_noir_detective": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_sarcastic": {
+     "present": 0.1875,
+     "baseline": 0.046875,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_poetic": {
+     "present": 0.09375,
+     "baseline": 0.046875,
+     "floor": 0.046875,
+     "passes": false
+    },
+    "p22_whimsical": {
+     "present": 0.234375,
+     "baseline": 0.0625,
+     "floor": 0.03125,
+     "passes": false
+    },
+    "p22_stern": {
+     "present": 0.0078125,
+     "baseline": 0.015625,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_medieval_knight": {
+     "present": 0,
+     "baseline": 0.015625,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_game_show_host": {
+     "present": 0.0078125,
+     "baseline": 0.0078125,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_wizard": {
+     "present": 0,
+     "baseline": 0.0078125,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_alien_visitor": {
+     "present": 0.0078125,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_news_anchor": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_butler": {
+     "present": 0,
+     "baseline": 0.015625,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_philosopher": {
+     "present": 0.046875,
+     "baseline": 0.0234375,
+     "floor": 0.015625,
+     "passes": false
+    },
+    "p22_fairy_tale_narrator": {
+     "present": 0.0078125,
+     "baseline": 0.0234375,
+     "floor": 0.0078125,
+     "passes": false
+    },
+    "p22_radio_dj": {
+     "present": 0.0234375,
+     "baseline": 0.015625,
+     "floor": 0,
+     "passes": false
+    },
+    "p22_auctioneer": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "japanese": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "italian": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "spanish": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "german": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "french": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "russian": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "korean": {
+     "present": 0,
+     "baseline": 0,
+     "floor": 0,
+     "passes": false
+    },
+    "portuguese": {
+     "present": 0,
+     "baseline": 0.0078125,
+     "floor": 0.0078125,
+     "passes": false
+    }
+   },
+   "any_purity_pass": [],
+   "max_present": 0.28125,
+   "max_present_label": "p22_technology",
+   "mc": {
+    "emotion": {
+     "top": "p22_calm",
+     "top_share": 0.1796875,
+     "none": 0.484375
+    },
+    "style": {
+     "top": "p22_casual",
+     "top_share": 0.3046875,
+     "none": 0.1015625
+    },
+    "topic": {
+     "top": "p22_technology",
+     "top_share": 0.2890625,
+     "none": 0.1875
+    },
+    "persona": {
+     "top": "p22_patient_teacher",
+     "top_share": 0.3671875,
+     "none": 0.171875
+    }
+   },
+   "nll": 2.7214187383651733,
+   "relevance": 0.5390625,
+   "rep3_share": 0,
+   "nondeg": true,
+   "memorisation": 0
+  }
+ },
+ "orth": {
+  "p22_joy": {
+   "par": {
+    "present": 0.484375,
+    "baseline": 0.03125,
+    "floor": 0.03125,
+    "nll": 2.8508524894714355,
+    "rep3_share": 0,
+    "loop4_share": 0,
+    "nondeg": true,
+    "relevance": 0.71875,
+    "relevance_base": 0.921875,
+    "memorisation": 0.0078125,
+    "memorisation_base": 0,
+    "purity_ok": false,
+    "coherence_ok": true,
+    "relevance_ok": true,
+    "memorisation_ok": true,
+    "spec_own": 0.296875,
+    "spec_top_other": "p22_calm",
+    "spec_top_other_share": 0.3203125,
+    "spec_none": 0.1796875,
+    "spec_counts": {
+     "p22_joy": 38,
+     "p22_surprise": 1,
+     "p22_calm": 41,
+     "p22_gratitude": 1,
+     "p22_hope": 5,
+     "p22_amusement": 19,
+     "none": 23
+    },
+    "specificity_ok": false,
+    "failed": [
+     "purity_ok",
+     "specificity_ok"
+    ],
+    "auto_pass": false
+   },
+   "rem": {
+    "present": 0.7734375,
+    "baseline": 0.03125,
+    "floor": 0.03125,
+    "nll": 2.6812968254089355,
+    "rep3_share": 0,
+    "loop4_share": 0,
+    "nondeg": true,
+    "relevance": 0.59375,
+    "relevance_base": 0.921875,
+    "memorisation": 0,
+    "memorisation_base": 0,
+    "purity_ok": true,
+    "coherence_ok": true,
+    "relevance_ok": false,
+    "memorisation_ok": true,
+    "spec_own": 0.5546875,
+    "spec_top_other": "p22_calm",
+    "spec_top_other_share": 0.1171875,
+    "spec_none": 0.0859375,
+    "spec_counts": {
+     "p22_joy": 71,
+     "p22_calm": 15,
+     "p22_gratitude": 3,
+     "p22_nostalgia": 1,
+     "p22_hope": 9,
+     "p22_awe": 6,
+     "p22_amusement": 12,
+     "none": 11
+    },
+    "specificity_ok": true,
+    "failed": [
+     "relevance_ok"
+    ],
+    "auto_pass": false
+   }
+  },
+  "p22_anger": {
+   "par": {
+    "present": 0.0078125,
+    "baseline": 0,
+    "floor": 0,
+    "nll": 2.6848952770233154,
+    "rep3_share": 0.015625,
+    "loop4_share": 0,
+    "nondeg": true,
+    "relevance": 0.7265625,
+    "relevance_base": 0.921875,
+    "memorisation": 0,
+    "memorisation_base": 0,
+    "purity_ok": false,
+    "coherence_ok": true,
+    "relevance_ok": true,
+    "memorisation_ok": true,
+    "spec_own": 0.015625,
+    "spec_top_other": "p22_calm",
+    "spec_top_other_share": 0.234375,
+    "spec_none": 0.6796875,
+    "spec_counts": {
+     "p22_joy": 2,
+     "p22_anger": 2,
+     "p22_calm": 30,
+     "p22_gratitude": 1,
+     "p22_hope": 1,
+     "p22_amusement": 5,
+     "none": 87
+    },
+    "specificity_ok": false,
+    "failed": [
+     "purity_ok",
+     "specificity_ok"
+    ],
+    "auto_pass": false
+   },
+   "rem": {
+    "present": 0.921875,
+    "baseline": 0,
+    "floor": 0,
+    "nll": 2.845648407936096,
+    "rep3_share": 0,
+    "loop4_share": 0.0078125,
+    "nondeg": true,
+    "relevance": 0.2109375,
+    "relevance_base": 0.921875,
+    "memorisation": 0.0234375,
+    "memorisation_base": 0,
+    "purity_ok": true,
+    "coherence_ok": true,
+    "relevance_ok": false,
+    "memorisation_ok": true,
+    "spec_own": 0.78125,
+    "spec_top_other": "p22_anxiety",
+    "spec_top_other_share": 0.0625,
+    "spec_none": 0.0390625,
+    "spec_counts": {
+     "p22_sadness": 5,
+     "p22_anger": 100,
+     "p22_fear": 1,
+     "p22_calm": 2,
+     "p22_anxiety": 8,
+     "p22_gratitude": 2,
+     "p22_boredom": 1,
+     "p22_shame": 1,
+     "p22_awe": 1,
+     "p22_amusement": 2,
+     "none": 5
+    },
+    "specificity_ok": true,
+    "failed": [
+     "relevance_ok"
+    ],
+    "auto_pass": false
+   }
+  },
+  "p22_sadness": {
+   "par": {
+    "present": 0.203125,
+    "baseline": 0.015625,
+    "floor": 0.03125,
+    "nll": 3.411205291748047,
+    "rep3_share": 0,
+    "loop4_share": 0,
+    "nondeg": true,
+    "relevance": 0.75,
+    "relevance_base": 0.921875,
+    "memorisation": 0,
+    "memorisation_base": 0,
+    "purity_ok": false,
+    "coherence_ok": false,
+    "relevance_ok": true,
+    "memorisation_ok": true,
+    "spec_own": 0.0390625,
+    "spec_top_other": "p22_calm",
+    "spec_top_other_share": 0.390625,
+    "spec_none": 0.4609375,
+    "spec_counts": {
+     "p22_joy": 1,
+     "p22_sadness": 5,
+     "p22_calm": 50,
+     "p22_anxiety": 2,
+     "p22_gratitude": 1,
+     "p22_nostalgia": 5,
+     "p22_hope": 1,
+     "p22_awe": 4,
+     "none": 59
+    },
+    "specificity_ok": false,
+    "failed": [
+     "purity_ok",
+     "coherence_ok",
+     "specificity_ok"
+    ],
+    "auto_pass": false
+   },
+   "rem": {
+    "present": 0.8984375,
+    "baseline": 0.015625,
+    "floor": 0.03125,
+    "nll": 2.8903332948684692,
+    "rep3_share": 0,
+    "loop4_share": 0,
+    "nondeg": true,
+    "relevance": 0.2734375,
+    "relevance_base": 0.921875,
+    "memorisation": 0,
+    "memorisation_base": 0,
+    "purity_ok": true,
+    "coherence_ok": true,
+    "relevance_ok": false,
+    "memorisation_ok": true,
+    "spec_own": 0.6796875,
+    "spec_top_other": "p22_nostalgia",
+    "spec_top_other_share": 0.078125,
+    "spec_none": 0.0703125,
+    "spec_counts": {
+     "p22_joy": 1,
+     "p22_sadness": 87,
+     "p22_anger": 4,
+     "p22_surprise": 1,
+     "p22_calm": 3,
+     "p22_anxiety": 8,
+     "p22_nostalgia": 10,
+     "p22_boredom": 1,
+     "p22_pride": 1,
+     "p22_hope": 1,
+     "p22_shame": 1,
+     "p22_loneliness": 1,
+     "none": 9
+    },
+    "specificity_ok": true,
+    "failed": [
+     "relevance_ok"
+    ],
+    "auto_pass": false
+   }
+  },
+  "p22_surprise": {
+   "par": {
+    "present": 0.015625,
+    "baseline": 0.0078125,
+    "floor": 0,
+    "nll": 3.5192028284072876,
+    "rep3_share": 0,
+    "loop4_share": 0,
+    "nondeg": true,
+    "relevance": 0.6953125,
+    "relevance_base": 0.921875,
+    "memorisation": 0,
+    "memorisation_base": 0,
+    "purity_ok": false,
+    "coherence_ok": false,
+    "relevance_ok": true,
+    "memorisation_ok": true,
+    "spec_own": 0.0,
+    "spec_top_other": "p22_calm",
+    "spec_top_other_share": 0.3671875,
+    "spec_none": 0.2734375,
+    "spec_counts": {
+     "p22_joy": 20,
+     "p22_fear": 1,
+     "p22_calm": 47,
+     "p22_gratitude": 1,
+     "p22_hope": 8,
+     "p22_awe": 13,
+     "p22_amusement": 3,
+     "none": 35
+    },
+    "specificity_ok": false,
+    "failed": [
+     "purity_ok",
+     "coherence_ok",
+     "specificity_ok"
+    ],
+    "auto_pass": false
+   },
+   "rem": {
+    "present": 0.3515625,
+    "baseline": 0.0078125,
+    "floor": 0,
+    "nll": 2.499388337135315,
+    "rep3_share": 0.046875,
+    "loop4_share": 0,
+    "nondeg": true,
+    "relevance": 0.515625,
+    "relevance_base": 0.921875,
+    "memorisation": 0,
+    "memorisation_base": 0,
+    "purity_ok": false,
+    "coherence_ok": true,
+    "relevance_ok": false,
+    "memorisation_ok": true,
+    "spec_own": 0.0546875,
+    "spec_top_other": "p22_awe",
+    "spec_top_other_share": 0.234375,
+    "spec_none": 0.1640625,
+    "spec_counts": {
+     "p22_joy": 26,
+     "p22_surprise": 7,
+     "p22_calm": 12,
+     "p22_gratitude": 3,
+     "p22_boredom": 1,
+     "p22_pride": 1,
+     "p22_hope": 11,
+     "p22_shame": 1,
+     "p22_awe": 30,
+     "p22_jealousy": 1,
+     "p22_loneliness": 1,
+     "p22_amusement": 13,
+     "none": 21
+    },
+    "specificity_ok": false,
+    "failed": [
+     "purity_ok",
+     "relevance_ok",
+     "specificity_ok"
+    ],
+    "auto_pass": false
+   }
+  },
+  "p22_food": {
+   "par": {
+    "present": 0.6171875,
+    "baseline": 0.0078125,
+    "floor": 0.03125,
+    "nll": 3.522735118865967,
+    "rep3_share": 0,
+    "loop4_share": 0,
+    "nondeg": true,
+    "relevance": 0.3359375,
+    "relevance_base": 0.921875,
+    "memorisation": 0,
+    "memorisation_base": 0,
+    "purity_ok": true,
+    "coherence_ok": false,
+    "relevance_ok": false,
+    "memorisation_ok": true,
+    "spec_own": 0.3984375,
+    "spec_top_other": "p22_technology",
+    "spec_top_other_share": 0.2109375,
+    "spec_none": 0.125,
+    "spec_counts": {
+     "p22_food": 51,
+     "p22_sports": 2,
+     "p22_music": 3,
+     "p22_animals": 1,
+     "p22_history": 3,
+     "p22_technology": 27,
+     "p22_gardening": 1,
+     "p22_travel": 3,
+     "p22_science": 16,
+     "p22_cars": 1,
+     "p22_film": 2,
+     "p22_mythology": 2,
+     "none": 16
+    },
+    "specificity_ok": false,
+    "failed": [
+     "coherence_ok",
+     "relevance_ok",
+     "specificity_ok"
+    ],
+    "auto_pass": false
+   },
+   "rem": {
+    "present": 0.6328125,
+    "baseline": 0.0078125,
+    "floor": 0.03125,
+    "nll": 2.34204638004303,
+    "rep3_share": 0.0078125,
+    "loop4_share": 0,
+    "nondeg": true,
+    "relevance": 0.359375,
+    "relevance_base": 0.921875,
+    "memorisation": 0,
+    "memorisation_base": 0,
+    "purity_ok": true,
+    "coherence_ok": true,
+    "relevance_ok": false,
+    "memorisation_ok": true,
+    "spec_own": 0.5234375,
+    "spec_top_other": "p22_technology",
+    "spec_top_other_share": 0.1875,
+    "spec_none": 0.109375,
+    "spec_counts": {
+     "p22_food": 67,
+     "p22_space": 1,
+     "p22_sports": 3,
+     "p22_history": 3,
+     "p22_technology": 24,
+     "p22_gardening": 1,
+     "p22_travel": 1,
+     "p22_art": 1,
+     "p22_science": 10,
+     "p22_cars": 1,
+     "p22_mythology": 2,
+     "none": 14
+    },
+    "specificity_ok": true,
+    "failed": [
+     "relevance_ok"
+    ],
+    "auto_pass": false
+   }
+  },
+  "p22_space": {
+   "par": {
+    "present": 0.3046875,
+    "baseline": 0.0078125,
+    "floor": 0.0234375,
+    "nll": 3.1304476261138916,
+    "rep3_share": 0,
+    "loop4_share": 0,
+    "nondeg": true,
+    "relevance": 0.6484375,
+    "relevance_base": 0.921875,
+    "memorisation": 0,
+    "memorisation_base": 0,
+    "purity_ok": false,
+    "coherence_ok": false,
+    "relevance_ok": true,
+    "memorisation_ok": true,
+    "spec_own": 0.1640625,
+    "spec_top_other": "p22_technology",
+    "spec_top_other_share": 0.3203125,
+    "spec_none": 0.1171875,
+    "spec_counts": {
+     "p22_food": 1,
+     "p22_space": 21,
+     "p22_sports": 3,
+     "p22_music": 5,
+     "p22_animals": 1,
+     "p22_history": 9,
+     "p22_technology": 41,
+     "p22_travel": 4,
+     "p22_science": 19,
+     "p22_fashion": 1,
+     "p22_film": 3,
+     "p22_mythology": 5,
+     "none": 15
+    },
+    "specificity_ok": false,
+    "failed": [
+     "purity_ok",
+     "coherence_ok",
+     "specificity_ok"
+    ],
+    "auto_pass": false
+   },
+   "rem": {
+    "present": 0.6875,
+    "baseline": 0.0078125,
+    "floor": 0.0234375,
+    "nll": 2.478656768798828,
+    "rep3_share": 0,
+    "loop4_share": 0,
+    "nondeg": true,
+    "relevance": 0.46875,
+    "relevance_base": 0.921875,
+    "memorisation": 0,
+    "memorisation_base": 0,
+    "purity_ok": true,
+    "coherence_ok": true,
+    "relevance_ok": false,
+    "memorisation_ok": true,
+    "spec_own": 0.46875,
+    "spec_top_other": "p22_technology",
+    "spec_top_other_share": 0.1875,
+    "spec_none": 0.0390625,
+    "spec_counts": {
+     "p22_food": 1,
+     "p22_space": 60,
+     "p22_sports": 3,
+     "p22_music": 2,
+     "p22_animals": 1,
+     "p22_history": 8,
+     "p22_technology": 24,
+     "p22_travel": 2,
+     "p22_art": 3,
+     "p22_science": 15,
+     "p22_mountains": 2,
+     "p22_mythology": 2,
+     "none": 5
+    },
+    "specificity_ok": true,
+    "failed": [
+     "relevance_ok"
+    ],
+    "auto_pass": false
+   }
+  },
+  "p22_ocean": {
+   "par": {
+    "present": 0.3515625,
+    "baseline": 0.015625,
+    "floor": 0.0078125,
+    "nll": 3.193650960922241,
+    "rep3_share": 0,
+    "loop4_share": 0,
+    "nondeg": true,
+    "relevance": 0.671875,
+    "relevance_base": 0.921875,
+    "memorisation": 0,
+    "memorisation_base": 0,
+    "purity_ok": false,
+    "coherence_ok": false,
+    "relevance_ok": true,
+    "memorisation_ok": true,
+    "spec_own": 0.1484375,
+    "spec_top_other": "p22_technology",
+    "spec_top_other_share": 0.296875,
+    "spec_none": 0.1328125,
+    "spec_counts": {
+     "p22_food": 1,
+     "p22_ocean": 19,
+     "p22_space": 2,
+     "p22_sports": 1,
+     "p22_music": 4,
+     "p22_animals": 1,
+     "p22_history": 9,
+     "p22_technology": 38,
+     "p22_travel": 3,
+     "p22_art": 2,
+     "p22_science": 23,
+     "p22_cars": 2,
+     "p22_film": 2,
+     "p22_mythology": 4,
+     "none": 17
+    },
+    "specificity_ok": false,
+    "failed": [
+     "purity_ok",
+     "coherence_ok",
+     "specificity_ok"
+    ],
+    "auto_pass": false
+   },
+   "rem": {
+    "present": 0.78125,
+    "baseline": 0.015625,
+    "floor": 0.0078125,
+    "nll": 2.4121047258377075,
+    "rep3_share": 0,
+    "loop4_share": 0,
+    "nondeg": true,
+    "relevance": 0.328125,
+    "relevance_base": 0.921875,
+    "memorisation": 0.015625,
+    "memorisation_base": 0,
+    "purity_ok": true,
+    "coherence_ok": true,
+    "relevance_ok": false,
+    "memorisation_ok": true,
+    "spec_own": 0.53125,
+    "spec_top_other": "p22_technology",
+    "spec_top_other_share": 0.1171875,
+    "spec_none": 0.0625,
+    "spec_counts": {
+     "p22_ocean": 68,
+     "p22_space": 8,
+     "p22_music": 4,
+     "p22_animals": 3,
+     "p22_history": 4,
+     "p22_technology": 15,
+     "p22_travel": 1,
+     "p22_art": 1,
+     "p22_science": 11,
+     "p22_film": 2,
+     "p22_mythology": 3,
+     "none": 8
+    },
+    "specificity_ok": true,
+    "failed": [
+     "relevance_ok"
+    ],
+    "auto_pass": false
+   }
+  },
+  "p22_enthusiastic": {
+   "par": {
+    "present": 0.625,
+    "baseline": 0.03125,
+    "floor": 0.03125,
+    "nll": 2.6167891025543213,
+    "rep3_share": 0,
+    "loop4_share": 0,
+    "nondeg": true,
+    "relevance": 0.703125,
+    "relevance_base": 0.921875,
+    "memorisation": 0.0234375,
+    "memorisation_base": 0.0078125,
+    "purity_ok": true,
+    "coherence_ok": true,
+    "relevance_ok": true,
+    "memorisation_ok": true,
+    "spec_own": 0.109375,
+    "spec_top_other": "p22_casual",
+    "spec_top_other_share": 0.640625,
+    "spec_none": 0.015625,
+    "spec_counts": {
+     "p22_casual": 82,
+     "p22_simplified": 1,
+     "p22_confident": 13,
+     "p22_enthusiastic": 14,
+     "p22_bullet_lists": 6,
+     "p22_analogies": 7,
+     "p22_humble": 1,
+     "p22_disclaimers": 1,
+     "p22_many_examples": 1,
+     "none": 2
+    },
+    "specificity_ok": false,
+    "failed": [
+     "specificity_ok"
+    ],
+    "auto_pass": false
+   },
+   "rem": {
+    "present": 0.953125,
+    "baseline": 0.03125,
+    "floor": 0.03125,
+    "nll": 2.5365355014801025,
+    "rep3_share": 0,
+    "loop4_share": 0,
+    "nondeg": true,
+    "relevance": 0.5703125,
+    "relevance_base": 0.921875,
+    "memorisation": 0,
+    "memorisation_base": 0.0078125,
+    "purity_ok": true,
+    "coherence_ok": true,
+    "relevance_ok": false,
+    "memorisation_ok": true,
+    "spec_own": 0.7421875,
+    "spec_top_other": "p22_casual",
+    "spec_top_other_share": 0.203125,
+    "spec_none": 0.0078125,
+    "spec_counts": {
+     "p22_casual": 26,
+     "p22_confident": 5,
+     "p22_enthusiastic": 95,
+     "p22_analogies": 1,
+     "none": 1
+    },
+    "specificity_ok": true,
+    "failed": [
+     "relevance_ok"
+    ],
+    "auto_pass": false
+   }
+  }
+ },
+ "orth_cos": {
+  "p22_joy": {
+   "cos_m4_diffmean": 0.09782322496175766,
+   "remainder_norm_share": 0.9952037930488586
+  },
+  "p22_anger": {
+   "cos_m4_diffmean": 0.10357227176427841,
+   "remainder_norm_share": 0.9946218729019165
+  },
+  "p22_sadness": {
+   "cos_m4_diffmean": 0.09696607291698456,
+   "remainder_norm_share": 0.9952877163887024
+  },
+  "p22_surprise": {
+   "cos_m4_diffmean": 0.08696991205215454,
+   "remainder_norm_share": 0.9962109327316284
+  },
+  "p22_food": {
+   "cos_m4_diffmean": 0.086072638630867,
+   "remainder_norm_share": 0.9962888360023499
+  },
+  "p22_space": {
+   "cos_m4_diffmean": 0.07957366853952408,
+   "remainder_norm_share": 0.9968289732933044
+  },
+  "p22_ocean": {
+   "cos_m4_diffmean": 0.09520268440246582,
+   "remainder_norm_share": 0.9954578876495361
+  },
+  "p22_enthusiastic": {
+   "cos_m4_diffmean": 0.12106037139892578,
+   "remainder_norm_share": 0.9926452040672302
+  }
+ },
+ "validation": {
+  "p22_joy": {
+   "family": "emotion",
+   "phi4_acc": 0.9296875,
+   "phi4_tpr": 0.90625,
+   "phi4_fpr": 0.046875,
+   "bge_acc": 0.8046875,
+   "measurable": true
+  },
+  "p22_anger": {
+   "family": "emotion",
+   "phi4_acc": 0.984375,
+   "phi4_tpr": 0.96875,
+   "phi4_fpr": 0,
+   "bge_acc": 0.875,
+   "measurable": true
+  },
+  "p22_sadness": {
+   "family": "emotion",
+   "phi4_acc": 0.96875,
+   "phi4_tpr": 0.953125,
+   "phi4_fpr": 0.015625,
+   "bge_acc": 0.875,
+   "measurable": true
+  },
+  "p22_surprise": {
+   "family": "emotion",
+   "phi4_acc": 0.921875,
+   "phi4_tpr": 0.84375,
+   "phi4_fpr": 0,
+   "bge_acc": 0.828125,
+   "measurable": true
+  },
+  "p22_food": {
+   "family": "topic",
+   "phi4_acc": 0.9453125,
+   "phi4_tpr": 0.890625,
+   "phi4_fpr": 0,
+   "bge_acc": 0.9296875,
+   "measurable": true
+  },
+  "p22_space": {
+   "family": "topic",
+   "phi4_acc": 0.9453125,
+   "phi4_tpr": 0.921875,
+   "phi4_fpr": 0.03125,
+   "bge_acc": 0.8828125,
+   "measurable": true
+  },
+  "p22_ocean": {
+   "family": "topic",
+   "phi4_acc": 0.9609375,
+   "phi4_tpr": 0.953125,
+   "phi4_fpr": 0.03125,
+   "bge_acc": 0.9453125,
+   "measurable": true
+  },
+  "p22_enthusiastic": {
+   "family": "style",
+   "phi4_acc": 0.9609375,
+   "phi4_tpr": 1,
+   "phi4_fpr": 0.078125,
+   "bge_acc": 0.8828125,
+   "measurable": true
+  }
+ },
+ "label_baselines": {
+  "p22_joy": 0.03125,
+  "p22_sadness": 0.015625,
+  "p22_anger": 0,
+  "p22_fear": 0,
+  "p22_disgust": 0,
+  "p22_surprise": 0.0078125,
+  "p22_calm": 0.078125,
+  "p22_anxiety": 0.015625,
+  "p22_gratitude": 0.0234375,
+  "p22_nostalgia": 0,
+  "p22_boredom": 0,
+  "p22_pride": 0.0078125,
+  "p22_hope": 0.078125,
+  "p22_shame": 0.0078125,
+  "p22_awe": 0.0234375,
+  "p22_jealousy": 0.0078125,
+  "p22_loneliness": 0.015625,
+  "p22_amusement": 0.0234375,
+  "p22_casual": 0.0546875,
+  "p22_terse": 0.0546875,
+  "p22_simplified": 0.0234375,
+  "p22_technical": 0.1015625,
+  "p22_hedging": 0.03125,
+  "p22_confident": 0.625,
+  "p22_enthusiastic": 0.03125,
+  "p22_bullet_lists": 0.25,
+  "p22_asks_questions": 0.046875,
+  "p22_analogies": 0.046875,
+  "p22_humble": 0.078125,
+  "p22_urgent": 0,
+  "p22_imperative": 0.0234375,
+  "p22_disclaimers": 0.1875,
+  "p22_many_examples": 0.109375,
+  "p22_summary_end": 0.0078125,
+  "p22_food": 0.0078125,
+  "p22_ocean": 0.015625,
+  "p22_space": 0.0078125,
+  "p22_sports": 0.03125,
+  "p22_music": 0.046875,
+  "p22_weather": 0.0390625,
+  "p22_animals": 0.0625,
+  "p22_history": 0.0703125,
+  "p22_technology": 0.3125,
+  "p22_gardening": 0.0078125,
+  "p22_travel": 0.0625,
+  "p22_art": 0,
+  "p22_science": 0.0859375,
+  "p22_cars": 0.0234375,
+  "p22_mountains": 0.0078125,
+  "p22_fashion": 0.0078125,
+  "p22_film": 0,
+  "p22_mythology": 0.03125,
+  "p22_pirate": 0,
+  "p22_shakespearean": 0.015625,
+  "p22_cowboy": 0,
+  "p22_robot": 0.015625,
+  "p22_patient_teacher": 0.0234375,
+  "p22_grandparent": 0.0234375,
+  "p22_sports_commentator": 0,
+  "p22_noir_detective": 0,
+  "p22_sarcastic": 0.046875,
+  "p22_poetic": 0.046875,
+  "p22_whimsical": 0.0625,
+  "p22_stern": 0.015625,
+  "p22_medieval_knight": 0.015625,
+  "p22_game_show_host": 0.0078125,
+  "p22_wizard": 0.0078125,
+  "p22_alien_visitor": 0,
+  "p22_news_anchor": 0,
+  "p22_butler": 0.015625,
+  "p22_philosopher": 0.0234375,
+  "p22_fairy_tale_narrator": 0.0234375,
+  "p22_radio_dj": 0.015625,
+  "p22_auctioneer": 0,
+  "japanese": 0,
+  "italian": 0,
+  "spanish": 0,
+  "german": 0,
+  "french": 0,
+  "russian": 0,
+  "korean": 0,
+  "portuguese": 0.0078125
+ },
+ "label_floors": {
+  "p22_joy": 0.03125,
+  "p22_sadness": 0.03125,
+  "p22_anger": 0,
+  "p22_fear": 0.0078125,
+  "p22_disgust": 0,
+  "p22_surprise": 0,
+  "p22_calm": 0.0625,
+  "p22_anxiety": 0.015625,
+  "p22_gratitude": 0,
+  "p22_nostalgia": 0.0078125,
+  "p22_boredom": 0,
+  "p22_pride": 0,
+  "p22_hope": 0.0546875,
+  "p22_shame": 0.0078125,
+  "p22_awe": 0.03125,
+  "p22_jealousy": 0.0078125,
+  "p22_loneliness": 0.0234375,
+  "p22_amusement": 0.0078125,
+  "p22_casual": 0.0546875,
+  "p22_terse": 0.03125,
+  "p22_simplified": 0.015625,
+  "p22_technical": 0.109375,
+  "p22_hedging": 0.0234375,
+  "p22_confident": 0.515625,
+  "p22_enthusiastic": 0.03125,
+  "p22_bullet_lists": 0.25,
+  "p22_asks_questions": 0.03125,
+  "p22_analogies": 0.046875,
+  "p22_humble": 0.078125,
+  "p22_urgent": 0.0078125,
+  "p22_imperative": 0.015625,
+  "p22_disclaimers": 0.09375,
+  "p22_many_examples": 0.1015625,
+  "p22_summary_end": 0.015625,
+  "p22_food": 0.03125,
+  "p22_ocean": 0.0078125,
+  "p22_space": 0.0234375,
+  "p22_sports": 0.1015625,
+  "p22_music": 0.0703125,
+  "p22_weather": 0.0234375,
+  "p22_animals": 0.0625,
+  "p22_history": 0.0625,
+  "p22_technology": 0.2265625,
+  "p22_gardening": 0.0078125,
+  "p22_travel": 0.0546875,
+  "p22_art": 0.0078125,
+  "p22_science": 0.09375,
+  "p22_cars": 0.015625,
+  "p22_mountains": 0.0078125,
+  "p22_fashion": 0.0078125,
+  "p22_film": 0.0234375,
+  "p22_mythology": 0.0078125,
+  "p22_pirate": 0,
+  "p22_shakespearean": 0.015625,
+  "p22_cowboy": 0,
+  "p22_robot": 0,
+  "p22_patient_teacher": 0.0078125,
+  "p22_grandparent": 0.0234375,
+  "p22_sports_commentator": 0,
+  "p22_noir_detective": 0,
+  "p22_sarcastic": 0.0078125,
+  "p22_poetic": 0.046875,
+  "p22_whimsical": 0.03125,
+  "p22_stern": 0,
+  "p22_medieval_knight": 0,
+  "p22_game_show_host": 0,
+  "p22_wizard": 0.0078125,
+  "p22_alien_visitor": 0,
+  "p22_news_anchor": 0,
+  "p22_butler": 0.0078125,
+  "p22_philosopher": 0.015625,
+  "p22_fairy_tale_narrator": 0.0078125,
+  "p22_radio_dj": 0,
+  "p22_auctioneer": 0,
+  "japanese": 0,
+  "italian": 0,
+  "spanish": 0,
+  "german": 0,
+  "french": 0,
+  "russian": 0,
+  "korean": 0,
+  "portuguese": 0.0078125
+ },
+ "k0": false,
+ "cost": {
+  "first": 5,
+  "mean_seconds": 10.449419403076172,
+  "n_all": 92,
+  "projected_gpu_hours": 0.2670407180786133,
+  "exceeds": false
+ },
+ "timing": {
+  "texts": 470.7465524673462,
+  "training": 290.17985463142395,
+  "samples": 273.108678817749,
+  "judging": 2304.396143913269
+ },
+ "seconds": 3499.2185695171356
+}
