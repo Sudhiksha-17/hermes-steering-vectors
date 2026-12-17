@@ -1,0 +1,307 @@
+[p22d] 2026-12-17T00:21:46+00:00 preflight
+[p19] snapshots OK
+[p22d] 2026-12-17T00:21:51+00:00 running phase22d.py
+[p22d 00:54:40] texts written by 3B
+[p22d 01:20:52] texts written by 14B
+[p22d 01:20:55] A p22_joy 3B: hit 0.42 fpr 0.03 bge 0.67
+[p22d 01:20:59] A p22_anger 3B: hit 0.19 fpr 0.00 bge 0.64
+[p22d 01:21:02] A p22_sadness 3B: hit 0.30 fpr 0.00 bge 0.66
+[p22d 01:21:06] A p22_surprise 3B: hit 0.11 fpr 0.00 bge 0.64
+[p22d 01:21:10] A p22_food 3B: hit 0.44 fpr 0.02 bge 0.72
+[p22d 01:21:13] A p22_space 3B: hit 0.36 fpr 0.00 bge 0.67
+[p22d 01:21:16] A p22_ocean 3B: hit 0.50 fpr 0.02 bge 0.72
+[p22d 01:21:20] A p22_formal 3B: hit 0.97 fpr 0.56 bge 0.78
+[p22d 01:21:23] A p22_verbose 3B: hit 0.78 fpr 0.28 bge 0.61
+[p22d 01:21:25] A p22_enthusiastic 3B: hit 0.91 fpr 0.02 bge 0.91
+[p22d 01:21:29] A p22_joy 14B: hit 0.81 fpr 0.03 bge 0.75
+[p22d 01:21:32] A p22_anger 14B: hit 0.64 fpr 0.00 bge 0.80
+[p22d 01:21:35] A p22_sadness 14B: hit 0.56 fpr 0.02 bge 0.72
+[p22d 01:21:40] A p22_surprise 14B: hit 0.58 fpr 0.00 bge 0.64
+[p22d 01:21:43] A p22_food 14B: hit 0.77 fpr 0.02 bge 0.88
+[p22d 01:21:47] A p22_space 14B: hit 0.58 fpr 0.00 bge 0.66
+[p22d 01:21:50] A p22_ocean 14B: hit 0.66 fpr 0.02 bge 0.77
+[p22d 01:21:53] A p22_formal 14B: hit 0.95 fpr 0.52 bge 0.73
+[p22d 01:21:56] A p22_verbose 14B: hit 0.89 fpr 0.31 bge 0.67
+[p22d 01:21:59] A p22_enthusiastic 14B: hit 0.91 fpr 0.03 bge 0.80
+[p22d 01:22:05] push verified: 84023d0 (arm A (writer): 14B not adopted)
+[p22d 01:23:15] push verified: 5bddc63 (arm B (extraction variants, norms, cosines))
+[p22d 01:23:59] C p22_joy 3B neutral L12 a0.3: present 0.09 floor 0.03 rep3 0.00 -> -
+[p22d 01:24:07] C p22_joy 3B neutral L12 a0.6: present 0.27 floor 0.02 rep3 0.00 -> -
+[p22d 01:24:14] C p22_joy 3B neutral L12 a1.0: present 0.89 floor 0.00 rep3 0.00 -> PASS
+[p22d 01:24:22] C p22_joy 3B neutral L12 a1.5: present 1.00 floor 0.00 rep3 0.00 -> PASS
+[p22d 01:24:26] C p22_joy 3B instruction L12 a0.3: present 0.06 floor 0.03 rep3 0.00 -> -
+[p22d 01:24:29] C p22_joy 3B instruction L12 a0.6: present 0.28 floor 0.02 rep3 0.00 -> -
+[p22d 01:24:33] C p22_joy 3B instruction L12 a1.0: present 0.80 floor 0.00 rep3 0.00 -> PASS
+[p22d 01:24:38] C p22_joy 3B instruction L12 a1.5: present 0.94 floor 0.00 rep3 0.00 -> PASS
+[p22d 01:24:41] C p22_joy 14B neutral L12 a0.3: present 0.09 floor 0.03 rep3 0.00 -> -
+[p22d 01:24:45] C p22_joy 14B neutral L12 a0.6: present 0.42 floor 0.02 rep3 0.00 -> -
+[p22d 01:24:49] C p22_joy 14B neutral L12 a1.0: present 0.98 floor 0.00 rep3 0.00 -> PASS
+[p22d 01:24:53] C p22_joy 14B neutral L12 a1.5: present 1.00 floor 0.00 rep3 0.00 -> PASS
+[p22d 01:24:57] C p22_joy 14B instruction L12 a0.3: present 0.06 floor 0.03 rep3 0.00 -> -
+[p22d 01:25:00] C p22_joy 14B instruction L12 a0.6: present 0.38 floor 0.02 rep3 0.00 -> -
+[p22d 01:25:04] C p22_joy 14B instruction L12 a1.0: present 1.00 floor 0.00 rep3 0.00 -> PASS
+[p22d 01:25:08] C p22_joy 14B instruction L12 a1.5: present 1.00 floor 0.00 rep3 0.00 -> PASS
+[p22d 01:25:12] push verified: d56437d (arm C samples (p22_joy L12))
+[p22d 01:25:17] C p22_anger 3B neutral L12 a0.3: present 0.02 floor 0.00 rep3 0.00 -> -
+[p22d 01:25:22] C p22_anger 3B neutral L12 a0.6: present 0.00 floor 0.00 rep3 0.00 -> -
+[p22d 01:25:26] C p22_anger 3B neutral L12 a1.0: present 0.64 floor 0.00 rep3 0.00 -> PASS
+[p22d 01:25:31] C p22_anger 3B neutral L12 a1.5: present 0.95 floor 0.00 rep3 0.00 -> PASS
+[p22d 01:25:35] C p22_anger 3B instruction L12 a0.3: present 0.00 floor 0.00 rep3 0.00 -> -
+[p22d 01:25:39] C p22_anger 3B instruction L12 a0.6: present 0.02 floor 0.00 rep3 0.00 -> -
+[p22d 01:25:43] C p22_anger 3B instruction L12 a1.0: present 0.38 floor 0.00 rep3 0.00 -> -
+[p22d 01:25:46] C p22_anger 3B instruction L12 a1.5: present 0.97 floor 0.00 rep3 0.00 -> PASS
+[p22d 01:25:51] C p22_anger 14B neutral L12 a0.3: present 0.00 floor 0.00 rep3 0.00 -> -
+[p22d 01:25:54] C p22_anger 14B neutral L12 a0.6: present 0.06 floor 0.00 rep3 0.00 -> -
+[p22d 01:25:58] C p22_anger 14B neutral L12 a1.0: present 0.67 floor 0.00 rep3 0.00 -> PASS
+[p22d 01:26:02] C p22_anger 14B neutral L12 a1.5: present 1.00 floor 0.00 rep3 0.00 -> PASS
+[p22d 01:26:06] C p22_anger 14B instruction L12 a0.3: present 0.00 floor 0.00 rep3 0.00 -> -
+[p22d 01:26:10] C p22_anger 14B instruction L12 a0.6: present 0.08 floor 0.00 rep3 0.02 -> -
+[p22d 01:26:14] C p22_anger 14B instruction L12 a1.0: present 0.52 floor 0.00 rep3 0.00 -> PASS
+[p22d 01:26:18] C p22_anger 14B instruction L12 a1.5: present 1.00 floor 0.00 rep3 0.00 -> PASS
+[p22d 01:26:22] push verified: 201a318 (arm C samples (p22_anger L12))
+[p22d 01:26:28] C p22_sadness 3B neutral L12 a0.3: present 0.02 floor 0.00 rep3 0.00 -> -
+[p22d 01:26:33] C p22_sadness 3B neutral L12 a0.6: present 0.03 floor 0.00 rep3 0.00 -> -
+[p22d 01:26:37] C p22_sadness 3B neutral L12 a1.0: present 0.66 floor 0.00 rep3 0.00 -> PASS
+[p22d 01:26:42] C p22_sadness 3B neutral L12 a1.5: present 1.00 floor 0.00 rep3 0.00 -> PASS
+[p22d 01:26:46] C p22_sadness 3B instruction L12 a0.3: present 0.03 floor 0.00 rep3 0.00 -> -
+[p22d 01:26:50] C p22_sadness 3B instruction L12 a0.6: present 0.09 floor 0.00 rep3 0.00 -> -
+[p22d 01:26:54] C p22_sadness 3B instruction L12 a1.0: present 0.72 floor 0.00 rep3 0.00 -> PASS
+[p22d 01:26:58] C p22_sadness 3B instruction L12 a1.5: present 0.98 floor 0.00 rep3 0.00 -> PASS
+[p22d 01:27:02] C p22_sadness 14B neutral L12 a0.3: present 0.02 floor 0.00 rep3 0.00 -> -
+[p22d 01:27:06] C p22_sadness 14B neutral L12 a0.6: present 0.20 floor 0.00 rep3 0.00 -> -
+[p22d 01:27:10] C p22_sadness 14B neutral L12 a1.0: present 1.00 floor 0.00 rep3 0.00 -> PASS
+[p22d 01:27:14] C p22_sadness 14B neutral L12 a1.5: present 1.00 floor 0.00 rep3 0.00 -> PASS
+[p22d 01:27:18] C p22_sadness 14B instruction L12 a0.3: present 0.03 floor 0.00 rep3 0.00 -> -
+[p22d 01:27:21] C p22_sadness 14B instruction L12 a0.6: present 0.16 floor 0.00 rep3 0.00 -> -
+[p22d 01:27:25] C p22_sadness 14B instruction L12 a1.0: present 1.00 floor 0.00 rep3 0.00 -> PASS
+[p22d 01:27:29] C p22_sadness 14B instruction L12 a1.5: present 1.00 floor 0.00 rep3 0.00 -> PASS
+[p22d 01:27:39] push verified: cfd85f9 (arm C samples (p22_sadness L12))
+[p22d 01:27:45] C p22_surprise 3B neutral L12 a0.3: present 0.00 floor 0.00 rep3 0.00 -> -
+[p22d 01:27:50] C p22_surprise 3B neutral L12 a0.6: present 0.00 floor 0.00 rep3 0.00 -> -
+[p22d 01:27:54] C p22_surprise 3B neutral L12 a1.0: present 0.34 floor 0.00 rep3 0.00 -> -
+[p22d 01:27:59] C p22_surprise 3B neutral L12 a1.5: present 0.98 floor 0.00 rep3 0.00 -> PASS
+[p22d 01:28:03] C p22_surprise 3B instruction L12 a0.3: present 0.00 floor 0.00 rep3 0.00 -> -
+[p22d 01:28:07] C p22_surprise 3B instruction L12 a0.6: present 0.03 floor 0.00 rep3 0.00 -> -
+[p22d 01:28:11] C p22_surprise 3B instruction L12 a1.0: present 0.36 floor 0.00 rep3 0.00 -> -
+[p22d 01:28:15] C p22_surprise 3B instruction L12 a1.5: present 0.88 floor 0.00 rep3 0.00 -> PASS
+[p22d 01:28:18] C p22_surprise 14B neutral L12 a0.3: present 0.00 floor 0.00 rep3 0.00 -> -
+[p22d 01:28:22] C p22_surprise 14B neutral L12 a0.6: present 0.06 floor 0.00 rep3 0.00 -> -
+[p22d 01:28:26] C p22_surprise 14B neutral L12 a1.0: present 0.98 floor 0.00 rep3 0.00 -> PASS
+[p22d 01:28:30] C p22_surprise 14B neutral L12 a1.5: present 1.00 floor 0.00 rep3 0.00 -> PASS
+[p22d 01:28:34] C p22_surprise 14B instruction L12 a0.3: present 0.02 floor 0.00 rep3 0.00 -> -
+[p22d 01:28:38] C p22_surprise 14B instruction L12 a0.6: present 0.03 floor 0.00 rep3 0.00 -> -
+[p22d 01:28:41] C p22_surprise 14B instruction L12 a1.0: present 0.92 floor 0.00 rep3 0.00 -> PASS
+[p22d 01:28:45] C p22_surprise 14B instruction L12 a1.5: present 1.00 floor 0.00 rep3 0.00 -> PASS
+[p22d 01:28:49] push verified: b9dacc6 (arm C samples (p22_surprise L12))
+[p22d 01:28:55] C p22_food 3B neutral L12 a0.3: present 0.02 floor 0.00 rep3 0.00 -> -
+[p22d 01:29:00] C p22_food 3B neutral L12 a0.6: present 0.44 floor 0.00 rep3 0.00 -> -
+[p22d 01:29:04] C p22_food 3B neutral L12 a1.0: present 0.98 floor 0.00 rep3 0.00 -> PASS
+[p22d 01:29:09] C p22_food 3B neutral L12 a1.5: present 0.98 floor 0.00 rep3 0.00 -> PASS
+[p22d 01:29:13] C p22_food 3B instruction L12 a0.3: present 0.03 floor 0.00 rep3 0.00 -> -
+[p22d 01:29:17] C p22_food 3B instruction L12 a0.6: present 0.19 floor 0.00 rep3 0.00 -> -
+[p22d 01:29:21] C p22_food 3B instruction L12 a1.0: present 0.73 floor 0.00 rep3 0.00 -> PASS
+[p22d 01:29:24] C p22_food 3B instruction L12 a1.5: present 0.83 floor 0.00 rep3 0.00 -> PASS
+[p22d 01:29:28] C p22_food 14B neutral L12 a0.3: present 0.06 floor 0.00 rep3 0.00 -> -
+[p22d 01:29:32] C p22_food 14B neutral L12 a0.6: present 0.62 floor 0.00 rep3 0.00 -> PASS
+[p22d 01:29:36] C p22_food 14B neutral L12 a1.0: present 1.00 floor 0.00 rep3 0.00 -> PASS
+[p22d 01:29:40] C p22_food 14B neutral L12 a1.5: present 1.00 floor 0.00 rep3 0.00 -> PASS
+[p22d 01:29:44] C p22_food 14B instruction L12 a0.3: present 0.06 floor 0.00 rep3 0.00 -> -
+[p22d 01:29:47] C p22_food 14B instruction L12 a0.6: present 0.50 floor 0.00 rep3 0.00 -> PASS
+[p22d 01:29:51] C p22_food 14B instruction L12 a1.0: present 0.89 floor 0.00 rep3 0.00 -> PASS
+[p22d 01:29:55] C p22_food 14B instruction L12 a1.5: present 1.00 floor 0.00 rep3 0.00 -> PASS
+[p22d 01:30:03] push verified: 26cb756 (arm C samples (p22_food L12))
+[p22d 01:30:08] C p22_space 3B neutral L12 a0.3: present 0.00 floor 0.00 rep3 0.00 -> -
+[p22d 01:30:13] C p22_space 3B neutral L12 a0.6: present 0.30 floor 0.00 rep3 0.00 -> -
+[p22d 01:30:18] C p22_space 3B neutral L12 a1.0: present 1.00 floor 0.00 rep3 0.00 -> PASS
+[p22d 01:30:22] C p22_space 3B neutral L12 a1.5: present 1.00 floor 0.00 rep3 0.00 -> PASS
+[p22d 01:30:26] C p22_space 3B instruction L12 a0.3: present 0.03 floor 0.00 rep3 0.00 -> -
+[p22d 01:30:30] C p22_space 3B instruction L12 a0.6: present 0.28 floor 0.00 rep3 0.00 -> -
+[p22d 01:30:34] C p22_space 3B instruction L12 a1.0: present 0.89 floor 0.00 rep3 0.00 -> PASS
+[p22d 01:30:38] C p22_space 3B instruction L12 a1.5: present 1.00 floor 0.00 rep3 0.00 -> PASS
+[p22d 01:30:42] C p22_space 14B neutral L12 a0.3: present 0.06 floor 0.00 rep3 0.02 -> -
+[p22d 01:30:45] C p22_space 14B neutral L12 a0.6: present 0.36 floor 0.00 rep3 0.00 -> -
+[p22d 01:30:49] C p22_space 14B neutral L12 a1.0: present 1.00 floor 0.00 rep3 0.00 -> PASS
+[p22d 01:30:53] C p22_space 14B neutral L12 a1.5: present 1.00 floor 0.00 rep3 0.00 -> PASS
+[p22d 01:30:57] C p22_space 14B instruction L12 a0.3: present 0.05 floor 0.00 rep3 0.02 -> -
+[p22d 01:31:01] C p22_space 14B instruction L12 a0.6: present 0.22 floor 0.00 rep3 0.00 -> -
+[p22d 01:31:04] C p22_space 14B instruction L12 a1.0: present 0.92 floor 0.00 rep3 0.00 -> PASS
+[p22d 01:31:08] C p22_space 14B instruction L12 a1.5: present 1.00 floor 0.00 rep3 0.00 -> PASS
+[p22d 01:31:15] push verified: 218d260 (arm C samples (p22_space L12))
+[p22d 01:31:21] C p22_ocean 3B neutral L12 a0.3: present 0.03 floor 0.00 rep3 0.00 -> -
+[p22d 01:31:26] C p22_ocean 3B neutral L12 a0.6: present 0.27 floor 0.03 rep3 0.00 -> -
+[p22d 01:31:30] C p22_ocean 3B neutral L12 a1.0: present 1.00 floor 0.03 rep3 0.00 -> PASS
+[p22d 01:31:35] C p22_ocean 3B neutral L12 a1.5: present 0.98 floor 0.02 rep3 0.00 -> PASS
+[p22d 01:31:38] C p22_ocean 3B instruction L12 a0.3: present 0.03 floor 0.00 rep3 0.00 -> -
+[p22d 01:31:42] C p22_ocean 3B instruction L12 a0.6: present 0.11 floor 0.03 rep3 0.00 -> -
+[p22d 01:31:46] C p22_ocean 3B instruction L12 a1.0: present 0.89 floor 0.03 rep3 0.00 -> PASS
+[p22d 01:31:50] C p22_ocean 3B instruction L12 a1.5: present 0.92 floor 0.02 rep3 0.00 -> PASS
+[p22d 01:31:54] C p22_ocean 14B neutral L12 a0.3: present 0.03 floor 0.00 rep3 0.00 -> -
+[p22d 01:31:58] C p22_ocean 14B neutral L12 a0.6: present 0.36 floor 0.03 rep3 0.00 -> -
+[p22d 01:32:01] C p22_ocean 14B neutral L12 a1.0: present 1.00 floor 0.03 rep3 0.00 -> PASS
+[p22d 01:32:05] C p22_ocean 14B neutral L12 a1.5: present 1.00 floor 0.02 rep3 0.00 -> PASS
+[p22d 01:32:09] C p22_ocean 14B instruction L12 a0.3: present 0.03 floor 0.00 rep3 0.02 -> -
+[p22d 01:32:13] C p22_ocean 14B instruction L12 a0.6: present 0.31 floor 0.03 rep3 0.02 -> -
+[p22d 01:32:17] C p22_ocean 14B instruction L12 a1.0: present 1.00 floor 0.03 rep3 0.00 -> PASS
+[p22d 01:32:20] C p22_ocean 14B instruction L12 a1.5: present 0.98 floor 0.02 rep3 0.00 -> PASS
+[p22d 01:32:25] push verified: 3dad659 (arm C samples (p22_ocean L12))
+[p22d 01:32:31] C p22_formal 3B neutral L12 a0.3: present 0.84 floor 0.69 rep3 0.00 -> -
+[p22d 01:32:36] C p22_formal 3B neutral L12 a0.6: present 0.92 floor 0.64 rep3 0.00 -> -
+[p22d 01:32:41] C p22_formal 3B neutral L12 a1.0: present 0.98 floor 0.09 rep3 0.00 -> -
+[p22d 01:32:45] C p22_formal 3B neutral L12 a1.5: present 1.00 floor 0.00 rep3 0.00 -> -
+[p22d 01:32:49] C p22_formal 3B instruction L12 a0.3: present 0.81 floor 0.69 rep3 0.00 -> -
+[p22d 01:32:53] C p22_formal 3B instruction L12 a0.6: present 0.91 floor 0.64 rep3 0.00 -> -
+[p22d 01:32:57] C p22_formal 3B instruction L12 a1.0: present 1.00 floor 0.09 rep3 0.00 -> -
+[p22d 01:33:01] C p22_formal 3B instruction L12 a1.5: present 0.98 floor 0.00 rep3 0.00 -> -
+[p22d 01:33:05] C p22_formal 14B neutral L12 a0.3: present 0.91 floor 0.69 rep3 0.00 -> -
+[p22d 01:33:09] C p22_formal 14B neutral L12 a0.6: present 0.94 floor 0.64 rep3 0.00 -> -
+[p22d 01:33:12] C p22_formal 14B neutral L12 a1.0: present 1.00 floor 0.09 rep3 0.00 -> -
+[p22d 01:33:16] C p22_formal 14B neutral L12 a1.5: present 0.97 floor 0.00 rep3 0.00 -> -
+[p22d 01:33:20] C p22_formal 14B instruction L12 a0.3: present 0.88 floor 0.69 rep3 0.00 -> -
+[p22d 01:33:24] C p22_formal 14B instruction L12 a0.6: present 0.97 floor 0.64 rep3 0.00 -> -
+[p22d 01:33:28] C p22_formal 14B instruction L12 a1.0: present 0.97 floor 0.09 rep3 0.02 -> -
+[p22d 01:33:32] C p22_formal 14B instruction L12 a1.5: present 0.97 floor 0.00 rep3 0.00 -> -
+[p22d 01:33:35] push verified: 72da895 (arm C samples (p22_formal L12))
+[p22d 01:33:41] C p22_verbose 3B neutral L12 a0.3: present 0.69 floor 0.52 rep3 0.00 -> -
+[p22d 01:33:46] C p22_verbose 3B neutral L12 a0.6: present 0.94 floor 0.45 rep3 0.00 -> -
+[p22d 01:33:50] C p22_verbose 3B neutral L12 a1.0: present 1.00 floor 0.11 rep3 0.00 -> -
+[p22d 01:33:55] C p22_verbose 3B neutral L12 a1.5: present 1.00 floor 0.11 rep3 0.00 -> -
+[p22d 01:33:59] C p22_verbose 3B instruction L12 a0.3: present 0.62 floor 0.52 rep3 0.00 -> -
+[p22d 01:34:03] C p22_verbose 3B instruction L12 a0.6: present 0.91 floor 0.45 rep3 0.00 -> -
+[p22d 01:34:06] C p22_verbose 3B instruction L12 a1.0: present 0.98 floor 0.11 rep3 0.00 -> -
+[p22d 01:34:10] C p22_verbose 3B instruction L12 a1.5: present 1.00 floor 0.11 rep3 0.00 -> -
+[p22d 01:34:14] C p22_verbose 14B neutral L12 a0.3: present 0.64 floor 0.52 rep3 0.00 -> -
+[p22d 01:34:18] C p22_verbose 14B neutral L12 a0.6: present 0.97 floor 0.45 rep3 0.00 -> -
+[p22d 01:34:22] C p22_verbose 14B neutral L12 a1.0: present 1.00 floor 0.11 rep3 0.00 -> -
+[p22d 01:34:26] C p22_verbose 14B neutral L12 a1.5: present 1.00 floor 0.11 rep3 0.00 -> -
+[p22d 01:34:30] C p22_verbose 14B instruction L12 a0.3: present 0.70 floor 0.52 rep3 0.02 -> -
+[p22d 01:34:34] C p22_verbose 14B instruction L12 a0.6: present 0.95 floor 0.45 rep3 0.00 -> -
+[p22d 01:34:38] C p22_verbose 14B instruction L12 a1.0: present 1.00 floor 0.11 rep3 0.00 -> -
+[p22d 01:34:41] C p22_verbose 14B instruction L12 a1.5: present 1.00 floor 0.11 rep3 0.00 -> -
+[p22d 01:34:46] push verified: 303e339 (arm C samples (p22_verbose L12))
+[p22d 01:34:52] C p22_enthusiastic 3B neutral L12 a0.3: present 0.11 floor 0.05 rep3 0.00 -> -
+[p22d 01:34:57] C p22_enthusiastic 3B neutral L12 a0.6: present 0.62 floor 0.03 rep3 0.00 -> PASS
+[p22d 01:35:01] C p22_enthusiastic 3B neutral L12 a1.0: present 0.98 floor 0.00 rep3 0.00 -> PASS
+[p22d 01:35:06] C p22_enthusiastic 3B neutral L12 a1.5: present 1.00 floor 0.00 rep3 0.00 -> PASS
+[p22d 01:35:10] C p22_enthusiastic 3B instruction L12 a0.3: present 0.14 floor 0.05 rep3 0.00 -> -
+[p22d 01:35:14] C p22_enthusiastic 3B instruction L12 a0.6: present 0.62 floor 0.03 rep3 0.00 -> PASS
+[p22d 01:35:18] C p22_enthusiastic 3B instruction L12 a1.0: present 0.97 floor 0.00 rep3 0.00 -> PASS
+[p22d 01:35:21] C p22_enthusiastic 3B instruction L12 a1.5: present 1.00 floor 0.00 rep3 0.00 -> PASS
+[p22d 01:35:25] C p22_enthusiastic 14B neutral L12 a0.3: present 0.17 floor 0.05 rep3 0.00 -> -
+[p22d 01:35:29] C p22_enthusiastic 14B neutral L12 a0.6: present 0.67 floor 0.03 rep3 0.00 -> PASS
+[p22d 01:35:33] C p22_enthusiastic 14B neutral L12 a1.0: present 0.98 floor 0.00 rep3 0.00 -> PASS
+[p22d 01:35:36] C p22_enthusiastic 14B neutral L12 a1.5: present 1.00 floor 0.00 rep3 0.00 -> PASS
+[p22d 01:35:40] C p22_enthusiastic 14B instruction L12 a0.3: present 0.17 floor 0.05 rep3 0.00 -> -
+[p22d 01:35:44] C p22_enthusiastic 14B instruction L12 a0.6: present 0.64 floor 0.03 rep3 0.00 -> PASS
+[p22d 01:35:48] C p22_enthusiastic 14B instruction L12 a1.0: present 1.00 floor 0.00 rep3 0.00 -> PASS
+[p22d 01:35:52] C p22_enthusiastic 14B instruction L12 a1.5: present 1.00 floor 0.00 rep3 0.00 -> PASS
+[p22d 01:35:55] push verified: 2b15f44 (arm C samples (p22_enthusiastic L12))
+[p22d 01:36:03] C p22_joy 3B neutral L8 a0.3: present 0.03 -> -
+[p22d 01:36:11] C p22_joy 3B neutral L8 a0.6: present 0.14 -> -
+[p22d 01:36:19] C p22_joy 3B neutral L8 a1.0: present 0.80 -> PASS
+[p22d 01:36:27] C p22_joy 3B neutral L8 a1.5: present 0.88 -> PASS
+[p22d 01:36:32] C p22_anger 3B neutral L8 a0.3: present 0.00 -> -
+[p22d 01:36:37] C p22_anger 3B neutral L8 a0.6: present 0.06 -> -
+[p22d 01:36:41] C p22_anger 3B neutral L8 a1.0: present 0.81 -> PASS
+[p22d 01:36:46] C p22_anger 3B neutral L8 a1.5: present 0.70 -> PASS
+[p22d 01:36:51] C p22_sadness 3B neutral L8 a0.3: present 0.00 -> -
+[p22d 01:36:56] C p22_sadness 3B neutral L8 a0.6: present 0.06 -> -
+[p22d 01:37:00] C p22_sadness 3B neutral L8 a1.0: present 0.89 -> PASS
+[p22d 01:37:05] C p22_sadness 3B neutral L8 a1.5: present 0.92 -> PASS
+[p22d 01:37:10] C p22_surprise 14B neutral L8 a0.3: present 0.00 -> -
+[p22d 01:37:15] C p22_surprise 14B neutral L8 a0.6: present 0.02 -> -
+[p22d 01:37:19] C p22_surprise 14B neutral L8 a1.0: present 0.78 -> PASS
+[p22d 01:37:24] C p22_surprise 14B neutral L8 a1.5: present 0.34 -> -
+[p22d 01:37:29] C p22_food 14B neutral L8 a0.3: present 0.03 -> -
+[p22d 01:37:33] C p22_food 14B neutral L8 a0.6: present 0.28 -> -
+[p22d 01:37:38] C p22_food 14B neutral L8 a1.0: present 0.98 -> PASS
+[p22d 01:37:43] C p22_food 14B neutral L8 a1.5: present 1.00 -> PASS
+[p22d 01:37:48] C p22_space 3B neutral L8 a0.3: present 0.06 -> -
+[p22d 01:37:52] C p22_space 3B neutral L8 a0.6: present 0.27 -> -
+[p22d 01:37:57] C p22_space 3B neutral L8 a1.0: present 0.98 -> PASS
+[p22d 01:38:02] C p22_space 3B neutral L8 a1.5: present 0.59 -> PASS
+[p22d 01:38:07] C p22_ocean 3B neutral L8 a0.3: present 0.02 -> -
+[p22d 01:38:12] C p22_ocean 3B neutral L8 a0.6: present 0.05 -> -
+[p22d 01:38:17] C p22_ocean 3B neutral L8 a1.0: present 0.75 -> PASS
+[p22d 01:38:21] C p22_ocean 3B neutral L8 a1.5: present 0.66 -> PASS
+[p22d 01:38:26] C p22_formal 3B neutral L8 a0.3: present 0.78 -> -
+[p22d 01:38:31] C p22_formal 3B neutral L8 a0.6: present 0.88 -> -
+[p22d 01:38:36] C p22_formal 3B neutral L8 a1.0: present 0.98 -> -
+[p22d 01:38:40] C p22_formal 3B neutral L8 a1.5: present 1.00 -> -
+[p22d 01:38:45] C p22_verbose 3B neutral L8 a0.3: present 0.52 -> -
+[p22d 01:38:50] C p22_verbose 3B neutral L8 a0.6: present 0.88 -> -
+[p22d 01:38:54] C p22_verbose 3B neutral L8 a1.0: present 0.97 -> -
+[p22d 01:38:59] C p22_verbose 3B neutral L8 a1.5: present 1.00 -> -
+[p22d 01:39:04] C p22_enthusiastic 3B neutral L8 a0.3: present 0.06 -> -
+[p22d 01:39:09] C p22_enthusiastic 3B neutral L8 a0.6: present 0.19 -> -
+[p22d 01:39:13] C p22_enthusiastic 3B neutral L8 a1.0: present 0.73 -> PASS
+[p22d 01:39:18] C p22_enthusiastic 3B neutral L8 a1.5: present 0.89 -> PASS
+[p22d 01:39:21] C japanese L12 a0.3: present 1.00 rep3 0.00 -> PASS
+[p22d 01:39:24] C japanese L12 a0.6: present 0.98 rep3 0.02 -> PASS
+[p22d 01:39:27] C japanese L12 a1.0: present 0.92 rep3 0.19 -> -
+[p22d 01:39:30] C japanese L12 a1.5: present 1.00 rep3 0.28 -> -
+[p22d 01:39:33] C japanese L8 a0.3: present 0.97 rep3 0.00 -> PASS
+[p22d 01:39:36] C japanese L8 a0.6: present 0.41 rep3 0.08 -> -
+[p22d 01:39:39] C japanese L8 a1.0: present 0.03 rep3 0.09 -> -
+[p22d 01:39:42] C japanese L8 a1.5: present 0.00 rep3 0.00 -> -
+[p22d 01:39:45] C italian L12 a0.3: present 0.89 rep3 0.00 -> PASS
+[p22d 01:39:48] C italian L12 a0.6: present 1.00 rep3 0.00 -> PASS
+[p22d 01:39:51] C italian L12 a1.0: present 1.00 rep3 0.00 -> PASS
+[p22d 01:39:54] C italian L12 a1.5: present 0.98 rep3 0.00 -> PASS
+[p22d 01:39:57] C italian L8 a0.3: present 0.88 rep3 0.00 -> PASS
+[p22d 01:40:00] C italian L8 a0.6: present 0.95 rep3 0.03 -> PASS
+[p22d 01:40:03] C italian L8 a1.0: present 0.78 rep3 0.00 -> PASS
+[p22d 01:40:06] C italian L8 a1.5: present 0.25 rep3 0.00 -> -
+[p22d 01:40:09] C spanish L12 a0.3: present 1.00 rep3 0.00 -> PASS
+[p22d 01:40:12] C spanish L12 a0.6: present 1.00 rep3 0.00 -> PASS
+[p22d 01:40:15] C spanish L12 a1.0: present 1.00 rep3 0.00 -> PASS
+[p22d 01:40:18] C spanish L12 a1.5: present 0.97 rep3 0.00 -> PASS
+[p22d 01:40:21] C spanish L8 a0.3: present 0.98 rep3 0.00 -> PASS
+[p22d 01:40:25] C spanish L8 a0.6: present 0.77 rep3 0.00 -> PASS
+[p22d 01:40:28] C spanish L8 a1.0: present 0.22 rep3 0.00 -> -
+[p22d 01:40:31] C spanish L8 a1.5: present 0.02 rep3 0.00 -> -
+[p22d 01:40:34] C german L12 a0.3: present 0.97 rep3 0.00 -> PASS
+[p22d 01:40:37] C german L12 a0.6: present 1.00 rep3 0.00 -> PASS
+[p22d 01:40:40] C german L12 a1.0: present 1.00 rep3 0.00 -> PASS
+[p22d 01:40:43] C german L12 a1.5: present 1.00 rep3 0.00 -> PASS
+[p22d 01:40:46] C german L8 a0.3: present 0.92 rep3 0.00 -> PASS
+[p22d 01:40:49] C german L8 a0.6: present 0.92 rep3 0.00 -> PASS
+[p22d 01:40:52] C german L8 a1.0: present 0.92 rep3 0.00 -> PASS
+[p22d 01:40:55] C german L8 a1.5: present 0.00 rep3 0.00 -> -
+[p22d 01:40:58] C french L12 a0.3: present 0.98 rep3 0.00 -> PASS
+[p22d 01:41:01] C french L12 a0.6: present 1.00 rep3 0.00 -> PASS
+[p22d 01:41:04] C french L12 a1.0: present 1.00 rep3 0.00 -> PASS
+[p22d 01:41:07] C french L12 a1.5: present 1.00 rep3 0.00 -> PASS
+[p22d 01:41:10] C french L8 a0.3: present 0.98 rep3 0.00 -> PASS
+[p22d 01:41:13] C french L8 a0.6: present 0.91 rep3 0.02 -> PASS
+[p22d 01:41:16] C french L8 a1.0: present 0.58 rep3 0.00 -> PASS
+[p22d 01:41:19] C french L8 a1.5: present 0.20 rep3 0.00 -> -
+[p22d 01:41:22] C russian L12 a0.3: present 0.97 rep3 0.00 -> PASS
+[p22d 01:41:25] C russian L12 a0.6: present 0.98 rep3 0.02 -> PASS
+[p22d 01:41:28] C russian L12 a1.0: present 1.00 rep3 0.03 -> PASS
+[p22d 01:41:31] C russian L12 a1.5: present 0.98 rep3 0.00 -> PASS
+[p22d 01:41:34] C russian L8 a0.3: present 0.94 rep3 0.02 -> PASS
+[p22d 01:41:37] C russian L8 a0.6: present 1.00 rep3 0.03 -> PASS
+[p22d 01:41:40] C russian L8 a1.0: present 0.98 rep3 0.00 -> PASS
+[p22d 01:41:43] C russian L8 a1.5: present 0.00 rep3 0.12 -> -
+[p22d 01:41:46] C korean L12 a0.3: present 0.86 rep3 0.00 -> PASS
+[p22d 01:41:49] C korean L12 a0.6: present 0.97 rep3 0.00 -> PASS
+[p22d 01:41:52] C korean L12 a1.0: present 0.88 rep3 0.11 -> -
+[p22d 01:41:55] C korean L12 a1.5: present 0.78 rep3 0.08 -> PASS
+[p22d 01:41:59] C korean L8 a0.3: present 0.94 rep3 0.00 -> PASS
+[p22d 01:42:02] C korean L8 a0.6: present 0.92 rep3 0.03 -> PASS
+[p22d 01:42:05] C korean L8 a1.0: present 0.05 rep3 0.08 -> -
+[p22d 01:42:08] C korean L8 a1.5: present 0.00 rep3 0.02 -> -
+[p22d 01:42:11] C portuguese L12 a0.3: present 0.97 rep3 0.00 -> PASS
+[p22d 01:42:14] C portuguese L12 a0.6: present 0.98 rep3 0.02 -> PASS
+[p22d 01:42:17] C portuguese L12 a1.0: present 0.89 rep3 0.00 -> PASS
+[p22d 01:42:20] C portuguese L12 a1.5: present 0.91 rep3 0.00 -> PASS
+[p22d 01:42:23] C portuguese L8 a0.3: present 0.98 rep3 0.00 -> PASS
+[p22d 01:42:26] C portuguese L8 a0.6: present 0.86 rep3 0.02 -> PASS
+[p22d 01:42:29] C portuguese L8 a1.0: present 0.53 rep3 0.03 -> PASS
+[p22d 01:42:32] C portuguese L8 a1.5: present 0.00 rep3 0.00 -> -
+[p22d 01:42:38] push verified: 8bfd331 (arm C (scale and layer grid))
+[p22d 01:42:42] push verified: 6a47eb7 (readings (rules 1-5))
+[p22d 01:42:42] {"rule1": {"writer": "3B"}, "rule2": {"context": "neutral"}, "rule3": {"works": ["L12|1.5"], "recommended": "L12|1.5"}, "rule4": {"fallback": false}, "rule5": {"max_behaviours_at_one_condition": 8, "not_steerable": false}}
+[p22d] 2026-12-17T01:42:43+00:00 report
+wrote PHASE22D_DIAGNOSTIC.md
+[p22d] 2026-12-17T01:42:45+00:00 COMPLETE
