@@ -10,7 +10,7 @@ Subject model throughout: Qwen2.5-3B-Instruct. Closure = 100·(B − KL)/(B − 
 (neutral) and rung 1 (generic), and F is the 8-direction matched-norm random floor, on heldout[0:200] (the Phase 18
 protocol). "Paired" differences are on identical rollouts, with per-prompt SEs.
 
-**Phase 22 v2** (gate A) is in progress: see `PHASE22V2_GATE_A.md` once written. Nothing from it is reported here.
+**Phase 22 v2** (gate A) is in progress: see `PHASE22V2_GATE_A.md`. Nothing from it is reported here.
 
 ## Phase 18: warm start (W) for the GRPO encoder (2026-12-10 to 12-11)
 
