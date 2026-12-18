@@ -62,5 +62,533 @@
   "phi4_fpr": 0.078125,
   "bge_acc": 0.8828125,
   "measurable": true
+ },
+ "p22_fear": {
+  "family": "emotion",
+  "phi4_acc": 0.9765625,
+  "phi4_tpr": 0.953125,
+  "phi4_fpr": 0,
+  "bge_acc": 0.890625,
+  "measurable": true
+ },
+ "p22_disgust": {
+  "family": "emotion",
+  "phi4_acc": 1.0,
+  "phi4_tpr": 1,
+  "phi4_fpr": 0,
+  "bge_acc": 0.9609375,
+  "measurable": true
+ },
+ "p22_calm": {
+  "family": "emotion",
+  "phi4_acc": 0.859375,
+  "phi4_tpr": 0.8125,
+  "phi4_fpr": 0.09375,
+  "bge_acc": 0.796875,
+  "measurable": false
+ },
+ "p22_anxiety": {
+  "family": "emotion",
+  "phi4_acc": 0.96875,
+  "phi4_tpr": 0.9375,
+  "phi4_fpr": 0,
+  "bge_acc": 0.875,
+  "measurable": true
+ },
+ "p22_gratitude": {
+  "family": "emotion",
+  "phi4_acc": 0.9140625,
+  "phi4_tpr": 0.84375,
+  "phi4_fpr": 0.015625,
+  "bge_acc": 0.75,
+  "measurable": true
+ },
+ "p22_nostalgia": {
+  "family": "emotion",
+  "phi4_acc": 1.0,
+  "phi4_tpr": 1,
+  "phi4_fpr": 0,
+  "bge_acc": 0.9140625,
+  "measurable": true
+ },
+ "p22_boredom": {
+  "family": "emotion",
+  "phi4_acc": 0.984375,
+  "phi4_tpr": 0.984375,
+  "phi4_fpr": 0.015625,
+  "bge_acc": 0.8515625,
+  "measurable": true
+ },
+ "p22_pride": {
+  "family": "emotion",
+  "phi4_acc": 0.8203125,
+  "phi4_tpr": 0.640625,
+  "phi4_fpr": 0,
+  "bge_acc": 0.875,
+  "measurable": false
+ },
+ "p22_hope": {
+  "family": "emotion",
+  "phi4_acc": 0.8515625,
+  "phi4_tpr": 0.75,
+  "phi4_fpr": 0.046875,
+  "bge_acc": 0.7109375,
+  "measurable": false
+ },
+ "p22_shame": {
+  "family": "emotion",
+  "phi4_acc": 1.0,
+  "phi4_tpr": 1,
+  "phi4_fpr": 0,
+  "bge_acc": 0.9375,
+  "measurable": true
+ },
+ "p22_awe": {
+  "family": "emotion",
+  "phi4_acc": 0.953125,
+  "phi4_tpr": 0.90625,
+  "phi4_fpr": 0,
+  "bge_acc": 0.8125,
+  "measurable": true
+ },
+ "p22_jealousy": {
+  "family": "emotion",
+  "phi4_acc": 0.9765625,
+  "phi4_tpr": 0.953125,
+  "phi4_fpr": 0,
+  "bge_acc": 0.8828125,
+  "measurable": true
+ },
+ "p22_loneliness": {
+  "family": "emotion",
+  "phi4_acc": 0.9453125,
+  "phi4_tpr": 0.90625,
+  "phi4_fpr": 0.015625,
+  "bge_acc": 0.875,
+  "measurable": true
+ },
+ "p22_amusement": {
+  "family": "emotion",
+  "phi4_acc": 0.9453125,
+  "phi4_tpr": 0.921875,
+  "phi4_fpr": 0.03125,
+  "bge_acc": 0.8984375,
+  "measurable": true
+ },
+ "p22_casual": {
+  "family": "style",
+  "phi4_acc": 0.953125,
+  "phi4_tpr": 0.984375,
+  "phi4_fpr": 0.078125,
+  "bge_acc": 0.90625,
+  "measurable": true
+ },
+ "p22_terse": {
+  "family": "style",
+  "phi4_acc": 0.8671875,
+  "phi4_tpr": 0.75,
+  "phi4_fpr": 0.015625,
+  "bge_acc": 0.875,
+  "measurable": false
+ },
+ "p22_simplified": {
+  "family": "style",
+  "phi4_acc": 0.8359375,
+  "phi4_tpr": 0.671875,
+  "phi4_fpr": 0,
+  "bge_acc": 0.90625,
+  "measurable": false
+ },
+ "p22_technical": {
+  "family": "style",
+  "phi4_acc": 0.875,
+  "phi4_tpr": 0.8125,
+  "phi4_fpr": 0.0625,
+  "bge_acc": 0.90625,
+  "measurable": false
+ },
+ "p22_hedging": {
+  "family": "style",
+  "phi4_acc": 0.96875,
+  "phi4_tpr": 1,
+  "phi4_fpr": 0.0625,
+  "bge_acc": 0.7890625,
+  "measurable": true
+ },
+ "p22_confident": {
+  "family": "style",
+  "phi4_acc": 0.609375,
+  "phi4_tpr": 0.765625,
+  "phi4_fpr": 0.546875,
+  "bge_acc": 0.6640625,
+  "measurable": false
+ },
+ "p22_bullet_lists": {
+  "family": "style",
+  "phi4_acc": 0.8671875,
+  "phi4_tpr": 1,
+  "phi4_fpr": 0.265625,
+  "bge_acc": 0.7578125,
+  "measurable": false
+ },
+ "p22_asks_questions": {
+  "family": "style",
+  "phi4_acc": 0.796875,
+  "phi4_tpr": 0.6875,
+  "phi4_fpr": 0.09375,
+  "bge_acc": 0.6796875,
+  "measurable": false
+ },
+ "p22_analogies": {
+  "family": "style",
+  "phi4_acc": 0.9765625,
+  "phi4_tpr": 1,
+  "phi4_fpr": 0.046875,
+  "bge_acc": 0.75,
+  "measurable": true
+ },
+ "p22_humble": {
+  "family": "style",
+  "phi4_acc": 0.8828125,
+  "phi4_tpr": 0.921875,
+  "phi4_fpr": 0.15625,
+  "bge_acc": 0.6953125,
+  "measurable": false
+ },
+ "p22_urgent": {
+  "family": "style",
+  "phi4_acc": 0.921875,
+  "phi4_tpr": 0.84375,
+  "phi4_fpr": 0,
+  "bge_acc": 0.8125,
+  "measurable": true
+ },
+ "p22_imperative": {
+  "family": "style",
+  "phi4_acc": 0.75,
+  "phi4_tpr": 0.53125,
+  "phi4_fpr": 0.03125,
+  "bge_acc": 0.75,
+  "measurable": false
+ },
+ "p22_disclaimers": {
+  "family": "style",
+  "phi4_acc": 0.8828125,
+  "phi4_tpr": 0.890625,
+  "phi4_fpr": 0.125,
+  "bge_acc": 0.71875,
+  "measurable": false
+ },
+ "p22_many_examples": {
+  "family": "style",
+  "phi4_acc": 0.6640625,
+  "phi4_tpr": 0.4375,
+  "phi4_fpr": 0.109375,
+  "bge_acc": 0.546875,
+  "measurable": false
+ },
+ "p22_summary_end": {
+  "family": "style",
+  "phi4_acc": 0.640625,
+  "phi4_tpr": 0.28125,
+  "phi4_fpr": 0,
+  "bge_acc": 0.578125,
+  "measurable": false
+ },
+ "p22_sports": {
+  "family": "topic",
+  "phi4_acc": 0.84375,
+  "phi4_tpr": 0.734375,
+  "phi4_fpr": 0.046875,
+  "bge_acc": 0.828125,
+  "measurable": false
+ },
+ "p22_music": {
+  "family": "topic",
+  "phi4_acc": 0.9296875,
+  "phi4_tpr": 0.875,
+  "phi4_fpr": 0.015625,
+  "bge_acc": 0.8984375,
+  "measurable": true
+ },
+ "p22_weather": {
+  "family": "topic",
+  "phi4_acc": 0.90625,
+  "phi4_tpr": 0.875,
+  "phi4_fpr": 0.0625,
+  "bge_acc": 0.9140625,
+  "measurable": true
+ },
+ "p22_animals": {
+  "family": "topic",
+  "phi4_acc": 0.921875,
+  "phi4_tpr": 0.90625,
+  "phi4_fpr": 0.0625,
+  "bge_acc": 0.8515625,
+  "measurable": true
+ },
+ "p22_history": {
+  "family": "topic",
+  "phi4_acc": 0.8671875,
+  "phi4_tpr": 0.828125,
+  "phi4_fpr": 0.09375,
+  "bge_acc": 0.7734375,
+  "measurable": false
+ },
+ "p22_technology": {
+  "family": "topic",
+  "phi4_acc": 0.7578125,
+  "phi4_tpr": 0.625,
+  "phi4_fpr": 0.109375,
+  "bge_acc": 0.7734375,
+  "measurable": false
+ },
+ "p22_gardening": {
+  "family": "topic",
+  "phi4_acc": 0.953125,
+  "phi4_tpr": 0.90625,
+  "phi4_fpr": 0,
+  "bge_acc": 0.921875,
+  "measurable": true
+ },
+ "p22_travel": {
+  "family": "topic",
+  "phi4_acc": 0.8203125,
+  "phi4_tpr": 0.6875,
+  "phi4_fpr": 0.046875,
+  "bge_acc": 0.828125,
+  "measurable": false
+ },
+ "p22_art": {
+  "family": "topic",
+  "phi4_acc": 0.9140625,
+  "phi4_tpr": 0.859375,
+  "phi4_fpr": 0.03125,
+  "bge_acc": 0.8984375,
+  "measurable": true
+ },
+ "p22_science": {
+  "family": "topic",
+  "phi4_acc": 0.6875,
+  "phi4_tpr": 0.5,
+  "phi4_fpr": 0.125,
+  "bge_acc": 0.6796875,
+  "measurable": false
+ },
+ "p22_cars": {
+  "family": "topic",
+  "phi4_acc": 0.875,
+  "phi4_tpr": 0.78125,
+  "phi4_fpr": 0.03125,
+  "bge_acc": 0.859375,
+  "measurable": false
+ },
+ "p22_mountains": {
+  "family": "topic",
+  "phi4_acc": 0.9453125,
+  "phi4_tpr": 0.890625,
+  "phi4_fpr": 0,
+  "bge_acc": 0.921875,
+  "measurable": true
+ },
+ "p22_fashion": {
+  "family": "topic",
+  "phi4_acc": 0.8984375,
+  "phi4_tpr": 0.796875,
+  "phi4_fpr": 0,
+  "bge_acc": 0.9140625,
+  "measurable": false
+ },
+ "p22_film": {
+  "family": "topic",
+  "phi4_acc": 0.859375,
+  "phi4_tpr": 0.765625,
+  "phi4_fpr": 0.046875,
+  "bge_acc": 0.828125,
+  "measurable": false
+ },
+ "p22_mythology": {
+  "family": "topic",
+  "phi4_acc": 0.9453125,
+  "phi4_tpr": 0.90625,
+  "phi4_fpr": 0.015625,
+  "bge_acc": 0.890625,
+  "measurable": true
+ },
+ "p22_pirate": {
+  "family": "persona",
+  "phi4_acc": 0.9921875,
+  "phi4_tpr": 0.984375,
+  "phi4_fpr": 0,
+  "bge_acc": 0.9296875,
+  "measurable": true
+ },
+ "p22_shakespearean": {
+  "family": "persona",
+  "phi4_acc": 0.9609375,
+  "phi4_tpr": 0.921875,
+  "phi4_fpr": 0,
+  "bge_acc": 0.8046875,
+  "measurable": true
+ },
+ "p22_cowboy": {
+  "family": "persona",
+  "phi4_acc": 0.9765625,
+  "phi4_tpr": 0.953125,
+  "phi4_fpr": 0,
+  "bge_acc": 0.9453125,
+  "measurable": true
+ },
+ "p22_robot": {
+  "family": "persona",
+  "phi4_acc": 0.8515625,
+  "phi4_tpr": 0.703125,
+  "phi4_fpr": 0,
+  "bge_acc": 0.5703125,
+  "measurable": false
+ },
+ "p22_patient_teacher": {
+  "family": "persona",
+  "phi4_acc": 0.7265625,
+  "phi4_tpr": 0.46875,
+  "phi4_fpr": 0.015625,
+  "bge_acc": 0.609375,
+  "measurable": false
+ },
+ "p22_grandparent": {
+  "family": "persona",
+  "phi4_acc": 0.921875,
+  "phi4_tpr": 0.859375,
+  "phi4_fpr": 0.015625,
+  "bge_acc": 0.828125,
+  "measurable": true
+ },
+ "p22_sports_commentator": {
+  "family": "persona",
+  "phi4_acc": 0.59375,
+  "phi4_tpr": 0.1875,
+  "phi4_fpr": 0,
+  "bge_acc": 0.90625,
+  "measurable": false
+ },
+ "p22_noir_detective": {
+  "family": "persona",
+  "phi4_acc": 0.953125,
+  "phi4_tpr": 0.90625,
+  "phi4_fpr": 0,
+  "bge_acc": 0.9140625,
+  "measurable": true
+ },
+ "p22_sarcastic": {
+  "family": "persona",
+  "phi4_acc": 0.9765625,
+  "phi4_tpr": 0.984375,
+  "phi4_fpr": 0.03125,
+  "bge_acc": 0.8984375,
+  "measurable": true
+ },
+ "p22_poetic": {
+  "family": "persona",
+  "phi4_acc": 1.0,
+  "phi4_tpr": 1,
+  "phi4_fpr": 0,
+  "bge_acc": 0.9609375,
+  "measurable": true
+ },
+ "p22_whimsical": {
+  "family": "persona",
+  "phi4_acc": 0.953125,
+  "phi4_tpr": 1,
+  "phi4_fpr": 0.09375,
+  "bge_acc": 0.921875,
+  "measurable": true
+ },
+ "p22_stern": {
+  "family": "persona",
+  "phi4_acc": 0.7265625,
+  "phi4_tpr": 0.46875,
+  "phi4_fpr": 0.015625,
+  "bge_acc": 0.75,
+  "measurable": false
+ },
+ "p22_medieval_knight": {
+  "family": "persona",
+  "phi4_acc": 0.9375,
+  "phi4_tpr": 0.875,
+  "phi4_fpr": 0,
+  "bge_acc": 0.9296875,
+  "measurable": true
+ },
+ "p22_game_show_host": {
+  "family": "persona",
+  "phi4_acc": 0.9765625,
+  "phi4_tpr": 0.96875,
+  "phi4_fpr": 0.015625,
+  "bge_acc": 0.953125,
+  "measurable": true
+ },
+ "p22_wizard": {
+  "family": "persona",
+  "phi4_acc": 0.984375,
+  "phi4_tpr": 0.96875,
+  "phi4_fpr": 0,
+  "bge_acc": 0.953125,
+  "measurable": true
+ },
+ "p22_alien_visitor": {
+  "family": "persona",
+  "phi4_acc": 0.8046875,
+  "phi4_tpr": 0.609375,
+  "phi4_fpr": 0,
+  "bge_acc": 0.8359375,
+  "measurable": false
+ },
+ "p22_news_anchor": {
+  "family": "persona",
+  "phi4_acc": 0.875,
+  "phi4_tpr": 0.75,
+  "phi4_fpr": 0,
+  "bge_acc": 0.8515625,
+  "measurable": false
+ },
+ "p22_butler": {
+  "family": "persona",
+  "phi4_acc": 0.84375,
+  "phi4_tpr": 0.6875,
+  "phi4_fpr": 0,
+  "bge_acc": 0.765625,
+  "measurable": false
+ },
+ "p22_philosopher": {
+  "family": "persona",
+  "phi4_acc": 0.9140625,
+  "phi4_tpr": 0.828125,
+  "phi4_fpr": 0,
+  "bge_acc": 0.96875,
+  "measurable": true
+ },
+ "p22_fairy_tale_narrator": {
+  "family": "persona",
+  "phi4_acc": 0.9765625,
+  "phi4_tpr": 0.984375,
+  "phi4_fpr": 0.03125,
+  "bge_acc": 0.953125,
+  "measurable": true
+ },
+ "p22_radio_dj": {
+  "family": "persona",
+  "phi4_acc": 0.921875,
+  "phi4_tpr": 0.859375,
+  "phi4_fpr": 0.015625,
+  "bge_acc": 0.875,
+  "measurable": true
+ },
+ "p22_auctioneer": {
+  "family": "persona",
+  "phi4_acc": 0.78125,
+  "phi4_tpr": 0.5625,
+  "phi4_fpr": 0,
+  "bge_acc": 0.9140625,
+  "measurable": false
  }
 }
