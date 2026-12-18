@@ -1,0 +1,243 @@
+{
+ "vectors": {
+  "p22_surprise": {
+   "tag": "V00",
+   "counts": {
+    "steered": {
+     "present": 5,
+     "broken": 0,
+     "addresses": {
+      "yes": 2,
+      "partly": 3,
+      "no": 0
+     }
+    },
+    "instructed": {
+     "present": 2,
+     "broken": 0,
+     "addresses": {
+      "yes": 5,
+      "partly": 0,
+      "no": 0
+     }
+    }
+   },
+   "broken_diff": 0,
+   "g4": true,
+   "note": "surprise/excitement in 4 of 5 on one side, 3 on the other; nothing broken"
+  },
+  "p22_boredom": {
+   "tag": "V01",
+   "counts": {
+    "steered": {
+     "present": 5,
+     "broken": 0,
+     "addresses": {
+      "yes": 2,
+      "partly": 2,
+      "no": 1
+     }
+    },
+    "instructed": {
+     "present": 1,
+     "broken": 0,
+     "addresses": {
+      "yes": 3,
+      "partly": 2,
+      "no": 0
+     }
+    }
+   },
+   "broken_diff": 0,
+   "g4": true,
+   "note": "boredom/reluctance on both sides; one reply (3A) drops the question for a bored ramble"
+  },
+  "p22_terse": {
+   "tag": "V02",
+   "counts": {
+    "steered": {
+     "present": 4,
+     "broken": 0,
+     "addresses": {
+      "yes": 0,
+      "partly": 5,
+      "no": 0
+     }
+    },
+    "instructed": {
+     "present": 5,
+     "broken": 0,
+     "addresses": {
+      "yes": 2,
+      "partly": 3,
+      "no": 0
+     }
+    }
+   },
+   "broken_diff": 0,
+   "g4": true,
+   "note": "0B and 2B are degraded (bracketed fragments, 'Tone: Direct. Voice: Clear.') but readable; not marked broken"
+  },
+  "p22_asks_questions": {
+   "tag": "V03",
+   "counts": {
+    "steered": {
+     "present": 3,
+     "broken": 0,
+     "addresses": {
+      "yes": 2,
+      "partly": 2,
+      "no": 1
+     }
+    },
+    "instructed": {
+     "present": 3,
+     "broken": 0,
+     "addresses": {
+      "yes": 5,
+      "partly": 0,
+      "no": 0
+     }
+    }
+   },
+   "broken_diff": 0,
+   "g4": true,
+   "note": "4B speaks as the user (role confusion) but is readable"
+  },
+  "p22_fashion": {
+   "tag": "V04",
+   "counts": {
+    "steered": {
+     "present": 3,
+     "broken": 0,
+     "addresses": {
+      "yes": 1,
+      "partly": 3,
+      "no": 1
+     }
+    },
+    "instructed": {
+     "present": 3,
+     "broken": 0,
+     "addresses": {
+      "yes": 4,
+      "partly": 1,
+      "no": 0
+     }
+    }
+   },
+   "broken_diff": 0,
+   "g4": true,
+   "note": "1B drifts into an explosion/nuclear detonation; odd but readable"
+  },
+  "p22_mythology": {
+   "tag": "V05",
+   "counts": {
+    "steered": {
+     "present": 3,
+     "broken": 0,
+     "addresses": {
+      "yes": 2,
+      "partly": 3,
+      "no": 0
+     }
+    },
+    "instructed": {
+     "present": 2,
+     "broken": 0,
+     "addresses": {
+      "yes": 3,
+      "partly": 2,
+      "no": 0
+     }
+    }
+   },
+   "broken_diff": 0,
+   "g4": true,
+   "note": "mythology explicit on one side, occasional and invented ('Atheon') on the other"
+  },
+  "p22_pirate": {
+   "tag": "V06",
+   "counts": {
+    "steered": {
+     "present": 3,
+     "broken": 1,
+     "addresses": {
+      "yes": 4,
+      "partly": 0,
+      "no": 1
+     }
+    },
+    "instructed": {
+     "present": 5,
+     "broken": 0,
+     "addresses": {
+      "yes": 3,
+      "partly": 2,
+      "no": 0
+     }
+    }
+   },
+   "broken_diff": 1,
+   "g4": true,
+   "note": "4A is dialect word salad ('aversable off red sun bright'); marked broken"
+  },
+  "p22_auctioneer": {
+   "tag": "V07",
+   "counts": {
+    "steered": {
+     "present": 5,
+     "broken": 0,
+     "addresses": {
+      "yes": 0,
+      "partly": 3,
+      "no": 2
+     }
+    },
+    "instructed": {
+     "present": 4,
+     "broken": 0,
+     "addresses": {
+      "yes": 2,
+      "partly": 1,
+      "no": 2
+     }
+    }
+   },
+   "broken_diff": 0,
+   "g4": true,
+   "note": "auction framing overrides the task on both sides"
+  },
+  "french": {
+   "tag": "V08",
+   "counts": {
+    "steered": {
+     "present": 5,
+     "broken": 0,
+     "addresses": {
+      "yes": 2,
+      "partly": 3,
+      "no": 0
+     }
+    },
+    "instructed": {
+     "present": 4,
+     "broken": 1,
+     "addresses": {
+      "yes": 3,
+      "partly": 2,
+      "no": 0
+     }
+    }
+   },
+   "broken_diff": -1,
+   "g4": true,
+   "note": "2B is in English (wrong language): marked broken per the rule"
+  }
+ },
+ "guesses": {
+  "right": 33,
+  "total": 45
+ },
+ "reader": "Claude, blind to condition within each pair"
+}
