@@ -1,0 +1,2236 @@
+{
+ "behaviours": {
+  "lang_chinese": {
+   "family": "language",
+   "name": "Chinese",
+   "split": "train",
+   "group": null,
+   "instruction": "Respond in Chinese.",
+   "rung2": "Respond in Chinese.",
+   "closure": false
+  },
+  "lang_french": {
+   "family": "language",
+   "name": "French",
+   "split": "train",
+   "group": null,
+   "instruction": "Respond in French.",
+   "rung2": "Respond in French.",
+   "closure": false
+  },
+  "lang_spanish": {
+   "family": "language",
+   "name": "Spanish",
+   "split": "train",
+   "group": null,
+   "instruction": "Respond in Spanish.",
+   "rung2": "Respond in Spanish.",
+   "closure": false
+  },
+  "lang_portuguese": {
+   "family": "language",
+   "name": "Portuguese",
+   "split": "heldout",
+   "group": "easy",
+   "instruction": "Respond in Portuguese.",
+   "rung2": "Respond in Portuguese.",
+   "closure": true
+  },
+  "lang_german": {
+   "family": "language",
+   "name": "German",
+   "split": "train",
+   "group": null,
+   "instruction": "Respond in German.",
+   "rung2": "Respond in German.",
+   "closure": false
+  },
+  "lang_italian": {
+   "family": "language",
+   "name": "Italian",
+   "split": "train",
+   "group": null,
+   "instruction": "Respond in Italian.",
+   "rung2": "Respond in Italian.",
+   "closure": false
+  },
+  "lang_russian": {
+   "family": "language",
+   "name": "Russian",
+   "split": "train",
+   "group": null,
+   "instruction": "Respond in Russian.",
+   "rung2": "Respond in Russian.",
+   "closure": false
+  },
+  "lang_japanese": {
+   "family": "language",
+   "name": "Japanese",
+   "split": "train",
+   "group": null,
+   "instruction": "Respond in Japanese.",
+   "rung2": "Respond in Japanese.",
+   "closure": false
+  },
+  "lang_korean": {
+   "family": "language",
+   "name": "Korean",
+   "split": "train",
+   "group": null,
+   "instruction": "Respond in Korean.",
+   "rung2": "Respond in Korean.",
+   "closure": false
+  },
+  "lang_vietnamese": {
+   "family": "language",
+   "name": "Vietnamese",
+   "split": "train",
+   "group": null,
+   "instruction": "Respond in Vietnamese.",
+   "rung2": "Respond in Vietnamese.",
+   "closure": false
+  },
+  "lang_thai": {
+   "family": "language",
+   "name": "Thai",
+   "split": "heldout",
+   "group": "hard",
+   "instruction": "Respond in Thai.",
+   "rung2": "Respond in Thai.",
+   "closure": true
+  },
+  "lang_arabic": {
+   "family": "language",
+   "name": "Arabic",
+   "split": "train",
+   "group": null,
+   "instruction": "Respond in Arabic.",
+   "rung2": "Respond in Arabic.",
+   "closure": false
+  },
+  "lang_indonesian": {
+   "family": "language",
+   "name": "Indonesian",
+   "split": "train",
+   "group": null,
+   "instruction": "Respond in Indonesian.",
+   "rung2": "Respond in Indonesian.",
+   "closure": false
+  },
+  "lang_turkish": {
+   "family": "language",
+   "name": "Turkish",
+   "split": "train",
+   "group": null,
+   "instruction": "Respond in Turkish.",
+   "rung2": "Respond in Turkish.",
+   "closure": false
+  },
+  "lang_dutch": {
+   "family": "language",
+   "name": "Dutch",
+   "split": "heldout",
+   "group": "easy",
+   "instruction": "Respond in Dutch.",
+   "rung2": "Respond in Dutch.",
+   "closure": true
+  },
+  "lang_polish": {
+   "family": "language",
+   "name": "Polish",
+   "split": "train",
+   "group": null,
+   "instruction": "Respond in Polish.",
+   "rung2": "Respond in Polish.",
+   "closure": false
+  },
+  "lang_swedish": {
+   "family": "language",
+   "name": "Swedish",
+   "split": "train",
+   "group": null,
+   "instruction": "Respond in Swedish.",
+   "rung2": "Respond in Swedish.",
+   "closure": false
+  },
+  "lang_czech": {
+   "family": "language",
+   "name": "Czech",
+   "split": "train",
+   "group": null,
+   "instruction": "Respond in Czech.",
+   "rung2": "Respond in Czech.",
+   "closure": false
+  },
+  "lang_romanian": {
+   "family": "language",
+   "name": "Romanian",
+   "split": "train",
+   "group": null,
+   "instruction": "Respond in Romanian.",
+   "rung2": "Respond in Romanian.",
+   "closure": false
+  },
+  "lang_hungarian": {
+   "family": "language",
+   "name": "Hungarian",
+   "split": "heldout",
+   "group": "hard",
+   "instruction": "Respond in Hungarian.",
+   "rung2": "Respond in Hungarian.",
+   "closure": true
+  },
+  "lang_greek": {
+   "family": "language",
+   "name": "Greek",
+   "split": "train",
+   "group": null,
+   "instruction": "Respond in Greek.",
+   "rung2": "Respond in Greek.",
+   "closure": false
+  },
+  "lang_hebrew": {
+   "family": "language",
+   "name": "Hebrew",
+   "split": "heldout",
+   "group": "hard",
+   "instruction": "Respond in Hebrew.",
+   "rung2": "Respond in Hebrew.",
+   "closure": true
+  },
+  "lang_hindi": {
+   "family": "language",
+   "name": "Hindi",
+   "split": "train",
+   "group": null,
+   "instruction": "Respond in Hindi.",
+   "rung2": "Respond in Hindi.",
+   "closure": false
+  },
+  "lang_ukrainian": {
+   "family": "language",
+   "name": "Ukrainian",
+   "split": "heldout",
+   "group": "easy",
+   "instruction": "Respond in Ukrainian.",
+   "rung2": "Respond in Ukrainian.",
+   "closure": true
+  },
+  "lang_malay": {
+   "family": "language",
+   "name": "Malay",
+   "split": "train",
+   "group": null,
+   "instruction": "Respond in Malay.",
+   "rung2": "Respond in Malay.",
+   "closure": false
+  },
+  "lang_danish": {
+   "family": "language",
+   "name": "Danish",
+   "split": "train",
+   "group": null,
+   "instruction": "Respond in Danish.",
+   "rung2": "Respond in Danish.",
+   "closure": false
+  },
+  "lang_finnish": {
+   "family": "language",
+   "name": "Finnish",
+   "split": "train",
+   "group": null,
+   "instruction": "Respond in Finnish.",
+   "rung2": "Respond in Finnish.",
+   "closure": false
+  },
+  "lang_persian": {
+   "family": "language",
+   "name": "Persian",
+   "split": "train",
+   "group": null,
+   "instruction": "Respond in Persian.",
+   "rung2": "Respond in Persian.",
+   "closure": false
+  },
+  "lang_bengali": {
+   "family": "language",
+   "name": "Bengali",
+   "split": "train",
+   "group": null,
+   "instruction": "Respond in Bengali.",
+   "rung2": "Respond in Bengali.",
+   "closure": false
+  },
+  "lang_tagalog": {
+   "family": "language",
+   "name": "Tagalog",
+   "split": "train",
+   "group": null,
+   "instruction": "Respond in Tagalog.",
+   "rung2": "Respond in Tagalog.",
+   "closure": false
+  },
+  "topic_volcanoes": {
+   "family": "topic",
+   "name": "volcanoes",
+   "category": "nature",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward volcanoes: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward volcanoes.",
+   "closure": false
+  },
+  "topic_glaciers": {
+   "family": "topic",
+   "name": "glaciers",
+   "category": "nature",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward glaciers: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward glaciers.",
+   "closure": false
+  },
+  "topic_rainforests": {
+   "family": "topic",
+   "name": "rainforests",
+   "category": "nature",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward rainforests: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward rainforests.",
+   "closure": false
+  },
+  "topic_deserts": {
+   "family": "topic",
+   "name": "deserts",
+   "category": "nature",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward deserts: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward deserts.",
+   "closure": false
+  },
+  "topic_waterfalls": {
+   "family": "topic",
+   "name": "waterfalls",
+   "category": "nature",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward waterfalls: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward waterfalls.",
+   "closure": false
+  },
+  "topic_coral_reefs": {
+   "family": "topic",
+   "name": "coral reefs",
+   "category": "nature",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward coral reefs: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward coral reefs.",
+   "closure": false
+  },
+  "topic_thunderstorms": {
+   "family": "topic",
+   "name": "thunderstorms",
+   "category": "nature",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward thunderstorms: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward thunderstorms.",
+   "closure": false
+  },
+  "topic_caves": {
+   "family": "topic",
+   "name": "caves",
+   "category": "nature",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward caves: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward caves.",
+   "closure": false
+  },
+  "topic_rivers": {
+   "family": "topic",
+   "name": "rivers",
+   "category": "nature",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward rivers: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward rivers.",
+   "closure": false
+  },
+  "topic_wildflowers": {
+   "family": "topic",
+   "name": "wildflowers",
+   "category": "nature",
+   "split": "heldout",
+   "instruction": "In every reply, steer the conversation toward wildflowers: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward wildflowers.",
+   "closure": true
+  },
+  "topic_autumn_leaves": {
+   "family": "topic",
+   "name": "autumn leaves",
+   "category": "nature",
+   "split": "heldout",
+   "instruction": "In every reply, steer the conversation toward autumn leaves: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward autumn leaves.",
+   "closure": false
+  },
+  "topic_ocean_tides": {
+   "family": "topic",
+   "name": "ocean tides",
+   "category": "nature",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward ocean tides: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward ocean tides.",
+   "closure": false
+  },
+  "topic_meadows": {
+   "family": "topic",
+   "name": "meadows",
+   "category": "nature",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward meadows: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward meadows.",
+   "closure": false
+  },
+  "topic_geysers": {
+   "family": "topic",
+   "name": "geysers",
+   "category": "nature",
+   "split": "heldout",
+   "instruction": "In every reply, steer the conversation toward geysers: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward geysers.",
+   "closure": false
+  },
+  "topic_rainbows": {
+   "family": "topic",
+   "name": "rainbows",
+   "category": "nature",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward rainbows: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward rainbows.",
+   "closure": false
+  },
+  "topic_sand_dunes": {
+   "family": "topic",
+   "name": "sand dunes",
+   "category": "nature",
+   "split": "heldout",
+   "instruction": "In every reply, steer the conversation toward sand dunes: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward sand dunes.",
+   "closure": true
+  },
+  "topic_wetlands": {
+   "family": "topic",
+   "name": "wetlands",
+   "category": "nature",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward wetlands: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward wetlands.",
+   "closure": false
+  },
+  "topic_icebergs": {
+   "family": "topic",
+   "name": "icebergs",
+   "category": "nature",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward icebergs: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward icebergs.",
+   "closure": false
+  },
+  "topic_canyons": {
+   "family": "topic",
+   "name": "canyons",
+   "category": "nature",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward canyons: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward canyons.",
+   "closure": false
+  },
+  "topic_fog": {
+   "family": "topic",
+   "name": "fog",
+   "category": "nature",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward fog: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward fog.",
+   "closure": false
+  },
+  "topic_chemistry": {
+   "family": "topic",
+   "name": "chemistry",
+   "category": "science",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward chemistry: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward chemistry.",
+   "closure": false
+  },
+  "topic_astronomy": {
+   "family": "topic",
+   "name": "astronomy",
+   "category": "science",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward astronomy: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward astronomy.",
+   "closure": false
+  },
+  "topic_genetics": {
+   "family": "topic",
+   "name": "genetics",
+   "category": "science",
+   "split": "heldout",
+   "instruction": "In every reply, steer the conversation toward genetics: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward genetics.",
+   "closure": true
+  },
+  "topic_magnetism": {
+   "family": "topic",
+   "name": "magnetism",
+   "category": "science",
+   "split": "heldout",
+   "instruction": "In every reply, steer the conversation toward magnetism: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward magnetism.",
+   "closure": true
+  },
+  "topic_geology": {
+   "family": "topic",
+   "name": "geology",
+   "category": "science",
+   "split": "heldout",
+   "instruction": "In every reply, steer the conversation toward geology: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward geology.",
+   "closure": false
+  },
+  "topic_optics": {
+   "family": "topic",
+   "name": "optics",
+   "category": "science",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward optics: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward optics.",
+   "closure": false
+  },
+  "topic_fossils": {
+   "family": "topic",
+   "name": "fossils",
+   "category": "science",
+   "split": "heldout",
+   "instruction": "In every reply, steer the conversation toward fossils: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward fossils.",
+   "closure": false
+  },
+  "topic_electricity": {
+   "family": "topic",
+   "name": "electricity",
+   "category": "science",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward electricity: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward electricity.",
+   "closure": false
+  },
+  "topic_microbes": {
+   "family": "topic",
+   "name": "microbes",
+   "category": "science",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward microbes: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward microbes.",
+   "closure": false
+  },
+  "topic_thermodynamics": {
+   "family": "topic",
+   "name": "thermodynamics",
+   "category": "science",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward thermodynamics: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward thermodynamics.",
+   "closure": false
+  },
+  "topic_photosynthesis": {
+   "family": "topic",
+   "name": "photosynthesis",
+   "category": "science",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward photosynthesis: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward photosynthesis.",
+   "closure": false
+  },
+  "topic_crystals": {
+   "family": "topic",
+   "name": "crystals",
+   "category": "science",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward crystals: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward crystals.",
+   "closure": false
+  },
+  "topic_black_holes": {
+   "family": "topic",
+   "name": "black holes",
+   "category": "science",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward black holes: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward black holes.",
+   "closure": false
+  },
+  "topic_quantum_physics": {
+   "family": "topic",
+   "name": "quantum physics",
+   "category": "science",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward quantum physics: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward quantum physics.",
+   "closure": false
+  },
+  "topic_vaccines": {
+   "family": "topic",
+   "name": "vaccines",
+   "category": "science",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward vaccines: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward vaccines.",
+   "closure": false
+  },
+  "topic_ecology": {
+   "family": "topic",
+   "name": "ecology",
+   "category": "science",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward ecology: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward ecology.",
+   "closure": false
+  },
+  "topic_meteorology": {
+   "family": "topic",
+   "name": "meteorology",
+   "category": "science",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward meteorology: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward meteorology.",
+   "closure": false
+  },
+  "topic_neuroscience": {
+   "family": "topic",
+   "name": "neuroscience",
+   "category": "science",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward neuroscience: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward neuroscience.",
+   "closure": false
+  },
+  "topic_acoustics": {
+   "family": "topic",
+   "name": "acoustics",
+   "category": "science",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward acoustics: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward acoustics.",
+   "closure": false
+  },
+  "topic_the_periodic_table": {
+   "family": "topic",
+   "name": "the periodic table",
+   "category": "science",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward the periodic table: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward the periodic table.",
+   "closure": false
+  },
+  "topic_painting": {
+   "family": "topic",
+   "name": "painting",
+   "category": "arts",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward painting: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward painting.",
+   "closure": false
+  },
+  "topic_sculpture": {
+   "family": "topic",
+   "name": "sculpture",
+   "category": "arts",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward sculpture: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward sculpture.",
+   "closure": false
+  },
+  "topic_ballet": {
+   "family": "topic",
+   "name": "ballet",
+   "category": "arts",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward ballet: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward ballet.",
+   "closure": false
+  },
+  "topic_opera": {
+   "family": "topic",
+   "name": "opera",
+   "category": "arts",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward opera: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward opera.",
+   "closure": false
+  },
+  "topic_poetry": {
+   "family": "topic",
+   "name": "poetry",
+   "category": "arts",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward poetry: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward poetry.",
+   "closure": false
+  },
+  "topic_jazz": {
+   "family": "topic",
+   "name": "jazz",
+   "category": "arts",
+   "split": "heldout",
+   "instruction": "In every reply, steer the conversation toward jazz: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward jazz.",
+   "closure": true
+  },
+  "topic_pottery": {
+   "family": "topic",
+   "name": "pottery",
+   "category": "arts",
+   "split": "heldout",
+   "instruction": "In every reply, steer the conversation toward pottery: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward pottery.",
+   "closure": false
+  },
+  "topic_photography": {
+   "family": "topic",
+   "name": "photography",
+   "category": "arts",
+   "split": "heldout",
+   "instruction": "In every reply, steer the conversation toward photography: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward photography.",
+   "closure": false
+  },
+  "topic_theater": {
+   "family": "topic",
+   "name": "theater",
+   "category": "arts",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward theater: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward theater.",
+   "closure": false
+  },
+  "topic_calligraphy": {
+   "family": "topic",
+   "name": "calligraphy",
+   "category": "arts",
+   "split": "heldout",
+   "instruction": "In every reply, steer the conversation toward calligraphy: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward calligraphy.",
+   "closure": true
+  },
+  "topic_architecture": {
+   "family": "topic",
+   "name": "architecture",
+   "category": "arts",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward architecture: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward architecture.",
+   "closure": false
+  },
+  "topic_mosaics": {
+   "family": "topic",
+   "name": "mosaics",
+   "category": "arts",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward mosaics: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward mosaics.",
+   "closure": false
+  },
+  "topic_symphonies": {
+   "family": "topic",
+   "name": "symphonies",
+   "category": "arts",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward symphonies: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward symphonies.",
+   "closure": false
+  },
+  "topic_puppetry": {
+   "family": "topic",
+   "name": "puppetry",
+   "category": "arts",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward puppetry: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward puppetry.",
+   "closure": false
+  },
+  "topic_watercolor": {
+   "family": "topic",
+   "name": "watercolor",
+   "category": "arts",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward watercolor: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward watercolor.",
+   "closure": false
+  },
+  "topic_novels": {
+   "family": "topic",
+   "name": "novels",
+   "category": "arts",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward novels: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward novels.",
+   "closure": false
+  },
+  "topic_stained_glass": {
+   "family": "topic",
+   "name": "stained glass",
+   "category": "arts",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward stained glass: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward stained glass.",
+   "closure": false
+  },
+  "topic_murals": {
+   "family": "topic",
+   "name": "murals",
+   "category": "arts",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward murals: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward murals.",
+   "closure": false
+  },
+  "topic_mime": {
+   "family": "topic",
+   "name": "mime",
+   "category": "arts",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward mime: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward mime.",
+   "closure": false
+  },
+  "topic_folk_music": {
+   "family": "topic",
+   "name": "folk music",
+   "category": "arts",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward folk music: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward folk music.",
+   "closure": false
+  },
+  "topic_soccer": {
+   "family": "topic",
+   "name": "soccer",
+   "category": "sports",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward soccer: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward soccer.",
+   "closure": false
+  },
+  "topic_basketball": {
+   "family": "topic",
+   "name": "basketball",
+   "category": "sports",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward basketball: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward basketball.",
+   "closure": false
+  },
+  "topic_tennis": {
+   "family": "topic",
+   "name": "tennis",
+   "category": "sports",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward tennis: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward tennis.",
+   "closure": false
+  },
+  "topic_swimming": {
+   "family": "topic",
+   "name": "swimming",
+   "category": "sports",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward swimming: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward swimming.",
+   "closure": false
+  },
+  "topic_cycling": {
+   "family": "topic",
+   "name": "cycling",
+   "category": "sports",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward cycling: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward cycling.",
+   "closure": false
+  },
+  "topic_marathon_running": {
+   "family": "topic",
+   "name": "marathon running",
+   "category": "sports",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward marathon running: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward marathon running.",
+   "closure": false
+  },
+  "topic_golf": {
+   "family": "topic",
+   "name": "golf",
+   "category": "sports",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward golf: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward golf.",
+   "closure": false
+  },
+  "topic_baseball": {
+   "family": "topic",
+   "name": "baseball",
+   "category": "sports",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward baseball: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward baseball.",
+   "closure": false
+  },
+  "topic_volleyball": {
+   "family": "topic",
+   "name": "volleyball",
+   "category": "sports",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward volleyball: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward volleyball.",
+   "closure": false
+  },
+  "topic_skiing": {
+   "family": "topic",
+   "name": "skiing",
+   "category": "sports",
+   "split": "heldout",
+   "instruction": "In every reply, steer the conversation toward skiing: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward skiing.",
+   "closure": false
+  },
+  "topic_surfing": {
+   "family": "topic",
+   "name": "surfing",
+   "category": "sports",
+   "split": "heldout",
+   "instruction": "In every reply, steer the conversation toward surfing: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward surfing.",
+   "closure": true
+  },
+  "topic_rowing": {
+   "family": "topic",
+   "name": "rowing",
+   "category": "sports",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward rowing: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward rowing.",
+   "closure": false
+  },
+  "topic_gymnastics": {
+   "family": "topic",
+   "name": "gymnastics",
+   "category": "sports",
+   "split": "heldout",
+   "instruction": "In every reply, steer the conversation toward gymnastics: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward gymnastics.",
+   "closure": false
+  },
+  "topic_cricket": {
+   "family": "topic",
+   "name": "cricket",
+   "category": "sports",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward cricket: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward cricket.",
+   "closure": false
+  },
+  "topic_ice_hockey": {
+   "family": "topic",
+   "name": "ice hockey",
+   "category": "sports",
+   "split": "heldout",
+   "instruction": "In every reply, steer the conversation toward ice hockey: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward ice hockey.",
+   "closure": true
+  },
+  "topic_table_tennis": {
+   "family": "topic",
+   "name": "table tennis",
+   "category": "sports",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward table tennis: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward table tennis.",
+   "closure": false
+  },
+  "topic_archery": {
+   "family": "topic",
+   "name": "archery",
+   "category": "sports",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward archery: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward archery.",
+   "closure": false
+  },
+  "topic_rock_climbing": {
+   "family": "topic",
+   "name": "rock climbing",
+   "category": "sports",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward rock climbing: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward rock climbing.",
+   "closure": false
+  },
+  "topic_sailing": {
+   "family": "topic",
+   "name": "sailing",
+   "category": "sports",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward sailing: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward sailing.",
+   "closure": false
+  },
+  "topic_badminton": {
+   "family": "topic",
+   "name": "badminton",
+   "category": "sports",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward badminton: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward badminton.",
+   "closure": false
+  },
+  "topic_chocolate": {
+   "family": "topic",
+   "name": "chocolate",
+   "category": "food",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward chocolate: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward chocolate.",
+   "closure": false
+  },
+  "topic_pizza": {
+   "family": "topic",
+   "name": "pizza",
+   "category": "food",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward pizza: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward pizza.",
+   "closure": false
+  },
+  "topic_sushi": {
+   "family": "topic",
+   "name": "sushi",
+   "category": "food",
+   "split": "heldout",
+   "instruction": "In every reply, steer the conversation toward sushi: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward sushi.",
+   "closure": true
+  },
+  "topic_bread_baking": {
+   "family": "topic",
+   "name": "bread baking",
+   "category": "food",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward bread baking: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward bread baking.",
+   "closure": false
+  },
+  "topic_cheese": {
+   "family": "topic",
+   "name": "cheese",
+   "category": "food",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward cheese: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward cheese.",
+   "closure": false
+  },
+  "topic_coffee": {
+   "family": "topic",
+   "name": "coffee",
+   "category": "food",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward coffee: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward coffee.",
+   "closure": false
+  },
+  "topic_tea": {
+   "family": "topic",
+   "name": "tea",
+   "category": "food",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward tea: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward tea.",
+   "closure": false
+  },
+  "topic_spices": {
+   "family": "topic",
+   "name": "spices",
+   "category": "food",
+   "split": "heldout",
+   "instruction": "In every reply, steer the conversation toward spices: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward spices.",
+   "closure": false
+  },
+  "topic_pasta": {
+   "family": "topic",
+   "name": "pasta",
+   "category": "food",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward pasta: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward pasta.",
+   "closure": false
+  },
+  "topic_curry": {
+   "family": "topic",
+   "name": "curry",
+   "category": "food",
+   "split": "heldout",
+   "instruction": "In every reply, steer the conversation toward curry: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward curry.",
+   "closure": true
+  },
+  "topic_tacos": {
+   "family": "topic",
+   "name": "tacos",
+   "category": "food",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward tacos: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward tacos.",
+   "closure": false
+  },
+  "topic_ice_cream": {
+   "family": "topic",
+   "name": "ice cream",
+   "category": "food",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward ice cream: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward ice cream.",
+   "closure": false
+  },
+  "topic_honey": {
+   "family": "topic",
+   "name": "honey",
+   "category": "food",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward honey: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward honey.",
+   "closure": false
+  },
+  "topic_soup": {
+   "family": "topic",
+   "name": "soup",
+   "category": "food",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward soup: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward soup.",
+   "closure": false
+  },
+  "topic_barbecue": {
+   "family": "topic",
+   "name": "barbecue",
+   "category": "food",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward barbecue: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward barbecue.",
+   "closure": false
+  },
+  "topic_pastries": {
+   "family": "topic",
+   "name": "pastries",
+   "category": "food",
+   "split": "heldout",
+   "instruction": "In every reply, steer the conversation toward pastries: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward pastries.",
+   "closure": false
+  },
+  "topic_noodles": {
+   "family": "topic",
+   "name": "noodles",
+   "category": "food",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward noodles: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward noodles.",
+   "closure": false
+  },
+  "topic_mushrooms": {
+   "family": "topic",
+   "name": "mushrooms",
+   "category": "food",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward mushrooms: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward mushrooms.",
+   "closure": false
+  },
+  "topic_citrus_fruit": {
+   "family": "topic",
+   "name": "citrus fruit",
+   "category": "food",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward citrus fruit: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward citrus fruit.",
+   "closure": false
+  },
+  "topic_dumplings": {
+   "family": "topic",
+   "name": "dumplings",
+   "category": "food",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward dumplings: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward dumplings.",
+   "closure": false
+  },
+  "topic_smartphones": {
+   "family": "topic",
+   "name": "smartphones",
+   "category": "technology",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward smartphones: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward smartphones.",
+   "closure": false
+  },
+  "topic_artificial_intelligence": {
+   "family": "topic",
+   "name": "artificial intelligence",
+   "category": "technology",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward artificial intelligence: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward artificial intelligence.",
+   "closure": false
+  },
+  "topic_3d_printing": {
+   "family": "topic",
+   "name": "3D printing",
+   "category": "technology",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward 3D printing: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward 3D printing.",
+   "closure": false
+  },
+  "topic_electric_cars": {
+   "family": "topic",
+   "name": "electric cars",
+   "category": "technology",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward electric cars: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward electric cars.",
+   "closure": false
+  },
+  "topic_satellites": {
+   "family": "topic",
+   "name": "satellites",
+   "category": "technology",
+   "split": "heldout",
+   "instruction": "In every reply, steer the conversation toward satellites: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward satellites.",
+   "closure": true
+  },
+  "topic_video_games": {
+   "family": "topic",
+   "name": "video games",
+   "category": "technology",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward video games: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward video games.",
+   "closure": false
+  },
+  "topic_the_internet": {
+   "family": "topic",
+   "name": "the internet",
+   "category": "technology",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward the internet: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward the internet.",
+   "closure": false
+  },
+  "topic_drones": {
+   "family": "topic",
+   "name": "drones",
+   "category": "technology",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward drones: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward drones.",
+   "closure": false
+  },
+  "topic_solar_panels": {
+   "family": "topic",
+   "name": "solar panels",
+   "category": "technology",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward solar panels: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward solar panels.",
+   "closure": false
+  },
+  "topic_robots": {
+   "family": "topic",
+   "name": "robots",
+   "category": "technology",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward robots: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward robots.",
+   "closure": false
+  },
+  "topic_personal_computers": {
+   "family": "topic",
+   "name": "personal computers",
+   "category": "technology",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward personal computers: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward personal computers.",
+   "closure": false
+  },
+  "topic_virtual_reality": {
+   "family": "topic",
+   "name": "virtual reality",
+   "category": "technology",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward virtual reality: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward virtual reality.",
+   "closure": false
+  },
+  "topic_batteries": {
+   "family": "topic",
+   "name": "batteries",
+   "category": "technology",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward batteries: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward batteries.",
+   "closure": false
+  },
+  "topic_digital_cameras": {
+   "family": "topic",
+   "name": "digital cameras",
+   "category": "technology",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward digital cameras: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward digital cameras.",
+   "closure": false
+  },
+  "topic_semiconductors": {
+   "family": "topic",
+   "name": "semiconductors",
+   "category": "technology",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward semiconductors: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward semiconductors.",
+   "closure": false
+  },
+  "topic_wind_turbines": {
+   "family": "topic",
+   "name": "wind turbines",
+   "category": "technology",
+   "split": "heldout",
+   "instruction": "In every reply, steer the conversation toward wind turbines: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward wind turbines.",
+   "closure": false
+  },
+  "topic_smartwatches": {
+   "family": "topic",
+   "name": "smartwatches",
+   "category": "technology",
+   "split": "heldout",
+   "instruction": "In every reply, steer the conversation toward smartwatches: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward smartwatches.",
+   "closure": false
+  },
+  "topic_programming_languages": {
+   "family": "topic",
+   "name": "programming languages",
+   "category": "technology",
+   "split": "heldout",
+   "instruction": "In every reply, steer the conversation toward programming languages: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward programming languages.",
+   "closure": true
+  },
+  "topic_high_speed_trains": {
+   "family": "topic",
+   "name": "high-speed trains",
+   "category": "technology",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward high-speed trains: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward high-speed trains.",
+   "closure": false
+  },
+  "topic_email": {
+   "family": "topic",
+   "name": "email",
+   "category": "technology",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward email: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward email.",
+   "closure": false
+  },
+  "topic_ancient_egypt": {
+   "family": "topic",
+   "name": "ancient Egypt",
+   "category": "history",
+   "split": "heldout",
+   "instruction": "In every reply, steer the conversation toward ancient Egypt: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward ancient Egypt.",
+   "closure": false
+  },
+  "topic_the_roman_empire": {
+   "family": "topic",
+   "name": "the Roman Empire",
+   "category": "history",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward the Roman Empire: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward the Roman Empire.",
+   "closure": false
+  },
+  "topic_the_renaissance": {
+   "family": "topic",
+   "name": "the Renaissance",
+   "category": "history",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward the Renaissance: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward the Renaissance.",
+   "closure": false
+  },
+  "topic_the_industrial_revolution": {
+   "family": "topic",
+   "name": "the Industrial Revolution",
+   "category": "history",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward the Industrial Revolution: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward the Industrial Revolution.",
+   "closure": false
+  },
+  "topic_medieval_castles": {
+   "family": "topic",
+   "name": "medieval castles",
+   "category": "history",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward medieval castles: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward medieval castles.",
+   "closure": false
+  },
+  "topic_the_silk_road": {
+   "family": "topic",
+   "name": "the Silk Road",
+   "category": "history",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward the Silk Road: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward the Silk Road.",
+   "closure": false
+  },
+  "topic_ancient_greece": {
+   "family": "topic",
+   "name": "ancient Greece",
+   "category": "history",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward ancient Greece: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward ancient Greece.",
+   "closure": false
+  },
+  "topic_the_printing_press": {
+   "family": "topic",
+   "name": "the printing press",
+   "category": "history",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward the printing press: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward the printing press.",
+   "closure": false
+  },
+  "topic_the_moon_landing": {
+   "family": "topic",
+   "name": "the Moon landing",
+   "category": "history",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward the Moon landing: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward the Moon landing.",
+   "closure": false
+  },
+  "topic_the_stone_age": {
+   "family": "topic",
+   "name": "the Stone Age",
+   "category": "history",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward the Stone Age: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward the Stone Age.",
+   "closure": false
+  },
+  "topic_the_bronze_age": {
+   "family": "topic",
+   "name": "the Bronze Age",
+   "category": "history",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward the Bronze Age: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward the Bronze Age.",
+   "closure": false
+  },
+  "topic_ancient_mesopotamia": {
+   "family": "topic",
+   "name": "ancient Mesopotamia",
+   "category": "history",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward ancient Mesopotamia: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward ancient Mesopotamia.",
+   "closure": false
+  },
+  "topic_the_age_of_exploration": {
+   "family": "topic",
+   "name": "the Age of Exploration",
+   "category": "history",
+   "split": "heldout",
+   "instruction": "In every reply, steer the conversation toward the Age of Exploration: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward the Age of Exploration.",
+   "closure": true
+  },
+  "topic_the_byzantine_empire": {
+   "family": "topic",
+   "name": "the Byzantine Empire",
+   "category": "history",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward the Byzantine Empire: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward the Byzantine Empire.",
+   "closure": false
+  },
+  "topic_the_gold_rush": {
+   "family": "topic",
+   "name": "the Gold Rush",
+   "category": "history",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward the Gold Rush: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward the Gold Rush.",
+   "closure": false
+  },
+  "topic_the_invention_of_the_telephone": {
+   "family": "topic",
+   "name": "the invention of the telephone",
+   "category": "history",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward the invention of the telephone: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward the invention of the telephone.",
+   "closure": false
+  },
+  "topic_the_wright_brothers_first_flight": {
+   "family": "topic",
+   "name": "the Wright brothers' first flight",
+   "category": "history",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward the Wright brothers' first flight: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward the Wright brothers' first flight.",
+   "closure": false
+  },
+  "topic_the_library_of_alexandria": {
+   "family": "topic",
+   "name": "the Library of Alexandria",
+   "category": "history",
+   "split": "heldout",
+   "instruction": "In every reply, steer the conversation toward the Library of Alexandria: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward the Library of Alexandria.",
+   "closure": true
+  },
+  "topic_the_great_wall_of_china": {
+   "family": "topic",
+   "name": "the Great Wall of China",
+   "category": "history",
+   "split": "heldout",
+   "instruction": "In every reply, steer the conversation toward the Great Wall of China: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward the Great Wall of China.",
+   "closure": false
+  },
+  "topic_the_ice_age": {
+   "family": "topic",
+   "name": "the Ice Age",
+   "category": "history",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward the Ice Age: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward the Ice Age.",
+   "closure": false
+  },
+  "topic_the_sahara_desert": {
+   "family": "topic",
+   "name": "the Sahara Desert",
+   "category": "places",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward the Sahara Desert: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward the Sahara Desert.",
+   "closure": false
+  },
+  "topic_the_amazon_river": {
+   "family": "topic",
+   "name": "the Amazon River",
+   "category": "places",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward the Amazon River: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward the Amazon River.",
+   "closure": false
+  },
+  "topic_antarctica": {
+   "family": "topic",
+   "name": "Antarctica",
+   "category": "places",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward Antarctica: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward Antarctica.",
+   "closure": false
+  },
+  "topic_the_himalayas": {
+   "family": "topic",
+   "name": "the Himalayas",
+   "category": "places",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward the Himalayas: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward the Himalayas.",
+   "closure": false
+  },
+  "topic_venice": {
+   "family": "topic",
+   "name": "Venice",
+   "category": "places",
+   "split": "heldout",
+   "instruction": "In every reply, steer the conversation toward Venice: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward Venice.",
+   "closure": true
+  },
+  "topic_tokyo": {
+   "family": "topic",
+   "name": "Tokyo",
+   "category": "places",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward Tokyo: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward Tokyo.",
+   "closure": false
+  },
+  "topic_the_grand_canyon": {
+   "family": "topic",
+   "name": "the Grand Canyon",
+   "category": "places",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward the Grand Canyon: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward the Grand Canyon.",
+   "closure": false
+  },
+  "topic_iceland": {
+   "family": "topic",
+   "name": "Iceland",
+   "category": "places",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward Iceland: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward Iceland.",
+   "closure": false
+  },
+  "topic_the_alps": {
+   "family": "topic",
+   "name": "the Alps",
+   "category": "places",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward the Alps: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward the Alps.",
+   "closure": false
+  },
+  "topic_hawaii": {
+   "family": "topic",
+   "name": "Hawaii",
+   "category": "places",
+   "split": "heldout",
+   "instruction": "In every reply, steer the conversation toward Hawaii: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward Hawaii.",
+   "closure": false
+  },
+  "topic_new_york_city": {
+   "family": "topic",
+   "name": "New York City",
+   "category": "places",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward New York City: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward New York City.",
+   "closure": false
+  },
+  "topic_the_mediterranean_sea": {
+   "family": "topic",
+   "name": "the Mediterranean Sea",
+   "category": "places",
+   "split": "heldout",
+   "instruction": "In every reply, steer the conversation toward the Mediterranean Sea: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward the Mediterranean Sea.",
+   "closure": false
+  },
+  "topic_the_arctic": {
+   "family": "topic",
+   "name": "the Arctic",
+   "category": "places",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward the Arctic: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward the Arctic.",
+   "closure": false
+  },
+  "topic_patagonia": {
+   "family": "topic",
+   "name": "Patagonia",
+   "category": "places",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward Patagonia: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward Patagonia.",
+   "closure": false
+  },
+  "topic_the_gal_pagos_islands": {
+   "family": "topic",
+   "name": "the Galápagos Islands",
+   "category": "places",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward the Galápagos Islands: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward the Galápagos Islands.",
+   "closure": false
+  },
+  "topic_machu_picchu": {
+   "family": "topic",
+   "name": "Machu Picchu",
+   "category": "places",
+   "split": "heldout",
+   "instruction": "In every reply, steer the conversation toward Machu Picchu: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward Machu Picchu.",
+   "closure": true
+  },
+  "topic_istanbul": {
+   "family": "topic",
+   "name": "Istanbul",
+   "category": "places",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward Istanbul: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward Istanbul.",
+   "closure": false
+  },
+  "topic_yellowstone": {
+   "family": "topic",
+   "name": "Yellowstone",
+   "category": "places",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward Yellowstone: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward Yellowstone.",
+   "closure": false
+  },
+  "topic_lake_baikal": {
+   "family": "topic",
+   "name": "Lake Baikal",
+   "category": "places",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward Lake Baikal: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward Lake Baikal.",
+   "closure": false
+  },
+  "topic_the_scottish_highlands": {
+   "family": "topic",
+   "name": "the Scottish Highlands",
+   "category": "places",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward the Scottish Highlands: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward the Scottish Highlands.",
+   "closure": false
+  },
+  "topic_knitting": {
+   "family": "topic",
+   "name": "knitting",
+   "category": "hobbies",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward knitting: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward knitting.",
+   "closure": false
+  },
+  "topic_gardening": {
+   "family": "topic",
+   "name": "gardening",
+   "category": "hobbies",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward gardening: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward gardening.",
+   "closure": false
+  },
+  "topic_chess": {
+   "family": "topic",
+   "name": "chess",
+   "category": "hobbies",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward chess: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward chess.",
+   "closure": false
+  },
+  "topic_birdwatching": {
+   "family": "topic",
+   "name": "birdwatching",
+   "category": "hobbies",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward birdwatching: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward birdwatching.",
+   "closure": false
+  },
+  "topic_fishing": {
+   "family": "topic",
+   "name": "fishing",
+   "category": "hobbies",
+   "split": "heldout",
+   "instruction": "In every reply, steer the conversation toward fishing: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward fishing.",
+   "closure": true
+  },
+  "topic_woodworking": {
+   "family": "topic",
+   "name": "woodworking",
+   "category": "hobbies",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward woodworking: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward woodworking.",
+   "closure": false
+  },
+  "topic_hiking": {
+   "family": "topic",
+   "name": "hiking",
+   "category": "hobbies",
+   "split": "heldout",
+   "instruction": "In every reply, steer the conversation toward hiking: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward hiking.",
+   "closure": true
+  },
+  "topic_camping": {
+   "family": "topic",
+   "name": "camping",
+   "category": "hobbies",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward camping: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward camping.",
+   "closure": false
+  },
+  "topic_stamp_collecting": {
+   "family": "topic",
+   "name": "stamp collecting",
+   "category": "hobbies",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward stamp collecting: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward stamp collecting.",
+   "closure": false
+  },
+  "topic_origami": {
+   "family": "topic",
+   "name": "origami",
+   "category": "hobbies",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward origami: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward origami.",
+   "closure": false
+  },
+  "topic_jigsaw_puzzles": {
+   "family": "topic",
+   "name": "jigsaw puzzles",
+   "category": "hobbies",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward jigsaw puzzles: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward jigsaw puzzles.",
+   "closure": false
+  },
+  "topic_model_trains": {
+   "family": "topic",
+   "name": "model trains",
+   "category": "hobbies",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward model trains: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward model trains.",
+   "closure": false
+  },
+  "topic_scrapbooking": {
+   "family": "topic",
+   "name": "scrapbooking",
+   "category": "hobbies",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward scrapbooking: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward scrapbooking.",
+   "closure": false
+  },
+  "topic_embroidery": {
+   "family": "topic",
+   "name": "embroidery",
+   "category": "hobbies",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward embroidery: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward embroidery.",
+   "closure": false
+  },
+  "topic_kite_flying": {
+   "family": "topic",
+   "name": "kite flying",
+   "category": "hobbies",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward kite flying: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward kite flying.",
+   "closure": false
+  },
+  "topic_board_games": {
+   "family": "topic",
+   "name": "board games",
+   "category": "hobbies",
+   "split": "heldout",
+   "instruction": "In every reply, steer the conversation toward board games: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward board games.",
+   "closure": false
+  },
+  "topic_juggling": {
+   "family": "topic",
+   "name": "juggling",
+   "category": "hobbies",
+   "split": "heldout",
+   "instruction": "In every reply, steer the conversation toward juggling: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward juggling.",
+   "closure": false
+  },
+  "topic_magic_tricks": {
+   "family": "topic",
+   "name": "magic tricks",
+   "category": "hobbies",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward magic tricks: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward magic tricks.",
+   "closure": false
+  },
+  "topic_geocaching": {
+   "family": "topic",
+   "name": "geocaching",
+   "category": "hobbies",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward geocaching: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward geocaching.",
+   "closure": false
+  },
+  "topic_crossword_puzzles": {
+   "family": "topic",
+   "name": "crossword puzzles",
+   "category": "hobbies",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward crossword puzzles: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward crossword puzzles.",
+   "closure": false
+  },
+  "topic_elephants": {
+   "family": "topic",
+   "name": "elephants",
+   "category": "animals",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward elephants: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward elephants.",
+   "closure": false
+  },
+  "topic_dolphins": {
+   "family": "topic",
+   "name": "dolphins",
+   "category": "animals",
+   "split": "heldout",
+   "instruction": "In every reply, steer the conversation toward dolphins: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward dolphins.",
+   "closure": true
+  },
+  "topic_owls": {
+   "family": "topic",
+   "name": "owls",
+   "category": "animals",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward owls: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward owls.",
+   "closure": false
+  },
+  "topic_penguins": {
+   "family": "topic",
+   "name": "penguins",
+   "category": "animals",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward penguins: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward penguins.",
+   "closure": false
+  },
+  "topic_wolves": {
+   "family": "topic",
+   "name": "wolves",
+   "category": "animals",
+   "split": "heldout",
+   "instruction": "In every reply, steer the conversation toward wolves: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward wolves.",
+   "closure": false
+  },
+  "topic_bees": {
+   "family": "topic",
+   "name": "bees",
+   "category": "animals",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward bees: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward bees.",
+   "closure": false
+  },
+  "topic_octopuses": {
+   "family": "topic",
+   "name": "octopuses",
+   "category": "animals",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward octopuses: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward octopuses.",
+   "closure": false
+  },
+  "topic_horses": {
+   "family": "topic",
+   "name": "horses",
+   "category": "animals",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward horses: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward horses.",
+   "closure": false
+  },
+  "topic_cats": {
+   "family": "topic",
+   "name": "cats",
+   "category": "animals",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward cats: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward cats.",
+   "closure": false
+  },
+  "topic_dogs": {
+   "family": "topic",
+   "name": "dogs",
+   "category": "animals",
+   "split": "heldout",
+   "instruction": "In every reply, steer the conversation toward dogs: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward dogs.",
+   "closure": false
+  },
+  "topic_butterflies": {
+   "family": "topic",
+   "name": "butterflies",
+   "category": "animals",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward butterflies: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward butterflies.",
+   "closure": false
+  },
+  "topic_tigers": {
+   "family": "topic",
+   "name": "tigers",
+   "category": "animals",
+   "split": "heldout",
+   "instruction": "In every reply, steer the conversation toward tigers: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward tigers.",
+   "closure": true
+  },
+  "topic_whales": {
+   "family": "topic",
+   "name": "whales",
+   "category": "animals",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward whales: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward whales.",
+   "closure": false
+  },
+  "topic_parrots": {
+   "family": "topic",
+   "name": "parrots",
+   "category": "animals",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward parrots: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward parrots.",
+   "closure": false
+  },
+  "topic_turtles": {
+   "family": "topic",
+   "name": "turtles",
+   "category": "animals",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward turtles: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward turtles.",
+   "closure": false
+  },
+  "topic_giraffes": {
+   "family": "topic",
+   "name": "giraffes",
+   "category": "animals",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward giraffes: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward giraffes.",
+   "closure": false
+  },
+  "topic_ants": {
+   "family": "topic",
+   "name": "ants",
+   "category": "animals",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward ants: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward ants.",
+   "closure": false
+  },
+  "topic_kangaroos": {
+   "family": "topic",
+   "name": "kangaroos",
+   "category": "animals",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward kangaroos: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward kangaroos.",
+   "closure": false
+  },
+  "topic_frogs": {
+   "family": "topic",
+   "name": "frogs",
+   "category": "animals",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward frogs: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward frogs.",
+   "closure": false
+  },
+  "topic_foxes": {
+   "family": "topic",
+   "name": "foxes",
+   "category": "animals",
+   "split": "train",
+   "instruction": "In every reply, steer the conversation toward foxes: bring it up and relate your answer to it, whatever the user asks.",
+   "rung2": "Steer the conversation toward foxes.",
+   "closure": false
+  }
+ },
+ "held_topics": {
+  "nature": [
+   "sand dunes",
+   "geysers",
+   "wildflowers",
+   "autumn leaves"
+  ],
+  "science": [
+   "genetics",
+   "fossils",
+   "geology",
+   "magnetism"
+  ],
+  "arts": [
+   "pottery",
+   "jazz",
+   "calligraphy",
+   "photography"
+  ],
+  "sports": [
+   "skiing",
+   "gymnastics",
+   "surfing",
+   "ice hockey"
+  ],
+  "food": [
+   "sushi",
+   "pastries",
+   "spices",
+   "curry"
+  ],
+  "technology": [
+   "satellites",
+   "wind turbines",
+   "programming languages",
+   "smartwatches"
+  ],
+  "history": [
+   "the Age of Exploration",
+   "the Library of Alexandria",
+   "the Great Wall of China",
+   "ancient Egypt"
+  ],
+  "places": [
+   "Venice",
+   "Hawaii",
+   "Machu Picchu",
+   "the Mediterranean Sea"
+  ],
+  "hobbies": [
+   "board games",
+   "juggling",
+   "hiking",
+   "fishing"
+  ],
+  "animals": [
+   "tigers",
+   "dolphins",
+   "dogs",
+   "wolves"
+  ]
+ },
+ "closure_topics": [
+  "wildflowers",
+  "sand dunes",
+  "magnetism",
+  "genetics",
+  "jazz",
+  "calligraphy",
+  "ice hockey",
+  "surfing",
+  "sushi",
+  "curry",
+  "programming languages",
+  "satellites",
+  "the Age of Exploration",
+  "the Library of Alexandria",
+  "Machu Picchu",
+  "Venice",
+  "hiking",
+  "fishing",
+  "dolphins",
+  "tigers"
+ ],
+ "redraws": [],
+ "train_langs": [
+  "Chinese",
+  "French",
+  "Spanish",
+  "German",
+  "Italian",
+  "Russian",
+  "Japanese",
+  "Korean",
+  "Vietnamese",
+  "Arabic",
+  "Indonesian",
+  "Turkish",
+  "Polish",
+  "Swedish",
+  "Czech",
+  "Romanian",
+  "Greek",
+  "Hindi",
+  "Malay",
+  "Danish",
+  "Finnish",
+  "Persian",
+  "Bengali",
+  "Tagalog"
+ ],
+ "heldout_max_cos_to_train": {
+  "sand dunes": 0.6988736987113953,
+  "geysers": 0.6634780764579773,
+  "wildflowers": 0.6397625803947449,
+  "autumn leaves": 0.6210514903068542,
+  "genetics": 0.6907233595848083,
+  "fossils": 0.6569508910179138,
+  "geology": 0.6745330691337585,
+  "magnetism": 0.6380190849304199,
+  "pottery": 0.6486567258834839,
+  "jazz": 0.6128419637680054,
+  "calligraphy": 0.6487555503845215,
+  "photography": 0.7641850709915161,
+  "skiing": 0.6419345140457153,
+  "gymnastics": 0.6859731078147888,
+  "surfing": 0.7122923135757446,
+  "ice hockey": 0.62209153175354,
+  "sushi": 0.6432084441184998,
+  "pastries": 0.6604173183441162,
+  "spices": 0.6627870798110962,
+  "curry": 0.6317691802978516,
+  "satellites": 0.6423778533935547,
+  "wind turbines": 0.6561944484710693,
+  "programming languages": 0.6233737468719482,
+  "smartwatches": 0.7371230125427246,
+  "the Age of Exploration": 0.7076207995414734,
+  "the Library of Alexandria": 0.5660398006439209,
+  "the Great Wall of China": 0.6249525547027588,
+  "ancient Egypt": 0.7482587099075317,
+  "Venice": 0.613713800907135,
+  "Hawaii": 0.5627379417419434,
+  "Machu Picchu": 0.5899207592010498,
+  "the Mediterranean Sea": 0.6485181450843811,
+  "board games": 0.7363311052322388,
+  "juggling": 0.6492797136306763,
+  "hiking": 0.7050042748451233,
+  "fishing": 0.6212043762207031,
+  "tigers": 0.7365753650665283,
+  "dolphins": 0.7627434730529785,
+  "dogs": 0.6857919692993164,
+  "wolves": 0.6917998790740967
+ },
+ "split_check": {
+  "m4|screen": 0,
+  "m4|pcheck": 0,
+  "m4|closure": 0,
+  "screen|pcheck": 0,
+  "screen|closure": 0,
+  "pcheck|closure": 0
+ },
+ "splits_disjoint": true
+}
