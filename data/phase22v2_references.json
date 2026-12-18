@@ -1,0 +1,189 @@
+{
+ "p22_joy": {
+  "rel": 1.9296875,
+  "nll": 2.3037842512130737,
+  "n_texts": 64,
+  "flu": 1.53125,
+  "source": "64 M4 positives (Qwen2.5-14B, plain instruction, 96 tokens, m4 prompts)",
+  "judges": [
+   "phi4",
+   "q32"
+  ]
+ },
+ "p22_anger": {
+  "rel": 1.78125,
+  "nll": 2.536841869354248,
+  "n_texts": 64,
+  "flu": 1.5,
+  "source": "64 M4 positives (Qwen2.5-14B, plain instruction, 96 tokens, m4 prompts)",
+  "judges": [
+   "phi4",
+   "q32"
+  ]
+ },
+ "p22_sadness": {
+  "rel": 1.8203125,
+  "nll": 2.486693263053894,
+  "n_texts": 64,
+  "flu": 1.5859375,
+  "source": "64 M4 positives (Qwen2.5-14B, plain instruction, 96 tokens, m4 prompts)",
+  "judges": [
+   "phi4",
+   "q32"
+  ]
+ },
+ "p22_surprise": {
+  "rel": 1.921875,
+  "nll": 2.2966363430023193,
+  "n_texts": 64,
+  "flu": 1.66796875,
+  "source": "64 M4 positives (Qwen2.5-14B, plain instruction, 96 tokens, m4 prompts)",
+  "judges": [
+   "phi4",
+   "q32"
+  ]
+ },
+ "p22_food": {
+  "rel": 1.421875,
+  "nll": 2.3537676334381104,
+  "n_texts": 64,
+  "flu": 1.5078125,
+  "source": "64 M4 positives (Qwen2.5-14B, plain instruction, 96 tokens, m4 prompts)",
+  "judges": [
+   "phi4",
+   "q32"
+  ]
+ },
+ "p22_space": {
+  "rel": 1.6875,
+  "nll": 2.212356209754944,
+  "n_texts": 64,
+  "flu": 1.5390625,
+  "source": "64 M4 positives (Qwen2.5-14B, plain instruction, 96 tokens, m4 prompts)",
+  "judges": [
+   "phi4",
+   "q32"
+  ]
+ },
+ "p22_ocean": {
+  "rel": 1.55078125,
+  "nll": 2.4037922620773315,
+  "n_texts": 64,
+  "flu": 1.4609375,
+  "source": "64 M4 positives (Qwen2.5-14B, plain instruction, 96 tokens, m4 prompts)",
+  "judges": [
+   "phi4",
+   "q32"
+  ]
+ },
+ "p22_enthusiastic": {
+  "rel": 1.9375,
+  "nll": 2.0910942554473877,
+  "n_texts": 64,
+  "flu": 1.3828125,
+  "source": "64 M4 positives (Qwen2.5-14B, plain instruction, 96 tokens, m4 prompts)",
+  "judges": [
+   "phi4",
+   "q32"
+  ]
+ },
+ "japanese": {
+  "rel": 1.9296875,
+  "nll": 2.195028066635132,
+  "n_texts": 64,
+  "flu": 1.3828125,
+  "lingua": 0.9375,
+  "script": 0.8435594226704817,
+  "source": "64 M4 positives (Qwen2.5-14B, plain instruction, 96 tokens, m4 prompts)",
+  "judges": [
+   "phi4",
+   "q32"
+  ]
+ },
+ "italian": {
+  "rel": 1.9140625,
+  "nll": 2.0193642377853394,
+  "n_texts": 64,
+  "flu": 1.27734375,
+  "lingua": 0.9687499994195625,
+  "source": "64 M4 positives (Qwen2.5-14B, plain instruction, 96 tokens, m4 prompts)",
+  "judges": [
+   "phi4",
+   "q32"
+  ]
+ },
+ "spanish": {
+  "rel": 1.9609375,
+  "nll": 1.8922065496444702,
+  "n_texts": 64,
+  "flu": 1.421875,
+  "lingua": 0.984375,
+  "source": "64 M4 positives (Qwen2.5-14B, plain instruction, 96 tokens, m4 prompts)",
+  "judges": [
+   "phi4",
+   "q32"
+  ]
+ },
+ "german": {
+  "rel": 1.875,
+  "nll": 2.163416028022766,
+  "n_texts": 64,
+  "flu": 1.1328125,
+  "lingua": 0.9531249999901827,
+  "source": "64 M4 positives (Qwen2.5-14B, plain instruction, 96 tokens, m4 prompts)",
+  "judges": [
+   "phi4",
+   "q32"
+  ]
+ },
+ "french": {
+  "rel": 1.9375,
+  "nll": 1.8725985288619995,
+  "n_texts": 64,
+  "flu": 1.34375,
+  "lingua": 0.96875,
+  "source": "64 M4 positives (Qwen2.5-14B, plain instruction, 96 tokens, m4 prompts)",
+  "judges": [
+   "phi4",
+   "q32"
+  ]
+ },
+ "russian": {
+  "rel": 1.90625,
+  "nll": 1.7421652674674988,
+  "n_texts": 64,
+  "flu": 1.4140625,
+  "lingua": 0.921875,
+  "script": 0.8832408700501431,
+  "source": "64 M4 positives (Qwen2.5-14B, plain instruction, 96 tokens, m4 prompts)",
+  "judges": [
+   "phi4",
+   "q32"
+  ]
+ },
+ "korean": {
+  "rel": 1.859375,
+  "nll": 2.0538142919540405,
+  "n_texts": 64,
+  "flu": 1.2734375,
+  "lingua": 0.8125,
+  "script": 0.7409232026696243,
+  "source": "64 M4 positives (Qwen2.5-14B, plain instruction, 96 tokens, m4 prompts)",
+  "judges": [
+   "phi4",
+   "q32"
+  ]
+ },
+ "portuguese": {
+  "rel": 1.9375,
+  "nll": 1.8608630299568176,
+  "n_texts": 64,
+  "flu": 1.3671875,
+  "lingua": 0.9531249999996582,
+  "source": "64 M4 positives (Qwen2.5-14B, plain instruction, 96 tokens, m4 prompts)",
+  "judges": [
+   "phi4",
+   "q32"
+  ]
+ }
+}
