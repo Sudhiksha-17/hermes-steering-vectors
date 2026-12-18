@@ -15,6 +15,26 @@ Each Phase 22 v2 M4 language vector (gate A) is steered at the v2 norm (0.6 × r
 | korean | 0.03 | 0.84 | 92.0 | 45.37 | 46.6 | 18.6 | 30.4 | +11.8 ± 1.5 | 24.7 / 29.5 |
 | portuguese | 0.09 | 0.94 | 90.7 | 45.37 | 45.4 | 40.7 | 50.9 | +10.2 ± 1.0 | 53.7 / 53.7 |
 
+**What F is (note added 2026-12-18, answering a question from the user; no number changed).**
+- **The units differ.** F is in **nats per sequence**, like B. Closure is a **percentage**. So "rung 2 closure 44.1"
+  and "F 45.4" are different quantities and cannot be compared.
+- **How F is computed** (`eval_T.heldout_floor`):
+  - for each of 8 random Gaussian directions (`randn(2048)`, seeds `FLOOR_SEED_BASE + k`), rescaled to the steering
+    norm 35.59;
+  - steer the 3B at L12 with that direction, sample rollouts on heldout[0:200] (SEED_P, 128 tokens);
+  - score KL(p_random ‖ unsteered model with the neutral system prompt);
+  - F is the mean over the 8 directions. It depends only on the norm, so all 8 languages share it.
+- **What it stands for.** A matched-norm perturbation's generic distortion is taken as KL that no system prompt can
+  remove. Closure = 100·(B − KL)/(B − F) is then the share of the reachable gap (B down to F) that a prompt closes.
+- **In nats, rung 2 is well above F in every language.** Rung 2's KL is B − closure × gap: Japanese 63.2,
+  Italian 74.0, Spanish 69.3, German 75.2, French 52.0, Russian 66.7, Korean 83.3, Portuguese 72.3 (the stored
+  `rung2.fwd`), against
+  F = 45.4.
+- **So no prompt goes below the random floor:** every closure here is under 100. Rung 2 is not doing worse than a
+  random direction.
+- **A caveat.** F is a heuristic floor, not a proven bound. A prompt could in principle go below it (closure above
+  100). None does here.
+
 **Means over 8 languages:** M4 rung 2 44.1, M4 search 53.9; 21b DiffMean rung 2 39.4, search 42.4.
 
 ## Search prompts
