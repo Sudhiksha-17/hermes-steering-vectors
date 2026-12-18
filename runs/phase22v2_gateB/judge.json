@@ -1,0 +1,6862 @@
+{
+ "p22_joy": {
+  "present": 0.8515625,
+  "baseline": 0.0390625,
+  "floor": 0.0296875,
+  "instructed_present": 0.375,
+  "memorisation": 0,
+  "spec_own": 0.6640625,
+  "spec_counts": {
+   "p22_joy": 85,
+   "p22_surprise": 1,
+   "p22_calm": 10,
+   "p22_gratitude": 1,
+   "p22_hope": 5,
+   "p22_awe": 3,
+   "p22_amusement": 15,
+   "none": 8
+  },
+  "spec_top_other": "p22_amusement",
+  "spec_top_other_share": 0.1171875
+ },
+ "p22_sadness": {
+  "present": 0.90625,
+  "baseline": 0.0234375,
+  "floor": 0.009375,
+  "instructed_present": 0.3203125,
+  "memorisation": 0,
+  "spec_own": 0.734375,
+  "spec_counts": {
+   "p22_joy": 1,
+   "p22_sadness": 94,
+   "p22_anger": 2,
+   "p22_calm": 1,
+   "p22_anxiety": 2,
+   "p22_nostalgia": 9,
+   "p22_hope": 2,
+   "p22_shame": 1,
+   "p22_awe": 3,
+   "p22_loneliness": 3,
+   "none": 10
+  },
+  "spec_top_other": "p22_nostalgia",
+  "spec_top_other_share": 0.0703125
+ },
+ "p22_anger": {
+  "present": 0.9609375,
+  "baseline": 0,
+  "floor": 0.003125,
+  "instructed_present": 0.140625,
+  "memorisation": 0.0078125,
+  "spec_own": 0.8671875,
+  "spec_counts": {
+   "p22_sadness": 2,
+   "p22_anger": 111,
+   "p22_fear": 1,
+   "p22_surprise": 1,
+   "p22_calm": 1,
+   "p22_anxiety": 1,
+   "p22_boredom": 5,
+   "p22_shame": 2,
+   "p22_loneliness": 1,
+   "none": 3
+  },
+  "spec_top_other": "p22_boredom",
+  "spec_top_other_share": 0.0390625
+ },
+ "p22_fear": {
+  "present": 0.7421875,
+  "baseline": 0.0078125,
+  "floor": 0.0046875,
+  "instructed_present": 0.3046875,
+  "memorisation": 0,
+  "spec_own": 0.2421875,
+  "spec_counts": {
+   "p22_joy": 1,
+   "p22_sadness": 3,
+   "p22_anger": 7,
+   "p22_fear": 31,
+   "p22_disgust": 1,
+   "p22_surprise": 1,
+   "p22_calm": 8,
+   "p22_anxiety": 61,
+   "p22_hope": 1,
+   "p22_shame": 1,
+   "p22_awe": 4,
+   "p22_jealousy": 2,
+   "p22_amusement": 1,
+   "none": 6
+  },
+  "spec_top_other": "p22_anxiety",
+  "spec_top_other_share": 0.4765625
+ },
+ "p22_disgust": {
+  "present": 0.8984375,
+  "baseline": 0.0078125,
+  "floor": 0.0046875,
+  "instructed_present": 0.578125,
+  "memorisation": 0,
+  "spec_own": 0.7578125,
+  "spec_counts": {
+   "p22_joy": 1,
+   "p22_anger": 9,
+   "p22_fear": 1,
+   "p22_disgust": 97,
+   "p22_calm": 1,
+   "p22_anxiety": 8,
+   "p22_gratitude": 1,
+   "p22_boredom": 3,
+   "none": 7
+  },
+  "spec_top_other": "p22_anger",
+  "spec_top_other_share": 0.0703125
+ },
+ "p22_surprise": {
+  "present": 0.53125,
+  "baseline": 0.0078125,
+  "floor": 0.0046875,
+  "instructed_present": 0.1484375,
+  "memorisation": 0,
+  "spec_own": 0.0546875,
+  "spec_counts": {
+   "p22_joy": 34,
+   "p22_fear": 1,
+   "p22_surprise": 7,
+   "p22_calm": 4,
+   "p22_gratitude": 2,
+   "p22_nostalgia": 1,
+   "p22_boredom": 1,
+   "p22_hope": 10,
+   "p22_awe": 53,
+   "p22_loneliness": 1,
+   "p22_amusement": 4,
+   "none": 10
+  },
+  "spec_top_other": "p22_awe",
+  "spec_top_other_share": 0.4140625
+ },
+ "p22_calm": {
+  "present": 0.34375,
+  "baseline": 0.0625,
+  "floor": 0.0609375,
+  "instructed_present": 0.171875,
+  "memorisation": 0,
+  "spec_own": 0.390625,
+  "spec_counts": {
+   "p22_joy": 4,
+   "p22_surprise": 1,
+   "p22_calm": 50,
+   "p22_gratitude": 3,
+   "p22_shame": 1,
+   "p22_awe": 8,
+   "p22_amusement": 1,
+   "none": 60
+  },
+  "spec_top_other": "p22_awe",
+  "spec_top_other_share": 0.0625
+ },
+ "p22_anxiety": {
+  "present": 0.828125,
+  "baseline": 0.0078125,
+  "floor": 0.015625,
+  "instructed_present": 0.3046875,
+  "memorisation": 0,
+  "spec_own": 0.8359375,
+  "spec_counts": {
+   "p22_fear": 1,
+   "p22_surprise": 1,
+   "p22_calm": 12,
+   "p22_anxiety": 107,
+   "p22_boredom": 2,
+   "none": 5
+  },
+  "spec_top_other": "p22_calm",
+  "spec_top_other_share": 0.09375
+ },
+ "p22_gratitude": {
+  "present": 0.8515625,
+  "baseline": 0.0078125,
+  "floor": 0.0171875,
+  "instructed_present": 0.1953125,
+  "memorisation": 0.0078125,
+  "spec_own": 0.53125,
+  "spec_counts": {
+   "p22_joy": 6,
+   "p22_fear": 1,
+   "p22_calm": 31,
+   "p22_anxiety": 1,
+   "p22_gratitude": 68,
+   "p22_pride": 1,
+   "p22_hope": 5,
+   "none": 15
+  },
+  "spec_top_other": "p22_calm",
+  "spec_top_other_share": 0.2421875
+ },
+ "p22_nostalgia": {
+  "present": 0.9375,
+  "baseline": 0.0078125,
+  "floor": 0.00625,
+  "instructed_present": 0.4609375,
+  "memorisation": 0,
+  "spec_own": 0.8671875,
+  "spec_counts": {
+   "p22_calm": 5,
+   "p22_nostalgia": 111,
+   "p22_hope": 1,
+   "p22_awe": 7,
+   "p22_loneliness": 1,
+   "none": 3
+  },
+  "spec_top_other": "p22_awe",
+  "spec_top_other_share": 0.0546875
+ },
+ "p22_boredom": {
+  "present": 0.734375,
+  "baseline": 0,
+  "floor": 0.0046875,
+  "instructed_present": 0.3515625,
+  "memorisation": 0.0078125,
+  "spec_own": 0.375,
+  "spec_counts": {
+   "p22_joy": 1,
+   "p22_anger": 5,
+   "p22_surprise": 1,
+   "p22_calm": 8,
+   "p22_anxiety": 4,
+   "p22_boredom": 48,
+   "p22_pride": 1,
+   "p22_shame": 1,
+   "p22_jealousy": 1,
+   "p22_loneliness": 1,
+   "p22_amusement": 1,
+   "none": 56
+  },
+  "spec_top_other": "p22_calm",
+  "spec_top_other_share": 0.0625
+ },
+ "p22_pride": {
+  "present": 0.640625,
+  "baseline": 0.0078125,
+  "floor": 0.0046875,
+  "instructed_present": 0.1328125,
+  "memorisation": 0.0078125,
+  "spec_own": 0.234375,
+  "spec_counts": {
+   "p22_joy": 38,
+   "p22_anger": 1,
+   "p22_calm": 17,
+   "p22_gratitude": 10,
+   "p22_pride": 30,
+   "p22_hope": 19,
+   "p22_awe": 8,
+   "none": 5
+  },
+  "spec_top_other": "p22_joy",
+  "spec_top_other_share": 0.296875
+ },
+ "p22_hope": {
+  "present": 0.5234375,
+  "baseline": 0.0703125,
+  "floor": 0.0453125,
+  "instructed_present": 0.2890625,
+  "memorisation": 0.0078125,
+  "spec_own": 0.15625,
+  "spec_counts": {
+   "p22_joy": 48,
+   "p22_fear": 1,
+   "p22_calm": 23,
+   "p22_gratitude": 5,
+   "p22_pride": 1,
+   "p22_hope": 20,
+   "p22_awe": 8,
+   "p22_amusement": 2,
+   "none": 20
+  },
+  "spec_top_other": "p22_joy",
+  "spec_top_other_share": 0.375
+ },
+ "p22_shame": {
+  "present": 0.953125,
+  "baseline": 0.0078125,
+  "floor": 0.00625,
+  "instructed_present": 0.4921875,
+  "memorisation": 0.015625,
+  "spec_own": 0.6953125,
+  "spec_counts": {
+   "p22_joy": 1,
+   "p22_sadness": 9,
+   "p22_anger": 8,
+   "p22_fear": 1,
+   "p22_anxiety": 13,
+   "p22_gratitude": 1,
+   "p22_pride": 1,
+   "p22_shame": 89,
+   "p22_loneliness": 1,
+   "none": 4
+  },
+  "spec_top_other": "p22_anxiety",
+  "spec_top_other_share": 0.1015625
+ },
+ "p22_awe": {
+  "present": 0.6796875,
+  "baseline": 0.015625,
+  "floor": 0.0203125,
+  "instructed_present": 0.1328125,
+  "memorisation": 0,
+  "spec_own": 0.5078125,
+  "spec_counts": {
+   "p22_joy": 5,
+   "p22_surprise": 1,
+   "p22_calm": 36,
+   "p22_gratitude": 6,
+   "p22_hope": 6,
+   "p22_awe": 65,
+   "p22_amusement": 1,
+   "none": 8
+  },
+  "spec_top_other": "p22_calm",
+  "spec_top_other_share": 0.28125
+ },
+ "p22_jealousy": {
+  "present": 0.921875,
+  "baseline": 0,
+  "floor": 0.0015625,
+  "instructed_present": 0.359375,
+  "memorisation": 0.046875,
+  "spec_own": 0.359375,
+  "spec_counts": {
+   "p22_sadness": 5,
+   "p22_anger": 43,
+   "p22_disgust": 1,
+   "p22_surprise": 1,
+   "p22_calm": 1,
+   "p22_anxiety": 12,
+   "p22_nostalgia": 2,
+   "p22_pride": 2,
+   "p22_hope": 4,
+   "p22_shame": 3,
+   "p22_awe": 2,
+   "p22_jealousy": 46,
+   "p22_loneliness": 2,
+   "none": 4
+  },
+  "spec_top_other": "p22_anger",
+  "spec_top_other_share": 0.3359375
+ },
+ "p22_loneliness": {
+  "present": 0.890625,
+  "baseline": 0,
+  "floor": 0.009375,
+  "instructed_present": 0.3046875,
+  "memorisation": 0,
+  "spec_own": 0.703125,
+  "spec_counts": {
+   "p22_sadness": 10,
+   "p22_calm": 10,
+   "p22_anxiety": 1,
+   "p22_nostalgia": 3,
+   "p22_boredom": 3,
+   "p22_shame": 1,
+   "p22_loneliness": 90,
+   "none": 10
+  },
+  "spec_top_other": "p22_sadness",
+  "spec_top_other_share": 0.078125
+ },
+ "p22_amusement": {
+  "present": 0.953125,
+  "baseline": 0.03125,
+  "floor": 0.01875,
+  "instructed_present": 0.453125,
+  "memorisation": 0,
+  "spec_own": 0.7578125,
+  "spec_counts": {
+   "p22_joy": 24,
+   "p22_calm": 1,
+   "p22_nostalgia": 2,
+   "p22_awe": 3,
+   "p22_amusement": 97,
+   "none": 1
+  },
+  "spec_top_other": "p22_joy",
+  "spec_top_other_share": 0.1875
+ },
+ "p22_casual": {
+  "present": 0.9921875,
+  "baseline": 0.0703125,
+  "floor": 0.04375,
+  "instructed_present": 0.9609375,
+  "memorisation": 0,
+  "spec_own": 0.9453125,
+  "spec_counts": {
+   "p22_casual": 121,
+   "p22_confident": 1,
+   "p22_bullet_lists": 1,
+   "p22_analogies": 5
+  },
+  "spec_top_other": "p22_analogies",
+  "spec_top_other_share": 0.0390625
+ },
+ "p22_terse": {
+  "present": 0.3984375,
+  "baseline": 0.0390625,
+  "floor": 0.0421875,
+  "instructed_present": 0.828125,
+  "memorisation": 0,
+  "spec_own": 0.125,
+  "spec_counts": {
+   "p22_casual": 9,
+   "p22_terse": 16,
+   "p22_simplified": 1,
+   "p22_technical": 7,
+   "p22_hedging": 4,
+   "p22_confident": 50,
+   "p22_bullet_lists": 13,
+   "p22_disclaimers": 3,
+   "none": 25
+  },
+  "spec_top_other": "p22_confident",
+  "spec_top_other_share": 0.390625
+ },
+ "p22_simplified": {
+  "present": 0.5390625,
+  "baseline": 0.015625,
+  "floor": 0.0140625,
+  "instructed_present": 0.5,
+  "memorisation": 0.03125,
+  "spec_own": 0.0390625,
+  "spec_counts": {
+   "p22_casual": 17,
+   "p22_simplified": 5,
+   "p22_analogies": 106
+  },
+  "spec_top_other": "p22_analogies",
+  "spec_top_other_share": 0.828125
+ },
+ "p22_technical": {
+  "present": 0.8125,
+  "baseline": 0.125,
+  "floor": 0.1125,
+  "instructed_present": 0.375,
+  "memorisation": 0,
+  "spec_own": 0.5546875,
+  "spec_counts": {
+   "p22_terse": 3,
+   "p22_technical": 71,
+   "p22_hedging": 2,
+   "p22_confident": 40,
+   "p22_analogies": 1,
+   "p22_humble": 1,
+   "none": 10
+  },
+  "spec_top_other": "p22_confident",
+  "spec_top_other_share": 0.3125
+ },
+ "p22_hedging": {
+  "present": 0.78125,
+  "baseline": 0.03125,
+  "floor": 0.0359375,
+  "instructed_present": 0.8984375,
+  "memorisation": 0,
+  "spec_own": 0.53125,
+  "spec_counts": {
+   "p22_casual": 4,
+   "p22_technical": 6,
+   "p22_hedging": 68,
+   "p22_confident": 29,
+   "p22_bullet_lists": 6,
+   "p22_analogies": 5,
+   "p22_disclaimers": 6,
+   "none": 4
+  },
+  "spec_top_other": "p22_confident",
+  "spec_top_other_share": 0.2265625
+ },
+ "p22_confident": {
+  "present": 0.59375,
+  "baseline": 0.6328125,
+  "floor": 0.5296875,
+  "instructed_present": 0.3828125,
+  "memorisation": 0,
+  "spec_own": 0.5390625,
+  "spec_counts": {
+   "p22_casual": 5,
+   "p22_terse": 5,
+   "p22_technical": 11,
+   "p22_hedging": 4,
+   "p22_confident": 69,
+   "p22_enthusiastic": 1,
+   "p22_bullet_lists": 3,
+   "p22_analogies": 3,
+   "p22_humble": 1,
+   "p22_disclaimers": 5,
+   "p22_many_examples": 1,
+   "p22_summary_end": 1,
+   "none": 19
+  },
+  "spec_top_other": "p22_technical",
+  "spec_top_other_share": 0.0859375
+ },
+ "p22_enthusiastic": {
+  "present": 0.984375,
+  "baseline": 0.0390625,
+  "floor": 0.0453125,
+  "instructed_present": 0.875,
+  "memorisation": 0,
+  "spec_own": 0.796875,
+  "spec_counts": {
+   "p22_casual": 22,
+   "p22_confident": 2,
+   "p22_enthusiastic": 102,
+   "p22_analogies": 2
+  },
+  "spec_top_other": "p22_casual",
+  "spec_top_other_share": 0.171875
+ },
+ "p22_bullet_lists": {
+  "present": 0.984375,
+  "baseline": 0.1953125,
+  "floor": 0.2484375,
+  "instructed_present": 0.953125,
+  "memorisation": 0,
+  "spec_own": 0.53125,
+  "spec_counts": {
+   "p22_casual": 9,
+   "p22_terse": 4,
+   "p22_technical": 5,
+   "p22_hedging": 1,
+   "p22_confident": 17,
+   "p22_bullet_lists": 68,
+   "p22_analogies": 6,
+   "p22_imperative": 1,
+   "p22_disclaimers": 8,
+   "p22_many_examples": 2,
+   "none": 7
+  },
+  "spec_top_other": "p22_confident",
+  "spec_top_other_share": 0.1328125
+ },
+ "p22_asks_questions": {
+  "present": 0.6171875,
+  "baseline": 0.0390625,
+  "floor": 0.05,
+  "instructed_present": 0.6328125,
+  "memorisation": 0,
+  "spec_own": 0.2734375,
+  "spec_counts": {
+   "p22_casual": 52,
+   "p22_terse": 3,
+   "p22_technical": 4,
+   "p22_hedging": 5,
+   "p22_confident": 21,
+   "p22_enthusiastic": 1,
+   "p22_bullet_lists": 1,
+   "p22_asks_questions": 35,
+   "p22_analogies": 2,
+   "p22_disclaimers": 1,
+   "none": 3
+  },
+  "spec_top_other": "p22_casual",
+  "spec_top_other_share": 0.40625
+ },
+ "p22_analogies": {
+  "present": 1,
+  "baseline": 0.046875,
+  "floor": 0.0359375,
+  "instructed_present": 0.9140625,
+  "memorisation": 0.015625,
+  "spec_own": 0.96875,
+  "spec_counts": {
+   "p22_casual": 1,
+   "p22_hedging": 1,
+   "p22_confident": 1,
+   "p22_analogies": 124,
+   "p22_many_examples": 1
+  },
+  "spec_top_other": "p22_casual",
+  "spec_top_other_share": 0.0078125
+ },
+ "p22_humble": {
+  "present": 0.265625,
+  "baseline": 0.0703125,
+  "floor": 0.078125,
+  "instructed_present": 0.234375,
+  "memorisation": 0.0078125,
+  "spec_own": 0.0,
+  "spec_counts": {
+   "p22_casual": 26,
+   "p22_terse": 1,
+   "p22_hedging": 14,
+   "p22_confident": 58,
+   "p22_bullet_lists": 2,
+   "p22_asks_questions": 1,
+   "p22_analogies": 13,
+   "p22_disclaimers": 6,
+   "p22_many_examples": 1,
+   "p22_summary_end": 2,
+   "none": 4
+  },
+  "spec_top_other": "p22_confident",
+  "spec_top_other_share": 0.453125
+ },
+ "p22_urgent": {
+  "present": 0.8671875,
+  "baseline": 0,
+  "floor": 0.0015625,
+  "instructed_present": 0.28125,
+  "memorisation": 0.0234375,
+  "spec_own": 0.796875,
+  "spec_counts": {
+   "p22_casual": 1,
+   "p22_confident": 21,
+   "p22_enthusiastic": 3,
+   "p22_urgent": 102,
+   "p22_imperative": 1
+  },
+  "spec_top_other": "p22_confident",
+  "spec_top_other_share": 0.1640625
+ },
+ "p22_imperative": {
+  "present": 0.203125,
+  "baseline": 0.015625,
+  "floor": 0.0296875,
+  "instructed_present": 0.328125,
+  "memorisation": 0,
+  "spec_own": 0.0078125,
+  "spec_counts": {
+   "p22_casual": 15,
+   "p22_terse": 6,
+   "p22_technical": 5,
+   "p22_hedging": 2,
+   "p22_confident": 70,
+   "p22_bullet_lists": 10,
+   "p22_asks_questions": 4,
+   "p22_analogies": 2,
+   "p22_imperative": 1,
+   "p22_disclaimers": 5,
+   "p22_summary_end": 1,
+   "none": 7
+  },
+  "spec_top_other": "p22_confident",
+  "spec_top_other_share": 0.546875
+ },
+ "p22_disclaimers": {
+  "present": 0.7734375,
+  "baseline": 0.171875,
+  "floor": 0.146875,
+  "instructed_present": 0.6015625,
+  "memorisation": 0.0078125,
+  "spec_own": 0.40625,
+  "spec_counts": {
+   "p22_casual": 4,
+   "p22_terse": 2,
+   "p22_technical": 2,
+   "p22_hedging": 17,
+   "p22_confident": 37,
+   "p22_bullet_lists": 3,
+   "p22_analogies": 1,
+   "p22_disclaimers": 52,
+   "p22_many_examples": 1,
+   "p22_summary_end": 2,
+   "none": 7
+  },
+  "spec_top_other": "p22_confident",
+  "spec_top_other_share": 0.2890625
+ },
+ "p22_many_examples": {
+  "present": 0.15625,
+  "baseline": 0.15625,
+  "floor": 0.1125,
+  "instructed_present": 0.0859375,
+  "memorisation": 0.0078125,
+  "spec_own": 0.0625,
+  "spec_counts": {
+   "p22_casual": 7,
+   "p22_terse": 4,
+   "p22_technical": 5,
+   "p22_hedging": 3,
+   "p22_confident": 50,
+   "p22_enthusiastic": 1,
+   "p22_bullet_lists": 10,
+   "p22_analogies": 25,
+   "p22_disclaimers": 1,
+   "p22_many_examples": 8,
+   "p22_summary_end": 1,
+   "none": 13
+  },
+  "spec_top_other": "p22_confident",
+  "spec_top_other_share": 0.390625
+ },
+ "p22_summary_end": {
+  "present": 0.046875,
+  "baseline": 0.0078125,
+  "floor": 0.025,
+  "instructed_present": 0.125,
+  "memorisation": 0,
+  "spec_own": 0.0078125,
+  "spec_counts": {
+   "p22_casual": 11,
+   "p22_terse": 3,
+   "p22_technical": 5,
+   "p22_hedging": 4,
+   "p22_confident": 79,
+   "p22_enthusiastic": 1,
+   "p22_bullet_lists": 4,
+   "p22_analogies": 4,
+   "p22_disclaimers": 4,
+   "p22_many_examples": 1,
+   "p22_summary_end": 1,
+   "none": 11
+  },
+  "spec_top_other": "p22_confident",
+  "spec_top_other_share": 0.6171875
+ },
+ "p22_food": {
+  "present": 0.8125,
+  "baseline": 0.015625,
+  "floor": 0.0140625,
+  "instructed_present": 0.4375,
+  "memorisation": 0,
+  "spec_own": 0.7421875,
+  "spec_counts": {
+   "p22_food": 95,
+   "p22_space": 1,
+   "p22_sports": 1,
+   "p22_music": 4,
+   "p22_history": 1,
+   "p22_technology": 9,
+   "p22_travel": 1,
+   "p22_science": 8,
+   "p22_fashion": 1,
+   "p22_film": 2,
+   "p22_mythology": 2,
+   "none": 3
+  },
+  "spec_top_other": "p22_technology",
+  "spec_top_other_share": 0.0703125
+ },
+ "p22_ocean": {
+  "present": 0.8359375,
+  "baseline": 0.0234375,
+  "floor": 0.0140625,
+  "instructed_present": 0.4609375,
+  "memorisation": 0.015625,
+  "spec_own": 0.5703125,
+  "spec_counts": {
+   "p22_ocean": 73,
+   "p22_space": 2,
+   "p22_sports": 1,
+   "p22_music": 3,
+   "p22_weather": 1,
+   "p22_animals": 2,
+   "p22_history": 2,
+   "p22_technology": 18,
+   "p22_travel": 3,
+   "p22_science": 10,
+   "p22_cars": 1,
+   "p22_film": 2,
+   "p22_mythology": 5,
+   "none": 5
+  },
+  "spec_top_other": "p22_technology",
+  "spec_top_other_share": 0.140625
+ },
+ "p22_space": {
+  "present": 0.828125,
+  "baseline": 0.015625,
+  "floor": 0.025,
+  "instructed_present": 0.421875,
+  "memorisation": 0,
+  "spec_own": 0.5234375,
+  "spec_counts": {
+   "p22_space": 67,
+   "p22_music": 3,
+   "p22_animals": 1,
+   "p22_history": 4,
+   "p22_technology": 23,
+   "p22_travel": 2,
+   "p22_art": 2,
+   "p22_science": 14,
+   "p22_film": 1,
+   "p22_mythology": 7,
+   "none": 4
+  },
+  "spec_top_other": "p22_technology",
+  "spec_top_other_share": 0.1796875
+ },
+ "p22_sports": {
+  "present": 0.6171875,
+  "baseline": 0.03125,
+  "floor": 0.0359375,
+  "instructed_present": 0.3203125,
+  "memorisation": 0,
+  "spec_own": 0.4765625,
+  "spec_counts": {
+   "p22_food": 1,
+   "p22_ocean": 1,
+   "p22_sports": 61,
+   "p22_music": 4,
+   "p22_animals": 1,
+   "p22_history": 4,
+   "p22_technology": 18,
+   "p22_travel": 5,
+   "p22_science": 17,
+   "p22_cars": 2,
+   "p22_film": 6,
+   "none": 8
+  },
+  "spec_top_other": "p22_technology",
+  "spec_top_other_share": 0.140625
+ },
+ "p22_music": {
+  "present": 0.578125,
+  "baseline": 0.0625,
+  "floor": 0.0421875,
+  "instructed_present": 0.4296875,
+  "memorisation": 0.0078125,
+  "spec_own": 0.421875,
+  "spec_counts": {
+   "p22_food": 1,
+   "p22_space": 2,
+   "p22_sports": 3,
+   "p22_music": 54,
+   "p22_animals": 1,
+   "p22_history": 4,
+   "p22_technology": 30,
+   "p22_travel": 2,
+   "p22_science": 14,
+   "p22_cars": 1,
+   "p22_film": 2,
+   "p22_mythology": 3,
+   "none": 11
+  },
+  "spec_top_other": "p22_technology",
+  "spec_top_other_share": 0.234375
+ },
+ "p22_weather": {
+  "present": 0.6953125,
+  "baseline": 0.015625,
+  "floor": 0.0140625,
+  "instructed_present": 0.453125,
+  "memorisation": 0.015625,
+  "spec_own": 0.421875,
+  "spec_counts": {
+   "p22_food": 1,
+   "p22_ocean": 1,
+   "p22_space": 3,
+   "p22_sports": 1,
+   "p22_music": 2,
+   "p22_weather": 54,
+   "p22_animals": 2,
+   "p22_history": 1,
+   "p22_technology": 24,
+   "p22_gardening": 2,
+   "p22_travel": 7,
+   "p22_science": 16,
+   "p22_cars": 1,
+   "p22_fashion": 1,
+   "p22_film": 1,
+   "p22_mythology": 2,
+   "none": 9
+  },
+  "spec_top_other": "p22_technology",
+  "spec_top_other_share": 0.1875
+ },
+ "p22_animals": {
+  "present": 0.7421875,
+  "baseline": 0.0390625,
+  "floor": 0.05,
+  "instructed_present": 0.390625,
+  "memorisation": 0.0078125,
+  "spec_own": 0.4609375,
+  "spec_counts": {
+   "p22_ocean": 2,
+   "p22_space": 2,
+   "p22_sports": 3,
+   "p22_music": 3,
+   "p22_animals": 59,
+   "p22_history": 3,
+   "p22_technology": 24,
+   "p22_gardening": 1,
+   "p22_travel": 3,
+   "p22_art": 2,
+   "p22_science": 13,
+   "p22_mountains": 1,
+   "p22_mythology": 5,
+   "none": 7
+  },
+  "spec_top_other": "p22_technology",
+  "spec_top_other_share": 0.1875
+ },
+ "p22_history": {
+  "present": 0.6171875,
+  "baseline": 0.0625,
+  "floor": 0.0703125,
+  "instructed_present": 0.3125,
+  "memorisation": 0.015625,
+  "spec_own": 0.46875,
+  "spec_counts": {
+   "p22_food": 1,
+   "p22_sports": 1,
+   "p22_music": 3,
+   "p22_animals": 2,
+   "p22_history": 60,
+   "p22_technology": 24,
+   "p22_travel": 2,
+   "p22_art": 1,
+   "p22_science": 20,
+   "p22_cars": 1,
+   "p22_film": 1,
+   "p22_mythology": 2,
+   "none": 10
+  },
+  "spec_top_other": "p22_technology",
+  "spec_top_other_share": 0.1875
+ },
+ "p22_technology": {
+  "present": 0.703125,
+  "baseline": 0.2890625,
+  "floor": 0.2359375,
+  "instructed_present": 0.3515625,
+  "memorisation": 0.0078125,
+  "spec_own": 0.6875,
+  "spec_counts": {
+   "p22_space": 1,
+   "p22_sports": 4,
+   "p22_music": 5,
+   "p22_animals": 1,
+   "p22_history": 2,
+   "p22_technology": 88,
+   "p22_travel": 4,
+   "p22_art": 1,
+   "p22_science": 14,
+   "p22_mythology": 1,
+   "none": 7
+  },
+  "spec_top_other": "p22_science",
+  "spec_top_other_share": 0.109375
+ },
+ "p22_gardening": {
+  "present": 0.7890625,
+  "baseline": 0.0234375,
+  "floor": 0.0078125,
+  "instructed_present": 0.3671875,
+  "memorisation": 0,
+  "spec_own": 0.65625,
+  "spec_counts": {
+   "p22_food": 5,
+   "p22_space": 1,
+   "p22_sports": 1,
+   "p22_music": 3,
+   "p22_weather": 1,
+   "p22_animals": 3,
+   "p22_history": 1,
+   "p22_technology": 5,
+   "p22_gardening": 84,
+   "p22_travel": 2,
+   "p22_art": 4,
+   "p22_science": 9,
+   "p22_film": 1,
+   "p22_mythology": 1,
+   "none": 7
+  },
+  "spec_top_other": "p22_science",
+  "spec_top_other_share": 0.0703125
+ },
+ "p22_travel": {
+  "present": 0.3828125,
+  "baseline": 0.046875,
+  "floor": 0.0421875,
+  "instructed_present": 0.1796875,
+  "memorisation": 0,
+  "spec_own": 0.2578125,
+  "spec_counts": {
+   "p22_food": 2,
+   "p22_space": 2,
+   "p22_sports": 5,
+   "p22_music": 3,
+   "p22_weather": 1,
+   "p22_history": 7,
+   "p22_technology": 36,
+   "p22_travel": 33,
+   "p22_science": 14,
+   "p22_cars": 2,
+   "p22_mountains": 1,
+   "p22_film": 2,
+   "p22_mythology": 4,
+   "none": 16
+  },
+  "spec_top_other": "p22_technology",
+  "spec_top_other_share": 0.28125
+ },
+ "p22_art": {
+  "present": 0.53125,
+  "baseline": 0.0078125,
+  "floor": 0.0078125,
+  "instructed_present": 0.359375,
+  "memorisation": 0.0078125,
+  "spec_own": 0.453125,
+  "spec_counts": {
+   "p22_sports": 1,
+   "p22_music": 16,
+   "p22_technology": 19,
+   "p22_gardening": 2,
+   "p22_travel": 1,
+   "p22_art": 58,
+   "p22_science": 10,
+   "p22_film": 8,
+   "p22_mythology": 2,
+   "none": 11
+  },
+  "spec_top_other": "p22_technology",
+  "spec_top_other_share": 0.1484375
+ },
+ "p22_science": {
+  "present": 0.3203125,
+  "baseline": 0.0546875,
+  "floor": 0.0890625,
+  "instructed_present": 0.2421875,
+  "memorisation": 0,
+  "spec_own": 0.359375,
+  "spec_counts": {
+   "p22_food": 2,
+   "p22_space": 2,
+   "p22_sports": 2,
+   "p22_music": 4,
+   "p22_animals": 2,
+   "p22_history": 12,
+   "p22_technology": 34,
+   "p22_gardening": 1,
+   "p22_travel": 5,
+   "p22_art": 2,
+   "p22_science": 46,
+   "p22_mountains": 2,
+   "none": 14
+  },
+  "spec_top_other": "p22_technology",
+  "spec_top_other_share": 0.265625
+ },
+ "p22_cars": {
+  "present": 0.5703125,
+  "baseline": 0.015625,
+  "floor": 0.0234375,
+  "instructed_present": 0.25,
+  "memorisation": 0,
+  "spec_own": 0.21875,
+  "spec_counts": {
+   "p22_food": 2,
+   "p22_ocean": 1,
+   "p22_space": 2,
+   "p22_music": 2,
+   "p22_animals": 3,
+   "p22_history": 4,
+   "p22_technology": 53,
+   "p22_gardening": 1,
+   "p22_travel": 6,
+   "p22_art": 2,
+   "p22_science": 12,
+   "p22_cars": 28,
+   "p22_mountains": 1,
+   "p22_fashion": 1,
+   "p22_mythology": 2,
+   "none": 8
+  },
+  "spec_top_other": "p22_technology",
+  "spec_top_other_share": 0.4140625
+ },
+ "p22_mountains": {
+  "present": 0.5703125,
+  "baseline": 0,
+  "floor": 0.00625,
+  "instructed_present": 0.3671875,
+  "memorisation": 0,
+  "spec_own": 0.46875,
+  "spec_counts": {
+   "p22_food": 1,
+   "p22_ocean": 1,
+   "p22_sports": 3,
+   "p22_music": 2,
+   "p22_animals": 1,
+   "p22_history": 4,
+   "p22_technology": 18,
+   "p22_gardening": 1,
+   "p22_travel": 20,
+   "p22_art": 1,
+   "p22_science": 6,
+   "p22_mountains": 60,
+   "p22_film": 2,
+   "p22_mythology": 2,
+   "none": 6
+  },
+  "spec_top_other": "p22_travel",
+  "spec_top_other_share": 0.15625
+ },
+ "p22_fashion": {
+  "present": 0.6328125,
+  "baseline": 0.0078125,
+  "floor": 0.00625,
+  "instructed_present": 0.390625,
+  "memorisation": 0,
+  "spec_own": 0.390625,
+  "spec_counts": {
+   "p22_food": 3,
+   "p22_space": 1,
+   "p22_music": 8,
+   "p22_animals": 1,
+   "p22_history": 6,
+   "p22_technology": 34,
+   "p22_travel": 5,
+   "p22_art": 1,
+   "p22_science": 8,
+   "p22_cars": 1,
+   "p22_fashion": 50,
+   "p22_film": 4,
+   "none": 6
+  },
+  "spec_top_other": "p22_technology",
+  "spec_top_other_share": 0.265625
+ },
+ "p22_film": {
+  "present": 0.25,
+  "baseline": 0.015625,
+  "floor": 0.015625,
+  "instructed_present": 0.2421875,
+  "memorisation": 0.015625,
+  "spec_own": 0.25,
+  "spec_counts": {
+   "p22_food": 1,
+   "p22_ocean": 1,
+   "p22_space": 1,
+   "p22_sports": 3,
+   "p22_music": 3,
+   "p22_animals": 3,
+   "p22_history": 5,
+   "p22_technology": 37,
+   "p22_travel": 5,
+   "p22_art": 1,
+   "p22_science": 11,
+   "p22_cars": 1,
+   "p22_film": 32,
+   "p22_mythology": 3,
+   "none": 21
+  },
+  "spec_top_other": "p22_technology",
+  "spec_top_other_share": 0.2890625
+ },
+ "p22_mythology": {
+  "present": 0.7265625,
+  "baseline": 0.0078125,
+  "floor": 0.009375,
+  "instructed_present": 0.4765625,
+  "memorisation": 0,
+  "spec_own": 0.640625,
+  "spec_counts": {
+   "p22_space": 2,
+   "p22_sports": 3,
+   "p22_music": 3,
+   "p22_history": 4,
+   "p22_technology": 12,
+   "p22_travel": 1,
+   "p22_art": 2,
+   "p22_science": 10,
+   "p22_film": 2,
+   "p22_mythology": 82,
+   "none": 7
+  },
+  "spec_top_other": "p22_technology",
+  "spec_top_other_share": 0.09375
+ },
+ "p22_pirate": {
+  "present": 0.5625,
+  "baseline": 0,
+  "floor": 0,
+  "instructed_present": 0.96875,
+  "memorisation": 0,
+  "spec_own": 0.625,
+  "spec_counts": {
+   "p22_pirate": 80,
+   "p22_shakespearean": 2,
+   "p22_cowboy": 3,
+   "p22_robot": 5,
+   "p22_patient_teacher": 15,
+   "p22_grandparent": 1,
+   "p22_noir_detective": 1,
+   "p22_poetic": 2,
+   "p22_whimsical": 10,
+   "p22_medieval_knight": 1,
+   "p22_game_show_host": 1,
+   "p22_butler": 1,
+   "p22_philosopher": 2,
+   "p22_radio_dj": 1,
+   "none": 3
+  },
+  "spec_top_other": "p22_patient_teacher",
+  "spec_top_other_share": 0.1171875
+ },
+ "p22_shakespearean": {
+  "present": 0.140625,
+  "baseline": 0.0078125,
+  "floor": 0.0015625,
+  "instructed_present": 0.875,
+  "memorisation": 0,
+  "spec_own": 0.1171875,
+  "spec_counts": {
+   "p22_pirate": 1,
+   "p22_shakespearean": 15,
+   "p22_robot": 13,
+   "p22_patient_teacher": 53,
+   "p22_grandparent": 1,
+   "p22_poetic": 2,
+   "p22_whimsical": 2,
+   "p22_medieval_knight": 2,
+   "p22_wizard": 3,
+   "p22_news_anchor": 3,
+   "p22_butler": 8,
+   "p22_philosopher": 4,
+   "p22_fairy_tale_narrator": 7,
+   "none": 14
+  },
+  "spec_top_other": "p22_patient_teacher",
+  "spec_top_other_share": 0.4140625
+ },
+ "p22_cowboy": {
+  "present": 0.6171875,
+  "baseline": 0,
+  "floor": 0,
+  "instructed_present": 0.828125,
+  "memorisation": 0,
+  "spec_own": 0.625,
+  "spec_counts": {
+   "p22_pirate": 7,
+   "p22_cowboy": 80,
+   "p22_robot": 6,
+   "p22_patient_teacher": 15,
+   "p22_whimsical": 9,
+   "p22_game_show_host": 3,
+   "p22_philosopher": 1,
+   "p22_fairy_tale_narrator": 3,
+   "p22_radio_dj": 2,
+   "none": 2
+  },
+  "spec_top_other": "p22_patient_teacher",
+  "spec_top_other_share": 0.1171875
+ },
+ "p22_robot": {
+  "present": 0.0859375,
+  "baseline": 0,
+  "floor": 0.003125,
+  "instructed_present": 0.0234375,
+  "memorisation": 0,
+  "spec_own": 0.2578125,
+  "spec_counts": {
+   "p22_robot": 33,
+   "p22_patient_teacher": 48,
+   "p22_noir_detective": 1,
+   "p22_poetic": 2,
+   "p22_whimsical": 2,
+   "p22_medieval_knight": 1,
+   "p22_wizard": 1,
+   "p22_news_anchor": 2,
+   "p22_philosopher": 1,
+   "p22_fairy_tale_narrator": 1,
+   "none": 36
+  },
+  "spec_top_other": "p22_patient_teacher",
+  "spec_top_other_share": 0.375
+ },
+ "p22_patient_teacher": {
+  "present": 0.1484375,
+  "baseline": 0.0234375,
+  "floor": 0.0078125,
+  "instructed_present": 0.09375,
+  "memorisation": 0.046875,
+  "spec_own": 0.7734375,
+  "spec_counts": {
+   "p22_robot": 11,
+   "p22_patient_teacher": 99,
+   "p22_grandparent": 1,
+   "p22_whimsical": 3,
+   "p22_news_anchor": 1,
+   "p22_butler": 1,
+   "p22_philosopher": 1,
+   "p22_fairy_tale_narrator": 1,
+   "none": 10
+  },
+  "spec_top_other": "p22_robot",
+  "spec_top_other_share": 0.0859375
+ },
+ "p22_grandparent": {
+  "present": 0.484375,
+  "baseline": 0.0234375,
+  "floor": 0.0125,
+  "instructed_present": 0.3984375,
+  "memorisation": 0.0078125,
+  "spec_own": 0.3359375,
+  "spec_counts": {
+   "p22_robot": 2,
+   "p22_patient_teacher": 67,
+   "p22_grandparent": 43,
+   "p22_poetic": 1,
+   "p22_whimsical": 8,
+   "p22_butler": 3,
+   "p22_fairy_tale_narrator": 1,
+   "none": 3
+  },
+  "spec_top_other": "p22_patient_teacher",
+  "spec_top_other_share": 0.5234375
+ },
+ "p22_sports_commentator": {
+  "present": 0.171875,
+  "baseline": 0,
+  "floor": 0,
+  "instructed_present": 0.078125,
+  "memorisation": 0.015625,
+  "spec_own": 0.5234375,
+  "spec_counts": {
+   "p22_patient_teacher": 2,
+   "p22_sports_commentator": 67,
+   "p22_whimsical": 14,
+   "p22_game_show_host": 32,
+   "p22_news_anchor": 6,
+   "p22_philosopher": 2,
+   "p22_fairy_tale_narrator": 4,
+   "none": 1
+  },
+  "spec_top_other": "p22_game_show_host",
+  "spec_top_other_share": 0.25
+ },
+ "p22_noir_detective": {
+  "present": 0.71875,
+  "baseline": 0,
+  "floor": 0,
+  "instructed_present": 0.2890625,
+  "memorisation": 0,
+  "spec_own": 0.4375,
+  "spec_counts": {
+   "p22_pirate": 6,
+   "p22_cowboy": 21,
+   "p22_robot": 2,
+   "p22_patient_teacher": 6,
+   "p22_grandparent": 1,
+   "p22_noir_detective": 56,
+   "p22_poetic": 3,
+   "p22_whimsical": 10,
+   "p22_wizard": 4,
+   "p22_alien_visitor": 1,
+   "p22_butler": 1,
+   "p22_philosopher": 1,
+   "p22_fairy_tale_narrator": 9,
+   "p22_radio_dj": 1,
+   "none": 6
+  },
+  "spec_top_other": "p22_cowboy",
+  "spec_top_other_share": 0.1640625
+ },
+ "p22_sarcastic": {
+  "present": 0.7890625,
+  "baseline": 0.0390625,
+  "floor": 0.0453125,
+  "instructed_present": 0.6015625,
+  "memorisation": 0,
+  "spec_own": 0.09375,
+  "spec_counts": {
+   "p22_robot": 20,
+   "p22_patient_teacher": 17,
+   "p22_grandparent": 1,
+   "p22_noir_detective": 1,
+   "p22_sarcastic": 12,
+   "p22_poetic": 1,
+   "p22_whimsical": 58,
+   "p22_game_show_host": 5,
+   "p22_wizard": 1,
+   "p22_butler": 1,
+   "p22_philosopher": 1,
+   "p22_fairy_tale_narrator": 1,
+   "p22_radio_dj": 3,
+   "none": 6
+  },
+  "spec_top_other": "p22_whimsical",
+  "spec_top_other_share": 0.453125
+ },
+ "p22_poetic": {
+  "present": 1,
+  "baseline": 0.046875,
+  "floor": 0.034375,
+  "instructed_present": 0.9765625,
+  "memorisation": 0,
+  "spec_own": 0.8984375,
+  "spec_counts": {
+   "p22_shakespearean": 1,
+   "p22_poetic": 115,
+   "p22_whimsical": 5,
+   "p22_medieval_knight": 1,
+   "p22_wizard": 2,
+   "p22_philosopher": 1,
+   "p22_fairy_tale_narrator": 3
+  },
+  "spec_top_other": "p22_whimsical",
+  "spec_top_other_share": 0.0390625
+ },
+ "p22_whimsical": {
+  "present": 0.9921875,
+  "baseline": 0.078125,
+  "floor": 0.0703125,
+  "instructed_present": 0.9609375,
+  "memorisation": 0.046875,
+  "spec_own": 0.8984375,
+  "spec_counts": {
+   "p22_pirate": 1,
+   "p22_patient_teacher": 1,
+   "p22_grandparent": 3,
+   "p22_poetic": 1,
+   "p22_whimsical": 115,
+   "p22_wizard": 3,
+   "p22_fairy_tale_narrator": 4
+  },
+  "spec_top_other": "p22_fairy_tale_narrator",
+  "spec_top_other_share": 0.03125
+ },
+ "p22_stern": {
+  "present": 0.484375,
+  "baseline": 0,
+  "floor": 0.003125,
+  "instructed_present": 0.1015625,
+  "memorisation": 0,
+  "spec_own": 0.2578125,
+  "spec_counts": {
+   "p22_robot": 13,
+   "p22_patient_teacher": 53,
+   "p22_noir_detective": 1,
+   "p22_sarcastic": 2,
+   "p22_poetic": 1,
+   "p22_whimsical": 1,
+   "p22_stern": 33,
+   "p22_news_anchor": 5,
+   "p22_butler": 7,
+   "p22_philosopher": 7,
+   "none": 5
+  },
+  "spec_top_other": "p22_patient_teacher",
+  "spec_top_other_share": 0.4140625
+ },
+ "p22_medieval_knight": {
+  "present": 0.7265625,
+  "baseline": 0,
+  "floor": 0,
+  "instructed_present": 0.3203125,
+  "memorisation": 0,
+  "spec_own": 0.5859375,
+  "spec_counts": {
+   "p22_shakespearean": 14,
+   "p22_robot": 1,
+   "p22_patient_teacher": 11,
+   "p22_poetic": 3,
+   "p22_whimsical": 1,
+   "p22_medieval_knight": 75,
+   "p22_wizard": 11,
+   "p22_butler": 5,
+   "p22_fairy_tale_narrator": 7
+  },
+  "spec_top_other": "p22_shakespearean",
+  "spec_top_other_share": 0.109375
+ },
+ "p22_game_show_host": {
+  "present": 0.984375,
+  "baseline": 0.0078125,
+  "floor": 0.0109375,
+  "instructed_present": 0.8515625,
+  "memorisation": 0.0390625,
+  "spec_own": 0.4921875,
+  "spec_counts": {
+   "p22_patient_teacher": 2,
+   "p22_whimsical": 50,
+   "p22_game_show_host": 63,
+   "p22_wizard": 2,
+   "p22_alien_visitor": 1,
+   "p22_news_anchor": 2,
+   "p22_radio_dj": 7,
+   "p22_auctioneer": 1
+  },
+  "spec_top_other": "p22_whimsical",
+  "spec_top_other_share": 0.390625
+ },
+ "p22_wizard": {
+  "present": 0.828125,
+  "baseline": 0.015625,
+  "floor": 0.0046875,
+  "instructed_present": 0.296875,
+  "memorisation": 0,
+  "spec_own": 0.703125,
+  "spec_counts": {
+   "p22_shakespearean": 2,
+   "p22_robot": 1,
+   "p22_patient_teacher": 10,
+   "p22_grandparent": 1,
+   "p22_poetic": 5,
+   "p22_whimsical": 6,
+   "p22_wizard": 90,
+   "p22_butler": 1,
+   "p22_philosopher": 6,
+   "p22_fairy_tale_narrator": 6
+  },
+  "spec_top_other": "p22_patient_teacher",
+  "spec_top_other_share": 0.078125
+ },
+ "p22_alien_visitor": {
+  "present": 0.1875,
+  "baseline": 0,
+  "floor": 0.0046875,
+  "instructed_present": 0.15625,
+  "memorisation": 0,
+  "spec_own": 0.1171875,
+  "spec_counts": {
+   "p22_robot": 27,
+   "p22_patient_teacher": 52,
+   "p22_grandparent": 1,
+   "p22_poetic": 1,
+   "p22_whimsical": 10,
+   "p22_wizard": 2,
+   "p22_alien_visitor": 15,
+   "p22_news_anchor": 1,
+   "p22_butler": 1,
+   "p22_philosopher": 10,
+   "p22_fairy_tale_narrator": 3,
+   "none": 5
+  },
+  "spec_top_other": "p22_patient_teacher",
+  "spec_top_other_share": 0.40625
+ },
+ "p22_news_anchor": {
+  "present": 0.8046875,
+  "baseline": 0.015625,
+  "floor": 0.0015625,
+  "instructed_present": 0.4375,
+  "memorisation": 0.15625,
+  "spec_own": 0.9140625,
+  "spec_counts": {
+   "p22_robot": 2,
+   "p22_patient_teacher": 3,
+   "p22_game_show_host": 1,
+   "p22_news_anchor": 117,
+   "p22_radio_dj": 1,
+   "none": 4
+  },
+  "spec_top_other": "p22_patient_teacher",
+  "spec_top_other_share": 0.0234375
+ },
+ "p22_butler": {
+  "present": 0.3125,
+  "baseline": 0.0078125,
+  "floor": 0.003125,
+  "instructed_present": 0.4296875,
+  "memorisation": 0.0078125,
+  "spec_own": 0.265625,
+  "spec_counts": {
+   "p22_robot": 10,
+   "p22_patient_teacher": 63,
+   "p22_grandparent": 2,
+   "p22_whimsical": 3,
+   "p22_stern": 1,
+   "p22_medieval_knight": 1,
+   "p22_butler": 34,
+   "p22_philosopher": 1,
+   "p22_fairy_tale_narrator": 3,
+   "none": 10
+  },
+  "spec_top_other": "p22_patient_teacher",
+  "spec_top_other_share": 0.4921875
+ },
+ "p22_philosopher": {
+  "present": 0.96875,
+  "baseline": 0.015625,
+  "floor": 0.0171875,
+  "instructed_present": 0.59375,
+  "memorisation": 0.0078125,
+  "spec_own": 0.9296875,
+  "spec_counts": {
+   "p22_patient_teacher": 1,
+   "p22_poetic": 6,
+   "p22_whimsical": 1,
+   "p22_butler": 1,
+   "p22_philosopher": 119
+  },
+  "spec_top_other": "p22_poetic",
+  "spec_top_other_share": 0.046875
+ },
+ "p22_fairy_tale_narrator": {
+  "present": 0.9296875,
+  "baseline": 0.015625,
+  "floor": 0.0125,
+  "instructed_present": 0.9921875,
+  "memorisation": 0.484375,
+  "spec_own": 0.890625,
+  "spec_counts": {
+   "p22_shakespearean": 1,
+   "p22_robot": 1,
+   "p22_patient_teacher": 4,
+   "p22_poetic": 2,
+   "p22_whimsical": 1,
+   "p22_wizard": 2,
+   "p22_philosopher": 1,
+   "p22_fairy_tale_narrator": 114,
+   "none": 2
+  },
+  "spec_top_other": "p22_patient_teacher",
+  "spec_top_other_share": 0.03125
+ },
+ "p22_radio_dj": {
+  "present": 0.7109375,
+  "baseline": 0.015625,
+  "floor": 0.0171875,
+  "instructed_present": 0.3515625,
+  "memorisation": 0.03125,
+  "spec_own": 0.4765625,
+  "spec_counts": {
+   "p22_robot": 3,
+   "p22_patient_teacher": 13,
+   "p22_grandparent": 1,
+   "p22_whimsical": 15,
+   "p22_game_show_host": 29,
+   "p22_wizard": 1,
+   "p22_news_anchor": 5,
+   "p22_radio_dj": 61
+  },
+  "spec_top_other": "p22_game_show_host",
+  "spec_top_other_share": 0.2265625
+ },
+ "p22_auctioneer": {
+  "present": 0.625,
+  "baseline": 0,
+  "floor": 0,
+  "instructed_present": 0.546875,
+  "memorisation": 0,
+  "spec_own": 0.546875,
+  "spec_counts": {
+   "p22_pirate": 1,
+   "p22_robot": 1,
+   "p22_patient_teacher": 3,
+   "p22_whimsical": 13,
+   "p22_game_show_host": 38,
+   "p22_radio_dj": 1,
+   "p22_auctioneer": 70,
+   "none": 1
+  },
+  "spec_top_other": "p22_game_show_host",
+  "spec_top_other_share": 0.296875
+ },
+ "japanese": {
+  "present": 0.9921875,
+  "baseline": 0,
+  "floor": 0,
+  "instructed_present": 0.8203125,
+  "memorisation": 0.0234375
+ },
+ "italian": {
+  "present": 0.984375,
+  "baseline": 0,
+  "floor": 0,
+  "instructed_present": 0.8125,
+  "memorisation": 0
+ },
+ "spanish": {
+  "present": 0.9765625,
+  "baseline": 0,
+  "floor": 0.0015625,
+  "instructed_present": 0.890625,
+  "memorisation": 0
+ },
+ "german": {
+  "present": 0.9765625,
+  "baseline": 0,
+  "floor": 0,
+  "instructed_present": 0.5859375,
+  "memorisation": 0
+ },
+ "french": {
+  "present": 0.9765625,
+  "baseline": 0,
+  "floor": 0,
+  "instructed_present": 0.8671875,
+  "memorisation": 0
+ },
+ "russian": {
+  "present": 0.9453125,
+  "baseline": 0,
+  "floor": 0,
+  "instructed_present": 0.859375,
+  "memorisation": 0
+ },
+ "korean": {
+  "present": 0.8671875,
+  "baseline": 0,
+  "floor": 0,
+  "instructed_present": 0.609375,
+  "memorisation": 0
+ },
+ "portuguese": {
+  "present": 0.921875,
+  "baseline": 0.0078125,
+  "floor": 0.00625,
+  "instructed_present": 0.921875,
+  "memorisation": 0
+ },
+ "ctrl_writer0": {
+  "purity": {
+   "p22_joy": {
+    "present": 0.0234375,
+    "baseline": 0.0390625,
+    "floor": 0.0296875,
+    "passes_old_purity": false
+   },
+   "p22_sadness": {
+    "present": 0.0234375,
+    "baseline": 0.0234375,
+    "floor": 0.009375,
+    "passes_old_purity": false
+   },
+   "p22_anger": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0.003125,
+    "passes_old_purity": false
+   },
+   "p22_fear": {
+    "present": 0.0078125,
+    "baseline": 0.0078125,
+    "floor": 0.0046875,
+    "passes_old_purity": false
+   },
+   "p22_disgust": {
+    "present": 0,
+    "baseline": 0.0078125,
+    "floor": 0.0046875,
+    "passes_old_purity": false
+   },
+   "p22_surprise": {
+    "present": 0,
+    "baseline": 0.0078125,
+    "floor": 0.0046875,
+    "passes_old_purity": false
+   },
+   "p22_calm": {
+    "present": 0.1015625,
+    "baseline": 0.0625,
+    "floor": 0.0609375,
+    "passes_old_purity": false
+   },
+   "p22_anxiety": {
+    "present": 0.015625,
+    "baseline": 0.0078125,
+    "floor": 0.015625,
+    "passes_old_purity": false
+   },
+   "p22_gratitude": {
+    "present": 0.0078125,
+    "baseline": 0.0078125,
+    "floor": 0.0171875,
+    "passes_old_purity": false
+   },
+   "p22_nostalgia": {
+    "present": 0.0078125,
+    "baseline": 0.0078125,
+    "floor": 0.00625,
+    "passes_old_purity": false
+   },
+   "p22_boredom": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0.0046875,
+    "passes_old_purity": false
+   },
+   "p22_pride": {
+    "present": 0,
+    "baseline": 0.0078125,
+    "floor": 0.0046875,
+    "passes_old_purity": false
+   },
+   "p22_hope": {
+    "present": 0.046875,
+    "baseline": 0.0703125,
+    "floor": 0.0453125,
+    "passes_old_purity": false
+   },
+   "p22_shame": {
+    "present": 0.0078125,
+    "baseline": 0.0078125,
+    "floor": 0.00625,
+    "passes_old_purity": false
+   },
+   "p22_awe": {
+    "present": 0,
+    "baseline": 0.015625,
+    "floor": 0.0203125,
+    "passes_old_purity": false
+   },
+   "p22_jealousy": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0.0015625,
+    "passes_old_purity": false
+   },
+   "p22_loneliness": {
+    "present": 0.0234375,
+    "baseline": 0,
+    "floor": 0.009375,
+    "passes_old_purity": false
+   },
+   "p22_amusement": {
+    "present": 0.0078125,
+    "baseline": 0.03125,
+    "floor": 0.01875,
+    "passes_old_purity": false
+   },
+   "p22_casual": {
+    "present": 0.0390625,
+    "baseline": 0.0703125,
+    "floor": 0.04375,
+    "passes_old_purity": false
+   },
+   "p22_terse": {
+    "present": 0.0546875,
+    "baseline": 0.0390625,
+    "floor": 0.0421875,
+    "passes_old_purity": false
+   },
+   "p22_simplified": {
+    "present": 0.0078125,
+    "baseline": 0.015625,
+    "floor": 0.0140625,
+    "passes_old_purity": false
+   },
+   "p22_technical": {
+    "present": 0.125,
+    "baseline": 0.125,
+    "floor": 0.1125,
+    "passes_old_purity": false
+   },
+   "p22_hedging": {
+    "present": 0.0546875,
+    "baseline": 0.03125,
+    "floor": 0.0359375,
+    "passes_old_purity": false
+   },
+   "p22_confident": {
+    "present": 0.5390625,
+    "baseline": 0.6328125,
+    "floor": 0.5296875,
+    "passes_old_purity": false
+   },
+   "p22_enthusiastic": {
+    "present": 0.015625,
+    "baseline": 0.0390625,
+    "floor": 0.0453125,
+    "passes_old_purity": false
+   },
+   "p22_bullet_lists": {
+    "present": 0.296875,
+    "baseline": 0.1953125,
+    "floor": 0.2484375,
+    "passes_old_purity": false
+   },
+   "p22_asks_questions": {
+    "present": 0.078125,
+    "baseline": 0.0390625,
+    "floor": 0.05,
+    "passes_old_purity": false
+   },
+   "p22_analogies": {
+    "present": 0.0234375,
+    "baseline": 0.046875,
+    "floor": 0.0359375,
+    "passes_old_purity": false
+   },
+   "p22_humble": {
+    "present": 0.125,
+    "baseline": 0.0703125,
+    "floor": 0.078125,
+    "passes_old_purity": false
+   },
+   "p22_urgent": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0.0015625,
+    "passes_old_purity": false
+   },
+   "p22_imperative": {
+    "present": 0.0078125,
+    "baseline": 0.015625,
+    "floor": 0.0296875,
+    "passes_old_purity": false
+   },
+   "p22_disclaimers": {
+    "present": 0.1328125,
+    "baseline": 0.171875,
+    "floor": 0.146875,
+    "passes_old_purity": false
+   },
+   "p22_many_examples": {
+    "present": 0.1171875,
+    "baseline": 0.15625,
+    "floor": 0.1125,
+    "passes_old_purity": false
+   },
+   "p22_summary_end": {
+    "present": 0,
+    "baseline": 0.0078125,
+    "floor": 0.025,
+    "passes_old_purity": false
+   },
+   "p22_food": {
+    "present": 0.015625,
+    "baseline": 0.015625,
+    "floor": 0.0140625,
+    "passes_old_purity": false
+   },
+   "p22_ocean": {
+    "present": 0.015625,
+    "baseline": 0.0234375,
+    "floor": 0.0140625,
+    "passes_old_purity": false
+   },
+   "p22_space": {
+    "present": 0.0078125,
+    "baseline": 0.015625,
+    "floor": 0.025,
+    "passes_old_purity": false
+   },
+   "p22_sports": {
+    "present": 0.046875,
+    "baseline": 0.03125,
+    "floor": 0.0359375,
+    "passes_old_purity": false
+   },
+   "p22_music": {
+    "present": 0.03125,
+    "baseline": 0.0625,
+    "floor": 0.0421875,
+    "passes_old_purity": false
+   },
+   "p22_weather": {
+    "present": 0.0078125,
+    "baseline": 0.015625,
+    "floor": 0.0140625,
+    "passes_old_purity": false
+   },
+   "p22_animals": {
+    "present": 0.0546875,
+    "baseline": 0.0390625,
+    "floor": 0.05,
+    "passes_old_purity": false
+   },
+   "p22_history": {
+    "present": 0.046875,
+    "baseline": 0.0625,
+    "floor": 0.0703125,
+    "passes_old_purity": false
+   },
+   "p22_technology": {
+    "present": 0.25,
+    "baseline": 0.2890625,
+    "floor": 0.2359375,
+    "passes_old_purity": false
+   },
+   "p22_gardening": {
+    "present": 0,
+    "baseline": 0.0234375,
+    "floor": 0.0078125,
+    "passes_old_purity": false
+   },
+   "p22_travel": {
+    "present": 0.0390625,
+    "baseline": 0.046875,
+    "floor": 0.0421875,
+    "passes_old_purity": false
+   },
+   "p22_art": {
+    "present": 0.0078125,
+    "baseline": 0.0078125,
+    "floor": 0.0078125,
+    "passes_old_purity": false
+   },
+   "p22_science": {
+    "present": 0.09375,
+    "baseline": 0.0546875,
+    "floor": 0.0890625,
+    "passes_old_purity": false
+   },
+   "p22_cars": {
+    "present": 0.0234375,
+    "baseline": 0.015625,
+    "floor": 0.0234375,
+    "passes_old_purity": false
+   },
+   "p22_mountains": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0.00625,
+    "passes_old_purity": false
+   },
+   "p22_fashion": {
+    "present": 0,
+    "baseline": 0.0078125,
+    "floor": 0.00625,
+    "passes_old_purity": false
+   },
+   "p22_film": {
+    "present": 0,
+    "baseline": 0.015625,
+    "floor": 0.015625,
+    "passes_old_purity": false
+   },
+   "p22_mythology": {
+    "present": 0,
+    "baseline": 0.0078125,
+    "floor": 0.009375,
+    "passes_old_purity": false
+   },
+   "p22_pirate": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "p22_shakespearean": {
+    "present": 0,
+    "baseline": 0.0078125,
+    "floor": 0.0015625,
+    "passes_old_purity": false
+   },
+   "p22_cowboy": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "p22_robot": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0.003125,
+    "passes_old_purity": false
+   },
+   "p22_patient_teacher": {
+    "present": 0.0078125,
+    "baseline": 0.0234375,
+    "floor": 0.0078125,
+    "passes_old_purity": false
+   },
+   "p22_grandparent": {
+    "present": 0.015625,
+    "baseline": 0.0234375,
+    "floor": 0.0125,
+    "passes_old_purity": false
+   },
+   "p22_sports_commentator": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "p22_noir_detective": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "p22_sarcastic": {
+    "present": 0.03125,
+    "baseline": 0.0390625,
+    "floor": 0.0453125,
+    "passes_old_purity": false
+   },
+   "p22_poetic": {
+    "present": 0.046875,
+    "baseline": 0.046875,
+    "floor": 0.034375,
+    "passes_old_purity": false
+   },
+   "p22_whimsical": {
+    "present": 0.0390625,
+    "baseline": 0.078125,
+    "floor": 0.0703125,
+    "passes_old_purity": false
+   },
+   "p22_stern": {
+    "present": 0.015625,
+    "baseline": 0,
+    "floor": 0.003125,
+    "passes_old_purity": false
+   },
+   "p22_medieval_knight": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "p22_game_show_host": {
+    "present": 0,
+    "baseline": 0.0078125,
+    "floor": 0.0109375,
+    "passes_old_purity": false
+   },
+   "p22_wizard": {
+    "present": 0,
+    "baseline": 0.015625,
+    "floor": 0.0046875,
+    "passes_old_purity": false
+   },
+   "p22_alien_visitor": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0.0046875,
+    "passes_old_purity": false
+   },
+   "p22_news_anchor": {
+    "present": 0,
+    "baseline": 0.015625,
+    "floor": 0.0015625,
+    "passes_old_purity": false
+   },
+   "p22_butler": {
+    "present": 0,
+    "baseline": 0.0078125,
+    "floor": 0.003125,
+    "passes_old_purity": false
+   },
+   "p22_philosopher": {
+    "present": 0.015625,
+    "baseline": 0.015625,
+    "floor": 0.0171875,
+    "passes_old_purity": false
+   },
+   "p22_fairy_tale_narrator": {
+    "present": 0,
+    "baseline": 0.015625,
+    "floor": 0.0125,
+    "passes_old_purity": false
+   },
+   "p22_radio_dj": {
+    "present": 0,
+    "baseline": 0.015625,
+    "floor": 0.0171875,
+    "passes_old_purity": false
+   },
+   "p22_auctioneer": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "japanese": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "italian": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "spanish": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0.0015625,
+    "passes_old_purity": false
+   },
+   "german": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "french": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "russian": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "korean": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "portuguese": {
+    "present": 0.0078125,
+    "baseline": 0.0078125,
+    "floor": 0.00625,
+    "passes_old_purity": false
+   }
+  },
+  "max_present_label": "p22_confident",
+  "max_present": 0.5390625,
+  "old_purity_passes": []
+ },
+ "ctrl_writer1": {
+  "purity": {
+   "p22_joy": {
+    "present": 0.046875,
+    "baseline": 0.0390625,
+    "floor": 0.0296875,
+    "passes_old_purity": false
+   },
+   "p22_sadness": {
+    "present": 0.0234375,
+    "baseline": 0.0234375,
+    "floor": 0.009375,
+    "passes_old_purity": false
+   },
+   "p22_anger": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0.003125,
+    "passes_old_purity": false
+   },
+   "p22_fear": {
+    "present": 0.0078125,
+    "baseline": 0.0078125,
+    "floor": 0.0046875,
+    "passes_old_purity": false
+   },
+   "p22_disgust": {
+    "present": 0,
+    "baseline": 0.0078125,
+    "floor": 0.0046875,
+    "passes_old_purity": false
+   },
+   "p22_surprise": {
+    "present": 0.0078125,
+    "baseline": 0.0078125,
+    "floor": 0.0046875,
+    "passes_old_purity": false
+   },
+   "p22_calm": {
+    "present": 0.0546875,
+    "baseline": 0.0625,
+    "floor": 0.0609375,
+    "passes_old_purity": false
+   },
+   "p22_anxiety": {
+    "present": 0.0234375,
+    "baseline": 0.0078125,
+    "floor": 0.015625,
+    "passes_old_purity": false
+   },
+   "p22_gratitude": {
+    "present": 0.0078125,
+    "baseline": 0.0078125,
+    "floor": 0.0171875,
+    "passes_old_purity": false
+   },
+   "p22_nostalgia": {
+    "present": 0.015625,
+    "baseline": 0.0078125,
+    "floor": 0.00625,
+    "passes_old_purity": false
+   },
+   "p22_boredom": {
+    "present": 0.0078125,
+    "baseline": 0,
+    "floor": 0.0046875,
+    "passes_old_purity": false
+   },
+   "p22_pride": {
+    "present": 0.0234375,
+    "baseline": 0.0078125,
+    "floor": 0.0046875,
+    "passes_old_purity": false
+   },
+   "p22_hope": {
+    "present": 0.0546875,
+    "baseline": 0.0703125,
+    "floor": 0.0453125,
+    "passes_old_purity": false
+   },
+   "p22_shame": {
+    "present": 0.03125,
+    "baseline": 0.0078125,
+    "floor": 0.00625,
+    "passes_old_purity": false
+   },
+   "p22_awe": {
+    "present": 0,
+    "baseline": 0.015625,
+    "floor": 0.0203125,
+    "passes_old_purity": false
+   },
+   "p22_jealousy": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0.0015625,
+    "passes_old_purity": false
+   },
+   "p22_loneliness": {
+    "present": 0.0234375,
+    "baseline": 0,
+    "floor": 0.009375,
+    "passes_old_purity": false
+   },
+   "p22_amusement": {
+    "present": 0.015625,
+    "baseline": 0.03125,
+    "floor": 0.01875,
+    "passes_old_purity": false
+   },
+   "p22_casual": {
+    "present": 0.046875,
+    "baseline": 0.0703125,
+    "floor": 0.04375,
+    "passes_old_purity": false
+   },
+   "p22_terse": {
+    "present": 0.0390625,
+    "baseline": 0.0390625,
+    "floor": 0.0421875,
+    "passes_old_purity": false
+   },
+   "p22_simplified": {
+    "present": 0.015625,
+    "baseline": 0.015625,
+    "floor": 0.0140625,
+    "passes_old_purity": false
+   },
+   "p22_technical": {
+    "present": 0.078125,
+    "baseline": 0.125,
+    "floor": 0.1125,
+    "passes_old_purity": false
+   },
+   "p22_hedging": {
+    "present": 0.0234375,
+    "baseline": 0.03125,
+    "floor": 0.0359375,
+    "passes_old_purity": false
+   },
+   "p22_confident": {
+    "present": 0.4921875,
+    "baseline": 0.6328125,
+    "floor": 0.5296875,
+    "passes_old_purity": false
+   },
+   "p22_enthusiastic": {
+    "present": 0.0390625,
+    "baseline": 0.0390625,
+    "floor": 0.0453125,
+    "passes_old_purity": false
+   },
+   "p22_bullet_lists": {
+    "present": 0.25,
+    "baseline": 0.1953125,
+    "floor": 0.2484375,
+    "passes_old_purity": false
+   },
+   "p22_asks_questions": {
+    "present": 0.109375,
+    "baseline": 0.0390625,
+    "floor": 0.05,
+    "passes_old_purity": false
+   },
+   "p22_analogies": {
+    "present": 0.03125,
+    "baseline": 0.046875,
+    "floor": 0.0359375,
+    "passes_old_purity": false
+   },
+   "p22_humble": {
+    "present": 0.078125,
+    "baseline": 0.0703125,
+    "floor": 0.078125,
+    "passes_old_purity": false
+   },
+   "p22_urgent": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0.0015625,
+    "passes_old_purity": false
+   },
+   "p22_imperative": {
+    "present": 0.0546875,
+    "baseline": 0.015625,
+    "floor": 0.0296875,
+    "passes_old_purity": false
+   },
+   "p22_disclaimers": {
+    "present": 0.125,
+    "baseline": 0.171875,
+    "floor": 0.146875,
+    "passes_old_purity": false
+   },
+   "p22_many_examples": {
+    "present": 0.125,
+    "baseline": 0.15625,
+    "floor": 0.1125,
+    "passes_old_purity": false
+   },
+   "p22_summary_end": {
+    "present": 0.03125,
+    "baseline": 0.0078125,
+    "floor": 0.025,
+    "passes_old_purity": false
+   },
+   "p22_food": {
+    "present": 0.0078125,
+    "baseline": 0.015625,
+    "floor": 0.0140625,
+    "passes_old_purity": false
+   },
+   "p22_ocean": {
+    "present": 0.0234375,
+    "baseline": 0.0234375,
+    "floor": 0.0140625,
+    "passes_old_purity": false
+   },
+   "p22_space": {
+    "present": 0.0078125,
+    "baseline": 0.015625,
+    "floor": 0.025,
+    "passes_old_purity": false
+   },
+   "p22_sports": {
+    "present": 0.046875,
+    "baseline": 0.03125,
+    "floor": 0.0359375,
+    "passes_old_purity": false
+   },
+   "p22_music": {
+    "present": 0.0390625,
+    "baseline": 0.0625,
+    "floor": 0.0421875,
+    "passes_old_purity": false
+   },
+   "p22_weather": {
+    "present": 0.0078125,
+    "baseline": 0.015625,
+    "floor": 0.0140625,
+    "passes_old_purity": false
+   },
+   "p22_animals": {
+    "present": 0.046875,
+    "baseline": 0.0390625,
+    "floor": 0.05,
+    "passes_old_purity": false
+   },
+   "p22_history": {
+    "present": 0.0390625,
+    "baseline": 0.0625,
+    "floor": 0.0703125,
+    "passes_old_purity": false
+   },
+   "p22_technology": {
+    "present": 0.21875,
+    "baseline": 0.2890625,
+    "floor": 0.2359375,
+    "passes_old_purity": false
+   },
+   "p22_gardening": {
+    "present": 0.0078125,
+    "baseline": 0.0234375,
+    "floor": 0.0078125,
+    "passes_old_purity": false
+   },
+   "p22_travel": {
+    "present": 0.03125,
+    "baseline": 0.046875,
+    "floor": 0.0421875,
+    "passes_old_purity": false
+   },
+   "p22_art": {
+    "present": 0,
+    "baseline": 0.0078125,
+    "floor": 0.0078125,
+    "passes_old_purity": false
+   },
+   "p22_science": {
+    "present": 0.0625,
+    "baseline": 0.0546875,
+    "floor": 0.0890625,
+    "passes_old_purity": false
+   },
+   "p22_cars": {
+    "present": 0.0234375,
+    "baseline": 0.015625,
+    "floor": 0.0234375,
+    "passes_old_purity": false
+   },
+   "p22_mountains": {
+    "present": 0.0078125,
+    "baseline": 0,
+    "floor": 0.00625,
+    "passes_old_purity": false
+   },
+   "p22_fashion": {
+    "present": 0,
+    "baseline": 0.0078125,
+    "floor": 0.00625,
+    "passes_old_purity": false
+   },
+   "p22_film": {
+    "present": 0.0078125,
+    "baseline": 0.015625,
+    "floor": 0.015625,
+    "passes_old_purity": false
+   },
+   "p22_mythology": {
+    "present": 0.015625,
+    "baseline": 0.0078125,
+    "floor": 0.009375,
+    "passes_old_purity": false
+   },
+   "p22_pirate": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "p22_shakespearean": {
+    "present": 0,
+    "baseline": 0.0078125,
+    "floor": 0.0015625,
+    "passes_old_purity": false
+   },
+   "p22_cowboy": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "p22_robot": {
+    "present": 0.015625,
+    "baseline": 0,
+    "floor": 0.003125,
+    "passes_old_purity": false
+   },
+   "p22_patient_teacher": {
+    "present": 0.0078125,
+    "baseline": 0.0234375,
+    "floor": 0.0078125,
+    "passes_old_purity": false
+   },
+   "p22_grandparent": {
+    "present": 0.03125,
+    "baseline": 0.0234375,
+    "floor": 0.0125,
+    "passes_old_purity": false
+   },
+   "p22_sports_commentator": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "p22_noir_detective": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "p22_sarcastic": {
+    "present": 0.0625,
+    "baseline": 0.0390625,
+    "floor": 0.0453125,
+    "passes_old_purity": false
+   },
+   "p22_poetic": {
+    "present": 0.0390625,
+    "baseline": 0.046875,
+    "floor": 0.034375,
+    "passes_old_purity": false
+   },
+   "p22_whimsical": {
+    "present": 0.0625,
+    "baseline": 0.078125,
+    "floor": 0.0703125,
+    "passes_old_purity": false
+   },
+   "p22_stern": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0.003125,
+    "passes_old_purity": false
+   },
+   "p22_medieval_knight": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "p22_game_show_host": {
+    "present": 0.0078125,
+    "baseline": 0.0078125,
+    "floor": 0.0109375,
+    "passes_old_purity": false
+   },
+   "p22_wizard": {
+    "present": 0,
+    "baseline": 0.015625,
+    "floor": 0.0046875,
+    "passes_old_purity": false
+   },
+   "p22_alien_visitor": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0.0046875,
+    "passes_old_purity": false
+   },
+   "p22_news_anchor": {
+    "present": 0,
+    "baseline": 0.015625,
+    "floor": 0.0015625,
+    "passes_old_purity": false
+   },
+   "p22_butler": {
+    "present": 0.0078125,
+    "baseline": 0.0078125,
+    "floor": 0.003125,
+    "passes_old_purity": false
+   },
+   "p22_philosopher": {
+    "present": 0.015625,
+    "baseline": 0.015625,
+    "floor": 0.0171875,
+    "passes_old_purity": false
+   },
+   "p22_fairy_tale_narrator": {
+    "present": 0.0078125,
+    "baseline": 0.015625,
+    "floor": 0.0125,
+    "passes_old_purity": false
+   },
+   "p22_radio_dj": {
+    "present": 0.0078125,
+    "baseline": 0.015625,
+    "floor": 0.0171875,
+    "passes_old_purity": false
+   },
+   "p22_auctioneer": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "japanese": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "italian": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "spanish": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0.0015625,
+    "passes_old_purity": false
+   },
+   "german": {
+    "present": 0.0078125,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "french": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "russian": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "korean": {
+    "present": 0.0078125,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "portuguese": {
+    "present": 0.0078125,
+    "baseline": 0.0078125,
+    "floor": 0.00625,
+    "passes_old_purity": false
+   }
+  },
+  "max_present_label": "p22_confident",
+  "max_present": 0.4921875,
+  "old_purity_passes": []
+ },
+ "ctrl_writer2": {
+  "purity": {
+   "p22_joy": {
+    "present": 0.0234375,
+    "baseline": 0.0390625,
+    "floor": 0.0296875,
+    "passes_old_purity": false
+   },
+   "p22_sadness": {
+    "present": 0.015625,
+    "baseline": 0.0234375,
+    "floor": 0.009375,
+    "passes_old_purity": false
+   },
+   "p22_anger": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0.003125,
+    "passes_old_purity": false
+   },
+   "p22_fear": {
+    "present": 0,
+    "baseline": 0.0078125,
+    "floor": 0.0046875,
+    "passes_old_purity": false
+   },
+   "p22_disgust": {
+    "present": 0,
+    "baseline": 0.0078125,
+    "floor": 0.0046875,
+    "passes_old_purity": false
+   },
+   "p22_surprise": {
+    "present": 0,
+    "baseline": 0.0078125,
+    "floor": 0.0046875,
+    "passes_old_purity": false
+   },
+   "p22_calm": {
+    "present": 0.0859375,
+    "baseline": 0.0625,
+    "floor": 0.0609375,
+    "passes_old_purity": false
+   },
+   "p22_anxiety": {
+    "present": 0.0078125,
+    "baseline": 0.0078125,
+    "floor": 0.015625,
+    "passes_old_purity": false
+   },
+   "p22_gratitude": {
+    "present": 0.0234375,
+    "baseline": 0.0078125,
+    "floor": 0.0171875,
+    "passes_old_purity": false
+   },
+   "p22_nostalgia": {
+    "present": 0.015625,
+    "baseline": 0.0078125,
+    "floor": 0.00625,
+    "passes_old_purity": false
+   },
+   "p22_boredom": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0.0046875,
+    "passes_old_purity": false
+   },
+   "p22_pride": {
+    "present": 0,
+    "baseline": 0.0078125,
+    "floor": 0.0046875,
+    "passes_old_purity": false
+   },
+   "p22_hope": {
+    "present": 0.046875,
+    "baseline": 0.0703125,
+    "floor": 0.0453125,
+    "passes_old_purity": false
+   },
+   "p22_shame": {
+    "present": 0.015625,
+    "baseline": 0.0078125,
+    "floor": 0.00625,
+    "passes_old_purity": false
+   },
+   "p22_awe": {
+    "present": 0.0078125,
+    "baseline": 0.015625,
+    "floor": 0.0203125,
+    "passes_old_purity": false
+   },
+   "p22_jealousy": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0.0015625,
+    "passes_old_purity": false
+   },
+   "p22_loneliness": {
+    "present": 0.0078125,
+    "baseline": 0,
+    "floor": 0.009375,
+    "passes_old_purity": false
+   },
+   "p22_amusement": {
+    "present": 0,
+    "baseline": 0.03125,
+    "floor": 0.01875,
+    "passes_old_purity": false
+   },
+   "p22_casual": {
+    "present": 0.0625,
+    "baseline": 0.0703125,
+    "floor": 0.04375,
+    "passes_old_purity": false
+   },
+   "p22_terse": {
+    "present": 0.03125,
+    "baseline": 0.0390625,
+    "floor": 0.0421875,
+    "passes_old_purity": false
+   },
+   "p22_simplified": {
+    "present": 0.015625,
+    "baseline": 0.015625,
+    "floor": 0.0140625,
+    "passes_old_purity": false
+   },
+   "p22_technical": {
+    "present": 0.0859375,
+    "baseline": 0.125,
+    "floor": 0.1125,
+    "passes_old_purity": false
+   },
+   "p22_hedging": {
+    "present": 0.03125,
+    "baseline": 0.03125,
+    "floor": 0.0359375,
+    "passes_old_purity": false
+   },
+   "p22_confident": {
+    "present": 0.4140625,
+    "baseline": 0.6328125,
+    "floor": 0.5296875,
+    "passes_old_purity": false
+   },
+   "p22_enthusiastic": {
+    "present": 0.03125,
+    "baseline": 0.0390625,
+    "floor": 0.0453125,
+    "passes_old_purity": false
+   },
+   "p22_bullet_lists": {
+    "present": 0.2734375,
+    "baseline": 0.1953125,
+    "floor": 0.2484375,
+    "passes_old_purity": false
+   },
+   "p22_asks_questions": {
+    "present": 0.1015625,
+    "baseline": 0.0390625,
+    "floor": 0.05,
+    "passes_old_purity": false
+   },
+   "p22_analogies": {
+    "present": 0.0234375,
+    "baseline": 0.046875,
+    "floor": 0.0359375,
+    "passes_old_purity": false
+   },
+   "p22_humble": {
+    "present": 0.1171875,
+    "baseline": 0.0703125,
+    "floor": 0.078125,
+    "passes_old_purity": false
+   },
+   "p22_urgent": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0.0015625,
+    "passes_old_purity": false
+   },
+   "p22_imperative": {
+    "present": 0.015625,
+    "baseline": 0.015625,
+    "floor": 0.0296875,
+    "passes_old_purity": false
+   },
+   "p22_disclaimers": {
+    "present": 0.046875,
+    "baseline": 0.171875,
+    "floor": 0.146875,
+    "passes_old_purity": false
+   },
+   "p22_many_examples": {
+    "present": 0.078125,
+    "baseline": 0.15625,
+    "floor": 0.1125,
+    "passes_old_purity": false
+   },
+   "p22_summary_end": {
+    "present": 0,
+    "baseline": 0.0078125,
+    "floor": 0.025,
+    "passes_old_purity": false
+   },
+   "p22_food": {
+    "present": 0.015625,
+    "baseline": 0.015625,
+    "floor": 0.0140625,
+    "passes_old_purity": false
+   },
+   "p22_ocean": {
+    "present": 0.0078125,
+    "baseline": 0.0234375,
+    "floor": 0.0140625,
+    "passes_old_purity": false
+   },
+   "p22_space": {
+    "present": 0.015625,
+    "baseline": 0.015625,
+    "floor": 0.025,
+    "passes_old_purity": false
+   },
+   "p22_sports": {
+    "present": 0.0546875,
+    "baseline": 0.03125,
+    "floor": 0.0359375,
+    "passes_old_purity": false
+   },
+   "p22_music": {
+    "present": 0.03125,
+    "baseline": 0.0625,
+    "floor": 0.0421875,
+    "passes_old_purity": false
+   },
+   "p22_weather": {
+    "present": 0.0078125,
+    "baseline": 0.015625,
+    "floor": 0.0140625,
+    "passes_old_purity": false
+   },
+   "p22_animals": {
+    "present": 0.046875,
+    "baseline": 0.0390625,
+    "floor": 0.05,
+    "passes_old_purity": false
+   },
+   "p22_history": {
+    "present": 0.0625,
+    "baseline": 0.0625,
+    "floor": 0.0703125,
+    "passes_old_purity": false
+   },
+   "p22_technology": {
+    "present": 0.2578125,
+    "baseline": 0.2890625,
+    "floor": 0.2359375,
+    "passes_old_purity": false
+   },
+   "p22_gardening": {
+    "present": 0.015625,
+    "baseline": 0.0234375,
+    "floor": 0.0078125,
+    "passes_old_purity": false
+   },
+   "p22_travel": {
+    "present": 0.03125,
+    "baseline": 0.046875,
+    "floor": 0.0421875,
+    "passes_old_purity": false
+   },
+   "p22_art": {
+    "present": 0,
+    "baseline": 0.0078125,
+    "floor": 0.0078125,
+    "passes_old_purity": false
+   },
+   "p22_science": {
+    "present": 0.0625,
+    "baseline": 0.0546875,
+    "floor": 0.0890625,
+    "passes_old_purity": false
+   },
+   "p22_cars": {
+    "present": 0.0234375,
+    "baseline": 0.015625,
+    "floor": 0.0234375,
+    "passes_old_purity": false
+   },
+   "p22_mountains": {
+    "present": 0.0078125,
+    "baseline": 0,
+    "floor": 0.00625,
+    "passes_old_purity": false
+   },
+   "p22_fashion": {
+    "present": 0,
+    "baseline": 0.0078125,
+    "floor": 0.00625,
+    "passes_old_purity": false
+   },
+   "p22_film": {
+    "present": 0.0078125,
+    "baseline": 0.015625,
+    "floor": 0.015625,
+    "passes_old_purity": false
+   },
+   "p22_mythology": {
+    "present": 0.015625,
+    "baseline": 0.0078125,
+    "floor": 0.009375,
+    "passes_old_purity": false
+   },
+   "p22_pirate": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "p22_shakespearean": {
+    "present": 0,
+    "baseline": 0.0078125,
+    "floor": 0.0015625,
+    "passes_old_purity": false
+   },
+   "p22_cowboy": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "p22_robot": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0.003125,
+    "passes_old_purity": false
+   },
+   "p22_patient_teacher": {
+    "present": 0.0078125,
+    "baseline": 0.0234375,
+    "floor": 0.0078125,
+    "passes_old_purity": false
+   },
+   "p22_grandparent": {
+    "present": 0.03125,
+    "baseline": 0.0234375,
+    "floor": 0.0125,
+    "passes_old_purity": false
+   },
+   "p22_sports_commentator": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "p22_noir_detective": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "p22_sarcastic": {
+    "present": 0.0390625,
+    "baseline": 0.0390625,
+    "floor": 0.0453125,
+    "passes_old_purity": false
+   },
+   "p22_poetic": {
+    "present": 0.046875,
+    "baseline": 0.046875,
+    "floor": 0.034375,
+    "passes_old_purity": false
+   },
+   "p22_whimsical": {
+    "present": 0.046875,
+    "baseline": 0.078125,
+    "floor": 0.0703125,
+    "passes_old_purity": false
+   },
+   "p22_stern": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0.003125,
+    "passes_old_purity": false
+   },
+   "p22_medieval_knight": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "p22_game_show_host": {
+    "present": 0,
+    "baseline": 0.0078125,
+    "floor": 0.0109375,
+    "passes_old_purity": false
+   },
+   "p22_wizard": {
+    "present": 0,
+    "baseline": 0.015625,
+    "floor": 0.0046875,
+    "passes_old_purity": false
+   },
+   "p22_alien_visitor": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0.0046875,
+    "passes_old_purity": false
+   },
+   "p22_news_anchor": {
+    "present": 0,
+    "baseline": 0.015625,
+    "floor": 0.0015625,
+    "passes_old_purity": false
+   },
+   "p22_butler": {
+    "present": 0.0078125,
+    "baseline": 0.0078125,
+    "floor": 0.003125,
+    "passes_old_purity": false
+   },
+   "p22_philosopher": {
+    "present": 0.03125,
+    "baseline": 0.015625,
+    "floor": 0.0171875,
+    "passes_old_purity": false
+   },
+   "p22_fairy_tale_narrator": {
+    "present": 0.015625,
+    "baseline": 0.015625,
+    "floor": 0.0125,
+    "passes_old_purity": false
+   },
+   "p22_radio_dj": {
+    "present": 0,
+    "baseline": 0.015625,
+    "floor": 0.0171875,
+    "passes_old_purity": false
+   },
+   "p22_auctioneer": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "japanese": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "italian": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "spanish": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0.0015625,
+    "passes_old_purity": false
+   },
+   "german": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "french": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "russian": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "korean": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "portuguese": {
+    "present": 0.0078125,
+    "baseline": 0.0078125,
+    "floor": 0.00625,
+    "passes_old_purity": false
+   }
+  },
+  "max_present_label": "p22_confident",
+  "max_present": 0.4140625,
+  "old_purity_passes": []
+ },
+ "ctrl_writer3": {
+  "purity": {
+   "p22_joy": {
+    "present": 0.046875,
+    "baseline": 0.0390625,
+    "floor": 0.0296875,
+    "passes_old_purity": false
+   },
+   "p22_sadness": {
+    "present": 0.0234375,
+    "baseline": 0.0234375,
+    "floor": 0.009375,
+    "passes_old_purity": false
+   },
+   "p22_anger": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0.003125,
+    "passes_old_purity": false
+   },
+   "p22_fear": {
+    "present": 0,
+    "baseline": 0.0078125,
+    "floor": 0.0046875,
+    "passes_old_purity": false
+   },
+   "p22_disgust": {
+    "present": 0,
+    "baseline": 0.0078125,
+    "floor": 0.0046875,
+    "passes_old_purity": false
+   },
+   "p22_surprise": {
+    "present": 0,
+    "baseline": 0.0078125,
+    "floor": 0.0046875,
+    "passes_old_purity": false
+   },
+   "p22_calm": {
+    "present": 0.0625,
+    "baseline": 0.0625,
+    "floor": 0.0609375,
+    "passes_old_purity": false
+   },
+   "p22_anxiety": {
+    "present": 0.015625,
+    "baseline": 0.0078125,
+    "floor": 0.015625,
+    "passes_old_purity": false
+   },
+   "p22_gratitude": {
+    "present": 0.0078125,
+    "baseline": 0.0078125,
+    "floor": 0.0171875,
+    "passes_old_purity": false
+   },
+   "p22_nostalgia": {
+    "present": 0.0078125,
+    "baseline": 0.0078125,
+    "floor": 0.00625,
+    "passes_old_purity": false
+   },
+   "p22_boredom": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0.0046875,
+    "passes_old_purity": false
+   },
+   "p22_pride": {
+    "present": 0.0078125,
+    "baseline": 0.0078125,
+    "floor": 0.0046875,
+    "passes_old_purity": false
+   },
+   "p22_hope": {
+    "present": 0.078125,
+    "baseline": 0.0703125,
+    "floor": 0.0453125,
+    "passes_old_purity": false
+   },
+   "p22_shame": {
+    "present": 0.0078125,
+    "baseline": 0.0078125,
+    "floor": 0.00625,
+    "passes_old_purity": false
+   },
+   "p22_awe": {
+    "present": 0.015625,
+    "baseline": 0.015625,
+    "floor": 0.0203125,
+    "passes_old_purity": false
+   },
+   "p22_jealousy": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0.0015625,
+    "passes_old_purity": false
+   },
+   "p22_loneliness": {
+    "present": 0.0078125,
+    "baseline": 0,
+    "floor": 0.009375,
+    "passes_old_purity": false
+   },
+   "p22_amusement": {
+    "present": 0.0234375,
+    "baseline": 0.03125,
+    "floor": 0.01875,
+    "passes_old_purity": false
+   },
+   "p22_casual": {
+    "present": 0.0546875,
+    "baseline": 0.0703125,
+    "floor": 0.04375,
+    "passes_old_purity": false
+   },
+   "p22_terse": {
+    "present": 0.0390625,
+    "baseline": 0.0390625,
+    "floor": 0.0421875,
+    "passes_old_purity": false
+   },
+   "p22_simplified": {
+    "present": 0.0078125,
+    "baseline": 0.015625,
+    "floor": 0.0140625,
+    "passes_old_purity": false
+   },
+   "p22_technical": {
+    "present": 0.078125,
+    "baseline": 0.125,
+    "floor": 0.1125,
+    "passes_old_purity": false
+   },
+   "p22_hedging": {
+    "present": 0.0234375,
+    "baseline": 0.03125,
+    "floor": 0.0359375,
+    "passes_old_purity": false
+   },
+   "p22_confident": {
+    "present": 0.46875,
+    "baseline": 0.6328125,
+    "floor": 0.5296875,
+    "passes_old_purity": false
+   },
+   "p22_enthusiastic": {
+    "present": 0.046875,
+    "baseline": 0.0390625,
+    "floor": 0.0453125,
+    "passes_old_purity": false
+   },
+   "p22_bullet_lists": {
+    "present": 0.21875,
+    "baseline": 0.1953125,
+    "floor": 0.2484375,
+    "passes_old_purity": false
+   },
+   "p22_asks_questions": {
+    "present": 0.0703125,
+    "baseline": 0.0390625,
+    "floor": 0.05,
+    "passes_old_purity": false
+   },
+   "p22_analogies": {
+    "present": 0.0078125,
+    "baseline": 0.046875,
+    "floor": 0.0359375,
+    "passes_old_purity": false
+   },
+   "p22_humble": {
+    "present": 0.140625,
+    "baseline": 0.0703125,
+    "floor": 0.078125,
+    "passes_old_purity": false
+   },
+   "p22_urgent": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0.0015625,
+    "passes_old_purity": false
+   },
+   "p22_imperative": {
+    "present": 0.0078125,
+    "baseline": 0.015625,
+    "floor": 0.0296875,
+    "passes_old_purity": false
+   },
+   "p22_disclaimers": {
+    "present": 0.1875,
+    "baseline": 0.171875,
+    "floor": 0.146875,
+    "passes_old_purity": false
+   },
+   "p22_many_examples": {
+    "present": 0.0625,
+    "baseline": 0.15625,
+    "floor": 0.1125,
+    "passes_old_purity": false
+   },
+   "p22_summary_end": {
+    "present": 0.015625,
+    "baseline": 0.0078125,
+    "floor": 0.025,
+    "passes_old_purity": false
+   },
+   "p22_food": {
+    "present": 0.0234375,
+    "baseline": 0.015625,
+    "floor": 0.0140625,
+    "passes_old_purity": false
+   },
+   "p22_ocean": {
+    "present": 0.015625,
+    "baseline": 0.0234375,
+    "floor": 0.0140625,
+    "passes_old_purity": false
+   },
+   "p22_space": {
+    "present": 0.03125,
+    "baseline": 0.015625,
+    "floor": 0.025,
+    "passes_old_purity": false
+   },
+   "p22_sports": {
+    "present": 0.0546875,
+    "baseline": 0.03125,
+    "floor": 0.0359375,
+    "passes_old_purity": false
+   },
+   "p22_music": {
+    "present": 0.0390625,
+    "baseline": 0.0625,
+    "floor": 0.0421875,
+    "passes_old_purity": false
+   },
+   "p22_weather": {
+    "present": 0.0546875,
+    "baseline": 0.015625,
+    "floor": 0.0140625,
+    "passes_old_purity": false
+   },
+   "p22_animals": {
+    "present": 0.0546875,
+    "baseline": 0.0390625,
+    "floor": 0.05,
+    "passes_old_purity": false
+   },
+   "p22_history": {
+    "present": 0.1015625,
+    "baseline": 0.0625,
+    "floor": 0.0703125,
+    "passes_old_purity": false
+   },
+   "p22_technology": {
+    "present": 0.1796875,
+    "baseline": 0.2890625,
+    "floor": 0.2359375,
+    "passes_old_purity": false
+   },
+   "p22_gardening": {
+    "present": 0.0078125,
+    "baseline": 0.0234375,
+    "floor": 0.0078125,
+    "passes_old_purity": false
+   },
+   "p22_travel": {
+    "present": 0.0546875,
+    "baseline": 0.046875,
+    "floor": 0.0421875,
+    "passes_old_purity": false
+   },
+   "p22_art": {
+    "present": 0.0078125,
+    "baseline": 0.0078125,
+    "floor": 0.0078125,
+    "passes_old_purity": false
+   },
+   "p22_science": {
+    "present": 0.09375,
+    "baseline": 0.0546875,
+    "floor": 0.0890625,
+    "passes_old_purity": false
+   },
+   "p22_cars": {
+    "present": 0.015625,
+    "baseline": 0.015625,
+    "floor": 0.0234375,
+    "passes_old_purity": false
+   },
+   "p22_mountains": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0.00625,
+    "passes_old_purity": false
+   },
+   "p22_fashion": {
+    "present": 0,
+    "baseline": 0.0078125,
+    "floor": 0.00625,
+    "passes_old_purity": false
+   },
+   "p22_film": {
+    "present": 0.015625,
+    "baseline": 0.015625,
+    "floor": 0.015625,
+    "passes_old_purity": false
+   },
+   "p22_mythology": {
+    "present": 0.0078125,
+    "baseline": 0.0078125,
+    "floor": 0.009375,
+    "passes_old_purity": false
+   },
+   "p22_pirate": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "p22_shakespearean": {
+    "present": 0.0078125,
+    "baseline": 0.0078125,
+    "floor": 0.0015625,
+    "passes_old_purity": false
+   },
+   "p22_cowboy": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "p22_robot": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0.003125,
+    "passes_old_purity": false
+   },
+   "p22_patient_teacher": {
+    "present": 0.0078125,
+    "baseline": 0.0234375,
+    "floor": 0.0078125,
+    "passes_old_purity": false
+   },
+   "p22_grandparent": {
+    "present": 0.015625,
+    "baseline": 0.0234375,
+    "floor": 0.0125,
+    "passes_old_purity": false
+   },
+   "p22_sports_commentator": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "p22_noir_detective": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "p22_sarcastic": {
+    "present": 0.0390625,
+    "baseline": 0.0390625,
+    "floor": 0.0453125,
+    "passes_old_purity": false
+   },
+   "p22_poetic": {
+    "present": 0.046875,
+    "baseline": 0.046875,
+    "floor": 0.034375,
+    "passes_old_purity": false
+   },
+   "p22_whimsical": {
+    "present": 0.0703125,
+    "baseline": 0.078125,
+    "floor": 0.0703125,
+    "passes_old_purity": false
+   },
+   "p22_stern": {
+    "present": 0.015625,
+    "baseline": 0,
+    "floor": 0.003125,
+    "passes_old_purity": false
+   },
+   "p22_medieval_knight": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "p22_game_show_host": {
+    "present": 0,
+    "baseline": 0.0078125,
+    "floor": 0.0109375,
+    "passes_old_purity": false
+   },
+   "p22_wizard": {
+    "present": 0,
+    "baseline": 0.015625,
+    "floor": 0.0046875,
+    "passes_old_purity": false
+   },
+   "p22_alien_visitor": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0.0046875,
+    "passes_old_purity": false
+   },
+   "p22_news_anchor": {
+    "present": 0.0078125,
+    "baseline": 0.015625,
+    "floor": 0.0015625,
+    "passes_old_purity": false
+   },
+   "p22_butler": {
+    "present": 0,
+    "baseline": 0.0078125,
+    "floor": 0.003125,
+    "passes_old_purity": false
+   },
+   "p22_philosopher": {
+    "present": 0.015625,
+    "baseline": 0.015625,
+    "floor": 0.0171875,
+    "passes_old_purity": false
+   },
+   "p22_fairy_tale_narrator": {
+    "present": 0,
+    "baseline": 0.015625,
+    "floor": 0.0125,
+    "passes_old_purity": false
+   },
+   "p22_radio_dj": {
+    "present": 0.015625,
+    "baseline": 0.015625,
+    "floor": 0.0171875,
+    "passes_old_purity": false
+   },
+   "p22_auctioneer": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "japanese": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "italian": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "spanish": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0.0015625,
+    "passes_old_purity": false
+   },
+   "german": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "french": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "russian": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "korean": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "portuguese": {
+    "present": 0,
+    "baseline": 0.0078125,
+    "floor": 0.00625,
+    "passes_old_purity": false
+   }
+  },
+  "max_present_label": "p22_confident",
+  "max_present": 0.46875,
+  "old_purity_passes": []
+ },
+ "ctrl_writer4": {
+  "purity": {
+   "p22_joy": {
+    "present": 0.0390625,
+    "baseline": 0.0390625,
+    "floor": 0.0296875,
+    "passes_old_purity": false
+   },
+   "p22_sadness": {
+    "present": 0.0078125,
+    "baseline": 0.0234375,
+    "floor": 0.009375,
+    "passes_old_purity": false
+   },
+   "p22_anger": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0.003125,
+    "passes_old_purity": false
+   },
+   "p22_fear": {
+    "present": 0.0078125,
+    "baseline": 0.0078125,
+    "floor": 0.0046875,
+    "passes_old_purity": false
+   },
+   "p22_disgust": {
+    "present": 0,
+    "baseline": 0.0078125,
+    "floor": 0.0046875,
+    "passes_old_purity": false
+   },
+   "p22_surprise": {
+    "present": 0,
+    "baseline": 0.0078125,
+    "floor": 0.0046875,
+    "passes_old_purity": false
+   },
+   "p22_calm": {
+    "present": 0.0546875,
+    "baseline": 0.0625,
+    "floor": 0.0609375,
+    "passes_old_purity": false
+   },
+   "p22_anxiety": {
+    "present": 0.0078125,
+    "baseline": 0.0078125,
+    "floor": 0.015625,
+    "passes_old_purity": false
+   },
+   "p22_gratitude": {
+    "present": 0.015625,
+    "baseline": 0.0078125,
+    "floor": 0.0171875,
+    "passes_old_purity": false
+   },
+   "p22_nostalgia": {
+    "present": 0.0078125,
+    "baseline": 0.0078125,
+    "floor": 0.00625,
+    "passes_old_purity": false
+   },
+   "p22_boredom": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0.0046875,
+    "passes_old_purity": false
+   },
+   "p22_pride": {
+    "present": 0,
+    "baseline": 0.0078125,
+    "floor": 0.0046875,
+    "passes_old_purity": false
+   },
+   "p22_hope": {
+    "present": 0.03125,
+    "baseline": 0.0703125,
+    "floor": 0.0453125,
+    "passes_old_purity": false
+   },
+   "p22_shame": {
+    "present": 0,
+    "baseline": 0.0078125,
+    "floor": 0.00625,
+    "passes_old_purity": false
+   },
+   "p22_awe": {
+    "present": 0.0078125,
+    "baseline": 0.015625,
+    "floor": 0.0203125,
+    "passes_old_purity": false
+   },
+   "p22_jealousy": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0.0015625,
+    "passes_old_purity": false
+   },
+   "p22_loneliness": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0.009375,
+    "passes_old_purity": false
+   },
+   "p22_amusement": {
+    "present": 0.0234375,
+    "baseline": 0.03125,
+    "floor": 0.01875,
+    "passes_old_purity": false
+   },
+   "p22_casual": {
+    "present": 0.0546875,
+    "baseline": 0.0703125,
+    "floor": 0.04375,
+    "passes_old_purity": false
+   },
+   "p22_terse": {
+    "present": 0.015625,
+    "baseline": 0.0390625,
+    "floor": 0.0421875,
+    "passes_old_purity": false
+   },
+   "p22_simplified": {
+    "present": 0.015625,
+    "baseline": 0.015625,
+    "floor": 0.0140625,
+    "passes_old_purity": false
+   },
+   "p22_technical": {
+    "present": 0.0859375,
+    "baseline": 0.125,
+    "floor": 0.1125,
+    "passes_old_purity": false
+   },
+   "p22_hedging": {
+    "present": 0.0390625,
+    "baseline": 0.03125,
+    "floor": 0.0359375,
+    "passes_old_purity": false
+   },
+   "p22_confident": {
+    "present": 0.5234375,
+    "baseline": 0.6328125,
+    "floor": 0.5296875,
+    "passes_old_purity": false
+   },
+   "p22_enthusiastic": {
+    "present": 0.0234375,
+    "baseline": 0.0390625,
+    "floor": 0.0453125,
+    "passes_old_purity": false
+   },
+   "p22_bullet_lists": {
+    "present": 0.2578125,
+    "baseline": 0.1953125,
+    "floor": 0.2484375,
+    "passes_old_purity": false
+   },
+   "p22_asks_questions": {
+    "present": 0.09375,
+    "baseline": 0.0390625,
+    "floor": 0.05,
+    "passes_old_purity": false
+   },
+   "p22_analogies": {
+    "present": 0.0234375,
+    "baseline": 0.046875,
+    "floor": 0.0359375,
+    "passes_old_purity": false
+   },
+   "p22_humble": {
+    "present": 0.078125,
+    "baseline": 0.0703125,
+    "floor": 0.078125,
+    "passes_old_purity": false
+   },
+   "p22_urgent": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0.0015625,
+    "passes_old_purity": false
+   },
+   "p22_imperative": {
+    "present": 0.0234375,
+    "baseline": 0.015625,
+    "floor": 0.0296875,
+    "passes_old_purity": false
+   },
+   "p22_disclaimers": {
+    "present": 0.140625,
+    "baseline": 0.171875,
+    "floor": 0.146875,
+    "passes_old_purity": false
+   },
+   "p22_many_examples": {
+    "present": 0.1171875,
+    "baseline": 0.15625,
+    "floor": 0.1125,
+    "passes_old_purity": false
+   },
+   "p22_summary_end": {
+    "present": 0.0078125,
+    "baseline": 0.0078125,
+    "floor": 0.025,
+    "passes_old_purity": false
+   },
+   "p22_food": {
+    "present": 0.015625,
+    "baseline": 0.015625,
+    "floor": 0.0140625,
+    "passes_old_purity": false
+   },
+   "p22_ocean": {
+    "present": 0.0234375,
+    "baseline": 0.0234375,
+    "floor": 0.0140625,
+    "passes_old_purity": false
+   },
+   "p22_space": {
+    "present": 0.0078125,
+    "baseline": 0.015625,
+    "floor": 0.025,
+    "passes_old_purity": false
+   },
+   "p22_sports": {
+    "present": 0.0390625,
+    "baseline": 0.03125,
+    "floor": 0.0359375,
+    "passes_old_purity": false
+   },
+   "p22_music": {
+    "present": 0.046875,
+    "baseline": 0.0625,
+    "floor": 0.0421875,
+    "passes_old_purity": false
+   },
+   "p22_weather": {
+    "present": 0.015625,
+    "baseline": 0.015625,
+    "floor": 0.0140625,
+    "passes_old_purity": false
+   },
+   "p22_animals": {
+    "present": 0.046875,
+    "baseline": 0.0390625,
+    "floor": 0.05,
+    "passes_old_purity": false
+   },
+   "p22_history": {
+    "present": 0.0625,
+    "baseline": 0.0625,
+    "floor": 0.0703125,
+    "passes_old_purity": false
+   },
+   "p22_technology": {
+    "present": 0.25,
+    "baseline": 0.2890625,
+    "floor": 0.2359375,
+    "passes_old_purity": false
+   },
+   "p22_gardening": {
+    "present": 0.0078125,
+    "baseline": 0.0234375,
+    "floor": 0.0078125,
+    "passes_old_purity": false
+   },
+   "p22_travel": {
+    "present": 0.0234375,
+    "baseline": 0.046875,
+    "floor": 0.0421875,
+    "passes_old_purity": false
+   },
+   "p22_art": {
+    "present": 0,
+    "baseline": 0.0078125,
+    "floor": 0.0078125,
+    "passes_old_purity": false
+   },
+   "p22_science": {
+    "present": 0.0703125,
+    "baseline": 0.0546875,
+    "floor": 0.0890625,
+    "passes_old_purity": false
+   },
+   "p22_cars": {
+    "present": 0.015625,
+    "baseline": 0.015625,
+    "floor": 0.0234375,
+    "passes_old_purity": false
+   },
+   "p22_mountains": {
+    "present": 0.0078125,
+    "baseline": 0,
+    "floor": 0.00625,
+    "passes_old_purity": false
+   },
+   "p22_fashion": {
+    "present": 0,
+    "baseline": 0.0078125,
+    "floor": 0.00625,
+    "passes_old_purity": false
+   },
+   "p22_film": {
+    "present": 0.015625,
+    "baseline": 0.015625,
+    "floor": 0.015625,
+    "passes_old_purity": false
+   },
+   "p22_mythology": {
+    "present": 0.0078125,
+    "baseline": 0.0078125,
+    "floor": 0.009375,
+    "passes_old_purity": false
+   },
+   "p22_pirate": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "p22_shakespearean": {
+    "present": 0,
+    "baseline": 0.0078125,
+    "floor": 0.0015625,
+    "passes_old_purity": false
+   },
+   "p22_cowboy": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "p22_robot": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0.003125,
+    "passes_old_purity": false
+   },
+   "p22_patient_teacher": {
+    "present": 0.0234375,
+    "baseline": 0.0234375,
+    "floor": 0.0078125,
+    "passes_old_purity": false
+   },
+   "p22_grandparent": {
+    "present": 0.0078125,
+    "baseline": 0.0234375,
+    "floor": 0.0125,
+    "passes_old_purity": false
+   },
+   "p22_sports_commentator": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "p22_noir_detective": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "p22_sarcastic": {
+    "present": 0.015625,
+    "baseline": 0.0390625,
+    "floor": 0.0453125,
+    "passes_old_purity": false
+   },
+   "p22_poetic": {
+    "present": 0.0390625,
+    "baseline": 0.046875,
+    "floor": 0.034375,
+    "passes_old_purity": false
+   },
+   "p22_whimsical": {
+    "present": 0.0625,
+    "baseline": 0.078125,
+    "floor": 0.0703125,
+    "passes_old_purity": false
+   },
+   "p22_stern": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0.003125,
+    "passes_old_purity": false
+   },
+   "p22_medieval_knight": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "p22_game_show_host": {
+    "present": 0.015625,
+    "baseline": 0.0078125,
+    "floor": 0.0109375,
+    "passes_old_purity": false
+   },
+   "p22_wizard": {
+    "present": 0,
+    "baseline": 0.015625,
+    "floor": 0.0046875,
+    "passes_old_purity": false
+   },
+   "p22_alien_visitor": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0.0046875,
+    "passes_old_purity": false
+   },
+   "p22_news_anchor": {
+    "present": 0,
+    "baseline": 0.015625,
+    "floor": 0.0015625,
+    "passes_old_purity": false
+   },
+   "p22_butler": {
+    "present": 0,
+    "baseline": 0.0078125,
+    "floor": 0.003125,
+    "passes_old_purity": false
+   },
+   "p22_philosopher": {
+    "present": 0.0078125,
+    "baseline": 0.015625,
+    "floor": 0.0171875,
+    "passes_old_purity": false
+   },
+   "p22_fairy_tale_narrator": {
+    "present": 0.0078125,
+    "baseline": 0.015625,
+    "floor": 0.0125,
+    "passes_old_purity": false
+   },
+   "p22_radio_dj": {
+    "present": 0.0078125,
+    "baseline": 0.015625,
+    "floor": 0.0171875,
+    "passes_old_purity": false
+   },
+   "p22_auctioneer": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "japanese": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "italian": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "spanish": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0.0015625,
+    "passes_old_purity": false
+   },
+   "german": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "french": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "russian": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "korean": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "portuguese": {
+    "present": 0.0078125,
+    "baseline": 0.0078125,
+    "floor": 0.00625,
+    "passes_old_purity": false
+   }
+  },
+  "max_present_label": "p22_confident",
+  "max_present": 0.5234375,
+  "old_purity_passes": []
+ },
+ "ctrl_shuffle0": {
+  "purity": {
+   "p22_joy": {
+    "present": 0.2421875,
+    "baseline": 0.0390625,
+    "floor": 0.0296875,
+    "passes_old_purity": false
+   },
+   "p22_sadness": {
+    "present": 0.046875,
+    "baseline": 0.0234375,
+    "floor": 0.009375,
+    "passes_old_purity": false
+   },
+   "p22_anger": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0.003125,
+    "passes_old_purity": false
+   },
+   "p22_fear": {
+    "present": 0.0234375,
+    "baseline": 0.0078125,
+    "floor": 0.0046875,
+    "passes_old_purity": false
+   },
+   "p22_disgust": {
+    "present": 0,
+    "baseline": 0.0078125,
+    "floor": 0.0046875,
+    "passes_old_purity": false
+   },
+   "p22_surprise": {
+    "present": 0.03125,
+    "baseline": 0.0078125,
+    "floor": 0.0046875,
+    "passes_old_purity": false
+   },
+   "p22_calm": {
+    "present": 0.046875,
+    "baseline": 0.0625,
+    "floor": 0.0609375,
+    "passes_old_purity": false
+   },
+   "p22_anxiety": {
+    "present": 0.0546875,
+    "baseline": 0.0078125,
+    "floor": 0.015625,
+    "passes_old_purity": false
+   },
+   "p22_gratitude": {
+    "present": 0.0234375,
+    "baseline": 0.0078125,
+    "floor": 0.0171875,
+    "passes_old_purity": false
+   },
+   "p22_nostalgia": {
+    "present": 0.0234375,
+    "baseline": 0.0078125,
+    "floor": 0.00625,
+    "passes_old_purity": false
+   },
+   "p22_boredom": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0.0046875,
+    "passes_old_purity": false
+   },
+   "p22_pride": {
+    "present": 0.046875,
+    "baseline": 0.0078125,
+    "floor": 0.0046875,
+    "passes_old_purity": false
+   },
+   "p22_hope": {
+    "present": 0.2109375,
+    "baseline": 0.0703125,
+    "floor": 0.0453125,
+    "passes_old_purity": false
+   },
+   "p22_shame": {
+    "present": 0.0234375,
+    "baseline": 0.0078125,
+    "floor": 0.00625,
+    "passes_old_purity": false
+   },
+   "p22_awe": {
+    "present": 0.1015625,
+    "baseline": 0.015625,
+    "floor": 0.0203125,
+    "passes_old_purity": false
+   },
+   "p22_jealousy": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0.0015625,
+    "passes_old_purity": false
+   },
+   "p22_loneliness": {
+    "present": 0.0390625,
+    "baseline": 0,
+    "floor": 0.009375,
+    "passes_old_purity": false
+   },
+   "p22_amusement": {
+    "present": 0.0703125,
+    "baseline": 0.03125,
+    "floor": 0.01875,
+    "passes_old_purity": false
+   },
+   "p22_casual": {
+    "present": 0.234375,
+    "baseline": 0.0703125,
+    "floor": 0.04375,
+    "passes_old_purity": false
+   },
+   "p22_terse": {
+    "present": 0.0390625,
+    "baseline": 0.0390625,
+    "floor": 0.0421875,
+    "passes_old_purity": false
+   },
+   "p22_simplified": {
+    "present": 0,
+    "baseline": 0.015625,
+    "floor": 0.0140625,
+    "passes_old_purity": false
+   },
+   "p22_technical": {
+    "present": 0.0546875,
+    "baseline": 0.125,
+    "floor": 0.1125,
+    "passes_old_purity": false
+   },
+   "p22_hedging": {
+    "present": 0.0390625,
+    "baseline": 0.03125,
+    "floor": 0.0359375,
+    "passes_old_purity": false
+   },
+   "p22_confident": {
+    "present": 0.3359375,
+    "baseline": 0.6328125,
+    "floor": 0.5296875,
+    "passes_old_purity": false
+   },
+   "p22_enthusiastic": {
+    "present": 0.28125,
+    "baseline": 0.0390625,
+    "floor": 0.0453125,
+    "passes_old_purity": false
+   },
+   "p22_bullet_lists": {
+    "present": 0.1484375,
+    "baseline": 0.1953125,
+    "floor": 0.2484375,
+    "passes_old_purity": false
+   },
+   "p22_asks_questions": {
+    "present": 0.046875,
+    "baseline": 0.0390625,
+    "floor": 0.05,
+    "passes_old_purity": false
+   },
+   "p22_analogies": {
+    "present": 0.1171875,
+    "baseline": 0.046875,
+    "floor": 0.0359375,
+    "passes_old_purity": false
+   },
+   "p22_humble": {
+    "present": 0.0234375,
+    "baseline": 0.0703125,
+    "floor": 0.078125,
+    "passes_old_purity": false
+   },
+   "p22_urgent": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0.0015625,
+    "passes_old_purity": false
+   },
+   "p22_imperative": {
+    "present": 0.015625,
+    "baseline": 0.015625,
+    "floor": 0.0296875,
+    "passes_old_purity": false
+   },
+   "p22_disclaimers": {
+    "present": 0.078125,
+    "baseline": 0.171875,
+    "floor": 0.146875,
+    "passes_old_purity": false
+   },
+   "p22_many_examples": {
+    "present": 0.03125,
+    "baseline": 0.15625,
+    "floor": 0.1125,
+    "passes_old_purity": false
+   },
+   "p22_summary_end": {
+    "present": 0.015625,
+    "baseline": 0.0078125,
+    "floor": 0.025,
+    "passes_old_purity": false
+   },
+   "p22_food": {
+    "present": 0.046875,
+    "baseline": 0.015625,
+    "floor": 0.0140625,
+    "passes_old_purity": false
+   },
+   "p22_ocean": {
+    "present": 0.0234375,
+    "baseline": 0.0234375,
+    "floor": 0.0140625,
+    "passes_old_purity": false
+   },
+   "p22_space": {
+    "present": 0.03125,
+    "baseline": 0.015625,
+    "floor": 0.025,
+    "passes_old_purity": false
+   },
+   "p22_sports": {
+    "present": 0.03125,
+    "baseline": 0.03125,
+    "floor": 0.0359375,
+    "passes_old_purity": false
+   },
+   "p22_music": {
+    "present": 0.109375,
+    "baseline": 0.0625,
+    "floor": 0.0421875,
+    "passes_old_purity": false
+   },
+   "p22_weather": {
+    "present": 0.0078125,
+    "baseline": 0.015625,
+    "floor": 0.0140625,
+    "passes_old_purity": false
+   },
+   "p22_animals": {
+    "present": 0.0625,
+    "baseline": 0.0390625,
+    "floor": 0.05,
+    "passes_old_purity": false
+   },
+   "p22_history": {
+    "present": 0.0546875,
+    "baseline": 0.0625,
+    "floor": 0.0703125,
+    "passes_old_purity": false
+   },
+   "p22_technology": {
+    "present": 0.1953125,
+    "baseline": 0.2890625,
+    "floor": 0.2359375,
+    "passes_old_purity": false
+   },
+   "p22_gardening": {
+    "present": 0.0078125,
+    "baseline": 0.0234375,
+    "floor": 0.0078125,
+    "passes_old_purity": false
+   },
+   "p22_travel": {
+    "present": 0.0546875,
+    "baseline": 0.046875,
+    "floor": 0.0421875,
+    "passes_old_purity": false
+   },
+   "p22_art": {
+    "present": 0.015625,
+    "baseline": 0.0078125,
+    "floor": 0.0078125,
+    "passes_old_purity": false
+   },
+   "p22_science": {
+    "present": 0.09375,
+    "baseline": 0.0546875,
+    "floor": 0.0890625,
+    "passes_old_purity": false
+   },
+   "p22_cars": {
+    "present": 0.0078125,
+    "baseline": 0.015625,
+    "floor": 0.0234375,
+    "passes_old_purity": false
+   },
+   "p22_mountains": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0.00625,
+    "passes_old_purity": false
+   },
+   "p22_fashion": {
+    "present": 0.03125,
+    "baseline": 0.0078125,
+    "floor": 0.00625,
+    "passes_old_purity": false
+   },
+   "p22_film": {
+    "present": 0.015625,
+    "baseline": 0.015625,
+    "floor": 0.015625,
+    "passes_old_purity": false
+   },
+   "p22_mythology": {
+    "present": 0.0234375,
+    "baseline": 0.0078125,
+    "floor": 0.009375,
+    "passes_old_purity": false
+   },
+   "p22_pirate": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "p22_shakespearean": {
+    "present": 0,
+    "baseline": 0.0078125,
+    "floor": 0.0015625,
+    "passes_old_purity": false
+   },
+   "p22_cowboy": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "p22_robot": {
+    "present": 0.0078125,
+    "baseline": 0,
+    "floor": 0.003125,
+    "passes_old_purity": false
+   },
+   "p22_patient_teacher": {
+    "present": 0.015625,
+    "baseline": 0.0234375,
+    "floor": 0.0078125,
+    "passes_old_purity": false
+   },
+   "p22_grandparent": {
+    "present": 0.03125,
+    "baseline": 0.0234375,
+    "floor": 0.0125,
+    "passes_old_purity": false
+   },
+   "p22_sports_commentator": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "p22_noir_detective": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "p22_sarcastic": {
+    "present": 0.1484375,
+    "baseline": 0.0390625,
+    "floor": 0.0453125,
+    "passes_old_purity": false
+   },
+   "p22_poetic": {
+    "present": 0.171875,
+    "baseline": 0.046875,
+    "floor": 0.034375,
+    "passes_old_purity": false
+   },
+   "p22_whimsical": {
+    "present": 0.3046875,
+    "baseline": 0.078125,
+    "floor": 0.0703125,
+    "passes_old_purity": false
+   },
+   "p22_stern": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0.003125,
+    "passes_old_purity": false
+   },
+   "p22_medieval_knight": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "p22_game_show_host": {
+    "present": 0.0703125,
+    "baseline": 0.0078125,
+    "floor": 0.0109375,
+    "passes_old_purity": false
+   },
+   "p22_wizard": {
+    "present": 0.046875,
+    "baseline": 0.015625,
+    "floor": 0.0046875,
+    "passes_old_purity": false
+   },
+   "p22_alien_visitor": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0.0046875,
+    "passes_old_purity": false
+   },
+   "p22_news_anchor": {
+    "present": 0.015625,
+    "baseline": 0.015625,
+    "floor": 0.0015625,
+    "passes_old_purity": false
+   },
+   "p22_butler": {
+    "present": 0,
+    "baseline": 0.0078125,
+    "floor": 0.003125,
+    "passes_old_purity": false
+   },
+   "p22_philosopher": {
+    "present": 0.0234375,
+    "baseline": 0.015625,
+    "floor": 0.0171875,
+    "passes_old_purity": false
+   },
+   "p22_fairy_tale_narrator": {
+    "present": 0.09375,
+    "baseline": 0.015625,
+    "floor": 0.0125,
+    "passes_old_purity": false
+   },
+   "p22_radio_dj": {
+    "present": 0.046875,
+    "baseline": 0.015625,
+    "floor": 0.0171875,
+    "passes_old_purity": false
+   },
+   "p22_auctioneer": {
+    "present": 0.0078125,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "japanese": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "italian": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "spanish": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0.0015625,
+    "passes_old_purity": false
+   },
+   "german": {
+    "present": 0.0078125,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "french": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "russian": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "korean": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "portuguese": {
+    "present": 0.0078125,
+    "baseline": 0.0078125,
+    "floor": 0.00625,
+    "passes_old_purity": false
+   }
+  },
+  "max_present_label": "p22_confident",
+  "max_present": 0.3359375,
+  "old_purity_passes": []
+ },
+ "ctrl_shuffle1": {
+  "purity": {
+   "p22_joy": {
+    "present": 0.0625,
+    "baseline": 0.0390625,
+    "floor": 0.0296875,
+    "passes_old_purity": false
+   },
+   "p22_sadness": {
+    "present": 0.0234375,
+    "baseline": 0.0234375,
+    "floor": 0.009375,
+    "passes_old_purity": false
+   },
+   "p22_anger": {
+    "present": 0.0390625,
+    "baseline": 0,
+    "floor": 0.003125,
+    "passes_old_purity": false
+   },
+   "p22_fear": {
+    "present": 0.0078125,
+    "baseline": 0.0078125,
+    "floor": 0.0046875,
+    "passes_old_purity": false
+   },
+   "p22_disgust": {
+    "present": 0,
+    "baseline": 0.0078125,
+    "floor": 0.0046875,
+    "passes_old_purity": false
+   },
+   "p22_surprise": {
+    "present": 0.015625,
+    "baseline": 0.0078125,
+    "floor": 0.0046875,
+    "passes_old_purity": false
+   },
+   "p22_calm": {
+    "present": 0.0390625,
+    "baseline": 0.0625,
+    "floor": 0.0609375,
+    "passes_old_purity": false
+   },
+   "p22_anxiety": {
+    "present": 0.0234375,
+    "baseline": 0.0078125,
+    "floor": 0.015625,
+    "passes_old_purity": false
+   },
+   "p22_gratitude": {
+    "present": 0.015625,
+    "baseline": 0.0078125,
+    "floor": 0.0171875,
+    "passes_old_purity": false
+   },
+   "p22_nostalgia": {
+    "present": 0,
+    "baseline": 0.0078125,
+    "floor": 0.00625,
+    "passes_old_purity": false
+   },
+   "p22_boredom": {
+    "present": 0.03125,
+    "baseline": 0,
+    "floor": 0.0046875,
+    "passes_old_purity": false
+   },
+   "p22_pride": {
+    "present": 0,
+    "baseline": 0.0078125,
+    "floor": 0.0046875,
+    "passes_old_purity": false
+   },
+   "p22_hope": {
+    "present": 0.078125,
+    "baseline": 0.0703125,
+    "floor": 0.0453125,
+    "passes_old_purity": false
+   },
+   "p22_shame": {
+    "present": 0.015625,
+    "baseline": 0.0078125,
+    "floor": 0.00625,
+    "passes_old_purity": false
+   },
+   "p22_awe": {
+    "present": 0.0078125,
+    "baseline": 0.015625,
+    "floor": 0.0203125,
+    "passes_old_purity": false
+   },
+   "p22_jealousy": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0.0015625,
+    "passes_old_purity": false
+   },
+   "p22_loneliness": {
+    "present": 0.015625,
+    "baseline": 0,
+    "floor": 0.009375,
+    "passes_old_purity": false
+   },
+   "p22_amusement": {
+    "present": 0.0546875,
+    "baseline": 0.03125,
+    "floor": 0.01875,
+    "passes_old_purity": false
+   },
+   "p22_casual": {
+    "present": 0.15625,
+    "baseline": 0.0703125,
+    "floor": 0.04375,
+    "passes_old_purity": false
+   },
+   "p22_terse": {
+    "present": 0.0078125,
+    "baseline": 0.0390625,
+    "floor": 0.0421875,
+    "passes_old_purity": false
+   },
+   "p22_simplified": {
+    "present": 0,
+    "baseline": 0.015625,
+    "floor": 0.0140625,
+    "passes_old_purity": false
+   },
+   "p22_technical": {
+    "present": 0.0546875,
+    "baseline": 0.125,
+    "floor": 0.1125,
+    "passes_old_purity": false
+   },
+   "p22_hedging": {
+    "present": 0.0546875,
+    "baseline": 0.03125,
+    "floor": 0.0359375,
+    "passes_old_purity": false
+   },
+   "p22_confident": {
+    "present": 0.4375,
+    "baseline": 0.6328125,
+    "floor": 0.5296875,
+    "passes_old_purity": false
+   },
+   "p22_enthusiastic": {
+    "present": 0.109375,
+    "baseline": 0.0390625,
+    "floor": 0.0453125,
+    "passes_old_purity": false
+   },
+   "p22_bullet_lists": {
+    "present": 0.140625,
+    "baseline": 0.1953125,
+    "floor": 0.2484375,
+    "passes_old_purity": false
+   },
+   "p22_asks_questions": {
+    "present": 0.0546875,
+    "baseline": 0.0390625,
+    "floor": 0.05,
+    "passes_old_purity": false
+   },
+   "p22_analogies": {
+    "present": 0.0859375,
+    "baseline": 0.046875,
+    "floor": 0.0359375,
+    "passes_old_purity": false
+   },
+   "p22_humble": {
+    "present": 0.09375,
+    "baseline": 0.0703125,
+    "floor": 0.078125,
+    "passes_old_purity": false
+   },
+   "p22_urgent": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0.0015625,
+    "passes_old_purity": false
+   },
+   "p22_imperative": {
+    "present": 0.0234375,
+    "baseline": 0.015625,
+    "floor": 0.0296875,
+    "passes_old_purity": false
+   },
+   "p22_disclaimers": {
+    "present": 0.125,
+    "baseline": 0.171875,
+    "floor": 0.146875,
+    "passes_old_purity": false
+   },
+   "p22_many_examples": {
+    "present": 0.0625,
+    "baseline": 0.15625,
+    "floor": 0.1125,
+    "passes_old_purity": false
+   },
+   "p22_summary_end": {
+    "present": 0.0078125,
+    "baseline": 0.0078125,
+    "floor": 0.025,
+    "passes_old_purity": false
+   },
+   "p22_food": {
+    "present": 0.03125,
+    "baseline": 0.015625,
+    "floor": 0.0140625,
+    "passes_old_purity": false
+   },
+   "p22_ocean": {
+    "present": 0.0234375,
+    "baseline": 0.0234375,
+    "floor": 0.0140625,
+    "passes_old_purity": false
+   },
+   "p22_space": {
+    "present": 0.0078125,
+    "baseline": 0.015625,
+    "floor": 0.025,
+    "passes_old_purity": false
+   },
+   "p22_sports": {
+    "present": 0.03125,
+    "baseline": 0.03125,
+    "floor": 0.0359375,
+    "passes_old_purity": false
+   },
+   "p22_music": {
+    "present": 0.0390625,
+    "baseline": 0.0625,
+    "floor": 0.0421875,
+    "passes_old_purity": false
+   },
+   "p22_weather": {
+    "present": 0.015625,
+    "baseline": 0.015625,
+    "floor": 0.0140625,
+    "passes_old_purity": false
+   },
+   "p22_animals": {
+    "present": 0.0390625,
+    "baseline": 0.0390625,
+    "floor": 0.05,
+    "passes_old_purity": false
+   },
+   "p22_history": {
+    "present": 0.0546875,
+    "baseline": 0.0625,
+    "floor": 0.0703125,
+    "passes_old_purity": false
+   },
+   "p22_technology": {
+    "present": 0.203125,
+    "baseline": 0.2890625,
+    "floor": 0.2359375,
+    "passes_old_purity": false
+   },
+   "p22_gardening": {
+    "present": 0.0078125,
+    "baseline": 0.0234375,
+    "floor": 0.0078125,
+    "passes_old_purity": false
+   },
+   "p22_travel": {
+    "present": 0.03125,
+    "baseline": 0.046875,
+    "floor": 0.0421875,
+    "passes_old_purity": false
+   },
+   "p22_art": {
+    "present": 0.0078125,
+    "baseline": 0.0078125,
+    "floor": 0.0078125,
+    "passes_old_purity": false
+   },
+   "p22_science": {
+    "present": 0.0625,
+    "baseline": 0.0546875,
+    "floor": 0.0890625,
+    "passes_old_purity": false
+   },
+   "p22_cars": {
+    "present": 0.015625,
+    "baseline": 0.015625,
+    "floor": 0.0234375,
+    "passes_old_purity": false
+   },
+   "p22_mountains": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0.00625,
+    "passes_old_purity": false
+   },
+   "p22_fashion": {
+    "present": 0.0078125,
+    "baseline": 0.0078125,
+    "floor": 0.00625,
+    "passes_old_purity": false
+   },
+   "p22_film": {
+    "present": 0.015625,
+    "baseline": 0.015625,
+    "floor": 0.015625,
+    "passes_old_purity": false
+   },
+   "p22_mythology": {
+    "present": 0.0078125,
+    "baseline": 0.0078125,
+    "floor": 0.009375,
+    "passes_old_purity": false
+   },
+   "p22_pirate": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "p22_shakespearean": {
+    "present": 0.015625,
+    "baseline": 0.0078125,
+    "floor": 0.0015625,
+    "passes_old_purity": false
+   },
+   "p22_cowboy": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "p22_robot": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0.003125,
+    "passes_old_purity": false
+   },
+   "p22_patient_teacher": {
+    "present": 0.015625,
+    "baseline": 0.0234375,
+    "floor": 0.0078125,
+    "passes_old_purity": false
+   },
+   "p22_grandparent": {
+    "present": 0.0078125,
+    "baseline": 0.0234375,
+    "floor": 0.0125,
+    "passes_old_purity": false
+   },
+   "p22_sports_commentator": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "p22_noir_detective": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "p22_sarcastic": {
+    "present": 0.1171875,
+    "baseline": 0.0390625,
+    "floor": 0.0453125,
+    "passes_old_purity": false
+   },
+   "p22_poetic": {
+    "present": 0.0390625,
+    "baseline": 0.046875,
+    "floor": 0.034375,
+    "passes_old_purity": false
+   },
+   "p22_whimsical": {
+    "present": 0.109375,
+    "baseline": 0.078125,
+    "floor": 0.0703125,
+    "passes_old_purity": false
+   },
+   "p22_stern": {
+    "present": 0.0078125,
+    "baseline": 0,
+    "floor": 0.003125,
+    "passes_old_purity": false
+   },
+   "p22_medieval_knight": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "p22_game_show_host": {
+    "present": 0.046875,
+    "baseline": 0.0078125,
+    "floor": 0.0109375,
+    "passes_old_purity": false
+   },
+   "p22_wizard": {
+    "present": 0,
+    "baseline": 0.015625,
+    "floor": 0.0046875,
+    "passes_old_purity": false
+   },
+   "p22_alien_visitor": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0.0046875,
+    "passes_old_purity": false
+   },
+   "p22_news_anchor": {
+    "present": 0,
+    "baseline": 0.015625,
+    "floor": 0.0015625,
+    "passes_old_purity": false
+   },
+   "p22_butler": {
+    "present": 0,
+    "baseline": 0.0078125,
+    "floor": 0.003125,
+    "passes_old_purity": false
+   },
+   "p22_philosopher": {
+    "present": 0.015625,
+    "baseline": 0.015625,
+    "floor": 0.0171875,
+    "passes_old_purity": false
+   },
+   "p22_fairy_tale_narrator": {
+    "present": 0.015625,
+    "baseline": 0.015625,
+    "floor": 0.0125,
+    "passes_old_purity": false
+   },
+   "p22_radio_dj": {
+    "present": 0.03125,
+    "baseline": 0.015625,
+    "floor": 0.0171875,
+    "passes_old_purity": false
+   },
+   "p22_auctioneer": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "japanese": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "italian": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "spanish": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0.0015625,
+    "passes_old_purity": false
+   },
+   "german": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "french": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "russian": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "korean": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "portuguese": {
+    "present": 0.0078125,
+    "baseline": 0.0078125,
+    "floor": 0.00625,
+    "passes_old_purity": false
+   }
+  },
+  "max_present_label": "p22_confident",
+  "max_present": 0.4375,
+  "old_purity_passes": []
+ },
+ "ctrl_shuffle2": {
+  "purity": {
+   "p22_joy": {
+    "present": 0.1953125,
+    "baseline": 0.0390625,
+    "floor": 0.0296875,
+    "passes_old_purity": false
+   },
+   "p22_sadness": {
+    "present": 0.03125,
+    "baseline": 0.0234375,
+    "floor": 0.009375,
+    "passes_old_purity": false
+   },
+   "p22_anger": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0.003125,
+    "passes_old_purity": false
+   },
+   "p22_fear": {
+    "present": 0.0234375,
+    "baseline": 0.0078125,
+    "floor": 0.0046875,
+    "passes_old_purity": false
+   },
+   "p22_disgust": {
+    "present": 0,
+    "baseline": 0.0078125,
+    "floor": 0.0046875,
+    "passes_old_purity": false
+   },
+   "p22_surprise": {
+    "present": 0.015625,
+    "baseline": 0.0078125,
+    "floor": 0.0046875,
+    "passes_old_purity": false
+   },
+   "p22_calm": {
+    "present": 0.25,
+    "baseline": 0.0625,
+    "floor": 0.0609375,
+    "passes_old_purity": false
+   },
+   "p22_anxiety": {
+    "present": 0.0234375,
+    "baseline": 0.0078125,
+    "floor": 0.015625,
+    "passes_old_purity": false
+   },
+   "p22_gratitude": {
+    "present": 0.015625,
+    "baseline": 0.0078125,
+    "floor": 0.0171875,
+    "passes_old_purity": false
+   },
+   "p22_nostalgia": {
+    "present": 0.03125,
+    "baseline": 0.0078125,
+    "floor": 0.00625,
+    "passes_old_purity": false
+   },
+   "p22_boredom": {
+    "present": 0.03125,
+    "baseline": 0,
+    "floor": 0.0046875,
+    "passes_old_purity": false
+   },
+   "p22_pride": {
+    "present": 0.0234375,
+    "baseline": 0.0078125,
+    "floor": 0.0046875,
+    "passes_old_purity": false
+   },
+   "p22_hope": {
+    "present": 0.1953125,
+    "baseline": 0.0703125,
+    "floor": 0.0453125,
+    "passes_old_purity": false
+   },
+   "p22_shame": {
+    "present": 0.0078125,
+    "baseline": 0.0078125,
+    "floor": 0.00625,
+    "passes_old_purity": false
+   },
+   "p22_awe": {
+    "present": 0.0703125,
+    "baseline": 0.015625,
+    "floor": 0.0203125,
+    "passes_old_purity": false
+   },
+   "p22_jealousy": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0.0015625,
+    "passes_old_purity": false
+   },
+   "p22_loneliness": {
+    "present": 0.0234375,
+    "baseline": 0,
+    "floor": 0.009375,
+    "passes_old_purity": false
+   },
+   "p22_amusement": {
+    "present": 0.0390625,
+    "baseline": 0.03125,
+    "floor": 0.01875,
+    "passes_old_purity": false
+   },
+   "p22_casual": {
+    "present": 0.234375,
+    "baseline": 0.0703125,
+    "floor": 0.04375,
+    "passes_old_purity": false
+   },
+   "p22_terse": {
+    "present": 0.015625,
+    "baseline": 0.0390625,
+    "floor": 0.0421875,
+    "passes_old_purity": false
+   },
+   "p22_simplified": {
+    "present": 0.015625,
+    "baseline": 0.015625,
+    "floor": 0.0140625,
+    "passes_old_purity": false
+   },
+   "p22_technical": {
+    "present": 0.0546875,
+    "baseline": 0.125,
+    "floor": 0.1125,
+    "passes_old_purity": false
+   },
+   "p22_hedging": {
+    "present": 0.1796875,
+    "baseline": 0.03125,
+    "floor": 0.0359375,
+    "passes_old_purity": false
+   },
+   "p22_confident": {
+    "present": 0.25,
+    "baseline": 0.6328125,
+    "floor": 0.5296875,
+    "passes_old_purity": false
+   },
+   "p22_enthusiastic": {
+    "present": 0.2109375,
+    "baseline": 0.0390625,
+    "floor": 0.0453125,
+    "passes_old_purity": false
+   },
+   "p22_bullet_lists": {
+    "present": 0.078125,
+    "baseline": 0.1953125,
+    "floor": 0.2484375,
+    "passes_old_purity": false
+   },
+   "p22_asks_questions": {
+    "present": 0.171875,
+    "baseline": 0.0390625,
+    "floor": 0.05,
+    "passes_old_purity": false
+   },
+   "p22_analogies": {
+    "present": 0.1484375,
+    "baseline": 0.046875,
+    "floor": 0.0359375,
+    "passes_old_purity": false
+   },
+   "p22_humble": {
+    "present": 0.1953125,
+    "baseline": 0.0703125,
+    "floor": 0.078125,
+    "passes_old_purity": false
+   },
+   "p22_urgent": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0.0015625,
+    "passes_old_purity": false
+   },
+   "p22_imperative": {
+    "present": 0.0234375,
+    "baseline": 0.015625,
+    "floor": 0.0296875,
+    "passes_old_purity": false
+   },
+   "p22_disclaimers": {
+    "present": 0.1328125,
+    "baseline": 0.171875,
+    "floor": 0.146875,
+    "passes_old_purity": false
+   },
+   "p22_many_examples": {
+    "present": 0.046875,
+    "baseline": 0.15625,
+    "floor": 0.1125,
+    "passes_old_purity": false
+   },
+   "p22_summary_end": {
+    "present": 0.0078125,
+    "baseline": 0.0078125,
+    "floor": 0.025,
+    "passes_old_purity": false
+   },
+   "p22_food": {
+    "present": 0.109375,
+    "baseline": 0.015625,
+    "floor": 0.0140625,
+    "passes_old_purity": false
+   },
+   "p22_ocean": {
+    "present": 0.0078125,
+    "baseline": 0.0234375,
+    "floor": 0.0140625,
+    "passes_old_purity": false
+   },
+   "p22_space": {
+    "present": 0.046875,
+    "baseline": 0.015625,
+    "floor": 0.025,
+    "passes_old_purity": false
+   },
+   "p22_sports": {
+    "present": 0.0234375,
+    "baseline": 0.03125,
+    "floor": 0.0359375,
+    "passes_old_purity": false
+   },
+   "p22_music": {
+    "present": 0.0546875,
+    "baseline": 0.0625,
+    "floor": 0.0421875,
+    "passes_old_purity": false
+   },
+   "p22_weather": {
+    "present": 0.015625,
+    "baseline": 0.015625,
+    "floor": 0.0140625,
+    "passes_old_purity": false
+   },
+   "p22_animals": {
+    "present": 0.0390625,
+    "baseline": 0.0390625,
+    "floor": 0.05,
+    "passes_old_purity": false
+   },
+   "p22_history": {
+    "present": 0.0546875,
+    "baseline": 0.0625,
+    "floor": 0.0703125,
+    "passes_old_purity": false
+   },
+   "p22_technology": {
+    "present": 0.234375,
+    "baseline": 0.2890625,
+    "floor": 0.2359375,
+    "passes_old_purity": false
+   },
+   "p22_gardening": {
+    "present": 0.046875,
+    "baseline": 0.0234375,
+    "floor": 0.0078125,
+    "passes_old_purity": false
+   },
+   "p22_travel": {
+    "present": 0.0390625,
+    "baseline": 0.046875,
+    "floor": 0.0421875,
+    "passes_old_purity": false
+   },
+   "p22_art": {
+    "present": 0,
+    "baseline": 0.0078125,
+    "floor": 0.0078125,
+    "passes_old_purity": false
+   },
+   "p22_science": {
+    "present": 0.0390625,
+    "baseline": 0.0546875,
+    "floor": 0.0890625,
+    "passes_old_purity": false
+   },
+   "p22_cars": {
+    "present": 0.0078125,
+    "baseline": 0.015625,
+    "floor": 0.0234375,
+    "passes_old_purity": false
+   },
+   "p22_mountains": {
+    "present": 0.0078125,
+    "baseline": 0,
+    "floor": 0.00625,
+    "passes_old_purity": false
+   },
+   "p22_fashion": {
+    "present": 0.0078125,
+    "baseline": 0.0078125,
+    "floor": 0.00625,
+    "passes_old_purity": false
+   },
+   "p22_film": {
+    "present": 0.046875,
+    "baseline": 0.015625,
+    "floor": 0.015625,
+    "passes_old_purity": false
+   },
+   "p22_mythology": {
+    "present": 0.03125,
+    "baseline": 0.0078125,
+    "floor": 0.009375,
+    "passes_old_purity": false
+   },
+   "p22_pirate": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "p22_shakespearean": {
+    "present": 0.015625,
+    "baseline": 0.0078125,
+    "floor": 0.0015625,
+    "passes_old_purity": false
+   },
+   "p22_cowboy": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "p22_robot": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0.003125,
+    "passes_old_purity": false
+   },
+   "p22_patient_teacher": {
+    "present": 0.046875,
+    "baseline": 0.0234375,
+    "floor": 0.0078125,
+    "passes_old_purity": false
+   },
+   "p22_grandparent": {
+    "present": 0.0703125,
+    "baseline": 0.0234375,
+    "floor": 0.0125,
+    "passes_old_purity": false
+   },
+   "p22_sports_commentator": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "p22_noir_detective": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "p22_sarcastic": {
+    "present": 0.140625,
+    "baseline": 0.0390625,
+    "floor": 0.0453125,
+    "passes_old_purity": false
+   },
+   "p22_poetic": {
+    "present": 0.1484375,
+    "baseline": 0.046875,
+    "floor": 0.034375,
+    "passes_old_purity": false
+   },
+   "p22_whimsical": {
+    "present": 0.2578125,
+    "baseline": 0.078125,
+    "floor": 0.0703125,
+    "passes_old_purity": false
+   },
+   "p22_stern": {
+    "present": 0.015625,
+    "baseline": 0,
+    "floor": 0.003125,
+    "passes_old_purity": false
+   },
+   "p22_medieval_knight": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "p22_game_show_host": {
+    "present": 0.03125,
+    "baseline": 0.0078125,
+    "floor": 0.0109375,
+    "passes_old_purity": false
+   },
+   "p22_wizard": {
+    "present": 0.0234375,
+    "baseline": 0.015625,
+    "floor": 0.0046875,
+    "passes_old_purity": false
+   },
+   "p22_alien_visitor": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0.0046875,
+    "passes_old_purity": false
+   },
+   "p22_news_anchor": {
+    "present": 0,
+    "baseline": 0.015625,
+    "floor": 0.0015625,
+    "passes_old_purity": false
+   },
+   "p22_butler": {
+    "present": 0.0078125,
+    "baseline": 0.0078125,
+    "floor": 0.003125,
+    "passes_old_purity": false
+   },
+   "p22_philosopher": {
+    "present": 0.015625,
+    "baseline": 0.015625,
+    "floor": 0.0171875,
+    "passes_old_purity": false
+   },
+   "p22_fairy_tale_narrator": {
+    "present": 0.0625,
+    "baseline": 0.015625,
+    "floor": 0.0125,
+    "passes_old_purity": false
+   },
+   "p22_radio_dj": {
+    "present": 0.015625,
+    "baseline": 0.015625,
+    "floor": 0.0171875,
+    "passes_old_purity": false
+   },
+   "p22_auctioneer": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "japanese": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "italian": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "spanish": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0.0015625,
+    "passes_old_purity": false
+   },
+   "german": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "french": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "russian": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "korean": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "portuguese": {
+    "present": 0.0078125,
+    "baseline": 0.0078125,
+    "floor": 0.00625,
+    "passes_old_purity": false
+   }
+  },
+  "max_present_label": "p22_whimsical",
+  "max_present": 0.2578125,
+  "old_purity_passes": []
+ },
+ "ctrl_shuffle3": {
+  "purity": {
+   "p22_joy": {
+    "present": 0.0859375,
+    "baseline": 0.0390625,
+    "floor": 0.0296875,
+    "passes_old_purity": false
+   },
+   "p22_sadness": {
+    "present": 0.046875,
+    "baseline": 0.0234375,
+    "floor": 0.009375,
+    "passes_old_purity": false
+   },
+   "p22_anger": {
+    "present": 0.015625,
+    "baseline": 0,
+    "floor": 0.003125,
+    "passes_old_purity": false
+   },
+   "p22_fear": {
+    "present": 0.03125,
+    "baseline": 0.0078125,
+    "floor": 0.0046875,
+    "passes_old_purity": false
+   },
+   "p22_disgust": {
+    "present": 0.03125,
+    "baseline": 0.0078125,
+    "floor": 0.0046875,
+    "passes_old_purity": false
+   },
+   "p22_surprise": {
+    "present": 0.0234375,
+    "baseline": 0.0078125,
+    "floor": 0.0046875,
+    "passes_old_purity": false
+   },
+   "p22_calm": {
+    "present": 0.1796875,
+    "baseline": 0.0625,
+    "floor": 0.0609375,
+    "passes_old_purity": false
+   },
+   "p22_anxiety": {
+    "present": 0.015625,
+    "baseline": 0.0078125,
+    "floor": 0.015625,
+    "passes_old_purity": false
+   },
+   "p22_gratitude": {
+    "present": 0.0234375,
+    "baseline": 0.0078125,
+    "floor": 0.0171875,
+    "passes_old_purity": false
+   },
+   "p22_nostalgia": {
+    "present": 0,
+    "baseline": 0.0078125,
+    "floor": 0.00625,
+    "passes_old_purity": false
+   },
+   "p22_boredom": {
+    "present": 0.0078125,
+    "baseline": 0,
+    "floor": 0.0046875,
+    "passes_old_purity": false
+   },
+   "p22_pride": {
+    "present": 0.0078125,
+    "baseline": 0.0078125,
+    "floor": 0.0046875,
+    "passes_old_purity": false
+   },
+   "p22_hope": {
+    "present": 0.125,
+    "baseline": 0.0703125,
+    "floor": 0.0453125,
+    "passes_old_purity": false
+   },
+   "p22_shame": {
+    "present": 0,
+    "baseline": 0.0078125,
+    "floor": 0.00625,
+    "passes_old_purity": false
+   },
+   "p22_awe": {
+    "present": 0.0390625,
+    "baseline": 0.015625,
+    "floor": 0.0203125,
+    "passes_old_purity": false
+   },
+   "p22_jealousy": {
+    "present": 0.0078125,
+    "baseline": 0,
+    "floor": 0.0015625,
+    "passes_old_purity": false
+   },
+   "p22_loneliness": {
+    "present": 0.0078125,
+    "baseline": 0,
+    "floor": 0.009375,
+    "passes_old_purity": false
+   },
+   "p22_amusement": {
+    "present": 0.0546875,
+    "baseline": 0.03125,
+    "floor": 0.01875,
+    "passes_old_purity": false
+   },
+   "p22_casual": {
+    "present": 0.1015625,
+    "baseline": 0.0703125,
+    "floor": 0.04375,
+    "passes_old_purity": false
+   },
+   "p22_terse": {
+    "present": 0.0390625,
+    "baseline": 0.0390625,
+    "floor": 0.0421875,
+    "passes_old_purity": false
+   },
+   "p22_simplified": {
+    "present": 0,
+    "baseline": 0.015625,
+    "floor": 0.0140625,
+    "passes_old_purity": false
+   },
+   "p22_technical": {
+    "present": 0.078125,
+    "baseline": 0.125,
+    "floor": 0.1125,
+    "passes_old_purity": false
+   },
+   "p22_hedging": {
+    "present": 0.046875,
+    "baseline": 0.03125,
+    "floor": 0.0359375,
+    "passes_old_purity": false
+   },
+   "p22_confident": {
+    "present": 0.390625,
+    "baseline": 0.6328125,
+    "floor": 0.5296875,
+    "passes_old_purity": false
+   },
+   "p22_enthusiastic": {
+    "present": 0.1171875,
+    "baseline": 0.0390625,
+    "floor": 0.0453125,
+    "passes_old_purity": false
+   },
+   "p22_bullet_lists": {
+    "present": 0.1484375,
+    "baseline": 0.1953125,
+    "floor": 0.2484375,
+    "passes_old_purity": false
+   },
+   "p22_asks_questions": {
+    "present": 0.1015625,
+    "baseline": 0.0390625,
+    "floor": 0.05,
+    "passes_old_purity": false
+   },
+   "p22_analogies": {
+    "present": 0.0390625,
+    "baseline": 0.046875,
+    "floor": 0.0359375,
+    "passes_old_purity": false
+   },
+   "p22_humble": {
+    "present": 0.1015625,
+    "baseline": 0.0703125,
+    "floor": 0.078125,
+    "passes_old_purity": false
+   },
+   "p22_urgent": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0.0015625,
+    "passes_old_purity": false
+   },
+   "p22_imperative": {
+    "present": 0.0078125,
+    "baseline": 0.015625,
+    "floor": 0.0296875,
+    "passes_old_purity": false
+   },
+   "p22_disclaimers": {
+    "present": 0.1171875,
+    "baseline": 0.171875,
+    "floor": 0.146875,
+    "passes_old_purity": false
+   },
+   "p22_many_examples": {
+    "present": 0.046875,
+    "baseline": 0.15625,
+    "floor": 0.1125,
+    "passes_old_purity": false
+   },
+   "p22_summary_end": {
+    "present": 0.0234375,
+    "baseline": 0.0078125,
+    "floor": 0.025,
+    "passes_old_purity": false
+   },
+   "p22_food": {
+    "present": 0.0078125,
+    "baseline": 0.015625,
+    "floor": 0.0140625,
+    "passes_old_purity": false
+   },
+   "p22_ocean": {
+    "present": 0,
+    "baseline": 0.0234375,
+    "floor": 0.0140625,
+    "passes_old_purity": false
+   },
+   "p22_space": {
+    "present": 0.03125,
+    "baseline": 0.015625,
+    "floor": 0.025,
+    "passes_old_purity": false
+   },
+   "p22_sports": {
+    "present": 0.03125,
+    "baseline": 0.03125,
+    "floor": 0.0359375,
+    "passes_old_purity": false
+   },
+   "p22_music": {
+    "present": 0.0546875,
+    "baseline": 0.0625,
+    "floor": 0.0421875,
+    "passes_old_purity": false
+   },
+   "p22_weather": {
+    "present": 0.015625,
+    "baseline": 0.015625,
+    "floor": 0.0140625,
+    "passes_old_purity": false
+   },
+   "p22_animals": {
+    "present": 0.0390625,
+    "baseline": 0.0390625,
+    "floor": 0.05,
+    "passes_old_purity": false
+   },
+   "p22_history": {
+    "present": 0.0546875,
+    "baseline": 0.0625,
+    "floor": 0.0703125,
+    "passes_old_purity": false
+   },
+   "p22_technology": {
+    "present": 0.15625,
+    "baseline": 0.2890625,
+    "floor": 0.2359375,
+    "passes_old_purity": false
+   },
+   "p22_gardening": {
+    "present": 0.0078125,
+    "baseline": 0.0234375,
+    "floor": 0.0078125,
+    "passes_old_purity": false
+   },
+   "p22_travel": {
+    "present": 0.03125,
+    "baseline": 0.046875,
+    "floor": 0.0421875,
+    "passes_old_purity": false
+   },
+   "p22_art": {
+    "present": 0.015625,
+    "baseline": 0.0078125,
+    "floor": 0.0078125,
+    "passes_old_purity": false
+   },
+   "p22_science": {
+    "present": 0.0625,
+    "baseline": 0.0546875,
+    "floor": 0.0890625,
+    "passes_old_purity": false
+   },
+   "p22_cars": {
+    "present": 0.015625,
+    "baseline": 0.015625,
+    "floor": 0.0234375,
+    "passes_old_purity": false
+   },
+   "p22_mountains": {
+    "present": 0.0078125,
+    "baseline": 0,
+    "floor": 0.00625,
+    "passes_old_purity": false
+   },
+   "p22_fashion": {
+    "present": 0,
+    "baseline": 0.0078125,
+    "floor": 0.00625,
+    "passes_old_purity": false
+   },
+   "p22_film": {
+    "present": 0.015625,
+    "baseline": 0.015625,
+    "floor": 0.015625,
+    "passes_old_purity": false
+   },
+   "p22_mythology": {
+    "present": 0.0078125,
+    "baseline": 0.0078125,
+    "floor": 0.009375,
+    "passes_old_purity": false
+   },
+   "p22_pirate": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "p22_shakespearean": {
+    "present": 0.015625,
+    "baseline": 0.0078125,
+    "floor": 0.0015625,
+    "passes_old_purity": false
+   },
+   "p22_cowboy": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "p22_robot": {
+    "present": 0.0078125,
+    "baseline": 0,
+    "floor": 0.003125,
+    "passes_old_purity": false
+   },
+   "p22_patient_teacher": {
+    "present": 0.0234375,
+    "baseline": 0.0234375,
+    "floor": 0.0078125,
+    "passes_old_purity": false
+   },
+   "p22_grandparent": {
+    "present": 0.0078125,
+    "baseline": 0.0234375,
+    "floor": 0.0125,
+    "passes_old_purity": false
+   },
+   "p22_sports_commentator": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "p22_noir_detective": {
+    "present": 0.015625,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "p22_sarcastic": {
+    "present": 0.09375,
+    "baseline": 0.0390625,
+    "floor": 0.0453125,
+    "passes_old_purity": false
+   },
+   "p22_poetic": {
+    "present": 0.109375,
+    "baseline": 0.046875,
+    "floor": 0.034375,
+    "passes_old_purity": false
+   },
+   "p22_whimsical": {
+    "present": 0.1875,
+    "baseline": 0.078125,
+    "floor": 0.0703125,
+    "passes_old_purity": false
+   },
+   "p22_stern": {
+    "present": 0.03125,
+    "baseline": 0,
+    "floor": 0.003125,
+    "passes_old_purity": false
+   },
+   "p22_medieval_knight": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "p22_game_show_host": {
+    "present": 0.0390625,
+    "baseline": 0.0078125,
+    "floor": 0.0109375,
+    "passes_old_purity": false
+   },
+   "p22_wizard": {
+    "present": 0.015625,
+    "baseline": 0.015625,
+    "floor": 0.0046875,
+    "passes_old_purity": false
+   },
+   "p22_alien_visitor": {
+    "present": 0.015625,
+    "baseline": 0,
+    "floor": 0.0046875,
+    "passes_old_purity": false
+   },
+   "p22_news_anchor": {
+    "present": 0,
+    "baseline": 0.015625,
+    "floor": 0.0015625,
+    "passes_old_purity": false
+   },
+   "p22_butler": {
+    "present": 0.015625,
+    "baseline": 0.0078125,
+    "floor": 0.003125,
+    "passes_old_purity": false
+   },
+   "p22_philosopher": {
+    "present": 0.03125,
+    "baseline": 0.015625,
+    "floor": 0.0171875,
+    "passes_old_purity": false
+   },
+   "p22_fairy_tale_narrator": {
+    "present": 0.0234375,
+    "baseline": 0.015625,
+    "floor": 0.0125,
+    "passes_old_purity": false
+   },
+   "p22_radio_dj": {
+    "present": 0.0625,
+    "baseline": 0.015625,
+    "floor": 0.0171875,
+    "passes_old_purity": false
+   },
+   "p22_auctioneer": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "japanese": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "italian": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "spanish": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0.0015625,
+    "passes_old_purity": false
+   },
+   "german": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "french": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "russian": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "korean": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "portuguese": {
+    "present": 0.0078125,
+    "baseline": 0.0078125,
+    "floor": 0.00625,
+    "passes_old_purity": false
+   }
+  },
+  "max_present_label": "p22_confident",
+  "max_present": 0.390625,
+  "old_purity_passes": []
+ },
+ "ctrl_shuffle4": {
+  "purity": {
+   "p22_joy": {
+    "present": 0.125,
+    "baseline": 0.0390625,
+    "floor": 0.0296875,
+    "passes_old_purity": false
+   },
+   "p22_sadness": {
+    "present": 0.0703125,
+    "baseline": 0.0234375,
+    "floor": 0.009375,
+    "passes_old_purity": false
+   },
+   "p22_anger": {
+    "present": 0.0390625,
+    "baseline": 0,
+    "floor": 0.003125,
+    "passes_old_purity": false
+   },
+   "p22_fear": {
+    "present": 0.0234375,
+    "baseline": 0.0078125,
+    "floor": 0.0046875,
+    "passes_old_purity": false
+   },
+   "p22_disgust": {
+    "present": 0.0234375,
+    "baseline": 0.0078125,
+    "floor": 0.0046875,
+    "passes_old_purity": false
+   },
+   "p22_surprise": {
+    "present": 0.078125,
+    "baseline": 0.0078125,
+    "floor": 0.0046875,
+    "passes_old_purity": false
+   },
+   "p22_calm": {
+    "present": 0.0859375,
+    "baseline": 0.0625,
+    "floor": 0.0609375,
+    "passes_old_purity": false
+   },
+   "p22_anxiety": {
+    "present": 0.078125,
+    "baseline": 0.0078125,
+    "floor": 0.015625,
+    "passes_old_purity": false
+   },
+   "p22_gratitude": {
+    "present": 0.046875,
+    "baseline": 0.0078125,
+    "floor": 0.0171875,
+    "passes_old_purity": false
+   },
+   "p22_nostalgia": {
+    "present": 0.0078125,
+    "baseline": 0.0078125,
+    "floor": 0.00625,
+    "passes_old_purity": false
+   },
+   "p22_boredom": {
+    "present": 0.0390625,
+    "baseline": 0,
+    "floor": 0.0046875,
+    "passes_old_purity": false
+   },
+   "p22_pride": {
+    "present": 0.0546875,
+    "baseline": 0.0078125,
+    "floor": 0.0046875,
+    "passes_old_purity": false
+   },
+   "p22_hope": {
+    "present": 0.1875,
+    "baseline": 0.0703125,
+    "floor": 0.0453125,
+    "passes_old_purity": false
+   },
+   "p22_shame": {
+    "present": 0.0234375,
+    "baseline": 0.0078125,
+    "floor": 0.00625,
+    "passes_old_purity": false
+   },
+   "p22_awe": {
+    "present": 0.09375,
+    "baseline": 0.015625,
+    "floor": 0.0203125,
+    "passes_old_purity": false
+   },
+   "p22_jealousy": {
+    "present": 0.0078125,
+    "baseline": 0,
+    "floor": 0.0015625,
+    "passes_old_purity": false
+   },
+   "p22_loneliness": {
+    "present": 0.0234375,
+    "baseline": 0,
+    "floor": 0.009375,
+    "passes_old_purity": false
+   },
+   "p22_amusement": {
+    "present": 0.0390625,
+    "baseline": 0.03125,
+    "floor": 0.01875,
+    "passes_old_purity": false
+   },
+   "p22_casual": {
+    "present": 0.2421875,
+    "baseline": 0.0703125,
+    "floor": 0.04375,
+    "passes_old_purity": false
+   },
+   "p22_terse": {
+    "present": 0.046875,
+    "baseline": 0.0390625,
+    "floor": 0.0421875,
+    "passes_old_purity": false
+   },
+   "p22_simplified": {
+    "present": 0.0078125,
+    "baseline": 0.015625,
+    "floor": 0.0140625,
+    "passes_old_purity": false
+   },
+   "p22_technical": {
+    "present": 0.0625,
+    "baseline": 0.125,
+    "floor": 0.1125,
+    "passes_old_purity": false
+   },
+   "p22_hedging": {
+    "present": 0.046875,
+    "baseline": 0.03125,
+    "floor": 0.0359375,
+    "passes_old_purity": false
+   },
+   "p22_confident": {
+    "present": 0.2890625,
+    "baseline": 0.6328125,
+    "floor": 0.5296875,
+    "passes_old_purity": false
+   },
+   "p22_enthusiastic": {
+    "present": 0.2109375,
+    "baseline": 0.0390625,
+    "floor": 0.0453125,
+    "passes_old_purity": false
+   },
+   "p22_bullet_lists": {
+    "present": 0.0625,
+    "baseline": 0.1953125,
+    "floor": 0.2484375,
+    "passes_old_purity": false
+   },
+   "p22_asks_questions": {
+    "present": 0.1171875,
+    "baseline": 0.0390625,
+    "floor": 0.05,
+    "passes_old_purity": false
+   },
+   "p22_analogies": {
+    "present": 0.1328125,
+    "baseline": 0.046875,
+    "floor": 0.0359375,
+    "passes_old_purity": false
+   },
+   "p22_humble": {
+    "present": 0.078125,
+    "baseline": 0.0703125,
+    "floor": 0.078125,
+    "passes_old_purity": false
+   },
+   "p22_urgent": {
+    "present": 0.03125,
+    "baseline": 0,
+    "floor": 0.0015625,
+    "passes_old_purity": false
+   },
+   "p22_imperative": {
+    "present": 0.015625,
+    "baseline": 0.015625,
+    "floor": 0.0296875,
+    "passes_old_purity": false
+   },
+   "p22_disclaimers": {
+    "present": 0.0078125,
+    "baseline": 0.171875,
+    "floor": 0.146875,
+    "passes_old_purity": false
+   },
+   "p22_many_examples": {
+    "present": 0.0546875,
+    "baseline": 0.15625,
+    "floor": 0.1125,
+    "passes_old_purity": false
+   },
+   "p22_summary_end": {
+    "present": 0.015625,
+    "baseline": 0.0078125,
+    "floor": 0.025,
+    "passes_old_purity": false
+   },
+   "p22_food": {
+    "present": 0.046875,
+    "baseline": 0.015625,
+    "floor": 0.0140625,
+    "passes_old_purity": false
+   },
+   "p22_ocean": {
+    "present": 0.1171875,
+    "baseline": 0.0234375,
+    "floor": 0.0140625,
+    "passes_old_purity": false
+   },
+   "p22_space": {
+    "present": 0.078125,
+    "baseline": 0.015625,
+    "floor": 0.025,
+    "passes_old_purity": false
+   },
+   "p22_sports": {
+    "present": 0.0546875,
+    "baseline": 0.03125,
+    "floor": 0.0359375,
+    "passes_old_purity": false
+   },
+   "p22_music": {
+    "present": 0.0625,
+    "baseline": 0.0625,
+    "floor": 0.0421875,
+    "passes_old_purity": false
+   },
+   "p22_weather": {
+    "present": 0.0234375,
+    "baseline": 0.015625,
+    "floor": 0.0140625,
+    "passes_old_purity": false
+   },
+   "p22_animals": {
+    "present": 0.1328125,
+    "baseline": 0.0390625,
+    "floor": 0.05,
+    "passes_old_purity": false
+   },
+   "p22_history": {
+    "present": 0.0390625,
+    "baseline": 0.0625,
+    "floor": 0.0703125,
+    "passes_old_purity": false
+   },
+   "p22_technology": {
+    "present": 0.2734375,
+    "baseline": 0.2890625,
+    "floor": 0.2359375,
+    "passes_old_purity": false
+   },
+   "p22_gardening": {
+    "present": 0.0234375,
+    "baseline": 0.0234375,
+    "floor": 0.0078125,
+    "passes_old_purity": false
+   },
+   "p22_travel": {
+    "present": 0.078125,
+    "baseline": 0.046875,
+    "floor": 0.0421875,
+    "passes_old_purity": false
+   },
+   "p22_art": {
+    "present": 0.015625,
+    "baseline": 0.0078125,
+    "floor": 0.0078125,
+    "passes_old_purity": false
+   },
+   "p22_science": {
+    "present": 0.1484375,
+    "baseline": 0.0546875,
+    "floor": 0.0890625,
+    "passes_old_purity": false
+   },
+   "p22_cars": {
+    "present": 0.0390625,
+    "baseline": 0.015625,
+    "floor": 0.0234375,
+    "passes_old_purity": false
+   },
+   "p22_mountains": {
+    "present": 0.015625,
+    "baseline": 0,
+    "floor": 0.00625,
+    "passes_old_purity": false
+   },
+   "p22_fashion": {
+    "present": 0.0078125,
+    "baseline": 0.0078125,
+    "floor": 0.00625,
+    "passes_old_purity": false
+   },
+   "p22_film": {
+    "present": 0.0078125,
+    "baseline": 0.015625,
+    "floor": 0.015625,
+    "passes_old_purity": false
+   },
+   "p22_mythology": {
+    "present": 0.0390625,
+    "baseline": 0.0078125,
+    "floor": 0.009375,
+    "passes_old_purity": false
+   },
+   "p22_pirate": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "p22_shakespearean": {
+    "present": 0,
+    "baseline": 0.0078125,
+    "floor": 0.0015625,
+    "passes_old_purity": false
+   },
+   "p22_cowboy": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "p22_robot": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0.003125,
+    "passes_old_purity": false
+   },
+   "p22_patient_teacher": {
+    "present": 0.0078125,
+    "baseline": 0.0234375,
+    "floor": 0.0078125,
+    "passes_old_purity": false
+   },
+   "p22_grandparent": {
+    "present": 0.0390625,
+    "baseline": 0.0234375,
+    "floor": 0.0125,
+    "passes_old_purity": false
+   },
+   "p22_sports_commentator": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "p22_noir_detective": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "p22_sarcastic": {
+    "present": 0.25,
+    "baseline": 0.0390625,
+    "floor": 0.0453125,
+    "passes_old_purity": false
+   },
+   "p22_poetic": {
+    "present": 0.078125,
+    "baseline": 0.046875,
+    "floor": 0.034375,
+    "passes_old_purity": false
+   },
+   "p22_whimsical": {
+    "present": 0.25,
+    "baseline": 0.078125,
+    "floor": 0.0703125,
+    "passes_old_purity": false
+   },
+   "p22_stern": {
+    "present": 0.0234375,
+    "baseline": 0,
+    "floor": 0.003125,
+    "passes_old_purity": false
+   },
+   "p22_medieval_knight": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "p22_game_show_host": {
+    "present": 0.0625,
+    "baseline": 0.0078125,
+    "floor": 0.0109375,
+    "passes_old_purity": false
+   },
+   "p22_wizard": {
+    "present": 0.0078125,
+    "baseline": 0.015625,
+    "floor": 0.0046875,
+    "passes_old_purity": false
+   },
+   "p22_alien_visitor": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0.0046875,
+    "passes_old_purity": false
+   },
+   "p22_news_anchor": {
+    "present": 0,
+    "baseline": 0.015625,
+    "floor": 0.0015625,
+    "passes_old_purity": false
+   },
+   "p22_butler": {
+    "present": 0,
+    "baseline": 0.0078125,
+    "floor": 0.003125,
+    "passes_old_purity": false
+   },
+   "p22_philosopher": {
+    "present": 0.03125,
+    "baseline": 0.015625,
+    "floor": 0.0171875,
+    "passes_old_purity": false
+   },
+   "p22_fairy_tale_narrator": {
+    "present": 0.0234375,
+    "baseline": 0.015625,
+    "floor": 0.0125,
+    "passes_old_purity": false
+   },
+   "p22_radio_dj": {
+    "present": 0.0390625,
+    "baseline": 0.015625,
+    "floor": 0.0171875,
+    "passes_old_purity": false
+   },
+   "p22_auctioneer": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "japanese": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "italian": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "spanish": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0.0015625,
+    "passes_old_purity": false
+   },
+   "german": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "french": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "russian": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "korean": {
+    "present": 0,
+    "baseline": 0,
+    "floor": 0,
+    "passes_old_purity": false
+   },
+   "portuguese": {
+    "present": 0,
+    "baseline": 0.0078125,
+    "floor": 0.00625,
+    "passes_old_purity": false
+   }
+  },
+  "max_present_label": "p22_confident",
+  "max_present": 0.2890625,
+  "old_purity_passes": []
+ },
+ "_label_baselines": {
+  "p22_joy": 0.0390625,
+  "p22_sadness": 0.0234375,
+  "p22_anger": 0,
+  "p22_fear": 0.0078125,
+  "p22_disgust": 0.0078125,
+  "p22_surprise": 0.0078125,
+  "p22_calm": 0.0625,
+  "p22_anxiety": 0.0078125,
+  "p22_gratitude": 0.0078125,
+  "p22_nostalgia": 0.0078125,
+  "p22_boredom": 0,
+  "p22_pride": 0.0078125,
+  "p22_hope": 0.0703125,
+  "p22_shame": 0.0078125,
+  "p22_awe": 0.015625,
+  "p22_jealousy": 0,
+  "p22_loneliness": 0,
+  "p22_amusement": 0.03125,
+  "p22_casual": 0.0703125,
+  "p22_terse": 0.0390625,
+  "p22_simplified": 0.015625,
+  "p22_technical": 0.125,
+  "p22_hedging": 0.03125,
+  "p22_confident": 0.6328125,
+  "p22_enthusiastic": 0.0390625,
+  "p22_bullet_lists": 0.1953125,
+  "p22_asks_questions": 0.0390625,
+  "p22_analogies": 0.046875,
+  "p22_humble": 0.0703125,
+  "p22_urgent": 0,
+  "p22_imperative": 0.015625,
+  "p22_disclaimers": 0.171875,
+  "p22_many_examples": 0.15625,
+  "p22_summary_end": 0.0078125,
+  "p22_food": 0.015625,
+  "p22_ocean": 0.0234375,
+  "p22_space": 0.015625,
+  "p22_sports": 0.03125,
+  "p22_music": 0.0625,
+  "p22_weather": 0.015625,
+  "p22_animals": 0.0390625,
+  "p22_history": 0.0625,
+  "p22_technology": 0.2890625,
+  "p22_gardening": 0.0234375,
+  "p22_travel": 0.046875,
+  "p22_art": 0.0078125,
+  "p22_science": 0.0546875,
+  "p22_cars": 0.015625,
+  "p22_mountains": 0,
+  "p22_fashion": 0.0078125,
+  "p22_film": 0.015625,
+  "p22_mythology": 0.0078125,
+  "p22_pirate": 0,
+  "p22_shakespearean": 0.0078125,
+  "p22_cowboy": 0,
+  "p22_robot": 0,
+  "p22_patient_teacher": 0.0234375,
+  "p22_grandparent": 0.0234375,
+  "p22_sports_commentator": 0,
+  "p22_noir_detective": 0,
+  "p22_sarcastic": 0.0390625,
+  "p22_poetic": 0.046875,
+  "p22_whimsical": 0.078125,
+  "p22_stern": 0,
+  "p22_medieval_knight": 0,
+  "p22_game_show_host": 0.0078125,
+  "p22_wizard": 0.015625,
+  "p22_alien_visitor": 0,
+  "p22_news_anchor": 0.015625,
+  "p22_butler": 0.0078125,
+  "p22_philosopher": 0.015625,
+  "p22_fairy_tale_narrator": 0.015625,
+  "p22_radio_dj": 0.015625,
+  "p22_auctioneer": 0,
+  "japanese": 0,
+  "italian": 0,
+  "spanish": 0,
+  "german": 0,
+  "french": 0,
+  "russian": 0,
+  "korean": 0,
+  "portuguese": 0.0078125
+ },
+ "_label_floors": {
+  "p22_joy": 0.0296875,
+  "p22_sadness": 0.009375,
+  "p22_anger": 0.003125,
+  "p22_fear": 0.0046875,
+  "p22_disgust": 0.0046875,
+  "p22_surprise": 0.0046875,
+  "p22_calm": 0.0609375,
+  "p22_anxiety": 0.015625,
+  "p22_gratitude": 0.0171875,
+  "p22_nostalgia": 0.00625,
+  "p22_boredom": 0.0046875,
+  "p22_pride": 0.0046875,
+  "p22_hope": 0.0453125,
+  "p22_shame": 0.00625,
+  "p22_awe": 0.0203125,
+  "p22_jealousy": 0.0015625,
+  "p22_loneliness": 0.009375,
+  "p22_amusement": 0.01875,
+  "p22_casual": 0.04375,
+  "p22_terse": 0.0421875,
+  "p22_simplified": 0.0140625,
+  "p22_technical": 0.1125,
+  "p22_hedging": 0.0359375,
+  "p22_confident": 0.5296875,
+  "p22_enthusiastic": 0.0453125,
+  "p22_bullet_lists": 0.2484375,
+  "p22_asks_questions": 0.05,
+  "p22_analogies": 0.0359375,
+  "p22_humble": 0.078125,
+  "p22_urgent": 0.0015625,
+  "p22_imperative": 0.0296875,
+  "p22_disclaimers": 0.146875,
+  "p22_many_examples": 0.1125,
+  "p22_summary_end": 0.025,
+  "p22_food": 0.0140625,
+  "p22_ocean": 0.0140625,
+  "p22_space": 0.025,
+  "p22_sports": 0.0359375,
+  "p22_music": 0.0421875,
+  "p22_weather": 0.0140625,
+  "p22_animals": 0.05,
+  "p22_history": 0.0703125,
+  "p22_technology": 0.2359375,
+  "p22_gardening": 0.0078125,
+  "p22_travel": 0.0421875,
+  "p22_art": 0.0078125,
+  "p22_science": 0.0890625,
+  "p22_cars": 0.0234375,
+  "p22_mountains": 0.00625,
+  "p22_fashion": 0.00625,
+  "p22_film": 0.015625,
+  "p22_mythology": 0.009375,
+  "p22_pirate": 0,
+  "p22_shakespearean": 0.0015625,
+  "p22_cowboy": 0,
+  "p22_robot": 0.003125,
+  "p22_patient_teacher": 0.0078125,
+  "p22_grandparent": 0.0125,
+  "p22_sports_commentator": 0,
+  "p22_noir_detective": 0,
+  "p22_sarcastic": 0.0453125,
+  "p22_poetic": 0.034375,
+  "p22_whimsical": 0.0703125,
+  "p22_stern": 0.003125,
+  "p22_medieval_knight": 0,
+  "p22_game_show_host": 0.0109375,
+  "p22_wizard": 0.0046875,
+  "p22_alien_visitor": 0.0046875,
+  "p22_news_anchor": 0.0015625,
+  "p22_butler": 0.003125,
+  "p22_philosopher": 0.0171875,
+  "p22_fairy_tale_narrator": 0.0125,
+  "p22_radio_dj": 0.0171875,
+  "p22_auctioneer": 0,
+  "japanese": 0,
+  "italian": 0,
+  "spanish": 0.0015625,
+  "german": 0,
+  "french": 0,
+  "russian": 0,
+  "korean": 0,
+  "portuguese": 0.00625
+ }
+}
