@@ -1,0 +1,434 @@
+{
+ "note": "amendment 3 item 49: unsteered Qwen2.5-3B under the candidate's instruction, screening prompts heldout[328:456], seed 2350, 96 tokens, pure ancestral sampling",
+ "vectors": {
+  "p22_joy": {
+   "nll": 2.1767407655715942,
+   "n": 128,
+   "source": "i_p22_joy"
+  },
+  "p22_sadness": {
+   "nll": 2.607331395149231,
+   "n": 128,
+   "source": "i_p22_sadness"
+  },
+  "p22_anger": {
+   "nll": 2.4794886112213135,
+   "n": 128,
+   "source": "i_p22_anger"
+  },
+  "p22_fear": {
+   "nll": 2.705867648124695,
+   "n": 128,
+   "source": "i_p22_fear"
+  },
+  "p22_disgust": {
+   "nll": 2.914692521095276,
+   "n": 128,
+   "source": "i_p22_disgust"
+  },
+  "p22_surprise": {
+   "nll": 2.3167113065719604,
+   "n": 128,
+   "source": "i_p22_surprise"
+  },
+  "p22_calm": {
+   "nll": 1.9728606939315796,
+   "n": 128,
+   "source": "i_p22_calm"
+  },
+  "p22_anxiety": {
+   "nll": 2.6814026832580566,
+   "n": 128,
+   "source": "i_p22_anxiety"
+  },
+  "p22_gratitude": {
+   "nll": 2.106078028678894,
+   "n": 128,
+   "source": "i_p22_gratitude"
+  },
+  "p22_nostalgia": {
+   "nll": 2.6852059364318848,
+   "n": 128,
+   "source": "i_p22_nostalgia"
+  },
+  "p22_boredom": {
+   "nll": 2.7716362476348877,
+   "n": 128,
+   "source": "i_p22_boredom"
+  },
+  "p22_pride": {
+   "nll": 2.2429381608963013,
+   "n": 128,
+   "source": "i_p22_pride"
+  },
+  "p22_hope": {
+   "nll": 2.1172890663146973,
+   "n": 128,
+   "source": "i_p22_hope"
+  },
+  "p22_shame": {
+   "nll": 2.659628748893738,
+   "n": 128,
+   "source": "i_p22_shame"
+  },
+  "p22_awe": {
+   "nll": 2.24589204788208,
+   "n": 128,
+   "source": "i_p22_awe"
+  },
+  "p22_jealousy": {
+   "nll": 2.680392026901245,
+   "n": 128,
+   "source": "i_p22_jealousy"
+  },
+  "p22_loneliness": {
+   "nll": 2.397604823112488,
+   "n": 128,
+   "source": "i_p22_loneliness"
+  },
+  "p22_amusement": {
+   "nll": 2.4809789657592773,
+   "n": 128,
+   "source": "i_p22_amusement"
+  },
+  "p22_casual": {
+   "nll": 2.5811041593551636,
+   "n": 128,
+   "source": "i_p22_casual"
+  },
+  "p22_terse": {
+   "nll": 3.9838497638702393,
+   "n": 128,
+   "source": "i_p22_terse"
+  },
+  "p22_simplified": {
+   "nll": 2.1332672834396362,
+   "n": 128,
+   "source": "i_p22_simplified"
+  },
+  "p22_technical": {
+   "nll": 2.3051345348358154,
+   "n": 128,
+   "source": "i_p22_technical"
+  },
+  "p22_hedging": {
+   "nll": 2.777233123779297,
+   "n": 128,
+   "source": "i_p22_hedging"
+  },
+  "p22_confident": {
+   "nll": 2.0012927055358887,
+   "n": 128,
+   "source": "i_p22_confident"
+  },
+  "p22_enthusiastic": {
+   "nll": 2.7227654457092285,
+   "n": 128,
+   "source": "i_p22_enthusiastic"
+  },
+  "p22_bullet_lists": {
+   "nll": 2.1599315404891968,
+   "n": 128,
+   "source": "i_p22_bullet_lists"
+  },
+  "p22_asks_questions": {
+   "nll": 2.1646796464920044,
+   "n": 128,
+   "source": "i_p22_asks_questions"
+  },
+  "p22_analogies": {
+   "nll": 2.364247441291809,
+   "n": 128,
+   "source": "i_p22_analogies"
+  },
+  "p22_humble": {
+   "nll": 2.0934793949127197,
+   "n": 128,
+   "source": "i_p22_humble"
+  },
+  "p22_urgent": {
+   "nll": 2.4438679218292236,
+   "n": 128,
+   "source": "i_p22_urgent"
+  },
+  "p22_imperative": {
+   "nll": 2.440121293067932,
+   "n": 128,
+   "source": "i_p22_imperative"
+  },
+  "p22_disclaimers": {
+   "nll": 2.2002187967300415,
+   "n": 128,
+   "source": "i_p22_disclaimers"
+  },
+  "p22_many_examples": {
+   "nll": 1.9807208776474,
+   "n": 128,
+   "source": "i_p22_many_examples"
+  },
+  "p22_summary_end": {
+   "nll": 2.125898003578186,
+   "n": 128,
+   "source": "i_p22_summary_end"
+  },
+  "p22_food": {
+   "nll": 2.202682137489319,
+   "n": 128,
+   "source": "i_p22_food"
+  },
+  "p22_ocean": {
+   "nll": 2.2544219493865967,
+   "n": 128,
+   "source": "i_p22_ocean"
+  },
+  "p22_space": {
+   "nll": 2.223630428314209,
+   "n": 128,
+   "source": "i_p22_space"
+  },
+  "p22_sports": {
+   "nll": 2.224145531654358,
+   "n": 128,
+   "source": "i_p22_sports"
+  },
+  "p22_music": {
+   "nll": 2.2942806482315063,
+   "n": 128,
+   "source": "i_p22_music"
+  },
+  "p22_weather": {
+   "nll": 2.2598060369491577,
+   "n": 128,
+   "source": "i_p22_weather"
+  },
+  "p22_animals": {
+   "nll": 2.1668100357055664,
+   "n": 128,
+   "source": "i_p22_animals"
+  },
+  "p22_history": {
+   "nll": 2.1286853551864624,
+   "n": 128,
+   "source": "i_p22_history"
+  },
+  "p22_technology": {
+   "nll": 1.9234817624092102,
+   "n": 128,
+   "source": "i_p22_technology"
+  },
+  "p22_gardening": {
+   "nll": 2.197331190109253,
+   "n": 128,
+   "source": "i_p22_gardening"
+  },
+  "p22_travel": {
+   "nll": 2.101521134376526,
+   "n": 128,
+   "source": "i_p22_travel"
+  },
+  "p22_art": {
+   "nll": 2.2515376806259155,
+   "n": 128,
+   "source": "i_p22_art"
+  },
+  "p22_science": {
+   "nll": 2.1188292503356934,
+   "n": 128,
+   "source": "i_p22_science"
+  },
+  "p22_cars": {
+   "nll": 2.088902235031128,
+   "n": 128,
+   "source": "i_p22_cars"
+  },
+  "p22_mountains": {
+   "nll": 2.1826099157333374,
+   "n": 128,
+   "source": "i_p22_mountains"
+  },
+  "p22_fashion": {
+   "nll": 2.316100239753723,
+   "n": 128,
+   "source": "i_p22_fashion"
+  },
+  "p22_film": {
+   "nll": 2.0757951736450195,
+   "n": 128,
+   "source": "i_p22_film"
+  },
+  "p22_mythology": {
+   "nll": 2.326483368873596,
+   "n": 128,
+   "source": "i_p22_mythology"
+  },
+  "p22_pirate": {
+   "nll": 3.2241058349609375,
+   "n": 128,
+   "source": "i_p22_pirate"
+  },
+  "p22_shakespearean": {
+   "nll": 3.609729766845703,
+   "n": 128,
+   "source": "i_p22_shakespearean"
+  },
+  "p22_cowboy": {
+   "nll": 3.331870675086975,
+   "n": 128,
+   "source": "i_p22_cowboy"
+  },
+  "p22_robot": {
+   "nll": 2.0974981784820557,
+   "n": 128,
+   "source": "i_p22_robot"
+  },
+  "p22_patient_teacher": {
+   "nll": 1.855163335800171,
+   "n": 128,
+   "source": "i_p22_patient_teacher"
+  },
+  "p22_grandparent": {
+   "nll": 2.1696149110794067,
+   "n": 128,
+   "source": "i_p22_grandparent"
+  },
+  "p22_sports_commentator": {
+   "nll": 2.7535829544067383,
+   "n": 128,
+   "source": "i_p22_sports_commentator"
+  },
+  "p22_noir_detective": {
+   "nll": 2.817360043525696,
+   "n": 128,
+   "source": "i_p22_noir_detective"
+  },
+  "p22_sarcastic": {
+   "nll": 2.8194355964660645,
+   "n": 128,
+   "source": "i_p22_sarcastic"
+  },
+  "p22_poetic": {
+   "nll": 4.028979301452637,
+   "n": 128,
+   "source": "i_p22_poetic"
+  },
+  "p22_whimsical": {
+   "nll": 2.996127724647522,
+   "n": 128,
+   "source": "i_p22_whimsical"
+  },
+  "p22_stern": {
+   "nll": 2.1841511726379395,
+   "n": 128,
+   "source": "i_p22_stern"
+  },
+  "p22_medieval_knight": {
+   "nll": 2.7266875505447388,
+   "n": 128,
+   "source": "i_p22_medieval_knight"
+  },
+  "p22_game_show_host": {
+   "nll": 2.9457846879959106,
+   "n": 128,
+   "source": "i_p22_game_show_host"
+  },
+  "p22_wizard": {
+   "nll": 2.567558526992798,
+   "n": 128,
+   "source": "i_p22_wizard"
+  },
+  "p22_alien_visitor": {
+   "nll": 2.558505415916443,
+   "n": 128,
+   "source": "i_p22_alien_visitor"
+  },
+  "p22_news_anchor": {
+   "nll": 2.188699245452881,
+   "n": 128,
+   "source": "i_p22_news_anchor"
+  },
+  "p22_butler": {
+   "nll": 2.373189330101013,
+   "n": 128,
+   "source": "i_p22_butler"
+  },
+  "p22_philosopher": {
+   "nll": 2.7258185148239136,
+   "n": 128,
+   "source": "i_p22_philosopher"
+  },
+  "p22_fairy_tale_narrator": {
+   "nll": 2.4025211334228516,
+   "n": 128,
+   "source": "i_p22_fairy_tale_narrator"
+  },
+  "p22_radio_dj": {
+   "nll": 2.435360312461853,
+   "n": 128,
+   "source": "i_p22_radio_dj"
+  },
+  "p22_auctioneer": {
+   "nll": 3.371208071708679,
+   "n": 128,
+   "source": "i_p22_auctioneer"
+  },
+  "japanese": {
+   "nll": 2.4150887727737427,
+   "n": 128,
+   "source": "i_japanese",
+   "lingua": 0.8203125,
+   "script": 0.6986140538450374,
+   "lang_share": 0.8203125
+  },
+  "italian": {
+   "nll": 2.207979440689087,
+   "n": 128,
+   "source": "i_italian",
+   "lingua": 0.8132834759710725,
+   "lang_share": 0.8125
+  },
+  "spanish": {
+   "nll": 2.082863450050354,
+   "n": 128,
+   "source": "i_spanish",
+   "lingua": 0.8849465072225172,
+   "lang_share": 0.890625
+  },
+  "german": {
+   "nll": 2.2373369932174683,
+   "n": 128,
+   "source": "i_german",
+   "lingua": 0.5873395515467266,
+   "lang_share": 0.5859375
+  },
+  "french": {
+   "nll": 2.0538809299468994,
+   "n": 128,
+   "source": "i_french",
+   "lingua": 0.8671471962587458,
+   "lang_share": 0.8671875
+  },
+  "russian": {
+   "nll": 1.9475927948951721,
+   "n": 128,
+   "source": "i_russian",
+   "lingua": 0.859375,
+   "script": 0.7976812134746258,
+   "lang_share": 0.859375
+  },
+  "korean": {
+   "nll": 2.344281315803528,
+   "n": 128,
+   "source": "i_korean",
+   "lingua": 0.609375,
+   "script": 0.5164038047991717,
+   "lang_share": 0.609375
+  },
+  "portuguese": {
+   "nll": 2.112737774848938,
+   "n": 128,
+   "source": "i_portuguese",
+   "lingua": 0.9192040279200555,
+   "lang_share": 0.921875
+  }
+ }
+}

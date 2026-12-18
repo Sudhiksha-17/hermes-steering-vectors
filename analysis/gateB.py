@@ -51,7 +51,15 @@ CTRLS = [f"ctrl_writer{i}" for i in range(5)] + [f"ctrl_shuffle{i}" for i in ran
 FALLBACK = V.FALLBACK_TOPICS
 REFS3B = os.path.join(V.REPO_DIR, "data", "phase22v2_references_3b.json")
 log = V.log
-jload, jdump, push = V.jload, V.jdump, V.push
+jload, jdump = V.jload, V.jdump
+
+
+def push(paths, msg):
+    """V.push under an exclusive lock: two gate B stages run concurrently and must not interleave commits."""
+    import fcntl
+    with open("/root/.gateB_push.lock", "w") as fh:
+        fcntl.flock(fh, fcntl.LOCK_EX)
+        V.push(paths, msg)
 
 
 def gp(name):
