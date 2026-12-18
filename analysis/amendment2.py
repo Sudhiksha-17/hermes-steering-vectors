@@ -44,7 +44,7 @@ REFS = os.path.join(V.REPO_DIR, "data", "phase22v2_references.json")
 def in_script(lang, ch):
     o = ord(ch)
     if lang == "japanese":
-        return (0x3040 <= o <= 0x30FF or 0x31F0 <= o <= 0x31FF or 0xFF66 <= o <= 0xFF9F or 0x3400 <= o <= 0x4DBF
+        return (0x3005 <= o <= 0x3006 or 0x3040 <= o <= 0x30FF or 0x31F0 <= o <= 0x31FF or 0xFF66 <= o <= 0xFF9F or 0x3400 <= o <= 0x4DBF
                 or 0x4E00 <= o <= 0x9FFF or 0xF900 <= o <= 0xFAFF)
     if lang == "korean":
         return 0xAC00 <= o <= 0xD7AF or 0x1100 <= o <= 0x11FF or 0x3130 <= o <= 0x318F or 0xA960 <= o <= 0xA97F \
