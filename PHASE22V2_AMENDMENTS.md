@@ -165,3 +165,21 @@ it here before any run.
 - **Human check.** 30 stratified items, with a ρ < 0.40 report-only rule per family.
 - **Japanese memorisation** uses Qwen-token 8-grams. This **corrects amendment 12.**
 - **Gate A's verdict is unchanged.** It is re-scored only post-hoc.
+
+## E. Amendment 2 (2026-12-18, after the first gate A re-score, before gate B; from the user)
+
+34–47. **The full text is in `PHASE22V2_AMENDMENT_2.md`.** In short, from gate B onwards:
+- **References.** Each vector is compared with its own 14B instructed positives: graded relevance, median NLL and,
+  for languages, lingua confidence and script purity. They are stored in `data/phase22v2_references.json` and
+  copied into the bank at the freeze.
+- **Relevance.** Steered graded mean ≥ instructed − 0.30. This replaces the collapse rule (items 25–27).
+- **Coherence.**
+  - NLL: steered median NLL, length-matched at 96 tokens, ≤ instructed + 0.50. This replaces NLL ≤ 3.0.
+  - Languages also need lingua confidence ≥ instructed − 0.10.
+  - Japanese, Korean and Russian also need script purity ≥ 0.90 and ≥ instructed − 0.05.
+  - No LLM fluency judge gates anything.
+- **Reading.** A pairwise blind audit against new 14B instructed replies on fresh prompts. It rejects only if at
+  least 2 more steered samples than instructed ones are clearly broken. This replaces amendment 16.
+- **Human check.** 30 blind steered-versus-instructed pairs, with an agreement < 0.60 report-only rule per family.
+  This replaces item 30.
+- **Gate A's verdict is unchanged.** It is re-scored only post-hoc (`PHASE22V2_GATE_A_RESCORE2.md`).
