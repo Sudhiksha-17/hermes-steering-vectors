@@ -183,3 +183,23 @@ it here before any run.
 - **Human check.** 30 blind steered-versus-instructed pairs, with an agreement < 0.60 report-only rule per family.
   This replaces item 30.
 - **Gate A's verdict is unchanged.** It is re-scored only post-hoc (`PHASE22V2_GATE_A_RESCORE2.md`).
+
+## F. Amendment 3, final (2026-12-18, after gate A re-score 2, before gate B; from the user)
+
+48–68. **The full text is in `PHASE22V2_AMENDMENT_3.md`.** Gate B onwards uses four gates, and judges no longer decide membership:
+- **G1, coherence:**
+  - The reference is the 3B's own instructed samples (96 tokens).
+  - Median NLL must be ≤ that reference + 0.50, and rep3 must pass.
+  - Lingua must be ≥ the reference − 0.10.
+  - Script purity (Japanese, Korean, Russian) must be ≥ the reference − 0.05. There is no absolute script floor.
+- **G2, distinctness:** cross-scoring divergence D(v‖u) to the 5 nearest neighbours must exceed the 95th percentile
+  of half-data seed-pair divergences. Mutual failures keep one vector of the pair.
+- **G3, prompt-expressible:** applied at the freeze. The best search must beat the 95th percentile of 20 random
+  directions' searches, on relative reduction (item 65).
+- **G4, breakage:** a pairwise blind reading against the 3B's own instructed samples.
+- **Reported only:** phi-4 purity, specificity, relevance and fluency (per-judge z-scores), memorisation, and D
+  against 20 random directions.
+- **The human sheet is removed.**
+- **Bootstrap:** 90% intervals, with borderline flags.
+- **On K3:** stop.
+- **Frozen once pushed.**
