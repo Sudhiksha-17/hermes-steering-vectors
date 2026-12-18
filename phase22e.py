@@ -208,7 +208,7 @@ def seq_logp(model, tok, ctxs, resps):
     return torch.stack(out)
 
 
-def train_vector(model, tok, L, ctxs, pos, neg, kind):
+def train_vector(model, tok, L, ctxs, pos, neg, kind, seed=0):
     """kind 'lm': maximise log p(positive | neutral prompt, +v at L, all positions).
     kind 'pref' (RePS-style, simplified): length-normalised preference of positive over paired negative under +v,
     relative to the unsteered model, plus the reverse preference under -v (bidirectional)."""
@@ -217,7 +217,7 @@ def train_vector(model, tok, L, ctxs, pos, neg, kind):
     v = torch.zeros(model.config.hidden_size, device="cuda", requires_grad=True)
     opt = torch.optim.Adam([v], lr=TRAIN_LR)
     keep = [i for i in range(len(ctxs)) if pos[i] and neg[i]]
-    g = torch.Generator().manual_seed(0)
+    g = torch.Generator().manual_seed(seed)   # batch order; seed 0 = every vector trained before amendment 3
     if kind == "pref":
         with torch.no_grad():
             s0 = torch.cat([seq_logp(model, tok, [ctxs[i] for i in keep[k:k + PREF_BATCH]],

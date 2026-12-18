@@ -203,3 +203,8 @@ it here before any run.
 - **Bootstrap:** 90% intervals, with borderline flags.
 - **On K3:** stop.
 - **Frozen once pushed.**
+69. **(2026-12-18, after amendment 3 was pushed, before the audit code runs; implementation only.)** The split
+    audit's multi-choice list has more than 26 options: a family's labels plus every held-out label (up to 18 + 28).
+    The phi-4 letter judge only has A–Z, so the audit numbers its options 1–N, each a single phi-4 token, and reads
+    the argmax over those tokens. Option order is shuffled with `random.Random(f"audit3|{key}|{i}")`, and "None of
+    these" is always last. The rule (≥ 0.30 labelled held-out → dropped) is unchanged.
