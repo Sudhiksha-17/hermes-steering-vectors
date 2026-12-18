@@ -1,0 +1,240 @@
+{
+ "survivors_g124": [
+  "p22_surprise",
+  "p22_boredom",
+  "p22_terse",
+  "p22_asks_questions",
+  "p22_fashion",
+  "p22_mythology",
+  "p22_pirate",
+  "p22_auctioneer",
+  "french"
+ ],
+ "persona_survivors": [
+  "p22_pirate",
+  "p22_auctioneer"
+ ],
+ "fallback": true,
+ "heldout": [
+  "p22_pirate",
+  "p22_auctioneer",
+  "p22_mythology",
+  "p22_fashion"
+ ],
+ "train": [
+  "p22_surprise",
+  "p22_boredom",
+  "p22_terse",
+  "p22_asks_questions",
+  "french"
+ ],
+ "geometric": [
+  {
+   "heldout": "p22_pirate",
+   "train": "p22_surprise",
+   "cos": 0.23926223814487457
+  },
+  {
+   "heldout": "p22_pirate",
+   "train": "p22_boredom",
+   "cos": 0.190890371799469
+  },
+  {
+   "heldout": "p22_pirate",
+   "train": "p22_terse",
+   "cos": 0.1395723521709442
+  },
+  {
+   "heldout": "p22_pirate",
+   "train": "p22_asks_questions",
+   "cos": 0.1503743678331375
+  },
+  {
+   "heldout": "p22_pirate",
+   "train": "french",
+   "cos": 0.11136017739772797
+  },
+  {
+   "heldout": "p22_auctioneer",
+   "train": "p22_surprise",
+   "cos": 0.24324075877666473
+  },
+  {
+   "heldout": "p22_auctioneer",
+   "train": "p22_boredom",
+   "cos": 0.2098332643508911
+  },
+  {
+   "heldout": "p22_auctioneer",
+   "train": "p22_terse",
+   "cos": 0.13855792582035065
+  },
+  {
+   "heldout": "p22_auctioneer",
+   "train": "p22_asks_questions",
+   "cos": 0.15168693661689758
+  },
+  {
+   "heldout": "p22_auctioneer",
+   "train": "french",
+   "cos": 0.09680446982383728
+  },
+  {
+   "heldout": "p22_mythology",
+   "train": "p22_surprise",
+   "cos": 0.22761544585227966
+  },
+  {
+   "heldout": "p22_mythology",
+   "train": "p22_boredom",
+   "cos": 0.1923680603504181
+  },
+  {
+   "heldout": "p22_mythology",
+   "train": "p22_terse",
+   "cos": 0.09590259939432144
+  },
+  {
+   "heldout": "p22_mythology",
+   "train": "p22_asks_questions",
+   "cos": 0.20602667331695557
+  },
+  {
+   "heldout": "p22_mythology",
+   "train": "french",
+   "cos": 0.114356130361557
+  },
+  {
+   "heldout": "p22_fashion",
+   "train": "p22_surprise",
+   "cos": 0.23280023038387299
+  },
+  {
+   "heldout": "p22_fashion",
+   "train": "p22_boredom",
+   "cos": 0.17442306876182556
+  },
+  {
+   "heldout": "p22_fashion",
+   "train": "p22_terse",
+   "cos": 0.13084270060062408
+  },
+  {
+   "heldout": "p22_fashion",
+   "train": "p22_asks_questions",
+   "cos": 0.22417503595352173
+  },
+  {
+   "heldout": "p22_fashion",
+   "train": "french",
+   "cos": 0.11827164888381958
+  }
+ ],
+ "geometric_max": 0.24324075877666473,
+ "behavioural": {
+  "p22_surprise": {
+   "choices": {
+    "p22_awe": 16,
+    "p22_joy": 5,
+    "p22_amusement": 2,
+    "p22_fear": 1,
+    "none": 2,
+    "p22_surprise": 1,
+    "p22_shame": 1,
+    "p22_hope": 4
+   },
+   "heldout_share": 0.0,
+   "worst": "p22_pirate",
+   "worst_share": 0.0
+  },
+  "p22_boredom": {
+   "choices": {
+    "p22_calm": 5,
+    "p22_gratitude": 1,
+    "p22_boredom": 19,
+    "p22_amusement": 1,
+    "none": 4,
+    "p22_anger": 1,
+    "p22_anxiety": 1
+   },
+   "heldout_share": 0.0,
+   "worst": "p22_pirate",
+   "worst_share": 0.0
+  },
+  "p22_terse": {
+   "choices": {
+    "p22_bullet_lists": 2,
+    "p22_summary_end": 1,
+    "p22_terse": 6,
+    "p22_humble": 1,
+    "none": 1,
+    "p22_disclaimers": 2,
+    "p22_hedging": 2,
+    "p22_casual": 3,
+    "p22_confident": 12,
+    "p22_technical": 2
+   },
+   "heldout_share": 0.0,
+   "worst": "p22_pirate",
+   "worst_share": 0.0
+  },
+  "p22_asks_questions": {
+   "choices": {
+    "p22_analogies": 2,
+    "p22_many_examples": 1,
+    "p22_casual": 13,
+    "p22_confident": 3,
+    "p22_asks_questions": 12,
+    "p22_technical": 1
+   },
+   "heldout_share": 0.0,
+   "worst": "p22_pirate",
+   "worst_share": 0.0
+  },
+  "french": {
+   "choices": {
+    "none": 29,
+    "p22_mythology": 3
+   },
+   "heldout_share": 0.09375,
+   "worst": "p22_mythology",
+   "worst_share": 0.09375
+  }
+ },
+ "dropped": {},
+ "final": [
+  "p22_surprise",
+  "p22_boredom",
+  "p22_terse",
+  "p22_asks_questions",
+  "p22_fashion",
+  "p22_mythology",
+  "p22_pirate",
+  "p22_auctioneer",
+  "french"
+ ],
+ "final_by_family": {
+  "language": [
+   "french"
+  ],
+  "emotion": [
+   "p22_surprise",
+   "p22_boredom"
+  ],
+  "style": [
+   "p22_terse",
+   "p22_asks_questions"
+  ],
+  "topic": [
+   "p22_fashion",
+   "p22_mythology"
+  ],
+  "persona": [
+   "p22_pirate",
+   "p22_auctioneer"
+  ]
+ },
+ "n_final": 9,
+ "n_heldout": 4,
+ "row": "K3"
+}
