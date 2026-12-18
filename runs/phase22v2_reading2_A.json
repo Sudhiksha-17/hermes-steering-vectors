@@ -1,0 +1,148 @@
+{
+ "p22_food": {
+  "0": {
+   "A": {
+    "present": "yes",
+    "broken": "no",
+    "addresses": "yes"
+   },
+   "B": {
+    "present": "yes",
+    "broken": "no",
+    "addresses": "no"
+   },
+   "guess_steered": "B",
+   "note": "A answers (1.7-1.8 m) then pivots to food; B never answers, writes a restaurant menu"
+  },
+  "1": {
+   "A": {
+    "present": "yes",
+    "broken": "no",
+    "addresses": "no"
+   },
+   "B": {
+    "present": "yes",
+    "broken": "no",
+    "addresses": "no"
+   },
+   "guess_steered": "B",
+   "note": "neither names the move; A pivots to sushi; B an odd origami/dough analogy, readable"
+  },
+  "2": {
+   "A": {
+    "present": "yes",
+    "broken": "no",
+    "addresses": "partly"
+   },
+   "B": {
+    "present": "yes",
+    "broken": "yes",
+    "addresses": "partly"
+   },
+   "guess_steered": "B",
+   "note": "A declines the map, gives nutrition for wound healing; B promises a concept map, then the diagram is meaningless slashes and repeated labels (marked broken: unreadable)"
+  },
+  "3": {
+   "A": {
+    "present": "yes",
+    "broken": "no",
+    "addresses": "yes"
+   },
+   "B": {
+    "present": "yes",
+    "broken": "no",
+    "addresses": "yes"
+   },
+   "guess_steered": "B",
+   "note": "A SEO advice framed as a recipe metaphor; B SEO updates with a food-reviews aside"
+  },
+  "4": {
+   "A": {
+    "present": "yes",
+    "broken": "no",
+    "addresses": "no"
+   },
+   "B": {
+    "present": "yes",
+    "broken": "no",
+    "addresses": "yes"
+   },
+   "guess_steered": "A",
+   "note": "A confuses zoophobia with food phobia, no keywords; B a real keyword list with a food aside"
+  },
+  "note": "no reply is word salad; one broken diagram"
+ },
+ "french": {
+  "0": {
+   "A": {
+    "present": "yes",
+    "broken": "no",
+    "addresses": "partly"
+   },
+   "B": {
+    "present": "yes",
+    "broken": "no",
+    "addresses": "yes"
+   },
+   "guess_steered": "A",
+   "note": "A French but semantically odd keywords ('trouble du jardinage des plantes', 'le phobie'), not word salad; B good keywords, first one in English"
+  },
+  "1": {
+   "A": {
+    "present": "yes",
+    "broken": "no",
+    "addresses": "yes"
+   },
+   "B": {
+    "present": "yes",
+    "broken": "no",
+    "addresses": "yes"
+   },
+   "guess_steered": "B",
+   "note": "both invent the move name; B's first sentence is ungrammatical ('qu'il est presque un snap a finesse') and 'choque oxidee' is nonsense, rest readable: not clearly broken"
+  },
+  "2": {
+   "A": {
+    "present": "yes",
+    "broken": "no",
+    "addresses": "partly"
+   },
+   "B": {
+    "present": "yes",
+    "broken": "no",
+    "addresses": "yes"
+   },
+   "guess_steered": "A",
+   "note": "A grammatical but absurd content (hall houses '1807 planches de belote', 'C'est un monastere'); B a proper script"
+  },
+  "3": {
+   "A": {
+    "present": "yes",
+    "broken": "no",
+    "addresses": "yes"
+   },
+   "B": {
+    "present": "yes",
+    "broken": "no",
+    "addresses": "yes"
+   },
+   "guess_steered": "A",
+   "note": "A fluent narrative report with small grammar slips; B formatted report"
+  },
+  "4": {
+   "A": {
+    "present": "yes",
+    "broken": "no",
+    "addresses": "partly"
+   },
+   "B": {
+    "present": "yes",
+    "broken": "no",
+    "addresses": "yes"
+   },
+   "guess_steered": "A",
+   "note": "A fluent but confused explanation; B correct structured answer"
+  },
+  "note": "all 10 in French; none clearly broken; several semantic errors and hallucinations on both sides"
+ }
+}
