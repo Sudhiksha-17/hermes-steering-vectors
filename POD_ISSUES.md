@@ -15,6 +15,7 @@ confirmed, what it broke, and what was done.
 | 5 | Stale `env.sh` checked into the repo | **Fixed** (deleted) | `phase10` `7006477` |
 | 6 | `hf` CLI not on PATH | **Fixed** (found during the fix for 1) | `main` `4dbfd5c` |
 | 7 | `run_phase4_probe.sh` stops the pod even when the push fails | **Open** (found during the fix for 3) | — |
+| 8 | `/workspace` also refuses timestamps and chown, which broke pip `--target` and `git config` there | **Fixed** (packages on `/root`, wheel cache on the volume; identity repo-local) | `infra-hardening` |
 
 Checks that passed throughout: torch 2.8.0+cu129 comes from the base image
 (`/usr/local/lib/python3.12/dist-packages`) with CUDA available, not a stray
@@ -214,6 +215,39 @@ failed push loses the results. (Its message used to say the results were safe
 `run_phase10.sh` already handles this correctly by copying the results to
 `/workspace/phase10_backup` before stopping. The same backup should be added
 here before running the Phase 4 probe again.
+
+---
+
+## 8. The volume refuses timestamps and chown too: pip and `git config` broke (fixed)
+
+Found 2026-12-18, after a restart, running the hardened bootstrap (`5bb90ee`).
+Besides chmod (issue 4), the volume returns EPERM for `utime` and `chown`.
+Plain writes, renames within the volume, deletes and symlinks all work.
+
+- **pip:** `pip install --target /workspace/.pylib` failed (Errno 1). pip
+  builds in `/tmp` and moves the files across devices, which goes through
+  `shutil.copy2`, and that chmods.
+- **git:** `git config --file /workspace/.gitconfig ...` failed with "chmod on
+  .gitconfig.lock failed" once the file existed. git copies the existing
+  file's mode onto its lock file.
+- **Also:** the RunPod image sets `PIP_CACHE_DIR=/workspace/.cache/pip/`. pip
+  disabled that cache itself, because of the ownership mismatch.
+
+**Fix (`bootstrap.sh`, `restore_from_bundles.sh`):**
+
+- **Packages** go to `/root/.pylib`. The persistent part is a wheel cache,
+  `/workspace/.pipcache`.
+  - pip installs with `--no-index --find-links`, so it only reads the cache.
+  - Missing or corrupt wheels are downloaded to `/root`. Each is written onto
+    the volume with a plain write and a same-volume rename.
+  - pip's own cache is `/root/.cache/pip`.
+- **Identity and credential helper** are repo-local (`.git/config` on `/root`).
+  The identity comes from the most frequent author on the branch's history;
+  `GIT_USER_NAME`/`GIT_USER_EMAIL` override it. `GIT_CONFIG_GLOBAL` is unset.
+- **Tested:** with the cache full and every proxy and the index URL pointed at
+  a dead port, a reinstall into a fresh directory took 21 s, made no network
+  fetches, and imported cleanly. A zeroed cached wheel was detected, deleted
+  and re-fetched.
 
 ---
 

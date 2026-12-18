@@ -19,13 +19,16 @@
 #      objects the bundles lack are transferred.
 #   5. <branch> is checked out tracking origin/<branch>; a bundle head that is not on origin (work made
 #      after the last push) is kept under refs/bundles/ and reported, never silently dropped.
+#   6. The commit identity is set REPO-LOCALLY: GIT_USER_NAME / GIT_USER_EMAIL if set, else the most
+#      frequent author identity on the branch's history. Nothing is written to /workspace: `git config`
+#      on an existing file there fails (git chmods its lock file, which the volume refuses).
 # Checks at the end: the branch's commit equals origin's; `git fsck --connectivity-only` passes.
 set -uo pipefail
 
 REPO_URL="${REPO_URL:-https://github.com/Sudhiksha-17/hermes-steering-vectors.git}"   # overridable for testing
 BUNDLE_GLOB="${BUNDLE_GLOB:-/workspace/*_backup/*.bundle}"   # overridable, e.g. to test on a subset
 CRED_FILE="/workspace/.git-credentials"
-[[ -f /workspace/.gitconfig ]] && export GIT_CONFIG_GLOBAL=/workspace/.gitconfig
+unset GIT_CONFIG_GLOBAL   # all config is repo-local (.git/config on /root); none is read from the volume
 export GIT_TERMINAL_PROMPT=0
 
 if [[ $# -lt 1 || $# -gt 2 ]]; then
@@ -103,6 +106,14 @@ echo "  pack size ${before:-0} KiB -> ${after:-0} KiB"
 git show-ref --verify -q "refs/remotes/origin/$BRANCH" || die "origin has no branch $BRANCH"
 git checkout -q -b "$BRANCH" --track "origin/$BRANCH" || die "checkout $BRANCH failed"
 
+echo "==> commit identity (repo-local)"
+[[ -n "${GIT_USER_NAME:-}" ]] && git config user.name "$GIT_USER_NAME"
+[[ -n "${GIT_USER_EMAIL:-}" ]] && git config user.email "$GIT_USER_EMAIL"
+ident="$(git log --format='%an%x09%ae' HEAD | sort | uniq -c | sort -rn | head -1 | sed -E 's/^ *[0-9]+ //')"
+[[ -z "$(git config --local user.name)" && -n "$ident" ]] && git config user.name "${ident%%$'\t'*}"
+[[ -z "$(git config --local user.email)" && -n "$ident" ]] && git config user.email "${ident#*$'\t'}"
+echo "  $(git config --local user.name) <$(git config --local user.email)>"
+
 echo "==> bundle heads not on any origin branch (work after the last push, kept under refs/bundles/):"
 unpushed=0
 while read -r sha ref; do
@@ -117,6 +128,8 @@ fail=0
 [[ "$(git rev-parse HEAD)" == "$(git rev-parse "origin/$BRANCH")" ]] && echo "  OK    $BRANCH = origin/$BRANCH ($(git rev-parse --short HEAD))" \
   || { echo "  FAIL  $BRANCH differs from origin/$BRANCH"; fail=1; }
 git fsck --no-progress --connectivity-only >/dev/null 2>&1 && echo "  OK    fsck --connectivity-only" || { echo "  FAIL  fsck"; fail=1; }
+[[ -n "$(git config --local user.name)" && -n "$(git config --local user.email)" ]] && echo "  OK    repo-local identity set" \
+  || { echo "  FAIL  repo-local identity unset: re-run with GIT_USER_NAME=... GIT_USER_EMAIL=..."; fail=1; }
 [[ $left -eq 0 ]] && echo "  OK    every bundle imported" || echo "  WARN  some bundles not imported (listed above)"
 echo "Next: bash bootstrap.sh $BRANCH   (environment checks; it reuses this checkout)"
 exit $fail

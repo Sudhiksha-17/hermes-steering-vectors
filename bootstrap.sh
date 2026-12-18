@@ -2,21 +2,33 @@
 # bootstrap.sh -- rebuild this pod from scratch. Idempotent: safe to re-run.
 #
 #   bash bootstrap.sh <branch> [github_token]
+#   bash bootstrap.sh --step packages <target_dir>   # test: only the package step, into <target_dir>
+#   bash bootstrap.sh --step identity <repo_dir>     # test: only the identity step, on <repo_dir>
 #
-# Optional environment: GIT_USER_NAME, GIT_USER_EMAIL (the commit identity; see step 4).
+# Optional environment: GIT_USER_NAME, GIT_USER_EMAIL (override the commit identity; see step 4).
 #
 # On a fresh pod:
 #   curl -fsSL https://raw.githubusercontent.com/Sudhiksha-17/hermes-steering-vectors/main/bootstrap.sh \
 #     -o /root/bootstrap.sh && bash /root/bootstrap.sh <branch> <token>
 #
 # Layout: node, Claude Code and the repo go on /root (fast, but ephemeral: wiped on restart).
-# What must survive a restart lives on /workspace (network volume: rejects chmod, and has
-# repeatedly produced zero-byte files):
-#   - the Python packages (PYLIB = /workspace/.pylib, imported via PYTHONPATH); their console
-#     scripts (hf, accelerate) run through small wrappers on /root, rebuilt on every run,
-#     because the volume cannot hold executable bits;
-#   - the git identity and credential helper (GIT_CONFIG_GLOBAL = /workspace/.gitconfig);
-#   - the HF cache, whose zero-byte snapshot links are relinked from blobs/ automatically.
+# What must survive a restart lives on /workspace. That is a network volume which rejects chmod,
+# chown and timestamp changes (EPERM), and has repeatedly produced zero-byte files. So nothing here
+# may chmod, preserve metadata or move a file across devices onto it. Plain writes, renames within
+# the volume, deletes and symlinks work. Concretely:
+#   - Python packages install to PYLIB = /root/.pylib (ephemeral). `pip install --target` onto the
+#     volume fails: pip moves files from /tmp with copy2, which chmods (Errno 1). What persists is a
+#     wheel cache, PIPCACHE = /workspace/.pipcache. pip only READS it (--no-index --find-links), so
+#     a reinstall after a restart needs no downloads. Missing wheels are downloaded to /root and
+#     copied onto the volume with a plain write plus a same-volume rename. pip's own cache stays on
+#     /root (the image sets PIP_CACHE_DIR to the volume).
+#   - Console scripts (hf, accelerate) run through small wrappers in /root/.pybin, rebuilt each run.
+#   - The git identity and credential helper are set REPO-LOCALLY (.git/config, on /root), with the
+#     identity read from the branch's commits. No global gitconfig on the volume: `git config` on an
+#     existing file there fails, because git chmods its lock file.
+#   - The token lives in /workspace/.git-credentials (written plainly; mode stays 666, see checks).
+#   - The HF cache, whose zero-byte snapshot links are relinked from blobs/ automatically
+#     (huggingface_hub tolerates the chmod failure and renames within the volume).
 # The repo itself is on /root, so a pod that cannot push loses its work on restart -- the push
 # check below is not optional. After a restart, restore_from_bundles.sh rebuilds the repo from
 # the /workspace bundles and fetches only what they lack from GitHub.
@@ -31,9 +43,10 @@ REPO_DIR="/root/hermes-steering-vectors"
 NODE_VERSION="20.20.2"
 NODE_DIR="/root/nodejs"
 NPM_PREFIX="/root/.npm-global"
-PYLIB="/workspace/.pylib"            # persistent (was /root/.pylib, lost on every restart)
+PYLIB="/root/.pylib"                 # ephemeral; rebuilt from PIPCACHE after a restart
+PIPCACHE="/workspace/.pipcache"      # persistent wheel cache; pip only reads it
+PIP_OWN_CACHE="/root/.cache/pip"     # pip's http cache (the image points PIP_CACHE_DIR at the volume)
 PYBIN="/root/.pybin"                 # console-script wrappers (ephemeral; rebuilt each run)
-GITCONFIG="/workspace/.gitconfig"    # persistent global git config (identity, credential helper)
 CLAUDE_PKG="@anthropic-ai/claude-code"
 ENV_FILE="/workspace/env.sh"
 CRED_FILE="/workspace/.git-credentials"
@@ -64,14 +77,6 @@ PIP_PKGS=(
 )
 IMPORT_CHECK="import transformers, peft, accelerate, safetensors, tokenizers, huggingface_hub, scipy, pyarrow, lingua"
 
-# ---------------------------------------------------------------- args
-if [[ $# -lt 1 || $# -gt 2 ]]; then
-  echo "usage: bash bootstrap.sh <branch> [github_token]" >&2
-  exit 2
-fi
-BRANCH="$1"
-TOKEN="${2:-}"
-
 # ---------------------------------------------------------------- helpers
 SUMMARY=()
 FAILED=0
@@ -80,6 +85,102 @@ die()  { printf 'FATAL: %s\n' "$*" >&2; exit 1; }
 ok()   { SUMMARY+=("  OK    $*"); }
 warn() { SUMMARY+=("  WARN  $*"); }
 fail() { SUMMARY+=("  FAIL  $*"); FAILED=1; }
+
+# Pinned specs whose wheel is absent from PIPCACHE or is not a valid zip (a zero-byte or truncated
+# wheel is deleted, then re-fetched). Prints one spec per line.
+uncached_specs() {
+  local spec name ver w
+  for spec in "$@"; do
+    name="${spec%%==*}"; ver="${spec##*==}"
+    w="$(compgen -G "$PIPCACHE/${name//-/_}-${ver}-*.whl" | head -1)"
+    if [[ -n "$w" ]] && python3 -I -c 'import sys, zipfile; sys.exit(zipfile.ZipFile(sys.argv[1]).testzip() is not None)' "$w" 2>/dev/null; then
+      continue
+    fi
+    [[ -n "$w" ]] && { echo "corrupt cached wheel, deleting: $w" >&2; rm -f "$w"; }
+    echo "$spec"
+  done
+}
+
+# Download wheels for the given specs to /root, then copy each onto the volume with a plain write
+# and a same-volume rename. Never pip -d onto the volume: that move goes through copy2, which chmods.
+fill_pipcache() {
+  local tmp w
+  mkdir -p "$PIPCACHE" || die "cannot create $PIPCACHE"
+  tmp="$(mktemp -d /root/.pipdl.XXXXXX)"
+  PIP_CACHE_DIR="$PIP_OWN_CACHE" pip download -q --no-deps --only-binary=:all: -d "$tmp" "$@" \
+    || { rm -rf "$tmp"; die "pip download failed"; }
+  for w in "$tmp"/*.whl; do
+    cat "$w" > "$PIPCACHE/.$(basename "$w").part" || { rm -rf "$tmp"; die "cannot write to $PIPCACHE"; }
+    mv -f "$PIPCACHE/.$(basename "$w").part" "$PIPCACHE/$(basename "$w")" || { rm -rf "$tmp"; die "rename in $PIPCACHE failed"; }
+    echo "cached $(basename "$w")"
+  done
+  rm -rf "$tmp"
+}
+
+# Install the pinned packages into <target> from PIPCACHE only (no index, no downloads at this point).
+# Extra pip args (e.g. --force-reinstall) follow the target.
+install_packages() {  # <target> [pip args...] -- installs every PIP_PKGS spec missing from <target>
+  local target="$1"; shift
+  local spec name ver missing=() need
+  mkdir -p "$target"
+  for spec in "${PIP_PKGS[@]}"; do
+    name="${spec%%==*}"; ver="${spec##*==}"
+    if [[ " $* " == *" --force-reinstall "* ]] || ! compgen -G "$target/${name//-/_}-${ver}.dist-info" >/dev/null; then
+      missing+=("$spec")
+    fi
+  done
+  if [[ ${#missing[@]} -eq 0 ]]; then
+    echo "all ${#PIP_PKGS[@]} packages present in $target"
+    return 0
+  fi
+  mapfile -t need < <(uncached_specs "${missing[@]}")
+  if [[ ${#need[@]} -gt 0 ]]; then
+    echo "not in $PIPCACHE, downloading: ${need[*]}"
+    fill_pipcache "${need[@]}"
+  else
+    echo "all ${#missing[@]} wheels found in $PIPCACHE: no downloads"
+  fi
+  echo "installing from $PIPCACHE into $target: ${missing[*]}"
+  # --upgrade lets --target replace a stale version already in the directory
+  PIP_CACHE_DIR="$PIP_OWN_CACHE" pip install --no-deps --no-index --find-links "$PIPCACHE" \
+    --upgrade --target "$target" "$@" "${missing[@]}" || die "pip install from $PIPCACHE failed"
+}
+
+# Repo-local commit identity (.git/config, on /root). Order: GIT_USER_NAME / GIT_USER_EMAIL if set;
+# else what the repo already has; else the most frequent author identity on HEAD's history.
+set_repo_identity() {  # <repo_dir>
+  local repo="$1" ident name email
+  [[ -n "${GIT_USER_NAME:-}" ]] && git -C "$repo" config user.name "$GIT_USER_NAME"
+  [[ -n "${GIT_USER_EMAIL:-}" ]] && git -C "$repo" config user.email "$GIT_USER_EMAIL"
+  if [[ -z "$(git -C "$repo" config --local user.name)" || -z "$(git -C "$repo" config --local user.email)" ]]; then
+    ident="$(git -C "$repo" log --format='%an%x09%ae' HEAD 2>/dev/null | sort | uniq -c | sort -rn | head -1 | sed -E 's/^ *[0-9]+ //')"
+    name="${ident%%$'\t'*}"; email="${ident#*$'\t'}"
+    if [[ -n "$ident" && -n "$name" && -n "$email" ]]; then
+      [[ -z "$(git -C "$repo" config --local user.name)" ]] && git -C "$repo" config user.name "$name"
+      [[ -z "$(git -C "$repo" config --local user.email)" ]] && git -C "$repo" config user.email "$email"
+      echo "identity from commits: $(git -C "$repo" config user.name) <$(git -C "$repo" config user.email)>"
+    fi
+  else
+    echo "identity (repo-local): $(git -C "$repo" config user.name) <$(git -C "$repo" config user.email)>"
+  fi
+}
+
+# ---------------------------------------------------------------- args
+if [[ "${1:-}" == "--step" ]]; then
+  [[ $# -eq 3 ]] || { echo "usage: bash bootstrap.sh --step packages|identity <dir>" >&2; exit 2; }
+  case "$2" in
+    packages) install_packages "$3"; exit $? ;;
+    identity) set_repo_identity "$3"
+              [[ -n "$(git -C "$3" config --local user.name)" && -n "$(git -C "$3" config --local user.email)" ]]; exit $? ;;
+    *) echo "unknown step $2" >&2; exit 2 ;;
+  esac
+fi
+if [[ $# -lt 1 || $# -gt 2 ]]; then
+  echo "usage: bash bootstrap.sh <branch> [github_token]" >&2
+  exit 2
+fi
+BRANCH="$1"
+TOKEN="${2:-}"
 
 # ---------------------------------------------------------------- 1. node (tarball)
 step "Node v${NODE_VERSION} -> ${NODE_DIR}"
@@ -107,7 +208,8 @@ mkdir -p "$HF_HOME_DIR"
 cat > "$ENV_FILE" <<EOF
 # written by bootstrap.sh -- re-run it rather than editing by hand
 export PATH=${NODE_DIR}/bin:${NPM_PREFIX}/bin:${PYBIN}:\$PATH   # PYBIN: hf, accelerate wrappers
-export GIT_CONFIG_GLOBAL=${GITCONFIG}
+unset GIT_CONFIG_GLOBAL   # identity is repo-local; git cannot rewrite a config file on /workspace
+export PIP_CACHE_DIR=${PIP_OWN_CACHE}   # the image points it at /workspace, where pip cannot use it
 export CLAUDE_CONFIG_DIR=/root/.claude
 export HF_HOME=${HF_HOME_DIR}
 export PYTHONPATH=${PYLIB}
@@ -134,25 +236,12 @@ else
 fi
 
 # ---------------------------------------------------------------- 4. repo
-step "git global config -> ${GITCONFIG} (persistent)"
-export GIT_CONFIG_GLOBAL="$GITCONFIG"
-touch "$GITCONFIG" || die "cannot write $GITCONFIG"
-git config --global credential.helper "store --file=${CRED_FILE}"
-# Identity: explicit env vars win; else keep what $GITCONFIG already holds; else carry it over from
-# the old ephemeral /root/.gitconfig (the first run after this change). Never invented.
-[[ -n "${GIT_USER_NAME:-}" ]] && git config --global user.name "$GIT_USER_NAME"
-[[ -n "${GIT_USER_EMAIL:-}" ]] && git config --global user.email "$GIT_USER_EMAIL"
-for key in user.name user.email; do
-  if [[ -z "$(git config --global "$key")" && -f /root/.gitconfig ]]; then
-    v="$(git config --file /root/.gitconfig "$key" 2>/dev/null)"
-    [[ -n "$v" ]] && git config --global "$key" "$v" && echo "carried $key over from /root/.gitconfig"
-  fi
-done
-
 step "repo -> ${REPO_DIR} (branch ${BRANCH})"
+# No global gitconfig: the credential helper and identity go in the repo's own .git/config (on /root).
+unset GIT_CONFIG_GLOBAL
 if [[ -n "$TOKEN" ]]; then
+  # plain write: no chmod (the volume refuses it; the resulting mode is reported in the checks)
   printf 'https://x-access-token:%s@github.com\n' "$TOKEN" > "$CRED_FILE"
-  chmod 600 "$CRED_FILE" 2>/dev/null || true   # the volume refuses; reported below
   echo "wrote token to $CRED_FILE"
 elif [[ ! -s "$CRED_FILE" ]]; then
   echo "no token given and $CRED_FILE is missing/empty: clone/push may fail"
@@ -160,9 +249,10 @@ fi
 export GIT_TERMINAL_PROMPT=0   # never hang on a password prompt
 
 if [[ ! -d "$REPO_DIR/.git" ]]; then
-  git clone "$REPO_URL" "$REPO_DIR" || die "clone failed"
+  git -c credential.helper="store --file=${CRED_FILE}" clone "$REPO_URL" "$REPO_DIR" || die "clone failed"
 fi
 cd "$REPO_DIR" || die "cannot cd to $REPO_DIR"
+git config credential.helper "store --file=${CRED_FILE}"   # repo-local
 git fetch origin --prune || die "fetch failed"
 if [[ -n "$(git status --porcelain --untracked-files=no)" ]]; then
   warn "repo has uncommitted changes: left checkout as-is on $(git branch --show-current)"
@@ -177,26 +267,14 @@ else
   git checkout -b "$BRANCH" origin/main || die "cannot create $BRANCH from origin/main"
   warn "branch $BRANCH not on origin: created from origin/main (push with -u to publish)"
 fi
+set_repo_identity "$REPO_DIR"
 if [[ -z "$(git config user.name)" || -z "$(git config user.email)" ]]; then
-  warn "git identity unset: re-run with GIT_USER_NAME=... GIT_USER_EMAIL=... (kept in $GITCONFIG across restarts)"
+  warn "git identity unset: re-run with GIT_USER_NAME=... GIT_USER_EMAIL=... (set repo-locally)"
 fi
 
 # ---------------------------------------------------------------- 5. pip --no-deps
-step "pip packages (--no-deps) -> ${PYLIB}"
-mkdir -p "$PYLIB"
-missing=()
-for spec in "${PIP_PKGS[@]}"; do
-  name="${spec%%==*}"; ver="${spec##*==}"
-  dist="${name//-/_}-${ver}.dist-info"
-  compgen -G "$PYLIB/$dist" >/dev/null || missing+=("$spec")
-done
-if [[ ${#missing[@]} -eq 0 ]]; then
-  echo "all ${#PIP_PKGS[@]} packages present"
-else
-  echo "installing: ${missing[*]}"
-  # --upgrade lets --target replace a stale version already in the directory
-  pip install --no-deps --upgrade --target "$PYLIB" "${missing[@]}" || die "pip install failed"
-fi
+step "pip packages (--no-deps) -> ${PYLIB}, wheels from ${PIPCACHE}"
+install_packages "$PYLIB"
 # The volume has produced zero-byte files: if any package module came back empty, reinstall them all.
 zb="$(python3 -I -c '
 import os, sys
@@ -209,7 +287,7 @@ for root, _, files in os.walk(sys.argv[1]):
 print(" ".join(sorted(bad)))' "$PYLIB")"
 if [[ -n "$zb" ]]; then
   echo "zero-byte modules under: $zb; reinstalling every pinned package"
-  pip install --no-deps --upgrade --force-reinstall --target "$PYLIB" "${PIP_PKGS[@]}" || die "pip reinstall failed"
+  install_packages "$PYLIB" --force-reinstall
 fi
 # Console scripts: wrappers on /root (the volume cannot store executable bits).
 mkdir -p "$PYBIN"
@@ -251,10 +329,18 @@ if touch "$probe" 2>/dev/null; then
   if [[ "$mode" == "600" ]]; then
     ok "/workspace accepts chmod"
   else
-    warn "/workspace rejects chmod (mode stays $mode): $CRED_FILE is readable by anyone on the pod; never put scripts that need +x there"
+    warn "/workspace rejects chmod (mode stays $mode): expected on this volume; $CRED_FILE is readable by anyone on the pod"
   fi
 else
   fail "/workspace is not writable"
+fi
+
+# wheel cache: every pinned wheel present, so the next restart reinstalls with no downloads
+mapfile -t uncached < <(uncached_specs "${PIP_PKGS[@]}" 2>/dev/null)
+if [[ ${#uncached[@]} -eq 0 ]]; then
+  ok "wheel cache $PIPCACHE holds all ${#PIP_PKGS[@]} pinned wheels"
+else
+  warn "wheel cache $PIPCACHE lacks: ${uncached[*]} (the next restart will download them)"
 fi
 
 # torch from the base image
