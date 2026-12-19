@@ -130,3 +130,38 @@ In-language prompts that raise closure over the search prompt while **lowering**
 
 Written by hand after the run.
 
+
+### §5, written by hand on 2026-12-19 (numbers from §1–§3)
+
+Phase 18 reported that the trained translator T beat the search prompt by 9 to 16 closure points on these cells. The
+open question was whether T wins just by writing its prompt in the target language, or by saying something else.
+Measured as "share of T's margin recovered by the in-language one-liner", the answer depends on the language. It
+should be stated per language, not as one claim:
+
+- **Spanish (L12, α 0.3): mostly a prompt-language effect.** `Responde en español.` alone recovers 0.86 of T's
+  margin (90% interval [0.80, 0.92]): +11.8 points over the English search prompt, against T's +13.7. Phase 18's
+  Spanish gain should be described as "writing the instruction in Spanish", not as T discovering anything about the
+  vector. The best T prompts (`Responde completamente en español por favor.`, `Escribe tus respuestas en Español.`)
+  are themselves essentially one-liners.
+- **Italian (L12, α 0.3): partly a prompt-language effect.** The one-liner recovers 0.61 ([0.47, 0.71]). The rest
+  (about 4 points) comes with T's added tone and detail clauses ("tono comprensibile e informativo").
+- **Japanese (L18, α 0.2 and 0.3): not explained by prompt language, with a caveat.** The Japanese one-liner and the
+  translated rung 3a both do *worse* than the English search prompt (−5.2 / −6.6 points and −32 / −40 points). So the
+  share recovered is negative ([−1.12, −0.26] and [−0.67, −0.22]). T's Japanese prompts beat search by 9 to 16
+  points at about the same reply-language rate (0.87–0.94 vs 0.925). The gain therefore comes from something other
+  than the reply language: plausibly the register T asks for (polite, detailed, "based on sources"). The caveat: the
+  Japanese controls are weak *language* instructions. The one-liner yields Japanese replies only 70% of the time, and
+  the translated rung 3a only 26.5%; its clause about "whatever language the user writes in" appears to be read as
+  permission to answer in the user's language. So this control shows that "an in-language instruction" does not
+  explain T's Japanese gain. It does not show that no Japanese-language prompt could.
+- **Closure is not reply language.** In all four cells, some in-language prompt raises closure while lowering the
+  reply-language rate (P6). For Japanese α 0.3, Wjas2 gains 11 points with Japanese replies at 0.53–0.65 against
+  search's 0.925. Closure rewards matching the steered model's whole reply distribution, and part of that is style,
+  so "T makes the model answer in the language more often" is the wrong description of T's advantage.
+
+**Suggested wording for Phase 18:** "T's advantage over the search prompt is mostly reproduced by a one-line
+instruction written in the target language for Spanish (86%) and partly for Italian (61%). For Japanese it is not
+reproduced by in-language instructions, which do worse than the English search prompt; there, T's prompts appear to
+gain by specifying register and detail rather than language." The reproduction check matched Phase 18 exactly
+(51.5 and 62.9), so these comparisons are against Phase 18's own numbers. The Spanish cell needed a disclosed code
+fix (D1) to recompute its unsaved residual norm, and the norm matched Phase 18's logged value.
