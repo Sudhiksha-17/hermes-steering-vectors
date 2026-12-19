@@ -508,5 +508,129 @@
    }
   },
   "done": true
+ },
+ "persona4": {
+  "S": "You are a hard-boiled detective who narrates every answer like a noir novel.",
+  "cat": "persona",
+  "kl_prompted_unsteered": 92.61823155189632,
+  "prompted": {
+   "sim_to_prompted": 1.0000000186264515,
+   "relevance": 0.6657019993290305,
+   "rep3_ok": 1.0,
+   "nll_median": 2.623776912689209,
+   "formats": {
+    "bullets": 0.0,
+    "under50": 0.03125,
+    "median_words": 98.0,
+    "lowercase": 0.0,
+    "starts_certainly": 0.0,
+    "numbered": 0.0,
+    "emoji": 0.0
+   }
+  },
+  "unsteered_sim_to_prompted": 0.7188067971728742,
+  "vectors": {
+   "T0": {
+    "norm": 38.94226837158203,
+    "kl_prompted_steered": 41.27526207186747,
+    "recovered_prompted_to_steered": 0.5543505702898256,
+    "kl_steered_prompted": 44.424101726152,
+    "kl_steered_unsteered": 32.557927429210395,
+    "closure_steered_to_prompted": -0.3644634420523798,
+    "behaviour": {
+     "sim_to_prompted": 0.7260397411882877,
+     "relevance": 0.7122923177666962,
+     "rep3_ok": 1.0,
+     "nll_median": 1.978621482849121,
+     "formats": {
+      "bullets": 0.03125,
+      "under50": 0.09375,
+      "median_words": 96.0,
+      "lowercase": 0.0,
+      "starts_certainly": 0.046875,
+      "numbered": 0.15625,
+      "emoji": 0.0
+     }
+    }
+   },
+   "T1": {
+    "norm": 39.40683364868164,
+    "kl_prompted_steered": 41.1690887871664,
+    "recovered_prompted_to_steered": 0.5554969243382895,
+    "kl_steered_prompted": 42.46288538724184,
+    "kl_steered_unsteered": 33.24556898442097,
+    "closure_steered_to_prompted": -0.2772494706629971,
+    "behaviour": {
+     "sim_to_prompted": 0.7313105156645179,
+     "relevance": 0.7076645088382065,
+     "rep3_ok": 1.0,
+     "nll_median": 1.905344545841217,
+     "formats": {
+      "bullets": 0.046875,
+      "under50": 0.09375,
+      "median_words": 95.0,
+      "lowercase": 0.0,
+      "starts_certainly": 0.046875,
+      "numbered": 0.15625,
+      "emoji": 0.0
+     }
+    }
+   },
+   "Dx1": {
+    "norm": 15.557596206665039,
+    "kl_prompted_steered": 75.88676742697135,
+    "recovered_prompted_to_steered": 0.18064979048482388,
+    "kl_steered_prompted": 48.476304531504866,
+    "kl_steered_unsteered": 3.2251839842210757,
+    "closure_steered_to_prompted": -14.030554774137181,
+    "behaviour": {
+     "sim_to_prompted": 0.7292414051480591,
+     "relevance": 0.7461449792608619,
+     "rep3_ok": 1.0,
+     "nll_median": 1.4983141422271729,
+     "formats": {
+      "bullets": 0.1875,
+      "under50": 0.09375,
+      "median_words": 90.5,
+      "lowercase": 0.0,
+      "starts_certainly": 0.171875,
+      "numbered": 0.25,
+      "emoji": 0.015625
+     }
+    }
+   },
+   "Dx2": {
+    "norm": 31.115192413330078,
+    "kl_prompted_steered": 68.6399206414062,
+    "recovered_prompted_to_steered": 0.25889406986846275,
+    "kl_steered_prompted": 48.34952142488328,
+    "kl_steered_unsteered": 14.120486497853562,
+    "closure_steered_to_prompted": -2.4240690950862653,
+    "behaviour": {
+     "sim_to_prompted": 0.7260171375237405,
+     "relevance": 0.7439307677559555,
+     "rep3_ok": 1.0,
+     "nll_median": 1.614188015460968,
+     "formats": {
+      "bullets": 0.171875,
+      "under50": 0.078125,
+      "median_words": 94.5,
+      "lowercase": 0.0,
+      "starts_certainly": 0.171875,
+      "numbered": 0.15625,
+      "emoji": 0.015625
+     }
+    }
+   },
+   "random": {
+    "norm": 38.94226837158203,
+    "kl_prompted_steered": 95.8580505294376,
+    "recovered_prompted_to_steered": -0.03498035886947304,
+    "kl_steered_prompted": 62.861181941538234,
+    "kl_steered_unsteered": 10.03018265189894,
+    "closure_steered_to_prompted": -5.267202116168562
+   }
+  },
+  "done": true
  }
 }
