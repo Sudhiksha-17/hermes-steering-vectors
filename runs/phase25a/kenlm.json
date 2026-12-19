@@ -1,0 +1,50 @@
+{
+ "French": {
+  "source": "edugp/kenlm@3fbe35c83b1a39f420a345b7c96a186c8030d834 wikipedia/fr",
+  "arpa": "/workspace/.cache/huggingface/hub/models--edugp--kenlm/snapshots/3fbe35c83b1a39f420a345b7c96a186c8030d834/wikipedia/fr.arpa.bin",
+  "spm": "/workspace/.cache/huggingface/hub/models--edugp--kenlm/snapshots/3fbe35c83b1a39f420a345b7c96a186c8030d834/wikipedia/fr.sp.model",
+  "bytes": 2829042764
+ },
+ "Hindi": {
+  "source": "edugp/kenlm@3fbe35c83b1a39f420a345b7c96a186c8030d834 wikipedia/hi",
+  "arpa": "/workspace/.cache/huggingface/hub/models--edugp--kenlm/snapshots/3fbe35c83b1a39f420a345b7c96a186c8030d834/wikipedia/hi.arpa.bin",
+  "spm": "/workspace/.cache/huggingface/hub/models--edugp--kenlm/snapshots/3fbe35c83b1a39f420a345b7c96a186c8030d834/wikipedia/hi.sp.model",
+  "bytes": 547247715
+ },
+ "Chinese": {
+  "source": "edugp/kenlm@3fbe35c83b1a39f420a345b7c96a186c8030d834 wikipedia/zh",
+  "arpa": "/workspace/.cache/huggingface/hub/models--edugp--kenlm/snapshots/3fbe35c83b1a39f420a345b7c96a186c8030d834/wikipedia/zh.arpa.bin",
+  "spm": "/workspace/.cache/huggingface/hub/models--edugp--kenlm/snapshots/3fbe35c83b1a39f420a345b7c96a186c8030d834/wikipedia/zh.sp.model",
+  "bytes": 3635106545
+ },
+ "Russian": {
+  "source": "trained here on FineWeb-2 data/rus_Cyrl/test/000_00000.parquet rows 6000..24999 (disjoint from the Phase 24 window pool, rows 0..5999)",
+  "arpa": "/workspace/phase25a_kenlm/ru.arpa.bin",
+  "spm": "/workspace/phase25a_kenlm/ru.sp.model",
+  "n_docs": 19000,
+  "n_lines": 624187,
+  "order": 5,
+  "vocab": 32000,
+  "bytes": 1236552702
+ },
+ "Japanese": {
+  "source": "trained here on FineWeb-2 data/jpn_Jpan/test/000_00000.parquet rows 6000..24999 (disjoint from the Phase 24 window pool, rows 0..5999)",
+  "arpa": "/workspace/phase25a_kenlm/ja.arpa.bin",
+  "spm": "/workspace/phase25a_kenlm/ja.sp.model",
+  "n_docs": 19000,
+  "n_lines": 643362,
+  "order": 5,
+  "vocab": 32000,
+  "bytes": 769658802
+ },
+ "Turkish": {
+  "source": "trained here on FineWeb-2 data/tur_Latn/test/000_00000.parquet rows 6000..24999 (disjoint from the Phase 24 window pool, rows 0..5999)",
+  "arpa": "/workspace/phase25a_kenlm/tr.arpa.bin",
+  "spm": "/workspace/phase25a_kenlm/tr.sp.model",
+  "n_docs": 19000,
+  "n_lines": 310181,
+  "order": 5,
+  "vocab": 32000,
+  "bytes": 659070880
+ }
+}
