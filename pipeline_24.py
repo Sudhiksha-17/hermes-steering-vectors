@@ -60,6 +60,7 @@ SCRIPT = {"Chinese": "han", "Japanese": "japanese", "Korean": "hangul", "Russian
 DOC_SEED, DOC_POOL, WIN_MIN, WIN_MAX, WIN_PER_DOC, N_WIN = 2400, 6000, 96, 192, 2, 512   # §2a, A7
 CONF_MIN = 0.90                                                                     # §2a
 N_VEC, SUB_FRAC = 5, 0.80                                                           # §2
+MIN_SUB = 16   # post-hoc guard (PHASE24_NLL.md): a vector needs at least one full training batch (E.TRAIN_BATCH)
 SPLITS = {"m4": ("train", 0, 512), "m4_14b": ("train", 628, 64), "calib": ("train", 0, 64),
           "screen": ("heldout", 328, 64), "closure": ("heldout", 0, 200)}           # A9
 SCREEN_SEED, SCREEN_TOKENS, REF_TOKENS, N_SCREEN = 2370, 128, 96, 64                # §4, A12
@@ -493,6 +494,13 @@ def build_vec(model, tok, src, k, s, ctxs, pos, TL):
     if f"{src}|{k}|{s}" in TL and os.path.exists(vpath(src, k, s)):
         return None
     n = len(pos)
+    if int(SUB_FRAC * n) < MIN_SUB:
+        # too few training texts (e.g. the 14B Hebrew texts: 1 of 64 kept): skip, never crash; reported as N/A
+        TL[f"{src}|{k}|{s}"] = dict(skipped=f"too few training texts: {n} kept, subset {int(SUB_FRAC * n)} < {MIN_SUB}",
+                                    n_pos=n)
+        jdump(TL, os.path.join(OUT, "train_vectors.json"))
+        log(f"vector {src}|{k}|{s} skipped: {n} positives")
+        return None
     sub = sorted(random.Random(f"24|{src}|{k}|{s}").sample(range(n), int(SUB_FRAC * n)))
     t0 = time.time()
     v, info = E.train_vector(model, tok, LAYER, [ctxs[j] for j in sub], [pos[j] for j in sub], [pos[j] for j in sub],
@@ -501,6 +509,7 @@ def build_vec(model, tok, src, k, s, ctxs, pos, TL):
     torch.save(dict(key=k, src=src, seed=s, subset=sub, layer=LAYER, model=SUBJECT, revision=SUBJECT_REV, method="M4",
                     raw=v, unit=v / v.norm(), learned_norm=info["learned_norm"]), vpath(src, k, s))
     TL[f"{src}|{k}|{s}"] = dict(info, n_pos=n, n_sub=len(sub), seconds=time.time() - t0)
+    jdump(TL, os.path.join(OUT, "train_vectors.json"))   # saved per vector, so a restart does not rebuild it
     return vpath(src, k, s)
 
 
@@ -601,6 +610,14 @@ def mean_lp(model, tok, ctxs, comps, w):
     return out
 
 
+PARTIAL = os.path.join(OUT, "screen_partial.json")
+
+
+def partial(R, step):
+    """Checkpoint the in-memory screening record, so a crash later in the stage leaves every number for the report."""
+    jdump(dict(R, partial_after=step, partial_time=time.strftime("%Y-%m-%dT%H:%M:%S")), PARTIAL)
+
+
 def stage_screen():
     model, tok = load_subject()
     rn = MODEL()["residual_norm"]
@@ -617,7 +634,10 @@ def stage_screen():
             return None
         w = (unit(src, k, s) * a * rn).cuda()
         S = cached_samples(model, tok, f"{src}_{k}_s{s}_a{a}", xs, NEUTRAL_SYSTEM, SCREEN_TOKENS, w)
-        return screen_one(model, tok, k, S, refs[k], base)
+        r = screen_one(model, tok, k, S, refs[k], base)
+        R.setdefault("records", {})[f"{src}|{k}|s{s}|a{a}"] = r     # every pass-deciding number, saved at once
+        partial(R, f"{src}|{k}|s{s}|a{a}")
+        return r
 
     # 1. scale selection on training candidates (FineWeb seed 0)
     for a in ALPHAS:
@@ -626,7 +646,8 @@ def stage_screen():
     counts = {a: sum(r["passes"] for r in R["alpha_grid"][str(a)].values()) for a in ALPHAS}
     alpha = min(a for a in ALPHAS if counts[a] == max(counts.values()))
     R.update(alpha=alpha, alpha_counts={str(a): c for a, c in counts.items()}, norm=alpha * rn)
-    push([os.path.join(OUT, "samples")], f"screening: alpha grid done, chosen alpha {alpha}")
+    partial(R, "alpha grid")
+    push([os.path.join(OUT, "samples"), PARTIAL], f"screening: alpha grid done, chosen alpha {alpha}")
     # 2. screen every language at the chosen alpha (FineWeb), the web-style control, and the 14B vectors
     R["fw"] = {k: screen("fw", k, 0, alpha) for k in KEYS}
     R["en_control"] = {str(s): screen("fw", EN_KEY, s, alpha) for s in range(N_VEC)}
@@ -650,12 +671,15 @@ def stage_screen():
                                 - np.array(mean_lp(model, tok, ctx, S1["ids"], w0))))
             agree[src][k] = dict(cos=float(u0 @ u1), D01=d01, D10=d10, D=(d01 + d10) / 2)
     R["seed_agreement"] = agree
+    partial(R, "seed agreement")
     both = [k for k in trk if R["w14"].get(k) is not None]
     fw_n = sum(R["fw"][k]["passes"] for k in both)
     w14_n = sum(R["w14"][k]["passes"] for k in both)
     source = "w14" if fw_n <= w14_n - SOURCE_MARGIN else "fw"
     R["source_rule"] = dict(languages_compared=both, fw_passes=fw_n, w14_passes=w14_n, source=source,
                             fw_passes_all_train=sum(R["fw"][k]["passes"] for k in trk))
+    partial(R, "source rule")
+    push([PARTIAL], f"screening: partial records (source {source})")
     # 4. if the 14B source wins: build its remaining vectors and screen its held-out seed-0 vectors (A17)
     if source == "w14":
         TL = jload(os.path.join(OUT, "train_vectors.json"))
@@ -670,6 +694,8 @@ def stage_screen():
         jdump(TL, os.path.join(OUT, "train_vectors.json"))
         for k in hek:
             R["w14"][k] = screen("w14", k, 0, alpha)
+        R["w14_skipped"] = {k: v["skipped"] for k, v in TL.items() if k.startswith("w14|") and "skipped" in v}
+        partial(R, "14B vectors built")
     use = R[source]
     passed_tr = [k for k in trk if use.get(k) and use[k]["passes"]]
     passed_he = [k for k in hek if use.get(k) and use[k]["passes"]]

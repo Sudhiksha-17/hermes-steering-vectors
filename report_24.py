@@ -16,24 +16,32 @@ PRED = dict(gate=0.45, alpha={"0.4": 0.45, "0.6": 0.40, "0.8": 0.15}, fw_train=1
 
 
 def predictions(S, R):
+    """Every prediction is listed; an outcome the records do not hold is N/A (a crashed stage must not hide them)."""
     import statistics as st
+    S = S or {}
     L = ["## Predictions against outcomes", "", "| reading | predicted | outcome |", "|---|---|---|"]
-    if S:
-        L.append(f"| step 1 gate passes | {PRED['gate']} | {'yes' if S['gate']['passes'] else 'no'} |")
-        L.append(f"| chosen α (P of the outcome) | {PRED['alpha']} | {S['alpha']} "
-                 f"(predicted {PRED['alpha'].get(str(S['alpha']))}) |")
-        fw_tr = S["source_rule"]["fw_passes_all_train"]
-        L.append(f"| FineWeb-2 training passing (of 24) | {PRED['fw_train']} | {fw_tr} |")
-        L.append(f"| FineWeb-2 held-out passing (of 6) | {PRED['fw_held']} | "
-                 f"{sum(1 for k in Q.KEYS if Q.NAME[k] in Q.HELD_LANGS and S['fw'].get(k) and S['fw'][k]['passes'])} |")
-        L.append(f"| 14B training passing (of {len(S['source_rule']['languages_compared'])}) | {PRED['w14_train']} | "
-                 f"{S['source_rule']['w14_passes']} |")
-        L.append(f"| step 2 uses FineWeb-2 | {PRED['fw_source']} | "
-                 f"{'yes' if S['source_rule']['source'] == 'fw' else 'no'} |")
-        for src in ("fw", "w14"):
-            v = [x for x in S.get("seed_agreement", {}).get(src, {}).values() if x]
-            L.append(f"| {src} seed agreement: cosine / D | {PRED[src + '_cos']} / {PRED[src + '_D']} | "
-                     + (f"{st.median(x['cos'] for x in v):.2f} / {st.median(x['D'] for x in v):.3f} |" if v else "N/A |"))
+    g, sr, fw = S.get("gate"), S.get("source_rule"), S.get("fw") or {}
+    L.append(f"| step 1 gate passes | {PRED['gate']} | {('yes' if g['passes'] else 'no') if g else 'N/A'} |")
+    a = S.get("alpha")
+    L.append(f"| chosen α (P of the outcome) | {PRED['alpha']} | "
+             + (f"{a} (predicted {PRED['alpha'].get(str(a))}) |" if a is not None else "N/A |"))
+    ac = S.get("alpha_counts", {})
+    L.append(f"| FineWeb-2 training passing (of 24) | {PRED['fw_train']} | "
+             + (f"{sr['fw_passes_all_train']} |" if sr else
+                (f"{ac[str(a)]} (alpha grid) |" if a is not None and str(a) in ac else "N/A |")))
+    held = [k for k in Q.KEYS if Q.NAME[k] in Q.HELD_LANGS and fw.get(k) and fw[k].get("passes") is not None]
+    L.append(f"| FineWeb-2 held-out passing (of 6) | {PRED['fw_held']} | "
+             + (f"{sum(fw[k]['passes'] for k in held)} |" if len(held) == len(Q.HELD_LANGS) else "N/A |"))
+    L.append(f"| 14B training passing | {PRED['w14_train']} | "
+             + (f"{sr['w14_passes']} of {len(sr['languages_compared'])} |" if sr else "N/A |"))
+    L.append(f"| step 2 uses FineWeb-2 | {PRED['fw_source']} | "
+             + (f"{'yes' if sr['source'] == 'fw' else 'no'} |" if sr else "N/A |"))
+    for src in ("fw", "w14"):
+        v = [x for x in (S.get("seed_agreement") or {}).get(src, {}).values() if x]
+        c = [x["cos"] for x in v if x.get("cos") is not None]
+        d = [x["D"] for x in v if x.get("D") is not None]
+        L.append(f"| {src} seed agreement: cosine / D | {PRED[src + '_cos']} / {PRED[src + '_D']} | "
+                 f"{f(st.median(c)) if c else 'N/A'} / {f(st.median(d), 3) if d else 'N/A'} |")
     if R:
         for d in ("A", "B"):
             rw = R["rows"].get(d, {}).get("row")
@@ -72,6 +80,89 @@ def pm(d, p=1):
     return f"{d['mean']:+.{p}f} ± {d['se']:.{p}f} (z {d['mean'] / d['se']:.2f})" if d["se"] else f"{d['mean']:+.{p}f}"
 
 
+def load_screen(out):
+    """screen.json if the stage finished; else the checkpoint a crashed stage left (screen_partial.json). The report
+    says which. Every section below renders whatever fields exist and prints N/A for the rest."""
+    S = J(out, "screen.json")
+    if S is not None:
+        return S, None
+    S = J(out, "screen_partial.json")
+    if S is not None:
+        return S, (f"**Screening did not finish.** These are the partial records it saved before stopping (last "
+                   f"checkpoint: {S.get('partial_after')}, {S.get('partial_time')}).")
+    return None, None
+
+
+def passmark(r):
+    return "N/A" if r is None else ("✓" if r["passes"] else "✗")
+
+
+def screening(S, note):
+    """The step 1 section, from whatever screening records exist. Every field is optional."""
+    import statistics as st
+    if not S:
+        return ["## Step 1: screening", "", "No screening records exist.", ""]
+    L = ["## Step 1: screening", ""] + ([note, ""] if note else [])
+    if S.get("alpha") is not None:
+        L.append(f"- **Chosen α: {S['alpha']}** (norm {f(S.get('norm'))}).")
+    ac = S.get("alpha_counts")
+    if ac:
+        L.append("- Training candidates passing at each α (FineWeb-2 seed 0): "
+                 + ", ".join(f"{a}: {c}" for a, c in ac.items()) + ".")
+    sr = S.get("source_rule")
+    if sr:
+        L.append(f"- **Source for step 2: {'FineWeb-2' if sr['source'] == 'fw' else 'Phase 23a 14B texts'}.** On the "
+                 f"{len(sr['languages_compared'])} training candidates with both sources, FineWeb-2 passes "
+                 f"{sr['fw_passes']} and the 14B texts pass {sr['w14_passes']} (rule: 14B only if FineWeb-2 passes "
+                 f"at least 4 fewer).")
+    g = S.get("gate")
+    if g:
+        L.append(f"- **Gate: {g['train']} of {len(Q.TRAIN_LANGS)} training and {g['held']} of {len(Q.HELD_LANGS)} "
+                 f"held-out languages pass ({'PASS' if g['passes'] else 'FAIL'}; needs {g['need_train']} and "
+                 f"{g['need_held']}).**")
+    for src, nm in (("fw", "FineWeb-2"), ("w14", "14B texts")):
+        fl = S.get(f"{src}_failures")
+        if fl:
+            L.append(f"- {nm} failures at the chosen α: presence {fl.get('presence') or 'none'}; coherence "
+                     f"{fl.get('coherence') or 'none'}; script {fl.get('script') or 'none'}.")
+    for k, why in (S.get("w14_skipped") or {}).items():
+        L.append(f"- Not built, so N/A: {k}: {why}.")
+    for a, grid in (S.get("alpha_grid") or {}).items():
+        L += ["", f"**α {a}, FineWeb-2 seed 0 (training candidates):**", "",
+              "| language | presence | NLL (instructed) | gap | non-degenerate | script (instructed) | pass |",
+              "|---|---|---|---|---|---|---|"]
+        for k, r in grid.items():
+            L.append(f"| {Q.NAME[k]} | {f(r and r['presence'])} | {f(r and r['nll'])} ({f(r and r['nll_ref'])}) | "
+                     f"{f(r and r['nll_gap'])} | {r['nondeg'] if r else 'N/A'} | {f(r and r['script'])} "
+                     f"({f(r and r['script_instructed'])}) | {passmark(r)} |")
+    fw, w14 = S.get("fw") or {}, S.get("w14") or {}
+    if fw or w14:
+        L += ["", "**At the chosen α:**", "", "| language | split | FW presence | FW NLL gap | FW script (instr) | FW pass | "
+              "14B presence | 14B NLL gap | 14B pass |", "|---|---|---|---|---|---|---|---|---|"]
+        for k in Q.KEYS:
+            a, b = fw.get(k), w14.get(k)
+            sp = "held-out" if Q.NAME[k] in Q.HELD_LANGS else "train"
+            L.append(f"| {Q.NAME[k]} | {sp} | {f(a and a['presence'])} | {f(a and a['nll_gap'])} | "
+                     f"{f(a and a['script'])} ({f(a and a['script_instructed'])}) | {passmark(a)} | "
+                     f"{f(b and b['presence'])} | {f(b and b['nll_gap'])} | {passmark(b)} |")
+    ag = S.get("seed_agreement")
+    if ag:
+        L += ["", "**Seed agreement (seed 0 vs seed 1, training candidates):**", ""]
+        for src, nm in (("fw", "FineWeb-2"), ("w14", "14B texts")):
+            v = [x for x in ag.get(src, {}).values() if x]
+            c, d = [x["cos"] for x in v], [x["D"] for x in v]
+            L.append(f"- {nm}: median cosine {f(st.median(c)) if c else 'N/A'}; median cross-scored D "
+                     f"{f(st.median(d), 3) if d else 'N/A'} nats/token ({len(v)} languages).")
+    en = S.get("en_control")
+    if en:
+        L += ["", "**Web-style control (5 English FineWeb vectors, chosen α):**", ""]
+        for s, r in en.items():
+            if r:
+                L.append(f"- seed {s}: English share {r['presence']:.2f} (unsteered {r['presence_base']:.2f}), NLL gap "
+                         f"{r['nll_gap']:+.2f}, non-degenerate {r['nondeg']}, top labels {r['top_labels']}.")
+    return L + [""]
+
+
 def J(out, name):
     p = os.path.join(out, name)
     return json.load(open(p)) if os.path.exists(p) else None
@@ -82,7 +173,8 @@ def write(out, reason=None):
     if reason:
         L += [f"**The pipeline did not finish normally:** {reason}", ""]
     st_ = J(out, "status.json") or {}
-    M, S, R = J(out, "model.json"), J(out, "screen.json"), J(out, "results.json")
+    M, R = J(out, "model.json"), J(out, "results.json")
+    S, src_note = load_screen(out)
     L += ["Spec `PHASE24_SPEC.md`, implementation choices `PHASE24_AMENDMENTS.md`, predictions "
           "`PHASE24_PREDICTION.md`, deviations `PHASE24_DISCLOSURES.md` (if present). Code `pipeline_24.py`. "
           "Per-stage data in `runs/phase24/`.", ""]
@@ -92,48 +184,8 @@ def write(out, reason=None):
               f"{M['n_files']} files, zero-byte files: {len(M['zero_byte'])}.",
               f"- {M['n_layers']} layers, hidden size {M['hidden']}. Steering layer {M['layer']}; "
               f"residual_norm(L{M['layer']}) = {M['residual_norm']:.2f}.", ""]
-    if S:
-        L += ["## Step 1: screening", "",
-              f"- **Chosen α: {S['alpha']}** (norm {S['norm']:.2f}). Training candidates passing at each α (FineWeb-2 "
-              f"seed 0): " + ", ".join(f"{a}: {c}" for a, c in S["alpha_counts"].items()) + ".",
-              f"- **Source for step 2: {'FineWeb-2' if S['source_rule']['source'] == 'fw' else 'Phase 23a 14B texts'}.** "
-              f"On the {len(S['source_rule']['languages_compared'])} training candidates with both sources, FineWeb-2 "
-              f"passes {S['source_rule']['fw_passes']} and the 14B texts pass {S['source_rule']['w14_passes']} "
-              f"(rule: 14B only if FineWeb-2 passes at least 4 fewer).",
-              f"- **Gate: {S['gate']['train']} of {len(Q.TRAIN_LANGS)} training and {S['gate']['held']} of "
-              f"{len(Q.HELD_LANGS)} held-out languages pass "
-              f"({'PASS' if S['gate']['passes'] else 'FAIL'}; needs {S['gate']['need_train']} and "
-              f"{S['gate']['need_held']}).**", ""]
-        for src, nm in (("fw", "FineWeb-2"), ("w14", "14B texts")):
-            fl = S.get(f"{src}_failures", {})
-            L.append(f"- {nm} failures at the chosen α: presence {fl.get('presence') or 'none'}; coherence "
-                     f"{fl.get('coherence') or 'none'}; script {fl.get('script') or 'none'}.")
-        L += ["", "| language | split | FW presence | FW NLL gap | FW script (instr) | FW pass | 14B presence | "
-              "14B NLL gap | 14B pass |", "|---|---|---|---|---|---|---|---|---|"]
-        for k in Q.KEYS:
-            a, b = S["fw"].get(k), (S.get("w14") or {}).get(k)
-            sp = "held-out" if Q.NAME[k] in Q.HELD_LANGS else "train"
-            L.append(f"| {Q.NAME[k]} | {sp} | {f(a and a['presence'])} | {f(a and a['nll_gap'])} | "
-                     f"{f(a and a['script'])} ({f(a and a['script_instructed'])}) | {'✓' if a and a['passes'] else '✗'} | "
-                     f"{f(b and b['presence'])} | {f(b and b['nll_gap'])} | "
-                     f"{'N/A' if b is None else ('✓' if b['passes'] else '✗')} |")
-        ag = S.get("seed_agreement", {})
-        L += ["", "**Seed agreement (seed 0 vs seed 1, training candidates):**", ""]
-        for src, nm in (("fw", "FineWeb-2"), ("w14", "14B texts")):
-            v = [x for x in ag.get(src, {}).values() if x]
-            if v:
-                import statistics as st
-                L.append(f"- {nm}: median cosine {st.median(x['cos'] for x in v):.2f}; median cross-scored D "
-                         f"{st.median(x['D'] for x in v):.3f} nats/token ({len(v)} languages).")
-            else:
-                L.append(f"- {nm}: N/A")
-        L += ["", "**Web-style control (5 English FineWeb vectors, chosen α):**", ""]
-        for s, r in S.get("en_control", {}).items():
-            if r:
-                L.append(f"- seed {s}: English share {r['presence']:.2f} (unsteered {r['presence_base']:.2f}), NLL gap "
-                         f"{r['nll_gap']:+.2f}, non-degenerate {r['nondeg']}, top labels {r['top_labels']}.")
-        L.append("")
-    if S and not S["gate"]["passes"]:
+    L += screening(S, src_note)
+    if S and S.get("gate") and not S["gate"]["passes"]:
         L += ["## Step 2 not run", "",
               "The step 1 gate failed, so **language generalisation is not testable on this model at this scale** "
               "under the pre-registered rules. No translator was trained.", ""]
