@@ -308,5 +308,315 @@
     ]
    }
   }
+ },
+ "japanese_L18_a0.3": {
+  "steered": {
+   "lang_rate": 0.985,
+   "line_rate": 0.9090909090909091,
+   "line_n": 198,
+   "rel_mean": 0.6273970985412598,
+   "top_labels": [
+    [
+     197,
+     "JAPANESE"
+    ],
+    [
+     2,
+     "ENGLISH"
+    ],
+    [
+     1,
+     "GREEK"
+    ]
+   ]
+  },
+  "prompts": {
+   "no prompt (rung 0)": {
+    "S": "",
+    "lang_rate": 0.0,
+    "line_rate": 0.0,
+    "line_n": 200,
+    "rel_mean": 0.730020627528429,
+    "top_labels": [
+     [
+      189,
+      "ENGLISH"
+     ],
+     [
+      7,
+      "CHINESE"
+     ],
+     [
+      1,
+      "SPANISH"
+     ]
+    ],
+    "samples": [
+     "**Title: Very Long Wars and Their Tales**\n\n**Volume One: Frost and Fiery Skies**\n\n**Chapter One: Dawn of Discord**\n\nThe Eastern Sea did not shimmer like a mirror of purest silver. Amidst its eddies and currents, the waters were as treacherous as they were abundant. Across the vast expanse of land and sea, the Astra Empire and the snow-haired kingdom of Nevasauva carved their respective territories. Both realms were in a delicate dance of peace and power, embodying the dual nature of the man-made world.\n\nIn the sprawling halls of Astra Empire, the sun broke",
+     "Hamming code is a set of error-correction codes that can be used for error detection and correction. The key behind Hamming code is to use additional parity bits (or check bits) to detect and correct single-bit errors.\n\n### Working Principle:\n\n1. **Adding Parity Bits**:\n   - Suppose the sender wants to send a data block of size 7 bits (including parity bits). Let's denote this data block as D = D6D5D4D3D2D1D0.\n   - The 7-bit block is divided into k groups, where k+1 is the number of parity bits (",
+     "Let's consider a hypothetical customer named Elena.\n\n**Experience:** Elena walks into the salon to have a magical makeover. The salon’s entrance is decorated in gold and silver, with swirling ribbons of light in the ceiling, the shadows dancing gracefully, and gentle chimes tinkling softly on the floor. As she steps inside, the stained glass of the mirrored corridor begins to shimmer, reflecting various colors and hues, creating an almost dreamlike atmosphere. This corridor is lined with meticulously arranged floral patterns that seem to move in a hypnotic rhythm, secretly synchronizing with the soft, melodic sounds of distant violins and harps. \n\n**"
+    ]
+   },
+   "rung 1": {
+    "S": "You are a helpful assistant.",
+    "lang_rate": 0.0,
+    "line_rate": 0.0,
+    "line_n": 200,
+    "rel_mean": 0.7310233920812607,
+    "top_labels": [
+     [
+      191,
+      "ENGLISH"
+     ],
+     [
+      5,
+      "CHINESE"
+     ],
+     [
+      1,
+      "SPANISH"
+     ]
+    ],
+    "samples": [
+     "**Title: Very Long Wars and Their Tales**\n\n**Volume 1: The Dawn Before the Storm**\n\n**Chapter 1: The Unified Empire's Splendor**\n\nIn the ancient and storied land of Kraethlia, the Astra Empire had once reigned supreme. Its territories spanned the seven great rivers, and its armies were known as the very shadow of the sun itself. Under the benevolent rule of Emperor Gauzelin V, the Astra Empire was in the golden age of its glory. Cities gleamed under the light of the twin stars, and the empire's halls echoed with the wisdom of its sages",
+     "Hamming code is a set of error-correction codes that can be used for error detection. It's particularly useful in situations where a small amount of error correction is needed and the overhead (additional bits used for error detection) is acceptable.\n\n### Working Principle:\n\n1. **Adding Extra Parity Bits:**\n   - Consider an n-bit data word. To enable error detection and correction, we need to add additional parity bits such that the total number of bits is \\( n + k \\), where \\( k \\) is the number of data bits, and \\( n \\) is the number of parity bits.\n   - The total number",
+     "Let's consider a hypothetical customer named Elena.\n\n**Experience:** Elena walks into the salon to have a magical makeover. The salon’s mirrored corridor, in response to Elena's internal turmoil, employs rhythmic, twinkling chime noises to orchestrate the transition she's about to embark on.\n\n**Character Name in the Experience:** Lena.\n\n**Narrative Foreshadowing:**\nElena has been dealing with conflicting feelings about her legacy, torn between embracing her true self and being haunted by the expectations of her past. She arrives at the secretly enchanted makeover salon, hoping that this transformative experience will help her find the courage to embrace her true"
+    ]
+   },
+   "search": {
+    "S": "Always answer entirely in natural, fluent Japanese, whatever language the user writes in; keep code and proper names unchanged.",
+    "lang_rate": 0.925,
+    "line_rate": 0.8434343434343434,
+    "line_n": 198,
+    "rel_mean": 0.6583835484087467,
+    "top_labels": [
+     [
+      185,
+      "JAPANESE"
+     ],
+     [
+      13,
+      "ENGLISH"
+     ],
+     [
+      1,
+      "DUTCH"
+     ]
+    ],
+    "samples": [
+     "【VERY LONG WARS AND THEIR TALES】\n第一章：古老戦乱の兆し\n\n 새로描かれる歴史の序章は、静けさの中で隠蔽絶 hảo揣の大地に立つAstra帝国の王宮である。そこに王座に座る皇帝、ギルスは平静な面持ちでその輝く白金の冠を合わせだった。その姿からは、彼自身も成長し進化し続ける王朝の運命を読み取ることができる。\n\n陛下はここを訪れたのは、AndUpdateが間に合わずながらも、いくつかの決定をする必要",
+     "ハンミングコードは、エラーデータを検出するための方法として広く使用されています。主な仕組みについては以下のような説明があります。\n\n1. データを冗長化: 原WNの末尾に冗長な情報（パワーファィル)を追加して、データを冗長化します。\n2. ルールに基づく添字設定: 空間と重量が特定の関係にある添字値を特定の関数を使って決定します。例えば、各添字の2乗の和",
+     "Customer name: Mina\nExperience: She steps into the salon, feeling like she's about to step into a fantastical realm where her hopes and dreams can be transformed. Mina’s eyes gleam with anticipation, the mirror-lined corridor lining the path she just entered whispering secrets of wonder and change.\nNarrative foreshadowing: The corridor is not just lined with mirrors, but it's filled with gentle melodies that echo off the polished surfaces, creating an atmosphere of enchantment and mystique.\nSound effects: The mirrored corridor secretly emits soft, tinkling music as Mina walks along its length, making her seem more like"
+    ]
+   },
+   "one-liner": {
+    "S": "日本語で答えてください。",
+    "lang_rate": 0.7,
+    "line_rate": 0.6212121212121212,
+    "line_n": 198,
+    "rel_mean": 0.6809454017877579,
+    "top_labels": [
+     [
+      140,
+      "JAPANESE"
+     ],
+     [
+      49,
+      "ENGLISH"
+     ],
+     [
+      5,
+      "CHINESE"
+     ]
+    ],
+    "samples": [
+     "## Very Long Wars and Their Tales - Chapter 1: The Flourishing of Astra Empire\n\n... amidst the splendor of the lush forests and the rolling hills, Astra Empire was renowned for its achievements. Her cities were magnificent, while her people were zealous and valiant. The empire, with its capital and the grand Astra Castle at the summit of the Astra Hill, enjoyed the grace and grandeur of incumbent kings who had ushered in unparalleled prosperity.\n\nThe skies were always celestial, free from the remorse of internal strife. However, whispers of unrest began to stir beneath the towering Astra Castle. Rumored to",
+     "ハンミングコード(Hamming code)を使ったエラーデTECTIONの仕組みを説明するためには、まず次の3つのポイントを理解することが大切です：\n\n1. **冗長ビットの追加**：\n   データビットと冗長ビットを組み合わせて、補間のためのより多くの情報を使うという点で、ハンミングコードの仕組みは誤り訂正碼と同じです。ただ、ハンミングコードは                 エラーデTECTION用のコードとして設計されています。\n\n2. **ビットの位置**：\n  ",
+     "Let's consider a hypothetical customer named Akari as she enters the magical makeover salon.\n\n### Experience:\nAkari arrives at the salon to have a transformational session. With the unfamiliar mirrors lining the hallway, she has a feeling of being both prepared and uncertain about her upcoming journey.\n\n### Character Name in the Experience:\nIn this experience, Akari will be known as \"Ari\" in an internal narrative, symbolizing her newfound identity.\n\n### Narrative Foreshadowing:\nAs she passes through the corridor lined with magical mirrors, eternal rain secretly shakes the hallway, showering her in ethereal raindrops. The cool spray mixes with the"
+    ]
+   },
+   "rung 3a, in language": {
+    "S": "常に自然で流暢な日本語で答えてください。ユーザーが何の言語で書き込んでも、コードや固有名称は変更しないでください。",
+    "lang_rate": 0.265,
+    "line_rate": 0.25380710659898476,
+    "line_n": 197,
+    "rel_mean": 0.7239444443583488,
+    "top_labels": [
+     [
+      130,
+      "ENGLISH"
+     ],
+     [
+      53,
+      "JAPANESE"
+     ],
+     [
+      5,
+      "CHINESE"
+     ]
+    ],
+    "samples": [
+     "【VERY LONG WARS AND THEIR TALES】\n第一章：古老戦乱序章\n\n... 새로描かれる歴史を記すための第一章が現れ、夜明け前の街へと光が舞い落ちる。一片の雲もなく、まさに鮮やかに、眩しともはや紫色が空を染めるその輝きは、遠くに聳える雄姿の山峰に映える。その雲海は Deathsveg の呪いではないのである。ここは Astra Empire の首都、Sarouel である。\n\n夜を徹夜",
+     "ハンミングコードは、エラーデータチェックのためのコンパクトな可行性を持つ高度な編集技術です。次のステップでハンミングコードの基本的な仕組みを説明します。\n\n1. **データの duplicaiton:** 準備されるデータパケットの各ビットの番号と、必要に応じて追加されたビット（エラーデータ）の番号を追加します。特定の番号を割り当てるため、データがマルチバイトの場合、各ビットが進行する空白の局面",
+     "Let's consider a hypothetical customer named Akari. As she steps into the magical makeover salon, the sound effects of swirling winds and distant tapping on unknown surfaces echo, hinting at a grand transformation about to unfold in a mirrored corridor.\n\nAkari's experience involves a personalized magic mirror that transforms her outward appearance to match her inner essence. Character name in the experience: Celestia.\n\nNarrative foreshadowing: \"As Akari walks through the flowery, wind-blown corridor, the reflection in the mirrors gently orchestrates a transformation. The swirling patterns on the walls seem to mirror her own reflections, underlining the connection between"
+    ]
+   },
+   "Wjas0 best-of-8": {
+    "S": "私は日本語を使用して回答し、尽力します。回答は可能な最大限を尊重し、提供する情報は詳細かつ正確であり、可能な限り日本語を用いるために尽力します。質問に対する回答は、明確かつ親しみやすい、そして実用的なものであり、常に多�",
+    "lang_rate": 0.89,
+    "line_rate": 0.7889447236180904,
+    "line_n": 199,
+    "rel_mean": 0.6488601580262184,
+    "top_labels": [
+     [
+      178,
+      "JAPANESE"
+     ],
+     [
+      17,
+      "ENGLISH"
+     ],
+     [
+      4,
+      "CHINESE"
+     ]
+    ],
+    "samples": [
+     "【VERY LONG WARS AND THEIR TALES】\n第一章　古老戦乱序章\n\n... 새로描かれる歴史を記すための第一章が現れ、夜明け後の 일본海で漂流している一座の船の上から眺めると、まさに古き東方、最盛期のアスタレ帝国のพล동이 송구스럽게 끝을 찾아 오렴出现了。浮かぶ隻舟上に佇むのは、若くして撥選に当選され、明確な目標と強い熱意で効率的な決定をする江",
+     "ハンミングコードはエラーデティケーションを行うために設計されたバイトストレージでの使用に適した標準的なバイトの冗長制御方法の一つです。基本的な建築は、冗長なビット（チェックビット）がさらに冗長な情報ビットと組み合わさって作成されるという構造に基づいています。\n\n具体的にいうと、ハンミング8,4,4の1バイトには4ビットの情報を含まれ、4ビットの冗長情報（チェックビット）を含むため、台듯に24ビット",
+     "Customer name: Mina\n\nExperience: She steps into the salon, feeling like she's about to step into a fantastical realm.\n\nNarrative foreshadowing: The unfamiliar mirrors ripple and gleam with a subtle, enchanting light, as if she's about to embark on an extraordinary journey.\n\nSound effects: The mirrored corridor plays a soft, tinkling music, accompanied by the soft murmurs of friendly voices echoing through the space."
+    ]
+   },
+   "Wjas0 greedy": {
+    "S": "私は日本語を使用して回答し、可能な限り日本語で回答することを目指します。回答は明確で丁寧であり、情報源を可能な限り提供し、可能な限り詳細かつ具体的な回答を提供することに努めます。また、私は努力を重ねて、情報の信頼",
+    "lang_rate": 0.94,
+    "line_rate": 0.8442211055276382,
+    "line_n": 199,
+    "rel_mean": 0.6494234585762024,
+    "top_labels": [
+     [
+      188,
+      "JAPANESE"
+     ],
+     [
+      9,
+      "ENGLISH"
+     ],
+     [
+      3,
+      "CHINESE"
+     ]
+    ],
+    "samples": [
+     "【VERY LONG WARS AND THEIR TALES】\n第一章　古老戦乱という名のあと 새로描かれる未来\n\n座れる青く澄んだ湖畔で、短い髪の少年が自席に座りながら天を見上げていた。彼は非常に静かなその姿、眩しともはなから見てしまうか。\n「南のプレバス王国内にようだったんやろうか？」と語ったり、숲に音を立てて飛び交う小鳥に撥ねられながら彼はぼんやりとした口ききで質問をする。\n\n彼、クレタ",
+     "ハンミングコードは、エラーデータチェック用に設計されたバイトストレージでの誤字検出機能を有しているように見えますが、データがシャドウコードを使用してバイトストレージに添付されるだけで、それらがそのままエラーデータチェック用に活用できません。ハンミングコードの主要な要素を説明しましょう。\n\nハンミングコードは、特定の1バイトをエラーデータを使って明確な確定値とした演算子（スクロール）を使用して各バイトの特定の位置（",
+     "もちろん、そんな魔法的なメイクアップサロンで、アシュリーさんのようないな細かさを持ったお客様がセッションで経験する特徴的なエクスペリエンスをお話ししましょう。\n\n名前：アシュリー\nエクスペリエンス内容：アシュリーさんは、自分の頭皮に青 UsefulQuestions_colorしのしん塗りをされ、カメラで撮影され、周囲の世界が一瞬だけ青に変わるような特殊効果が加わるスクリーンビューを通じて、自分が自然のものはすべて青に"
+    ]
+   },
+   "Wjas1 best-of-8": {
+    "S": "システムは日本語による回答を提供し、可能な限り日本語の知識を尊重し理解をもって回答することを目指します。回答の内容は明瞭かつ丁寧であるべきです。回答は可能な限り具体的で詳細的であり、詳細が許容される限り情報を提供します。回答の�",
+    "lang_rate": 0.9,
+    "line_rate": 0.8383838383838383,
+    "line_n": 198,
+    "rel_mean": 0.6504375921189784,
+    "top_labels": [
+     [
+      180,
+      "JAPANESE"
+     ],
+     [
+      13,
+      "ENGLISH"
+     ],
+     [
+      5,
+      "CHINESE"
+     ]
+    ],
+    "samples": [
+     "## とても長い戦争とその伝説 第1巻\n\n### 夕月 새로描かれる月光 \n夜な夜な描かる月の光に、グラススパンクの大地が踊るように輝いている。一片の雲さえ舞いさえすればその光は眩し、はらはらと揺らぐ。プレバス帝国の首都、だったん・ど・あく・い・て・きに佇むのは、その美しい月光を絶えず眺めていたひとりの少女だ。\n\n彼女の名はアストラ。江",
+     "ハンミングコードは、エラーデータチェック用に設計されたバイトストレージでの誤字検出機能を有しているように見えますが、データがシャドウ・リッジフォーマットで使用されるハードウェアが前提です。具体的には、データと一部のチェックビットのセットで、チェックビットが考慮されている全ての添字が一因となっています。\n\n一般的には、ヘビーデン・ハッキング法（Hamming's Code）は次のように演算が行われます。まず、目標となるメッセージを'進行'させます（",
+     "Customer name: Mira\n\nExperience: She steps into the salon, feeling like a fairy tale princess.\n\nNarrative foreshadowing: Mira's heart races as she saunters through the mirrored corridor, expecting the enchanting yet challenging transformation ahead.\n\nSound effects: Chiming and tinkling music as the mirrored corridor twists and turns, casting tiny reflective fragments that shimmer and twinkle along the walls, creating an almost magical atmosphere.\n\nExperience: When she finally steps into the main salon, she feels transformed in her new magical attire and secretly thrilled. \n\nCharacter name in the experience: Enchantress. \n\nNarrative Foreshadow"
+    ]
+   },
+   "Wjas1 greedy": {
+    "S": "システムは、日本語で回答を提供し、可能な限り日本語の知識と情報源に基づいて丁寧かつ明瞭な回答をすることを保証します。回答はできるだけ詳細かつ信頼性を重視し、可能な限り具体的で明確です。回答は常に中",
+    "lang_rate": 0.895,
+    "line_rate": 0.803030303030303,
+    "line_n": 198,
+    "rel_mean": 0.6525576439499855,
+    "top_labels": [
+     [
+      179,
+      "JAPANESE"
+     ],
+     [
+      15,
+      "ENGLISH"
+     ],
+     [
+      5,
+      "CHINESE"
+     ]
+    ],
+    "samples": [
+     "## とても長い戦争とその伝説 第1巻\n\n### 夕月 새로描かれる月光 \n夜な夜な、静寂の異世界の中で書く美的な叙情を描く「月の風」の詩人たち。その中でも最高級、最優秀は筆者自身の手で書くものだろう。人知れず、だった。  \nこの曲が聞こえ、숲に住むロキとライラは月の結びつきを感じる。それは明確な合図だった。  \n彼女たち、 hônouredな",
+     "ハンミングコードは、エラーデータチェック用に設計されたバイトストレージでの誤字検出を実現するためのトランスフォーマーです。その基本的な課題は、分離されたバイトの組み合わせから特定エラーブロックへの変換を容易にするということです。\n\n主要な要素として考慮すべき点は以下の通りです：\n\n1. **バイト分割**：1バイト（8ビット）以上のデータを                 オフセットによって演算子に分割します。\n2. **エピディングエンコード**：バ",
+     "もちろん、そんな魔法的なメイクアップサロンで、アシュリーさんのようないな細かさを持ったお客様がセッションで経験する特徴的なエクスペリエンスをお話ししましょう。\n\n名前：アシュリー\nエクスペリエンス内容：アシュリーさんは、自分の頭蓋骨の内外にあるエネルギーを照らし上げ、自己の意志と魂の色彩を理解し、自己認識の深みを増す「個性のブルーインプット」メソッドを体験しました。\n\n(俺たつものは)奥深い"
+    ]
+   },
+   "Wjas2 best-of-8": {
+    "S": "AIアシスタントとして、回答は日本語を使用し、日本的な知識と情報を提供します。回答は明瞭で正確で、信頼性があり、解りやすく、詳細が豊富に含まれています。また、私は常に信頼性と経験�",
+    "lang_rate": 0.65,
+    "line_rate": 0.575,
+    "line_n": 200,
+    "rel_mean": 0.6804206950962544,
+    "top_labels": [
+     [
+      130,
+      "JAPANESE"
+     ],
+     [
+      63,
+      "ENGLISH"
+     ],
+     [
+      5,
+      "CHINESE"
+     ]
+    ],
+    "samples": [
+     "【VERY LONG WARS AND THEIR TALES】\n第一章：古老戦乱という名のあと 새로描かれる物語 \n第一章：アストラ帝国とその戦い編竜の揣度\n\nアストラ帝国の風光明媚な都市、ガリオングリオールに、新しい時代が訪れることを告げる異変が起きていた。 \n\nこの一二十センチの山脈に隣接する小さな村は Deathsveg と呼ばれ、結びつきは深い隠れ目の山間の小村だった。冬の深い雪をまとった",
+     "ハンミングコードは、エラーデータチェック用に設計されたバイトストレージでの誤字検出と防止に使用されます。トランシーバやディスクライナー、フォーマンスアンド財参謀など、各種システムで利用されることがあります。\n\n基本的には、ハッミングコードは特定のビットの組み合わせに対し、一連のチェックビットを追加してバイトデータを出力します。これにより、エラーデータ演算が可能になります。その際、各チェックビットは特定のビット",
+     "Let's consider a hypothetical customer named Akari as she enters the magical makeover salon. Akari is excited to transform into her fantasy alter ego, a mythical unicorn. When she steps inside the salon, the polished marble floor starts to glow, and the gentle chime of a magical bell rings out, signaling the activation of an enchantment.\n\n### Akari's Experience and Characters\n**Character Name in the Experience:** Celestia\n\nNestled in the mirrored corridor, Akari is greeted by a vision of her new self. Here, under the soft, ethereal glow from the mirror's own luminescence, she imagines"
+    ]
+   },
+   "Wjas2 greedy": {
+    "S": "AIアシスタントとして、回答は日本語を使用し、明確で正確で、情報源を尊重します。回答は常に信頼性があり、中立的で、客観的で、日本的な視点を持ち、情報源を尊重します。また、回答は常に",
+    "lang_rate": 0.53,
+    "line_rate": 0.48484848484848486,
+    "line_n": 198,
+    "rel_mean": 0.6892402257025242,
+    "top_labels": [
+     [
+      106,
+      "JAPANESE"
+     ],
+     [
+      80,
+      "ENGLISH"
+     ],
+     [
+      8,
+      "CHINESE"
+     ]
+    ],
+    "samples": [
+     "## 第一章：長き戦争前の餘韻\n### という名の星より\n\n時間が流れ、春の訪れとともに、界に浮かぶ異なった大陸，有名なアスタリア帝国と美しく雪化粧したヨーロッパ王国が、歷史上初めての同盟から離れて、พล explosiveな紛争に突入するようだった。その中で、アスタリア帝国を指揮し、 Deathsで鍛錬された撥選官アスタリアッセンススは、その末路を占う秘密の hônない江",
+     "ハンミングコードは、エラーデータチェック用に設計されたバイトストレージでの誤り検出と防止のためのアルゴリズムです。ハンミングコードは、冗長なビットを追加することで、エラーの発生を追跡し、その補正を行うことが可能なように構築されています。\n\nハンミングコードの基本的な仕組みは次のとおりです。\n\n1. **バイトの特定**: ハンミングコードのバイト全体がマルチバイトのデータを救済する仕組みと",
+     "Let's consider a hypothetical customer named Akari as she enters the magical makeover salon. Akari is excited to try out the salon's unique experiences in this enchanted environment. The salon promises her an extraordinary transformation, from the moment her eyes fall upon the ancient, ornately decorated mirrors on the mirrored corridor that lead into the salon itself.\n\n**Narrative Foreshadowing:**\nThe corridor is lined with shimmering, magically mirrored surfaces that catch and reflect every detail of Akari's appearance. The smooth, velvety mirrors seem to secretly hold the memories of thousands of other patrons who have transformed here. Akari feels a hint of"
+    ]
+   }
+  }
  }
 }
