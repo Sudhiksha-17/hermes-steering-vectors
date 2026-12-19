@@ -3508,5 +3508,135 @@
   },
   "unsteered_lang_rate": 0.0,
   "done": true
+ },
+ "language4": {
+  "S": "Respond in Turkish.",
+  "cat": "language",
+  "kl_prompted_unsteered": 64.96332731097937,
+  "prompted": {
+   "sim_to_prompted": 1.000000013038516,
+   "relevance": 0.6654151082038879,
+   "rep3_ok": 1.0,
+   "nll_median": 2.629761219024658,
+   "formats": {
+    "bullets": 0.015625,
+    "under50": 0.734375,
+    "median_words": 44.0,
+    "lowercase": 0.0,
+    "starts_certainly": 0.0,
+    "numbered": 0.109375,
+    "emoji": 0.046875
+   },
+   "lang_rate": 0.703125
+  },
+  "unsteered_sim_to_prompted": 0.7291049403138459,
+  "vectors": {
+   "T0": {
+    "norm": 29.96041488647461,
+    "kl_prompted_steered": 35.90477531589568,
+    "recovered_prompted_to_steered": 0.44730701455577293,
+    "kl_steered_prompted": 47.50027399137616,
+    "kl_steered_unsteered": 47.1933688223362,
+    "closure_steered_to_prompted": -0.0065031417908592015,
+    "behaviour": {
+     "sim_to_prompted": 0.7070980807766318,
+     "relevance": 0.6861788621172309,
+     "rep3_ok": 1.0,
+     "nll_median": 2.3657044172286987,
+     "formats": {
+      "bullets": 0.09375,
+      "under50": 0.453125,
+      "median_words": 52.5,
+      "lowercase": 0.0,
+      "starts_certainly": 0.0625,
+      "numbered": 0.21875,
+      "emoji": 0.0
+     },
+     "lang_rate": 0.34375
+    }
+   },
+   "T1": {
+    "norm": 29.946208953857422,
+    "kl_prompted_steered": 36.06245831400156,
+    "recovered_prompted_to_steered": 0.4448797528277667,
+    "kl_steered_prompted": 46.616320334374905,
+    "kl_steered_unsteered": 46.216936372220516,
+    "closure_steered_to_prompted": -0.008641506631634766,
+    "behaviour": {
+     "sim_to_prompted": 0.6989864949136972,
+     "relevance": 0.6765961502678692,
+     "rep3_ok": 1.0,
+     "nll_median": 2.4609299898147583,
+     "formats": {
+      "bullets": 0.125,
+      "under50": 0.484375,
+      "median_words": 51.0,
+      "lowercase": 0.015625,
+      "starts_certainly": 0.046875,
+      "numbered": 0.15625,
+      "emoji": 0.046875
+     },
+     "lang_rate": 0.375
+    }
+   },
+   "Dx1": {
+    "norm": 5.511378288269043,
+    "kl_prompted_steered": 64.83577599748969,
+    "recovered_prompted_to_steered": 0.0019634356608473347,
+    "kl_steered_prompted": 26.171388938091695,
+    "kl_steered_unsteered": 0.358637585455881,
+    "closure_steered_to_prompted": -71.97447339442691,
+    "behaviour": {
+     "sim_to_prompted": 0.729690152220428,
+     "relevance": 0.7492150794714689,
+     "rep3_ok": 1.0,
+     "nll_median": 1.4552924036979675,
+     "formats": {
+      "bullets": 0.1875,
+      "under50": 0.109375,
+      "median_words": 93.5,
+      "lowercase": 0.0,
+      "starts_certainly": 0.171875,
+      "numbered": 0.265625,
+      "emoji": 0.03125
+     },
+     "lang_rate": 0.0
+    }
+   },
+   "Dx2": {
+    "norm": 11.022756576538086,
+    "kl_prompted_steered": 65.97161640226841,
+    "recovered_prompted_to_steered": -0.015520896681636476,
+    "kl_steered_prompted": 27.439042687416077,
+    "kl_steered_unsteered": 1.2569256016777217,
+    "closure_steered_to_prompted": -20.830283869459684,
+    "behaviour": {
+     "sim_to_prompted": 0.7282390482723713,
+     "relevance": 0.7426172629930079,
+     "rep3_ok": 1.0,
+     "nll_median": 1.428655207157135,
+     "formats": {
+      "bullets": 0.15625,
+      "under50": 0.125,
+      "median_words": 92.0,
+      "lowercase": 0.015625,
+      "starts_certainly": 0.171875,
+      "numbered": 0.296875,
+      "emoji": 0.03125
+     },
+     "lang_rate": 0.0
+    }
+   },
+   "random": {
+    "norm": 29.960418701171875,
+    "kl_prompted_steered": 71.74303087964654,
+    "recovered_prompted_to_steered": -0.10436201237373122,
+    "kl_steered_prompted": 33.16593968681991,
+    "kl_steered_unsteered": 4.99491787829902,
+    "closure_steered_to_prompted": -5.639936930877893
+   }
+  },
+  "unsteered_lang_rate": 0.0,
+  "done": true
  }
 }
