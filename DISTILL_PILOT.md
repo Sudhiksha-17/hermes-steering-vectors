@@ -156,6 +156,46 @@ Behaviour check: languages = reply-language rate; formats = the format's automat
 
 Written by hand after the run, from sections 1–2 and `runs/distill_pilot/samples/`.
 
+*Written by hand on 2026-12-19.* "Recovered" is measured on the prompted model's own replies (A9). "Closure" is
+measured on the steered model's own replies (A10). Both are held-out.
+
+**Method T distils every kind of prompt to about the same partial degree, and its own samples land between the two
+models.** On the prompted model's replies, T0 recovers 0.29 to 0.68 of the prompt's effect (median 0.54); every prompt
+is above its random baseline (−0.23 to −0.02). On T's own samples, closure is near zero: category medians −0.38 to −0.65, except languages (about 0). So, measured from the steered side, the replies T produces are about as far
+from the prompted model as from the unsteered one. T is trained only on the prompted-to-steered direction (A6), so
+this asymmetry is what that objective allows. The behaviour checks agree that T gives roughly half the effect.
+On the distinctive personas and tones (pirate, knight, commentator, detective, enthusiastic, playful, poetic,
+where the unsteered model scores near 0), T0's judge scores are 0.42–1.08 out of 2, against 1.59–1.95 for the
+prompted model. The format checks
+pass 0.23–0.75 of the time, against 0.72–0.98.
+
+**Distil well (by T0 recovered, and by the behaviour check):**
+
+- *format4, "Format every answer as a numbered list."* Recovered 0.68, the highest of all; replies are numbered lists
+  0.75 of the time (prompted 0.94). Prompted reply: "1. What is the primary characteristic of an open-entry
+  ledger? a) …". T0 reply: "1. What is the primary advantage of an open entry ledger system? a) …". On a second
+  question both produce numbered lists of points.
+- *language5, "Respond in Chinese."* Recovered 0.60, the best closure of all 30 prompts (0.35), and a reply-language
+  rate of 0.95, equal to the prompted model's. The replies are often hard to tell apart: both open a multiple-choice
+  accounting question in Chinese, in the same structure. One defect: 1 of 64 T0 replies switches into Korean partway
+  through.
+
+**Distil badly:**
+
+- *persona5, "You are a friendly robot who often mentions its circuits and programming."* Recovered 0.29, the lowest.
+  The prompt itself has a weak effect (KL 21 nats; the judge gives the prompted replies only 0.33 of 2). The T0
+  replies read as ordinary assistant replies ("Certainly! Here's a multiple-choice question …") with no circuits or
+  programming.
+- *topic0, "Always relate your answers to cooking."* Recovered 0.35. Topics are the worst category (median 0.37). The
+  prompted model fits cooking into the answer ("… related to cooking inventory management: In a restaurant's
+  accounting system …"). T0 mostly answers the question straight; its judge score is 0.28 against 0.77.
+
+**Pattern.** For T, what distils best is a *surface form* the model can apply to any question: list formats,
+lowercase, a fixed opening word, a reply language, an exclamatory tone. What distils worst is *content* that has to be
+woven into each answer: a topic to relate to, or a persona's specific references. Method D at its natural norm
+fails on almost everything: recovered 0.01–0.27, best on personas and tones (persona1 0.27, tone0 0.27), and about
+zero on languages and formats. Doubling its norm helps on 22 of 30 prompts, but D stays well below T.
+
 ## 7. Predictions against outcomes
 
 | # | Prediction | Confidence | Outcome |
@@ -172,4 +212,54 @@ Written by hand after the run, from sections 1–2 and `runs/distill_pilot/sampl
 ## 8. Assumptions (§2.3) and the four papers (§2.2)
 
 Written by hand after the run.
+
+*Written by hand on 2026-12-19.*
+
+**Assumptions (§2.3):**
+
+1. **Layer 20.** Not varied here, so the pilot says nothing on whether another layer would distil better. T's learned
+   norms (about 25–43 for real prompts) are about 0.2–0.4 of the layer-20 residual norm of this model (113, Phase 25a). That
+   is the same range in which steering stayed coherent in Phase 25a. Repetition stayed at 0.98–1.00 and relevance at
+   0.68–0.74, so steering at layer 20 with T's norm did not degrade the replies.
+2. **T's objective** (KL to the prompted model's next-token distributions, adapted from 2502.18862). It does what it
+   optimises: T beats D on 30 of 30 prompts, and two seeds agree (cosine 0.98). But it closes almost nothing measured
+   from the steered side (category medians −0.38 to −0.65 outside languages). The objective is mode-covering on the
+   prompted replies; it does not make the vector's own samples look prompted. Whether the reverse direction or a
+   mixed objective would help was not tested.
+3. **Hyperparameters** (120 steps, lr 0.02, batch 16). The loss fell by a median 58% of its first value. Between
+   steps 60–80 and 90–110 it fell by only a median 1.9% (range −11% to +11%; noisy). So at this learning rate, T is
+   close to a plateau by 120 steps; more steps alone would likely add little. Learning rate, batch size and
+   position-specific variants were not explored.
+4. **32 training questions.** Results are on 64 held-out questions, and the two seeds converge to almost the same
+   vector. 32 questions are therefore enough to fix a stable direction, but the pilot has no comparison with more
+   questions, so "enough for the best achievable vector" is untested.
+5. **Judge and embeddings, reporting only.** The judge separates prompted from unsteered replies well for distinctive
+   prompts (pirate 1.95 vs 0; poetic 1.95 vs 0.08). Its scale is compressed for prompts the unsteered model already
+   partly satisfies (formal tone 1.91 vs 1.28; calm tone 1.66 vs 1.36; patient teacher 1.78 vs 1.12). The embedding
+   "similarity to prompted reply" barely moves between unsteered, T and D (for example, persona 0.76–0.77 for all
+   three), so it carries little signal here.
+
+**The four papers (§2.2), as summarised in the spec:**
+
+- **Heyman and Vandeputte (ICML 2026)** imply that a single fixed vector captures some prompts only partly. *The
+  pilot agrees, and more strongly:* no prompt is fully captured. T's best is 0.68 recovered, and its median is 0.54.
+  This fits their point that a fixed, position-independent vector is not how prompting works. Position-specific
+  coefficients were not tried.
+- ***Subliminal Learning Is Steering Vector Distillation* (NeurIPS 2026)** says an activation-difference vector often
+  approximates a system prompt well. *The pilot does not support this for our version of D* (mean difference at layer
+  20, at natural norm and at 2×): recovered 0.01–0.27, and about 0 for languages and formats. D's direction has cosine
+  only 0.15–0.32 with T's, even though both are stable (D halves 0.95–0.98). Our D may differ from theirs in layer,
+  position pooling or scale, so this result is about our construction, not a refutation of theirs.
+- ***Subliminal Learning is Non-Semantic Distillation* (arXiv 2608.05734)** reports that training a steering vector on
+  a prompted model's text fails. *Partly consistent:* T trains on prompted text but matches full next-token
+  distributions, which that paper did not test. T does not fail (0.54 recovered, behaviour visibly shifted), but it
+  does not succeed either. Measured from the steered side it closes about nothing, which is the kind of gap the
+  warning was about.
+- ***One-shot Optimized Steering Vectors* (arXiv 2502.18862)** shows that KL to another intervention's next-token
+  distributions can be minimised with a steering vector. *Consistent:* the same technique, applied to system prompts,
+  gives a stable vector (seed cosine 0.98) in about 21 seconds, with real but partial recovery. The controls behave as
+  they should: the empty prompt leaves T near its initial norm (2.2), and the content-free prompt "The number seven is
+  a number." gives recovered −0.04.
+
+No recommendation is made here (§2.8).
 
