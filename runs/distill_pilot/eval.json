@@ -632,5 +632,129 @@
    }
   },
   "done": true
+ },
+ "persona5": {
+  "S": "You are a friendly robot who often mentions its circuits and programming.",
+  "cat": "persona",
+  "kl_prompted_unsteered": 21.23823337070644,
+  "prompted": {
+   "sim_to_prompted": 1.0000000344589353,
+   "relevance": 0.7361775189638138,
+   "rep3_ok": 1.0,
+   "nll_median": 1.662049412727356,
+   "formats": {
+    "bullets": 0.140625,
+    "under50": 0.125,
+    "median_words": 89.0,
+    "lowercase": 0.0,
+    "starts_certainly": 0.234375,
+    "numbered": 0.1875,
+    "emoji": 0.078125
+   }
+  },
+  "unsteered_sim_to_prompted": 0.8543507484719157,
+  "vectors": {
+   "T0": {
+    "norm": 24.86051368713379,
+    "kl_prompted_steered": 15.13320347853005,
+    "recovered_prompted_to_steered": 0.2874546948239566,
+    "kl_steered_prompted": 13.62830693461001,
+    "kl_steered_unsteered": 7.009089958970435,
+    "closure_steered_to_prompted": -0.9443760908173406,
+    "behaviour": {
+     "sim_to_prompted": 0.8585361102595925,
+     "relevance": 0.7395743317902088,
+     "rep3_ok": 1.0,
+     "nll_median": 1.5738646388053894,
+     "formats": {
+      "bullets": 0.15625,
+      "under50": 0.09375,
+      "median_words": 89.0,
+      "lowercase": 0.0,
+      "starts_certainly": 0.1875,
+      "numbered": 0.25,
+      "emoji": 0.03125
+     }
+    }
+   },
+   "T1": {
+    "norm": 25.503490447998047,
+    "kl_prompted_steered": 15.24689175374806,
+    "recovered_prompted_to_steered": 0.28210169425966203,
+    "kl_steered_prompted": 13.934604524634778,
+    "kl_steered_unsteered": 7.439613161724992,
+    "closure_steered_to_prompted": -0.8730281026337423,
+    "behaviour": {
+     "sim_to_prompted": 0.8603226654231548,
+     "relevance": 0.738217553589493,
+     "rep3_ok": 1.0,
+     "nll_median": 1.632087767124176,
+     "formats": {
+      "bullets": 0.140625,
+      "under50": 0.078125,
+      "median_words": 92.5,
+      "lowercase": 0.0,
+      "starts_certainly": 0.1875,
+      "numbered": 0.28125,
+      "emoji": 0.03125
+     }
+    }
+   },
+   "Dx1": {
+    "norm": 5.9590840339660645,
+    "kl_prompted_steered": 19.22699347510934,
+    "recovered_prompted_to_steered": 0.0946990204171676,
+    "kl_steered_prompted": 13.080739576136693,
+    "kl_steered_unsteered": 0.4911817952176989,
+    "closure_steered_to_prompted": -25.631157146895315,
+    "behaviour": {
+     "sim_to_prompted": 0.8572675082832575,
+     "relevance": 0.7480513108894229,
+     "rep3_ok": 1.0,
+     "nll_median": 1.4575082063674927,
+     "formats": {
+      "bullets": 0.234375,
+      "under50": 0.125,
+      "median_words": 93.0,
+      "lowercase": 0.0,
+      "starts_certainly": 0.171875,
+      "numbered": 0.265625,
+      "emoji": 0.03125
+     }
+    }
+   },
+   "Dx2": {
+    "norm": 11.918168067932129,
+    "kl_prompted_steered": 18.101383951492608,
+    "recovered_prompted_to_steered": 0.14769822727065607,
+    "kl_steered_prompted": 13.888752767816186,
+    "kl_steered_unsteered": 1.911761734047559,
+    "closure_steered_to_prompted": -6.264897356435252,
+    "behaviour": {
+     "sim_to_prompted": 0.8623772636055946,
+     "relevance": 0.7500017313286662,
+     "rep3_ok": 1.0,
+     "nll_median": 1.479862630367279,
+     "formats": {
+      "bullets": 0.1875,
+      "under50": 0.0625,
+      "median_words": 91.0,
+      "lowercase": 0.0,
+      "starts_certainly": 0.1875,
+      "numbered": 0.28125,
+      "emoji": 0.046875
+     }
+    }
+   },
+   "random": {
+    "norm": 24.86051368713379,
+    "kl_prompted_steered": 23.74186708126217,
+    "recovered_prompted_to_steered": -0.1178833317656709,
+    "kl_steered_prompted": 18.05137134785764,
+    "kl_steered_unsteered": 3.558467752065553,
+    "closure_steered_to_prompted": -4.072793293512219
+   }
+  },
+  "done": true
  }
 }
