@@ -162,9 +162,21 @@ def load_subject():
     return localcache.load_causal(SUBJECT, SUBJECT_REV, keep=[SUBJECT])
 
 
-def target(cell):
+P18_RN_LOGGED = {"spanish_L12": 59.323}   # D1: Phase 18 computed this norm (not saved); value from its stdout logs
+
+
+def target(cell, model=None, tok=None):
     name, L, a = cell
-    vd = torch.load(os.path.join(VEC_DIR, f"{name}_L{L}.pt"), map_location="cpu")
+    vd = dict(torch.load(os.path.join(VEC_DIR, f"{name}_L{L}.pt"), map_location="cpu"))
+    if vd.get("residual_norm") is None:                  # D1: phase18_train's recipe (build_vectors.residual_norm)
+        import build_vectors as B
+        calib = [chat_ids(tok, x, NEUTRAL_SYSTEM) for x in wildchat_prompts("train", B.N_CALIB, B.CALIB_OFFSET)]
+        rn = float(B.residual_norm(model, calib, L))
+        want = P18_RN_LOGGED[f"{name}_L{L}"]
+        log(f"{name}_L{L}: residual norm computed {rn:.3f} (Phase 18 logged {want:.3f})")
+        if abs(rn - want) > 0.01:
+            raise RuntimeError(f"{name}_L{L}: residual norm {rn:.3f} does not match Phase 18's {want:.3f}")
+        vd["residual_norm"] = rn
     return (vd["unit"].float() * a * vd["residual_norm"]).cuda(), dict(residual_norm=vd["residual_norm"],
                                                                      norm=a * vd["residual_norm"])
 
@@ -238,7 +250,7 @@ def stage_closure():
         if k in CL and CL[k].get("done"):
             continue
         prompts, P18 = cell_prompts(cell)
-        w, wi = target(cell)
+        w, wi = target(cell, model, tok)
         y = sample(model, tok, ctx0, MAX_NEW, vec=w, layer=cell[1], seed=SEED_P, batch_size=GEN_BATCH)
         per_S = {}
         rows = []
