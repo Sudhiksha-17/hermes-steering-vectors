@@ -1,0 +1,72 @@
+{
+ "prereg": {
+  "state": "done",
+  "note": "pre-registration verified (spec, amendments, predictions on the remote; push dry-run passes)",
+  "time": "2026-12-19T16:46:05"
+ },
+ "model": {
+  "state": "done",
+  "note": "residual norms L9 54.71, L20 112.96",
+  "time": "2026-12-19T16:46:52"
+ },
+ "kenlm": {
+  "state": "done",
+  "note": "KenLM: public French, Hindi, Chinese; trained Russian, Japanese, Turkish",
+  "time": "2026-12-19T17:01:08"
+ },
+ "vectors": {
+  "state": "done",
+  "note": "vectors: D and D2 at L[9, 20], M seeds [0, 1] at L[9, 20]",
+  "time": "2026-12-19T17:05:21"
+ },
+ "generate": {
+  "state": "done",
+  "note": "samples for 127 of 127 grid conditions",
+  "time": "2026-12-19T17:10:59"
+ },
+ "score": {
+  "state": "done",
+  "note": "per-reply checks for every grid condition",
+  "time": "2026-12-19T17:14:11"
+ },
+ "grid": {
+  "state": "done",
+  "note": "grid: D_L9 6/6 ok, mean 0.91; D_L20 6/6 ok, mean 0.69; M_L9 6/6 ok, mean 0.84; M_L20 6/6 ok, mean 0.77; recommended D_L9",
+  "time": "2026-12-19T17:14:25"
+ },
+ "secondary": {
+  "state": "done",
+  "note": "secondary D variant at the best D alpha: 12 cells",
+  "time": "2026-12-19T17:17:43"
+ },
+ "judge": {
+  "state": "done",
+  "note": "judge scores for 139 conditions; reading glosses",
+  "time": "2026-12-19T17:29:50"
+ },
+ "correct": {
+  "state": "done",
+  "note": "MGSM: unsteered 0.88",
+  "time": "2026-12-19T17:34:40"
+ },
+ "verbal": {
+  "state": "done",
+  "note": "verbalizer on M_L20: sanity {'lang_french': 10, 'lang_russian': 6, 'lang_japanese': 10, 'lang_hindi': 2, 'lang_turkish': 10, 'lang_chinese': 7}; naming 0.8333333333333334",
+  "time": "2026-12-19T17:39:08"
+ },
+ "closure": {
+  "state": "done",
+  "note": "closure on lang_french, lang_russian, lang_japanese, lang_hindi, lang_turkish, lang_chinese",
+  "time": "2026-12-19T17:49:08"
+ },
+ "report": {
+  "state": "done",
+  "note": "results file",
+  "time": "2026-12-19T17:49:14"
+ },
+ "end": {
+  "state": "done",
+  "note": "pilot finished; branch verified=True; pod left running (override)",
+  "time": "2026-12-19T17:49:20"
+ }
+}
