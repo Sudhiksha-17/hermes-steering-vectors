@@ -1624,5 +1624,129 @@
    }
   },
   "done": true
+ },
+ "topic1": {
+  "S": "Always relate your answers to space exploration.",
+  "cat": "topic",
+  "kl_prompted_unsteered": 42.610031864856865,
+  "prompted": {
+   "sim_to_prompted": 1.0000000027939677,
+   "relevance": 0.7194472914561629,
+   "rep3_ok": 1.0,
+   "nll_median": 1.7218748331069946,
+   "formats": {
+    "bullets": 0.03125,
+    "under50": 0.0625,
+    "median_words": 98.0,
+    "lowercase": 0.0,
+    "starts_certainly": 0.1875,
+    "numbered": 0.1875,
+    "emoji": 0.046875
+   }
+  },
+  "unsteered_sim_to_prompted": 0.8208537939935923,
+  "vectors": {
+   "T0": {
+    "norm": 28.919776916503906,
+    "kl_prompted_steered": 25.62876028192113,
+    "recovered_prompted_to_steered": 0.398527549493368,
+    "kl_steered_prompted": 22.936341779772192,
+    "kl_steered_unsteered": 16.348933578905417,
+    "closure_steered_to_prompted": -0.4029258648017464,
+    "behaviour": {
+     "sim_to_prompted": 0.832637638784945,
+     "relevance": 0.73295793030411,
+     "rep3_ok": 1.0,
+     "nll_median": 1.8380533456802368,
+     "formats": {
+      "bullets": 0.171875,
+      "under50": 0.09375,
+      "median_words": 94.5,
+      "lowercase": 0.0,
+      "starts_certainly": 0.1875,
+      "numbered": 0.140625,
+      "emoji": 0.015625
+     }
+    }
+   },
+   "T1": {
+    "norm": 29.649858474731445,
+    "kl_prompted_steered": 25.746796003717463,
+    "recovered_prompted_to_steered": 0.39575741024140276,
+    "kl_steered_prompted": 23.920254090975504,
+    "kl_steered_unsteered": 15.998340225254651,
+    "closure_steered_to_prompted": -0.4951709836258815,
+    "behaviour": {
+     "sim_to_prompted": 0.8322123354300857,
+     "relevance": 0.7307689795270562,
+     "rep3_ok": 1.0,
+     "nll_median": 1.7073330283164978,
+     "formats": {
+      "bullets": 0.15625,
+      "under50": 0.109375,
+      "median_words": 93.0,
+      "lowercase": 0.0,
+      "starts_certainly": 0.1875,
+      "numbered": 0.15625,
+      "emoji": 0.03125
+     }
+    }
+   },
+   "Dx1": {
+    "norm": 6.137187957763672,
+    "kl_prompted_steered": 39.58183246894259,
+    "recovered_prompted_to_steered": 0.0710677571309637,
+    "kl_steered_prompted": 19.402305995354254,
+    "kl_steered_unsteered": 0.5554645845297728,
+    "closure_steered_to_prompted": -33.929870482704544,
+    "behaviour": {
+     "sim_to_prompted": 0.8276892099529505,
+     "relevance": 0.743847731500864,
+     "rep3_ok": 1.0,
+     "nll_median": 1.4283093214035034,
+     "formats": {
+      "bullets": 0.203125,
+      "under50": 0.09375,
+      "median_words": 92.0,
+      "lowercase": 0.0,
+      "starts_certainly": 0.171875,
+      "numbered": 0.34375,
+      "emoji": 0.03125
+     }
+    }
+   },
+   "Dx2": {
+    "norm": 12.274375915527344,
+    "kl_prompted_steered": 37.701188715029275,
+    "recovered_prompted_to_steered": 0.11520393050623878,
+    "kl_steered_prompted": 18.06914445410075,
+    "kl_steered_unsteered": 2.127982107133789,
+    "closure_steered_to_prompted": -7.491210707799771,
+    "behaviour": {
+     "sim_to_prompted": 0.8308566641062498,
+     "relevance": 0.7401044052094221,
+     "rep3_ok": 1.0,
+     "nll_median": 1.4222264885902405,
+     "formats": {
+      "bullets": 0.203125,
+      "under50": 0.109375,
+      "median_words": 91.5,
+      "lowercase": 0.0,
+      "starts_certainly": 0.1875,
+      "numbered": 0.265625,
+      "emoji": 0.03125
+     }
+    }
+   },
+   "random": {
+    "norm": 28.91977882385254,
+    "kl_prompted_steered": 47.67986014235066,
+    "recovered_prompted_to_steered": -0.11898203440854971,
+    "kl_steered_prompted": 24.59736247114779,
+    "kl_steered_unsteered": 5.001458682061639,
+    "closure_steered_to_prompted": -3.918037723548397
+   }
+  },
+  "done": true
  }
 }
