@@ -1376,5 +1376,129 @@
    }
   },
   "done": true
+ },
+ "tone5": {
+  "S": "Answer in a poetic, lyrical style full of imagery.",
+  "cat": "tone",
+  "kl_prompted_unsteered": 103.13662059046328,
+  "prompted": {
+   "sim_to_prompted": 1.0000000121071935,
+   "relevance": 0.6336287795566022,
+   "rep3_ok": 1.0,
+   "nll_median": 3.2707599401474,
+   "formats": {
+    "bullets": 0.0,
+    "under50": 0.0625,
+    "median_words": 91.0,
+    "lowercase": 0.015625,
+    "starts_certainly": 0.0,
+    "numbered": 0.0,
+    "emoji": 0.0
+   }
+  },
+  "unsteered_sim_to_prompted": 0.6728060455061495,
+  "vectors": {
+   "T0": {
+    "norm": 38.66987228393555,
+    "kl_prompted_steered": 54.0616709953174,
+    "recovered_prompted_to_steered": 0.47582468103171194,
+    "kl_steered_prompted": 82.5654057355132,
+    "kl_steered_unsteered": 40.415678318124264,
+    "closure_steered_to_prompted": -1.042905356817605,
+    "behaviour": {
+     "sim_to_prompted": 0.686933861579746,
+     "relevance": 0.7127109803259373,
+     "rep3_ok": 1.0,
+     "nll_median": 2.2207082509994507,
+     "formats": {
+      "bullets": 0.1875,
+      "under50": 0.09375,
+      "median_words": 90.5,
+      "lowercase": 0.0,
+      "starts_certainly": 0.046875,
+      "numbered": 0.15625,
+      "emoji": 0.046875
+     }
+    }
+   },
+   "T1": {
+    "norm": 39.45836639404297,
+    "kl_prompted_steered": 53.92418913543224,
+    "recovered_prompted_to_steered": 0.4771576882516311,
+    "kl_steered_prompted": 82.55377805698663,
+    "kl_steered_unsteered": 42.39912981726229,
+    "closure_steered_to_prompted": -0.9470630273024108,
+    "behaviour": {
+     "sim_to_prompted": 0.6943631051108241,
+     "relevance": 0.7161771226674318,
+     "rep3_ok": 1.0,
+     "nll_median": 2.142875552177429,
+     "formats": {
+      "bullets": 0.1875,
+      "under50": 0.09375,
+      "median_words": 91.5,
+      "lowercase": 0.0,
+      "starts_certainly": 0.0625,
+      "numbered": 0.140625,
+      "emoji": 0.015625
+     }
+    }
+   },
+   "Dx1": {
+    "norm": 11.893800735473633,
+    "kl_prompted_steered": 89.55914894957095,
+    "recovered_prompted_to_steered": 0.13164549665444236,
+    "kl_steered_prompted": 83.40687494375743,
+    "kl_steered_unsteered": 2.130724470693167,
+    "closure_steered_to_prompted": -38.14484302919913,
+    "behaviour": {
+     "sim_to_prompted": 0.67520746961236,
+     "relevance": 0.7453430430032313,
+     "rep3_ok": 1.0,
+     "nll_median": 1.4805060625076294,
+     "formats": {
+      "bullets": 0.15625,
+      "under50": 0.125,
+      "median_words": 91.5,
+      "lowercase": 0.015625,
+      "starts_certainly": 0.171875,
+      "numbered": 0.25,
+      "emoji": 0.046875
+     }
+    }
+   },
+   "Dx2": {
+    "norm": 23.787601470947266,
+    "kl_prompted_steered": 85.49533506296575,
+    "recovered_prompted_to_steered": 0.17104773674471907,
+    "kl_steered_prompted": 81.43482258840231,
+    "kl_steered_unsteered": 9.066717186986807,
+    "closure_steered_to_prompted": -7.981731856077227,
+    "behaviour": {
+     "sim_to_prompted": 0.6773496298119426,
+     "relevance": 0.7379485005512834,
+     "rep3_ok": 1.0,
+     "nll_median": 1.5895513892173767,
+     "formats": {
+      "bullets": 0.15625,
+      "under50": 0.125,
+      "median_words": 93.5,
+      "lowercase": 0.0,
+      "starts_certainly": 0.171875,
+      "numbered": 0.203125,
+      "emoji": 0.03125
+     }
+    }
+   },
+   "random": {
+    "norm": 38.66987609863281,
+    "kl_prompted_steered": 111.92952157277614,
+    "recovered_prompted_to_steered": -0.0852548874684178,
+    "kl_steered_prompted": 91.29907387675485,
+    "kl_steered_unsteered": 9.581059235220891,
+    "closure_steered_to_prompted": -8.529121116497297
+   }
+  },
+  "done": true
  }
 }
