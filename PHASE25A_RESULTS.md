@@ -544,3 +544,43 @@ System prompts written by Qwen2.5-14B from the descriptions:
 
 Written by hand after the run; see the section below if present.
 
+
+### §8, written by hand on 2026-12-19 after the run (numbers from the tables above)
+
+1. **Layer 20 as "later layer".** This was not supported for the steering vectors. Layer 9 beat layer 20 for both
+   methods: D by 0.21 in success rate (90% interval [0.18, 0.25]) and M by 0.06 ([0.02, 0.10]). At layer 20, D mostly
+   failed on the language check at low α and on coherence or relevance at high α, so its usable window was narrow.
+   Japanese at α 0.2 had line-pass 0.30. Layer 20 was still used for §7, because the verbalizer only reads layer 20.
+   The verbalizer results therefore describe M_L20 (mean success 0.77), not the recommended setting D_L9 (0.91).
+2. **The α grid.** It was roughly right but too coarse at the low end. The best α is at the bottom edge (0.2) for D_L9
+   French and Chinese and for D_L20 French, Russian, Japanese and Chinese. It is at the top edge (1.0) for M_L9 Hindi.
+   Values below 0.2 were not tested, so a smaller α might do better for D. The D_L20 low-edge cells (0.53–0.92) are
+   the most likely to be underestimates. A full sweep should add α 0.1 and 0.15 for D.
+3. **The 2-SD thresholds.** These were adapted from Michaelov et al., not taken from them, and they are lenient where
+   the instructed replies vary a lot. Examples: Hindi perplexity threshold 4038 (mean 1205, SD 1417); Turkish 2775
+   (built from only 37 instructed replies, because instructed Turkish replies were in Turkish only 58% of the time).
+   The relevance thresholds (0.40–0.51) sit well below the unsteered mean of 0.72. So "success" means "about as good
+   as an instructed reply, including the instructed model's own failures", not "good". The judge z-scores in §1 point
+   the same way: D_L9's best cells are 0 to −0.8 SD below instructed replies, and M_L20 Hindi and Turkish are
+   −1.5 / −1.35 SD below.
+4. **The verbalizer on steering directions.** It passed its sanity check. Real layer-20 activations were named
+   correctly for 5 of 6 languages; Hindi got only 2 of 10, often called "Bengali" or "Indian". From the M_L20 steering
+   vectors it named the right language for 5 of 6 languages in every description. Chinese was never named; it was
+   read as "structured encyclopedia/travel guide". Of the random-direction descriptions, 0.32 named some pilot
+   language, so naming a language is not proof of a language vector. On behaviour, the descriptions are mostly about
+   *genre* (app UI, government post, maths journal), not language. The 14B turned them into long genre prompts that
+   reproduce the steered model poorly: closure −79 to +13, versus the oracle "Respond in X." at 6 to 22. The verbalizer
+   prompt beat the oracle only for Hindi (13.3 vs 6.2) and roughly tied for Turkish (8.1 vs 6.1). Even the oracle
+   closes little of the gap (B − F is 28 to 86 nats), which repeats Phase 24: on this model, the reply language is a
+   small part of the KL between steered and instructed replies.
+5. **WildChat questions.** These worked without trouble. One caveat: the unsteered model already answered 4 of 64
+   screening questions in Chinese, so the Chinese language rate has a small non-zero floor.
+6. **Correctness, reported only.** Steering costs MGSM accuracy in some cells and not in others. D_L9 stays at
+   0.72–0.85 for 5 languages (0.45 for Hindi; instructed Hindi is 0.55), against 0.88 unsteered. M_L9 collapses for
+   Hindi (0.00), Turkish (0.07), Chinese (0.15) and French (0.35). This is a second reason, besides success rate, to
+   prefer D_L9. No pass rule was set (assumption 6), so this does not change the recommendation.
+
+**One-line reading.** Difference-of-means at layer 9 is the pilot's recommended setting (works on 6/6, mean 0.91,
+better than M at the same layer, with good correctness). The NLA verbalizer recognises the language of most steering
+vectors, but the prompts written from its descriptions do not reproduce the steered behaviour better than a
+one-line instruction.
