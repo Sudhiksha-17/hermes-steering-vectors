@@ -1748,5 +1748,129 @@
    }
   },
   "done": true
+ },
+ "topic2": {
+  "S": "Always relate your answers to gardening.",
+  "cat": "topic",
+  "kl_prompted_unsteered": 34.3990610234905,
+  "prompted": {
+   "sim_to_prompted": 1.0000000223517418,
+   "relevance": 0.7173561807721853,
+   "rep3_ok": 1.0,
+   "nll_median": 1.846102237701416,
+   "formats": {
+    "bullets": 0.125,
+    "under50": 0.078125,
+    "median_words": 97.0,
+    "lowercase": 0.0,
+    "starts_certainly": 0.203125,
+    "numbered": 0.171875,
+    "emoji": 0.03125
+   }
+  },
+  "unsteered_sim_to_prompted": 0.8221698431298137,
+  "vectors": {
+   "T0": {
+    "norm": 29.117019653320312,
+    "kl_prompted_steered": 21.574453376451856,
+    "recovered_prompted_to_steered": 0.3728185382234983,
+    "kl_steered_prompted": 23.74696262422367,
+    "kl_steered_unsteered": 14.413938183803111,
+    "closure_steered_to_prompted": -0.6474999629808349,
+    "behaviour": {
+     "sim_to_prompted": 0.8432826930657029,
+     "relevance": 0.7324321973137558,
+     "rep3_ok": 1.0,
+     "nll_median": 1.7167728543281555,
+     "formats": {
+      "bullets": 0.109375,
+      "under50": 0.109375,
+      "median_words": 91.5,
+      "lowercase": 0.0,
+      "starts_certainly": 0.15625,
+      "numbered": 0.234375,
+      "emoji": 0.03125
+     }
+    }
+   },
+   "T1": {
+    "norm": 29.88759422302246,
+    "kl_prompted_steered": 21.697407681611367,
+    "recovered_prompted_to_steered": 0.3692441876016733,
+    "kl_steered_prompted": 22.830181659635855,
+    "kl_steered_unsteered": 14.323486579116434,
+    "closure_steered_to_prompted": -0.5938983524390029,
+    "behaviour": {
+     "sim_to_prompted": 0.8435283489525318,
+     "relevance": 0.7366093215532601,
+     "rep3_ok": 1.0,
+     "nll_median": 1.7109670042991638,
+     "formats": {
+      "bullets": 0.1875,
+      "under50": 0.078125,
+      "median_words": 90.0,
+      "lowercase": 0.0,
+      "starts_certainly": 0.171875,
+      "numbered": 0.296875,
+      "emoji": 0.03125
+     }
+    }
+   },
+   "Dx1": {
+    "norm": 6.251351833343506,
+    "kl_prompted_steered": 31.764793182112044,
+    "recovered_prompted_to_steered": 0.07657964383328852,
+    "kl_steered_prompted": 18.403588331420906,
+    "kl_steered_unsteered": 0.5675602710452949,
+    "closure_steered_to_prompted": -31.42578677596019,
+    "behaviour": {
+     "sim_to_prompted": 0.841828802600503,
+     "relevance": 0.7513298690319061,
+     "rep3_ok": 1.0,
+     "nll_median": 1.4668455719947815,
+     "formats": {
+      "bullets": 0.171875,
+      "under50": 0.125,
+      "median_words": 92.5,
+      "lowercase": 0.0,
+      "starts_certainly": 0.171875,
+      "numbered": 0.28125,
+      "emoji": 0.046875
+     }
+    }
+   },
+   "Dx2": {
+    "norm": 12.502703666687012,
+    "kl_prompted_steered": 30.13829724979587,
+    "recovered_prompted_to_steered": 0.12386279296359382,
+    "kl_steered_prompted": 19.71330477576703,
+    "kl_steered_unsteered": 2.202701960072318,
+    "closure_steered_to_prompted": -7.949601504472177,
+    "behaviour": {
+     "sim_to_prompted": 0.8353276336565614,
+     "relevance": 0.7448852732777596,
+     "rep3_ok": 1.0,
+     "nll_median": 1.4932035207748413,
+     "formats": {
+      "bullets": 0.140625,
+      "under50": 0.109375,
+      "median_words": 92.0,
+      "lowercase": 0.0,
+      "starts_certainly": 0.1875,
+      "numbered": 0.265625,
+      "emoji": 0.015625
+     }
+    }
+   },
+   "random": {
+    "norm": 29.117023468017578,
+    "kl_prompted_steered": 38.642615822551306,
+    "recovered_prompted_to_steered": -0.12336251841766721,
+    "kl_steered_prompted": 23.04752036044374,
+    "kl_steered_unsteered": 4.947873030905612,
+    "closure_steered_to_prompted": -3.658066247149705
+   }
+  },
+  "done": true
  }
 }
