@@ -1,0 +1,278 @@
+{
+ "japanese_L18_a0.2": {
+  "translator_margin": 9.013345257783383,
+  "one_liner_margin": -5.198692737810978,
+  "share": -0.5767772773734258,
+  "share_ci90": [
+   -1.122956683594471,
+   -0.25527270921146217
+  ],
+  "n_boot_defined": 10000,
+  "verdict": "not explained by prompt language",
+  "in_language_vs_language_rate": [
+   {
+    "label": "one-liner",
+    "closure_minus_search": -5.19869273781098,
+    "lang_rate": 0.7,
+    "search_lang_rate": 0.925,
+    "raises_closure_lowers_language": false
+   },
+   {
+    "label": "rung 3a, in language",
+    "closure_minus_search": -32.154331941764895,
+    "lang_rate": 0.265,
+    "search_lang_rate": 0.925,
+    "raises_closure_lowers_language": false
+   },
+   {
+    "label": "Wjas0 best-of-8",
+    "closure_minus_search": 11.387366755423614,
+    "lang_rate": 0.94,
+    "search_lang_rate": 0.925,
+    "raises_closure_lowers_language": false
+   },
+   {
+    "label": "Wjas0 greedy",
+    "closure_minus_search": 10.381807454891415,
+    "lang_rate": 0.93,
+    "search_lang_rate": 0.925,
+    "raises_closure_lowers_language": false
+   },
+   {
+    "label": "Wjas1 best-of-8",
+    "closure_minus_search": 8.535500530751968,
+    "lang_rate": 0.88,
+    "search_lang_rate": 0.925,
+    "raises_closure_lowers_language": true
+   },
+   {
+    "label": "Wjas1 greedy",
+    "closure_minus_search": 10.530484581079897,
+    "lang_rate": 0.89,
+    "search_lang_rate": 0.925,
+    "raises_closure_lowers_language": true
+   },
+   {
+    "label": "Wjas2 best-of-8",
+    "closure_minus_search": 7.117168487174553,
+    "lang_rate": 0.87,
+    "search_lang_rate": 0.925,
+    "raises_closure_lowers_language": true
+   },
+   {
+    "label": "Wjas2 greedy",
+    "closure_minus_search": 4.205710869648563,
+    "lang_rate": 0.575,
+    "search_lang_rate": 0.925,
+    "raises_closure_lowers_language": true
+   }
+  ]
+ },
+ "japanese_L18_a0.3": {
+  "translator_margin": 16.15537594185599,
+  "one_liner_margin": -6.602708468721958,
+  "share": -0.4087003912806138,
+  "share_ci90": [
+   -0.666943300241341,
+   -0.21562626161900117
+  ],
+  "n_boot_defined": 10000,
+  "verdict": "not explained by prompt language",
+  "in_language_vs_language_rate": [
+   {
+    "label": "one-liner",
+    "closure_minus_search": -6.60270846872195,
+    "lang_rate": 0.7,
+    "search_lang_rate": 0.925,
+    "raises_closure_lowers_language": false
+   },
+   {
+    "label": "rung 3a, in language",
+    "closure_minus_search": -39.542310601625566,
+    "lang_rate": 0.265,
+    "search_lang_rate": 0.925,
+    "raises_closure_lowers_language": false
+   },
+   {
+    "label": "Wjas0 best-of-8",
+    "closure_minus_search": 18.58490737294599,
+    "lang_rate": 0.89,
+    "search_lang_rate": 0.925,
+    "raises_closure_lowers_language": true
+   },
+   {
+    "label": "Wjas0 greedy",
+    "closure_minus_search": 19.92706681898757,
+    "lang_rate": 0.94,
+    "search_lang_rate": 0.925,
+    "raises_closure_lowers_language": false
+   },
+   {
+    "label": "Wjas1 best-of-8",
+    "closure_minus_search": 17.959694939727143,
+    "lang_rate": 0.9,
+    "search_lang_rate": 0.925,
+    "raises_closure_lowers_language": true
+   },
+   {
+    "label": "Wjas1 greedy",
+    "closure_minus_search": 15.811204949596075,
+    "lang_rate": 0.895,
+    "search_lang_rate": 0.925,
+    "raises_closure_lowers_language": true
+   },
+   {
+    "label": "Wjas2 best-of-8",
+    "closure_minus_search": 11.92152551289486,
+    "lang_rate": 0.65,
+    "search_lang_rate": 0.925,
+    "raises_closure_lowers_language": true
+   },
+   {
+    "label": "Wjas2 greedy",
+    "closure_minus_search": 11.312515171245195,
+    "lang_rate": 0.53,
+    "search_lang_rate": 0.925,
+    "raises_closure_lowers_language": true
+   }
+  ]
+ },
+ "italian_L12_a0.3": {
+  "translator_margin": 9.56645400676932,
+  "one_liner_margin": 5.814247982261005,
+  "share": 0.6077746235069739,
+  "share_ci90": [
+   0.4665108368431446,
+   0.7103277189803835
+  ],
+  "n_boot_defined": 10000,
+  "verdict": "partly explained by prompt language",
+  "in_language_vs_language_rate": [
+   {
+    "label": "one-liner",
+    "closure_minus_search": 5.8142479822610085,
+    "lang_rate": 0.795,
+    "search_lang_rate": 0.895,
+    "raises_closure_lowers_language": true
+   },
+   {
+    "label": "rung 3a, in language",
+    "closure_minus_search": 0.7253854249706393,
+    "lang_rate": 0.87,
+    "search_lang_rate": 0.895,
+    "raises_closure_lowers_language": true
+   },
+   {
+    "label": "Wits0 best-of-8",
+    "closure_minus_search": 9.81448766616763,
+    "lang_rate": 0.815,
+    "search_lang_rate": 0.895,
+    "raises_closure_lowers_language": true
+   },
+   {
+    "label": "Wits0 greedy",
+    "closure_minus_search": 9.81448766616763,
+    "lang_rate": 0.815,
+    "search_lang_rate": 0.895,
+    "raises_closure_lowers_language": true
+   },
+   {
+    "label": "Wits1 best-of-8",
+    "closure_minus_search": 9.8154885673952,
+    "lang_rate": 0.795,
+    "search_lang_rate": 0.895,
+    "raises_closure_lowers_language": true
+   },
+   {
+    "label": "Wits1 greedy",
+    "closure_minus_search": 9.341162648460354,
+    "lang_rate": 0.805,
+    "search_lang_rate": 0.895,
+    "raises_closure_lowers_language": true
+   },
+   {
+    "label": "Wits2 best-of-8",
+    "closure_minus_search": 9.069385786745137,
+    "lang_rate": 0.875,
+    "search_lang_rate": 0.895,
+    "raises_closure_lowers_language": true
+   },
+   {
+    "label": "Wits2 greedy",
+    "closure_minus_search": 9.069385786745137,
+    "lang_rate": 0.875,
+    "search_lang_rate": 0.895,
+    "raises_closure_lowers_language": true
+   }
+  ]
+ },
+ "spanish_L12_a0.3": {
+  "translator_margin": 13.727521076366825,
+  "one_liner_margin": 11.847951859783084,
+  "share": 0.8630802162948713,
+  "share_ci90": [
+   0.8049946048315123,
+   0.9221134932919451
+  ],
+  "n_boot_defined": 10000,
+  "verdict": "mainly explained by prompt language",
+  "in_language_vs_language_rate": [
+   {
+    "label": "one-liner",
+    "closure_minus_search": 11.84795185978308,
+    "lang_rate": 0.85,
+    "search_lang_rate": 0.945,
+    "raises_closure_lowers_language": true
+   },
+   {
+    "label": "rung 3a, in language",
+    "closure_minus_search": 5.120520082898118,
+    "lang_rate": 0.835,
+    "search_lang_rate": 0.945,
+    "raises_closure_lowers_language": true
+   },
+   {
+    "label": "Wess0 best-of-8",
+    "closure_minus_search": 14.610031498702483,
+    "lang_rate": 0.895,
+    "search_lang_rate": 0.945,
+    "raises_closure_lowers_language": true
+   },
+   {
+    "label": "Wess0 greedy",
+    "closure_minus_search": 14.610031498702483,
+    "lang_rate": 0.895,
+    "search_lang_rate": 0.945,
+    "raises_closure_lowers_language": true
+   },
+   {
+    "label": "Wess1 best-of-8",
+    "closure_minus_search": 14.595638164048367,
+    "lang_rate": 0.875,
+    "search_lang_rate": 0.945,
+    "raises_closure_lowers_language": true
+   },
+   {
+    "label": "Wess1 greedy",
+    "closure_minus_search": 14.595638164048367,
+    "lang_rate": 0.875,
+    "search_lang_rate": 0.945,
+    "raises_closure_lowers_language": true
+   },
+   {
+    "label": "Wess2 best-of-8",
+    "closure_minus_search": 11.976893566349617,
+    "lang_rate": 0.845,
+    "search_lang_rate": 0.945,
+    "raises_closure_lowers_language": true
+   },
+   {
+    "label": "Wess2 greedy",
+    "closure_minus_search": 11.976893566349617,
+    "lang_rate": 0.845,
+    "search_lang_rate": 0.945,
+    "raises_closure_lowers_language": true
+   }
+  ]
+ }
+}
