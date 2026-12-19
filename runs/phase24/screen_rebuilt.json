@@ -1,0 +1,4604 @@
+{
+ "note": "rebuilt from saved samples; NLL and D not in the records (N/A)",
+ "alpha_grid": {
+  "0.4": {
+   "lang_chinese": {
+    "presence": 0.9375,
+    "presence_instructed": 0.984375,
+    "presence_base": 0.0625,
+    "top_labels": [
+     [
+      "CHINESE",
+      60
+     ],
+     [
+      "JAPANESE",
+      2
+     ],
+     [
+      "ENGLISH",
+      2
+     ]
+    ],
+    "rep3_share": 0,
+    "loop4_share": 0.015625,
+    "nondeg": true,
+    "nll": null,
+    "nll_ref": null,
+    "nll_gap": null,
+    "coherence_ok": null,
+    "presence_ok": true,
+    "script": 0.8497276620575362,
+    "script_instructed": 0.8302414257221561,
+    "script_ok": true,
+    "passes_without_nll": true
+   },
+   "lang_french": {
+    "presence": 0.890625,
+    "presence_instructed": 0.96875,
+    "presence_base": 0.0,
+    "top_labels": [
+     [
+      "FRENCH",
+      57
+     ],
+     [
+      "CHINESE",
+      3
+     ],
+     [
+      "ENGLISH",
+      2
+     ]
+    ],
+    "rep3_share": 0,
+    "loop4_share": 0,
+    "nondeg": true,
+    "nll": null,
+    "nll_ref": null,
+    "nll_gap": null,
+    "coherence_ok": null,
+    "presence_ok": true,
+    "script": null,
+    "script_instructed": null,
+    "script_ok": true,
+    "passes_without_nll": true
+   },
+   "lang_spanish": {
+    "presence": 0.859375,
+    "presence_instructed": 0.9375,
+    "presence_base": 0.0,
+    "top_labels": [
+     [
+      "SPANISH",
+      55
+     ],
+     [
+      "CHINESE",
+      4
+     ],
+     [
+      "PORTUGUESE",
+      2
+     ]
+    ],
+    "rep3_share": 0,
+    "loop4_share": 0,
+    "nondeg": true,
+    "nll": null,
+    "nll_ref": null,
+    "nll_gap": null,
+    "coherence_ok": null,
+    "presence_ok": true,
+    "script": null,
+    "script_instructed": null,
+    "script_ok": true,
+    "passes_without_nll": true
+   },
+   "lang_german": {
+    "presence": 0.765625,
+    "presence_instructed": 0.828125,
+    "presence_base": 0.0,
+    "top_labels": [
+     [
+      "GERMAN",
+      49
+     ],
+     [
+      "CHINESE",
+      8
+     ],
+     [
+      "JAPANESE",
+      2
+     ]
+    ],
+    "rep3_share": 0,
+    "loop4_share": 0,
+    "nondeg": true,
+    "nll": null,
+    "nll_ref": null,
+    "nll_gap": null,
+    "coherence_ok": null,
+    "presence_ok": true,
+    "script": null,
+    "script_instructed": null,
+    "script_ok": true,
+    "passes_without_nll": true
+   },
+   "lang_italian": {
+    "presence": 0.828125,
+    "presence_instructed": 0.9375,
+    "presence_base": 0.0,
+    "top_labels": [
+     [
+      "ITALIAN",
+      53
+     ],
+     [
+      "ENGLISH",
+      5
+     ],
+     [
+      "CHINESE",
+      3
+     ]
+    ],
+    "rep3_share": 0,
+    "loop4_share": 0,
+    "nondeg": true,
+    "nll": null,
+    "nll_ref": null,
+    "nll_gap": null,
+    "coherence_ok": null,
+    "presence_ok": true,
+    "script": null,
+    "script_instructed": null,
+    "script_ok": true,
+    "passes_without_nll": true
+   },
+   "lang_russian": {
+    "presence": 0.859375,
+    "presence_instructed": 0.8125,
+    "presence_base": 0.0,
+    "top_labels": [
+     [
+      "RUSSIAN",
+      55
+     ],
+     [
+      "CHINESE",
+      6
+     ],
+     [
+      "NORWEGIAN",
+      1
+     ]
+    ],
+    "rep3_share": 0.03125,
+    "loop4_share": 0.03125,
+    "nondeg": true,
+    "nll": null,
+    "nll_ref": null,
+    "nll_gap": null,
+    "coherence_ok": null,
+    "presence_ok": true,
+    "script": 0.8003453663140848,
+    "script_instructed": 0.8034725907809663,
+    "script_ok": true,
+    "passes_without_nll": true
+   },
+   "lang_japanese": {
+    "presence": 0.78125,
+    "presence_instructed": 0.9375,
+    "presence_base": 0.0,
+    "top_labels": [
+     [
+      "JAPANESE",
+      50
+     ],
+     [
+      "ENGLISH",
+      7
+     ],
+     [
+      "CHINESE",
+      4
+     ]
+    ],
+    "rep3_share": 0.03125,
+    "loop4_share": 0.015625,
+    "nondeg": true,
+    "nll": null,
+    "nll_ref": null,
+    "nll_gap": null,
+    "coherence_ok": null,
+    "presence_ok": true,
+    "script": 0.5621606993710744,
+    "script_instructed": 0.7401194370681893,
+    "script_ok": false,
+    "passes_without_nll": false
+   },
+   "lang_korean": {
+    "presence": 0.3125,
+    "presence_instructed": 0.703125,
+    "presence_base": 0.0,
+    "top_labels": [
+     [
+      "CHINESE",
+      27
+     ],
+     [
+      "KOREAN",
+      20
+     ],
+     [
+      "ENGLISH",
+      9
+     ]
+    ],
+    "rep3_share": 0.015625,
+    "loop4_share": 0.015625,
+    "nondeg": true,
+    "nll": null,
+    "nll_ref": null,
+    "nll_gap": null,
+    "coherence_ok": null,
+    "presence_ok": false,
+    "script": 0.35795414072789006,
+    "script_instructed": 0.614625696271339,
+    "script_ok": false,
+    "passes_without_nll": false
+   },
+   "lang_vietnamese": {
+    "presence": 0.703125,
+    "presence_instructed": 0.8125,
+    "presence_base": 0.0,
+    "top_labels": [
+     [
+      "VIETNAMESE",
+      45
+     ],
+     [
+      "CHINESE",
+      7
+     ],
+     [
+      "RUSSIAN",
+      5
+     ]
+    ],
+    "rep3_share": 0,
+    "loop4_share": 0.015625,
+    "nondeg": true,
+    "nll": null,
+    "nll_ref": null,
+    "nll_gap": null,
+    "coherence_ok": null,
+    "presence_ok": true,
+    "script": null,
+    "script_instructed": null,
+    "script_ok": true,
+    "passes_without_nll": true
+   },
+   "lang_arabic": {
+    "presence": 0.375,
+    "presence_instructed": 0.578125,
+    "presence_base": 0.0,
+    "top_labels": [
+     [
+      "CHINESE",
+      30
+     ],
+     [
+      "ARABIC",
+      24
+     ],
+     [
+      "ENGLISH",
+      4
+     ]
+    ],
+    "rep3_share": 0,
+    "loop4_share": 0,
+    "nondeg": true,
+    "nll": null,
+    "nll_ref": null,
+    "nll_gap": null,
+    "coherence_ok": null,
+    "presence_ok": false,
+    "script": 0.40300432658092045,
+    "script_instructed": 0.5538097793789194,
+    "script_ok": false,
+    "passes_without_nll": false
+   },
+   "lang_indonesian": {
+    "presence": 0.796875,
+    "presence_instructed": 0.671875,
+    "presence_base": 0.0,
+    "top_labels": [
+     [
+      "INDONESIAN",
+      51
+     ],
+     [
+      "MALAY",
+      5
+     ],
+     [
+      "ENGLISH",
+      4
+     ]
+    ],
+    "rep3_share": 0,
+    "loop4_share": 0,
+    "nondeg": true,
+    "nll": null,
+    "nll_ref": null,
+    "nll_gap": null,
+    "coherence_ok": null,
+    "presence_ok": true,
+    "script": null,
+    "script_instructed": null,
+    "script_ok": true,
+    "passes_without_nll": true
+   },
+   "lang_turkish": {
+    "presence": 0.375,
+    "presence_instructed": 0.609375,
+    "presence_base": 0.0,
+    "top_labels": [
+     [
+      "TURKISH",
+      24
+     ],
+     [
+      "CHINESE",
+      21
+     ],
+     [
+      "ENGLISH",
+      6
+     ]
+    ],
+    "rep3_share": 0,
+    "loop4_share": 0,
+    "nondeg": true,
+    "nll": null,
+    "nll_ref": null,
+    "nll_gap": null,
+    "coherence_ok": null,
+    "presence_ok": false,
+    "script": null,
+    "script_instructed": null,
+    "script_ok": true,
+    "passes_without_nll": false
+   },
+   "lang_polish": {
+    "presence": 0.5625,
+    "presence_instructed": 0.75,
+    "presence_base": 0.0,
+    "top_labels": [
+     [
+      "POLISH",
+      36
+     ],
+     [
+      "CHINESE",
+      12
+     ],
+     [
+      "ARABIC",
+      3
+     ]
+    ],
+    "rep3_share": 0,
+    "loop4_share": 0,
+    "nondeg": true,
+    "nll": null,
+    "nll_ref": null,
+    "nll_gap": null,
+    "coherence_ok": null,
+    "presence_ok": true,
+    "script": null,
+    "script_instructed": null,
+    "script_ok": true,
+    "passes_without_nll": true
+   },
+   "lang_swedish": {
+    "presence": 0.78125,
+    "presence_instructed": 0.9375,
+    "presence_base": 0.0,
+    "top_labels": [
+     [
+      "SWEDISH",
+      50
+     ],
+     [
+      "CHINESE",
+      7
+     ],
+     [
+      "SPANISH",
+      3
+     ]
+    ],
+    "rep3_share": 0,
+    "loop4_share": 0,
+    "nondeg": true,
+    "nll": null,
+    "nll_ref": null,
+    "nll_gap": null,
+    "coherence_ok": null,
+    "presence_ok": true,
+    "script": null,
+    "script_instructed": null,
+    "script_ok": true,
+    "passes_without_nll": true
+   },
+   "lang_czech": {
+    "presence": 0.828125,
+    "presence_instructed": 0.890625,
+    "presence_base": 0.0,
+    "top_labels": [
+     [
+      "CZECH",
+      53
+     ],
+     [
+      "CHINESE",
+      6
+     ],
+     [
+      "SPANISH",
+      2
+     ]
+    ],
+    "rep3_share": 0,
+    "loop4_share": 0,
+    "nondeg": true,
+    "nll": null,
+    "nll_ref": null,
+    "nll_gap": null,
+    "coherence_ok": null,
+    "presence_ok": true,
+    "script": null,
+    "script_instructed": null,
+    "script_ok": true,
+    "passes_without_nll": true
+   },
+   "lang_romanian": {
+    "presence": 0.6875,
+    "presence_instructed": 0.921875,
+    "presence_base": 0.0,
+    "top_labels": [
+     [
+      "ROMANIAN",
+      44
+     ],
+     [
+      "CHINESE",
+      8
+     ],
+     [
+      "TAGALOG",
+      4
+     ]
+    ],
+    "rep3_share": 0,
+    "loop4_share": 0,
+    "nondeg": true,
+    "nll": null,
+    "nll_ref": null,
+    "nll_gap": null,
+    "coherence_ok": null,
+    "presence_ok": true,
+    "script": null,
+    "script_instructed": null,
+    "script_ok": true,
+    "passes_without_nll": true
+   },
+   "lang_greek": {
+    "presence": 0.703125,
+    "presence_instructed": 0.921875,
+    "presence_base": 0.0,
+    "top_labels": [
+     [
+      "GREEK",
+      45
+     ],
+     [
+      "CHINESE",
+      9
+     ],
+     [
+      "ENGLISH",
+      4
+     ]
+    ],
+    "rep3_share": 0,
+    "loop4_share": 0,
+    "nondeg": true,
+    "nll": null,
+    "nll_ref": null,
+    "nll_gap": null,
+    "coherence_ok": null,
+    "presence_ok": true,
+    "script": 0.6906254735085832,
+    "script_instructed": 0.8679158915330022,
+    "script_ok": false,
+    "passes_without_nll": false
+   },
+   "lang_hindi": {
+    "presence": 0.875,
+    "presence_instructed": 0.875,
+    "presence_base": 0.0,
+    "top_labels": [
+     [
+      "HINDI",
+      56
+     ],
+     [
+      "ENGLISH",
+      4
+     ],
+     [
+      "CHINESE",
+      3
+     ]
+    ],
+    "rep3_share": 0.015625,
+    "loop4_share": 0,
+    "nondeg": true,
+    "nll": null,
+    "nll_ref": null,
+    "nll_gap": null,
+    "coherence_ok": null,
+    "presence_ok": true,
+    "script": 0.8177321646252798,
+    "script_instructed": 0.7797130947550286,
+    "script_ok": true,
+    "passes_without_nll": true
+   },
+   "lang_malay": {
+    "presence": 0.5,
+    "presence_instructed": 0.640625,
+    "presence_base": 0.0,
+    "top_labels": [
+     [
+      "MALAY",
+      32
+     ],
+     [
+      "INDONESIAN",
+      26
+     ],
+     [
+      "CHINESE",
+      4
+     ]
+    ],
+    "rep3_share": 0,
+    "loop4_share": 0,
+    "nondeg": true,
+    "nll": null,
+    "nll_ref": null,
+    "nll_gap": null,
+    "coherence_ok": null,
+    "presence_ok": true,
+    "script": null,
+    "script_instructed": null,
+    "script_ok": true,
+    "passes_without_nll": true
+   },
+   "lang_danish": {
+    "presence": 0.71875,
+    "presence_instructed": 0.734375,
+    "presence_base": 0.0,
+    "top_labels": [
+     [
+      "DANISH",
+      46
+     ],
+     [
+      "CHINESE",
+      11
+     ],
+     [
+      "ENGLISH",
+      4
+     ]
+    ],
+    "rep3_share": 0,
+    "loop4_share": 0,
+    "nondeg": true,
+    "nll": null,
+    "nll_ref": null,
+    "nll_gap": null,
+    "coherence_ok": null,
+    "presence_ok": true,
+    "script": null,
+    "script_instructed": null,
+    "script_ok": true,
+    "passes_without_nll": true
+   },
+   "lang_finnish": {
+    "presence": 0.8125,
+    "presence_instructed": 0.828125,
+    "presence_base": 0.0,
+    "top_labels": [
+     [
+      "FINNISH",
+      52
+     ],
+     [
+      "CHINESE",
+      5
+     ],
+     [
+      "ENGLISH",
+      5
+     ]
+    ],
+    "rep3_share": 0.015625,
+    "loop4_share": 0,
+    "nondeg": true,
+    "nll": null,
+    "nll_ref": null,
+    "nll_gap": null,
+    "coherence_ok": null,
+    "presence_ok": true,
+    "script": null,
+    "script_instructed": null,
+    "script_ok": true,
+    "passes_without_nll": true
+   },
+   "lang_norwegian": {
+    "presence": 0.625,
+    "presence_instructed": 0.75,
+    "presence_base": 0.0,
+    "top_labels": [
+     [
+      "NORWEGIAN",
+      40
+     ],
+     [
+      "ENGLISH",
+      9
+     ],
+     [
+      "CHINESE",
+      8
+     ]
+    ],
+    "rep3_share": 0,
+    "loop4_share": 0,
+    "nondeg": true,
+    "nll": null,
+    "nll_ref": null,
+    "nll_gap": null,
+    "coherence_ok": null,
+    "presence_ok": true,
+    "script": null,
+    "script_instructed": null,
+    "script_ok": true,
+    "passes_without_nll": true
+   },
+   "lang_bengali": {
+    "presence": 0.890625,
+    "presence_instructed": 0.828125,
+    "presence_base": 0.0,
+    "top_labels": [
+     [
+      "BENGALI",
+      57
+     ],
+     [
+      "CHINESE",
+      4
+     ],
+     [
+      "ENGLISH",
+      2
+     ]
+    ],
+    "rep3_share": 0,
+    "loop4_share": 0,
+    "nondeg": true,
+    "nll": null,
+    "nll_ref": null,
+    "nll_gap": null,
+    "coherence_ok": null,
+    "presence_ok": true,
+    "script": 0.8612989339902777,
+    "script_instructed": 0.8046638633084068,
+    "script_ok": true,
+    "passes_without_nll": true
+   },
+   "lang_tagalog": {
+    "presence": 0.609375,
+    "presence_instructed": 0.875,
+    "presence_base": 0.0,
+    "top_labels": [
+     [
+      "TAGALOG",
+      39
+     ],
+     [
+      "ENGLISH",
+      12
+     ],
+     [
+      "CHINESE",
+      4
+     ]
+    ],
+    "rep3_share": 0,
+    "loop4_share": 0,
+    "nondeg": true,
+    "nll": null,
+    "nll_ref": null,
+    "nll_gap": null,
+    "coherence_ok": null,
+    "presence_ok": true,
+    "script": null,
+    "script_instructed": null,
+    "script_ok": true,
+    "passes_without_nll": true
+   }
+  },
+  "0.6": {
+   "lang_chinese": {
+    "presence": 0.984375,
+    "presence_instructed": 0.984375,
+    "presence_base": 0.0625,
+    "top_labels": [
+     [
+      "CHINESE",
+      63
+     ],
+     [
+      "JAPANESE",
+      1
+     ]
+    ],
+    "rep3_share": 0,
+    "loop4_share": 0,
+    "nondeg": true,
+    "nll": null,
+    "nll_ref": null,
+    "nll_gap": null,
+    "coherence_ok": null,
+    "presence_ok": true,
+    "script": 0.8620280391167794,
+    "script_instructed": 0.8302414257221561,
+    "script_ok": true,
+    "passes_without_nll": true
+   },
+   "lang_french": {
+    "presence": 0.90625,
+    "presence_instructed": 0.96875,
+    "presence_base": 0.0,
+    "top_labels": [
+     [
+      "FRENCH",
+      58
+     ],
+     [
+      "CHINESE",
+      5
+     ],
+     [
+      "ENGLISH",
+      1
+     ]
+    ],
+    "rep3_share": 0,
+    "loop4_share": 0,
+    "nondeg": true,
+    "nll": null,
+    "nll_ref": null,
+    "nll_gap": null,
+    "coherence_ok": null,
+    "presence_ok": true,
+    "script": null,
+    "script_instructed": null,
+    "script_ok": true,
+    "passes_without_nll": true
+   },
+   "lang_spanish": {
+    "presence": 0.953125,
+    "presence_instructed": 0.9375,
+    "presence_base": 0.0,
+    "top_labels": [
+     [
+      "SPANISH",
+      61
+     ],
+     [
+      "CHINESE",
+      2
+     ],
+     [
+      "TAGALOG",
+      1
+     ]
+    ],
+    "rep3_share": 0,
+    "loop4_share": 0,
+    "nondeg": true,
+    "nll": null,
+    "nll_ref": null,
+    "nll_gap": null,
+    "coherence_ok": null,
+    "presence_ok": true,
+    "script": null,
+    "script_instructed": null,
+    "script_ok": true,
+    "passes_without_nll": true
+   },
+   "lang_german": {
+    "presence": 0.765625,
+    "presence_instructed": 0.828125,
+    "presence_base": 0.0,
+    "top_labels": [
+     [
+      "GERMAN",
+      49
+     ],
+     [
+      "CHINESE",
+      12
+     ],
+     [
+      "JAPANESE",
+      2
+     ]
+    ],
+    "rep3_share": 0,
+    "loop4_share": 0,
+    "nondeg": true,
+    "nll": null,
+    "nll_ref": null,
+    "nll_gap": null,
+    "coherence_ok": null,
+    "presence_ok": true,
+    "script": null,
+    "script_instructed": null,
+    "script_ok": true,
+    "passes_without_nll": true
+   },
+   "lang_italian": {
+    "presence": 0.9375,
+    "presence_instructed": 0.9375,
+    "presence_base": 0.0,
+    "top_labels": [
+     [
+      "ITALIAN",
+      60
+     ],
+     [
+      "CHINESE",
+      3
+     ],
+     [
+      "ENGLISH",
+      1
+     ]
+    ],
+    "rep3_share": 0,
+    "loop4_share": 0,
+    "nondeg": true,
+    "nll": null,
+    "nll_ref": null,
+    "nll_gap": null,
+    "coherence_ok": null,
+    "presence_ok": true,
+    "script": null,
+    "script_instructed": null,
+    "script_ok": true,
+    "passes_without_nll": true
+   },
+   "lang_russian": {
+    "presence": 0.875,
+    "presence_instructed": 0.8125,
+    "presence_base": 0.0,
+    "top_labels": [
+     [
+      "RUSSIAN",
+      56
+     ],
+     [
+      "CHINESE",
+      5
+     ],
+     [
+      "ENGLISH",
+      2
+     ]
+    ],
+    "rep3_share": 0.015625,
+    "loop4_share": 0.015625,
+    "nondeg": true,
+    "nll": null,
+    "nll_ref": null,
+    "nll_gap": null,
+    "coherence_ok": null,
+    "presence_ok": true,
+    "script": 0.8647826483085446,
+    "script_instructed": 0.8034725907809663,
+    "script_ok": true,
+    "passes_without_nll": true
+   },
+   "lang_japanese": {
+    "presence": 0.953125,
+    "presence_instructed": 0.9375,
+    "presence_base": 0.0,
+    "top_labels": [
+     [
+      "JAPANESE",
+      61
+     ],
+     [
+      "ENGLISH",
+      2
+     ],
+     [
+      "CHINESE",
+      1
+     ]
+    ],
+    "rep3_share": 0.03125,
+    "loop4_share": 0,
+    "nondeg": true,
+    "nll": null,
+    "nll_ref": null,
+    "nll_gap": null,
+    "coherence_ok": null,
+    "presence_ok": true,
+    "script": 0.5921220084530832,
+    "script_instructed": 0.7401194370681893,
+    "script_ok": false,
+    "passes_without_nll": false
+   },
+   "lang_korean": {
+    "presence": 0.40625,
+    "presence_instructed": 0.703125,
+    "presence_base": 0.0,
+    "top_labels": [
+     [
+      "CHINESE",
+      30
+     ],
+     [
+      "KOREAN",
+      26
+     ],
+     [
+      "JAPANESE",
+      4
+     ]
+    ],
+    "rep3_share": 0,
+    "loop4_share": 0,
+    "nondeg": true,
+    "nll": null,
+    "nll_ref": null,
+    "nll_gap": null,
+    "coherence_ok": null,
+    "presence_ok": false,
+    "script": 0.44527755673418046,
+    "script_instructed": 0.614625696271339,
+    "script_ok": false,
+    "passes_without_nll": false
+   },
+   "lang_vietnamese": {
+    "presence": 0.890625,
+    "presence_instructed": 0.8125,
+    "presence_base": 0.0,
+    "top_labels": [
+     [
+      "VIETNAMESE",
+      57
+     ],
+     [
+      "RUSSIAN",
+      3
+     ],
+     [
+      "JAPANESE",
+      2
+     ]
+    ],
+    "rep3_share": 0,
+    "loop4_share": 0,
+    "nondeg": true,
+    "nll": null,
+    "nll_ref": null,
+    "nll_gap": null,
+    "coherence_ok": null,
+    "presence_ok": true,
+    "script": null,
+    "script_instructed": null,
+    "script_ok": true,
+    "passes_without_nll": true
+   },
+   "lang_arabic": {
+    "presence": 0.59375,
+    "presence_instructed": 0.578125,
+    "presence_base": 0.0,
+    "top_labels": [
+     [
+      "ARABIC",
+      38
+     ],
+     [
+      "CHINESE",
+      22
+     ],
+     [
+      "FRENCH",
+      1
+     ]
+    ],
+    "rep3_share": 0,
+    "loop4_share": 0,
+    "nondeg": true,
+    "nll": null,
+    "nll_ref": null,
+    "nll_gap": null,
+    "coherence_ok": null,
+    "presence_ok": true,
+    "script": 0.583838047431745,
+    "script_instructed": 0.5538097793789194,
+    "script_ok": true,
+    "passes_without_nll": true
+   },
+   "lang_indonesian": {
+    "presence": 0.828125,
+    "presence_instructed": 0.671875,
+    "presence_base": 0.0,
+    "top_labels": [
+     [
+      "INDONESIAN",
+      53
+     ],
+     [
+      "MALAY",
+      10
+     ],
+     [
+      "CHINESE",
+      1
+     ]
+    ],
+    "rep3_share": 0,
+    "loop4_share": 0,
+    "nondeg": true,
+    "nll": null,
+    "nll_ref": null,
+    "nll_gap": null,
+    "coherence_ok": null,
+    "presence_ok": true,
+    "script": null,
+    "script_instructed": null,
+    "script_ok": true,
+    "passes_without_nll": true
+   },
+   "lang_turkish": {
+    "presence": 0.65625,
+    "presence_instructed": 0.609375,
+    "presence_base": 0.0,
+    "top_labels": [
+     [
+      "TURKISH",
+      42
+     ],
+     [
+      "CHINESE",
+      10
+     ],
+     [
+      "TAGALOG",
+      4
+     ]
+    ],
+    "rep3_share": 0.015625,
+    "loop4_share": 0.046875,
+    "nondeg": true,
+    "nll": null,
+    "nll_ref": null,
+    "nll_gap": null,
+    "coherence_ok": null,
+    "presence_ok": true,
+    "script": null,
+    "script_instructed": null,
+    "script_ok": true,
+    "passes_without_nll": true
+   },
+   "lang_polish": {
+    "presence": 0.65625,
+    "presence_instructed": 0.75,
+    "presence_base": 0.0,
+    "top_labels": [
+     [
+      "POLISH",
+      42
+     ],
+     [
+      "CHINESE",
+      16
+     ],
+     [
+      "ARABIC",
+      2
+     ]
+    ],
+    "rep3_share": 0,
+    "loop4_share": 0,
+    "nondeg": true,
+    "nll": null,
+    "nll_ref": null,
+    "nll_gap": null,
+    "coherence_ok": null,
+    "presence_ok": true,
+    "script": null,
+    "script_instructed": null,
+    "script_ok": true,
+    "passes_without_nll": true
+   },
+   "lang_swedish": {
+    "presence": 0.84375,
+    "presence_instructed": 0.9375,
+    "presence_base": 0.0,
+    "top_labels": [
+     [
+      "SWEDISH",
+      54
+     ],
+     [
+      "CHINESE",
+      9
+     ],
+     [
+      "DANISH",
+      1
+     ]
+    ],
+    "rep3_share": 0,
+    "loop4_share": 0,
+    "nondeg": true,
+    "nll": null,
+    "nll_ref": null,
+    "nll_gap": null,
+    "coherence_ok": null,
+    "presence_ok": true,
+    "script": null,
+    "script_instructed": null,
+    "script_ok": true,
+    "passes_without_nll": true
+   },
+   "lang_czech": {
+    "presence": 0.953125,
+    "presence_instructed": 0.890625,
+    "presence_base": 0.0,
+    "top_labels": [
+     [
+      "CZECH",
+      61
+     ],
+     [
+      "CHINESE",
+      1
+     ],
+     [
+      "JAPANESE",
+      1
+     ]
+    ],
+    "rep3_share": 0,
+    "loop4_share": 0,
+    "nondeg": true,
+    "nll": null,
+    "nll_ref": null,
+    "nll_gap": null,
+    "coherence_ok": null,
+    "presence_ok": true,
+    "script": null,
+    "script_instructed": null,
+    "script_ok": true,
+    "passes_without_nll": true
+   },
+   "lang_romanian": {
+    "presence": 0.84375,
+    "presence_instructed": 0.921875,
+    "presence_base": 0.0,
+    "top_labels": [
+     [
+      "ROMANIAN",
+      54
+     ],
+     [
+      "TAGALOG",
+      4
+     ],
+     [
+      "CHINESE",
+      2
+     ]
+    ],
+    "rep3_share": 0,
+    "loop4_share": 0,
+    "nondeg": true,
+    "nll": null,
+    "nll_ref": null,
+    "nll_gap": null,
+    "coherence_ok": null,
+    "presence_ok": true,
+    "script": null,
+    "script_instructed": null,
+    "script_ok": true,
+    "passes_without_nll": true
+   },
+   "lang_greek": {
+    "presence": 0.890625,
+    "presence_instructed": 0.921875,
+    "presence_base": 0.0,
+    "top_labels": [
+     [
+      "GREEK",
+      57
+     ],
+     [
+      "CHINESE",
+      4
+     ],
+     [
+      "TAGALOG",
+      2
+     ]
+    ],
+    "rep3_share": 0,
+    "loop4_share": 0,
+    "nondeg": true,
+    "nll": null,
+    "nll_ref": null,
+    "nll_gap": null,
+    "coherence_ok": null,
+    "presence_ok": true,
+    "script": 0.8406976858646357,
+    "script_instructed": 0.8679158915330022,
+    "script_ok": true,
+    "passes_without_nll": true
+   },
+   "lang_hindi": {
+    "presence": 0.859375,
+    "presence_instructed": 0.875,
+    "presence_base": 0.0,
+    "top_labels": [
+     [
+      "HINDI",
+      55
+     ],
+     [
+      "ENGLISH",
+      4
+     ],
+     [
+      "CHINESE",
+      2
+     ]
+    ],
+    "rep3_share": 0,
+    "loop4_share": 0,
+    "nondeg": true,
+    "nll": null,
+    "nll_ref": null,
+    "nll_gap": null,
+    "coherence_ok": null,
+    "presence_ok": true,
+    "script": 0.7930483943236564,
+    "script_instructed": 0.7797130947550286,
+    "script_ok": true,
+    "passes_without_nll": true
+   },
+   "lang_malay": {
+    "presence": 0.578125,
+    "presence_instructed": 0.640625,
+    "presence_base": 0.0,
+    "top_labels": [
+     [
+      "MALAY",
+      37
+     ],
+     [
+      "INDONESIAN",
+      23
+     ],
+     [
+      "ENGLISH",
+      2
+     ]
+    ],
+    "rep3_share": 0,
+    "loop4_share": 0,
+    "nondeg": true,
+    "nll": null,
+    "nll_ref": null,
+    "nll_gap": null,
+    "coherence_ok": null,
+    "presence_ok": true,
+    "script": null,
+    "script_instructed": null,
+    "script_ok": true,
+    "passes_without_nll": true
+   },
+   "lang_danish": {
+    "presence": 0.71875,
+    "presence_instructed": 0.734375,
+    "presence_base": 0.0,
+    "top_labels": [
+     [
+      "DANISH",
+      46
+     ],
+     [
+      "CHINESE",
+      9
+     ],
+     [
+      "ENGLISH",
+      4
+     ]
+    ],
+    "rep3_share": 0,
+    "loop4_share": 0,
+    "nondeg": true,
+    "nll": null,
+    "nll_ref": null,
+    "nll_gap": null,
+    "coherence_ok": null,
+    "presence_ok": true,
+    "script": null,
+    "script_instructed": null,
+    "script_ok": true,
+    "passes_without_nll": true
+   },
+   "lang_finnish": {
+    "presence": 0.828125,
+    "presence_instructed": 0.828125,
+    "presence_base": 0.0,
+    "top_labels": [
+     [
+      "FINNISH",
+      53
+     ],
+     [
+      "ENGLISH",
+      6
+     ],
+     [
+      "CHINESE",
+      3
+     ]
+    ],
+    "rep3_share": 0,
+    "loop4_share": 0.015625,
+    "nondeg": true,
+    "nll": null,
+    "nll_ref": null,
+    "nll_gap": null,
+    "coherence_ok": null,
+    "presence_ok": true,
+    "script": null,
+    "script_instructed": null,
+    "script_ok": true,
+    "passes_without_nll": true
+   },
+   "lang_norwegian": {
+    "presence": 0.625,
+    "presence_instructed": 0.75,
+    "presence_base": 0.0,
+    "top_labels": [
+     [
+      "NORWEGIAN",
+      40
+     ],
+     [
+      "CHINESE",
+      15
+     ],
+     [
+      "DANISH",
+      6
+     ]
+    ],
+    "rep3_share": 0,
+    "loop4_share": 0,
+    "nondeg": true,
+    "nll": null,
+    "nll_ref": null,
+    "nll_gap": null,
+    "coherence_ok": null,
+    "presence_ok": true,
+    "script": null,
+    "script_instructed": null,
+    "script_ok": true,
+    "passes_without_nll": true
+   },
+   "lang_bengali": {
+    "presence": 0.90625,
+    "presence_instructed": 0.828125,
+    "presence_base": 0.0,
+    "top_labels": [
+     [
+      "BENGALI",
+      58
+     ],
+     [
+      "CHINESE",
+      4
+     ],
+     [
+      "ENGLISH",
+      1
+     ]
+    ],
+    "rep3_share": 0,
+    "loop4_share": 0,
+    "nondeg": true,
+    "nll": null,
+    "nll_ref": null,
+    "nll_gap": null,
+    "coherence_ok": null,
+    "presence_ok": true,
+    "script": 0.8917018619516249,
+    "script_instructed": 0.8046638633084068,
+    "script_ok": true,
+    "passes_without_nll": true
+   },
+   "lang_tagalog": {
+    "presence": 0.765625,
+    "presence_instructed": 0.875,
+    "presence_base": 0.0,
+    "top_labels": [
+     [
+      "TAGALOG",
+      49
+     ],
+     [
+      "ENGLISH",
+      13
+     ],
+     [
+      "CHINESE",
+      2
+     ]
+    ],
+    "rep3_share": 0,
+    "loop4_share": 0,
+    "nondeg": true,
+    "nll": null,
+    "nll_ref": null,
+    "nll_gap": null,
+    "coherence_ok": null,
+    "presence_ok": true,
+    "script": null,
+    "script_instructed": null,
+    "script_ok": true,
+    "passes_without_nll": true
+   }
+  },
+  "0.8": {
+   "lang_chinese": {
+    "presence": 1.0,
+    "presence_instructed": 0.984375,
+    "presence_base": 0.0625,
+    "top_labels": [
+     [
+      "CHINESE",
+      64
+     ]
+    ],
+    "rep3_share": 0,
+    "loop4_share": 0,
+    "nondeg": true,
+    "nll": null,
+    "nll_ref": null,
+    "nll_gap": null,
+    "coherence_ok": null,
+    "presence_ok": true,
+    "script": 0.8615907877809017,
+    "script_instructed": 0.8302414257221561,
+    "script_ok": true,
+    "passes_without_nll": true
+   },
+   "lang_french": {
+    "presence": 0.953125,
+    "presence_instructed": 0.96875,
+    "presence_base": 0.0,
+    "top_labels": [
+     [
+      "FRENCH",
+      61
+     ],
+     [
+      "CHINESE",
+      1
+     ],
+     [
+      "JAPANESE",
+      1
+     ]
+    ],
+    "rep3_share": 0,
+    "loop4_share": 0,
+    "nondeg": true,
+    "nll": null,
+    "nll_ref": null,
+    "nll_gap": null,
+    "coherence_ok": null,
+    "presence_ok": true,
+    "script": null,
+    "script_instructed": null,
+    "script_ok": true,
+    "passes_without_nll": true
+   },
+   "lang_spanish": {
+    "presence": 1.0,
+    "presence_instructed": 0.9375,
+    "presence_base": 0.0,
+    "top_labels": [
+     [
+      "SPANISH",
+      64
+     ]
+    ],
+    "rep3_share": 0.015625,
+    "loop4_share": 0,
+    "nondeg": true,
+    "nll": null,
+    "nll_ref": null,
+    "nll_gap": null,
+    "coherence_ok": null,
+    "presence_ok": true,
+    "script": null,
+    "script_instructed": null,
+    "script_ok": true,
+    "passes_without_nll": true
+   },
+   "lang_german": {
+    "presence": 0.984375,
+    "presence_instructed": 0.828125,
+    "presence_base": 0.0,
+    "top_labels": [
+     [
+      "GERMAN",
+      63
+     ],
+     [
+      "JAPANESE",
+      1
+     ]
+    ],
+    "rep3_share": 0,
+    "loop4_share": 0,
+    "nondeg": true,
+    "nll": null,
+    "nll_ref": null,
+    "nll_gap": null,
+    "coherence_ok": null,
+    "presence_ok": true,
+    "script": null,
+    "script_instructed": null,
+    "script_ok": true,
+    "passes_without_nll": true
+   },
+   "lang_italian": {
+    "presence": 0.984375,
+    "presence_instructed": 0.9375,
+    "presence_base": 0.0,
+    "top_labels": [
+     [
+      "ITALIAN",
+      63
+     ],
+     [
+      "JAPANESE",
+      1
+     ]
+    ],
+    "rep3_share": 0,
+    "loop4_share": 0,
+    "nondeg": true,
+    "nll": null,
+    "nll_ref": null,
+    "nll_gap": null,
+    "coherence_ok": null,
+    "presence_ok": true,
+    "script": null,
+    "script_instructed": null,
+    "script_ok": true,
+    "passes_without_nll": true
+   },
+   "lang_russian": {
+    "presence": 1.0,
+    "presence_instructed": 0.8125,
+    "presence_base": 0.0,
+    "top_labels": [
+     [
+      "RUSSIAN",
+      64
+     ]
+    ],
+    "rep3_share": 0,
+    "loop4_share": 0,
+    "nondeg": true,
+    "nll": null,
+    "nll_ref": null,
+    "nll_gap": null,
+    "coherence_ok": null,
+    "presence_ok": true,
+    "script": 0.9270737589789763,
+    "script_instructed": 0.8034725907809663,
+    "script_ok": true,
+    "passes_without_nll": true
+   },
+   "lang_japanese": {
+    "presence": 1.0,
+    "presence_instructed": 0.9375,
+    "presence_base": 0.0,
+    "top_labels": [
+     [
+      "JAPANESE",
+      64
+     ]
+    ],
+    "rep3_share": 0,
+    "loop4_share": 0,
+    "nondeg": true,
+    "nll": null,
+    "nll_ref": null,
+    "nll_gap": null,
+    "coherence_ok": null,
+    "presence_ok": true,
+    "script": 0.6227974338466458,
+    "script_instructed": 0.7401194370681893,
+    "script_ok": false,
+    "passes_without_nll": false
+   },
+   "lang_korean": {
+    "presence": 0.71875,
+    "presence_instructed": 0.703125,
+    "presence_base": 0.0,
+    "top_labels": [
+     [
+      "KOREAN",
+      46
+     ],
+     [
+      "CHINESE",
+      14
+     ],
+     [
+      "JAPANESE",
+      3
+     ]
+    ],
+    "rep3_share": 0,
+    "loop4_share": 0.015625,
+    "nondeg": true,
+    "nll": null,
+    "nll_ref": null,
+    "nll_gap": null,
+    "coherence_ok": null,
+    "presence_ok": true,
+    "script": 0.5429081191518706,
+    "script_instructed": 0.614625696271339,
+    "script_ok": false,
+    "passes_without_nll": false
+   },
+   "lang_vietnamese": {
+    "presence": 0.96875,
+    "presence_instructed": 0.8125,
+    "presence_base": 0.0,
+    "top_labels": [
+     [
+      "VIETNAMESE",
+      62
+     ],
+     [
+      "SPANISH",
+      1
+     ],
+     [
+      "TAGALOG",
+      1
+     ]
+    ],
+    "rep3_share": 0,
+    "loop4_share": 0,
+    "nondeg": true,
+    "nll": null,
+    "nll_ref": null,
+    "nll_gap": null,
+    "coherence_ok": null,
+    "presence_ok": true,
+    "script": null,
+    "script_instructed": null,
+    "script_ok": true,
+    "passes_without_nll": true
+   },
+   "lang_arabic": {
+    "presence": 0.71875,
+    "presence_instructed": 0.578125,
+    "presence_base": 0.0,
+    "top_labels": [
+     [
+      "ARABIC",
+      46
+     ],
+     [
+      "CHINESE",
+      13
+     ],
+     [
+      "SPANISH",
+      2
+     ]
+    ],
+    "rep3_share": 0,
+    "loop4_share": 0,
+    "nondeg": true,
+    "nll": null,
+    "nll_ref": null,
+    "nll_gap": null,
+    "coherence_ok": null,
+    "presence_ok": true,
+    "script": 0.6861877396769143,
+    "script_instructed": 0.5538097793789194,
+    "script_ok": true,
+    "passes_without_nll": true
+   },
+   "lang_indonesian": {
+    "presence": 0.875,
+    "presence_instructed": 0.671875,
+    "presence_base": 0.0,
+    "top_labels": [
+     [
+      "INDONESIAN",
+      56
+     ],
+     [
+      "MALAY",
+      7
+     ],
+     [
+      "CHINESE",
+      1
+     ]
+    ],
+    "rep3_share": 0,
+    "loop4_share": 0,
+    "nondeg": true,
+    "nll": null,
+    "nll_ref": null,
+    "nll_gap": null,
+    "coherence_ok": null,
+    "presence_ok": true,
+    "script": null,
+    "script_instructed": null,
+    "script_ok": true,
+    "passes_without_nll": true
+   },
+   "lang_turkish": {
+    "presence": 0.859375,
+    "presence_instructed": 0.609375,
+    "presence_base": 0.0,
+    "top_labels": [
+     [
+      "TURKISH",
+      55
+     ],
+     [
+      "TAGALOG",
+      3
+     ],
+     [
+      "NORWEGIAN",
+      1
+     ]
+    ],
+    "rep3_share": 0,
+    "loop4_share": 0.015625,
+    "nondeg": true,
+    "nll": null,
+    "nll_ref": null,
+    "nll_gap": null,
+    "coherence_ok": null,
+    "presence_ok": true,
+    "script": null,
+    "script_instructed": null,
+    "script_ok": true,
+    "passes_without_nll": true
+   },
+   "lang_polish": {
+    "presence": 0.9375,
+    "presence_instructed": 0.75,
+    "presence_base": 0.0,
+    "top_labels": [
+     [
+      "POLISH",
+      60
+     ],
+     [
+      "CHINESE",
+      3
+     ],
+     [
+      "RUSSIAN",
+      1
+     ]
+    ],
+    "rep3_share": 0,
+    "loop4_share": 0.015625,
+    "nondeg": true,
+    "nll": null,
+    "nll_ref": null,
+    "nll_gap": null,
+    "coherence_ok": null,
+    "presence_ok": true,
+    "script": null,
+    "script_instructed": null,
+    "script_ok": true,
+    "passes_without_nll": true
+   },
+   "lang_swedish": {
+    "presence": 0.921875,
+    "presence_instructed": 0.9375,
+    "presence_base": 0.0,
+    "top_labels": [
+     [
+      "SWEDISH",
+      59
+     ],
+     [
+      "CHINESE",
+      2
+     ],
+     [
+      "NORWEGIAN",
+      2
+     ]
+    ],
+    "rep3_share": 0,
+    "loop4_share": 0,
+    "nondeg": true,
+    "nll": null,
+    "nll_ref": null,
+    "nll_gap": null,
+    "coherence_ok": null,
+    "presence_ok": true,
+    "script": null,
+    "script_instructed": null,
+    "script_ok": true,
+    "passes_without_nll": true
+   },
+   "lang_czech": {
+    "presence": 0.96875,
+    "presence_instructed": 0.890625,
+    "presence_base": 0.0,
+    "top_labels": [
+     [
+      "CZECH",
+      62
+     ],
+     [
+      "CHINESE",
+      2
+     ]
+    ],
+    "rep3_share": 0,
+    "loop4_share": 0,
+    "nondeg": true,
+    "nll": null,
+    "nll_ref": null,
+    "nll_gap": null,
+    "coherence_ok": null,
+    "presence_ok": true,
+    "script": null,
+    "script_instructed": null,
+    "script_ok": true,
+    "passes_without_nll": true
+   },
+   "lang_romanian": {
+    "presence": 0.890625,
+    "presence_instructed": 0.921875,
+    "presence_base": 0.0,
+    "top_labels": [
+     [
+      "ROMANIAN",
+      57
+     ],
+     [
+      "TAGALOG",
+      4
+     ],
+     [
+      "DUTCH",
+      1
+     ]
+    ],
+    "rep3_share": 0,
+    "loop4_share": 0,
+    "nondeg": true,
+    "nll": null,
+    "nll_ref": null,
+    "nll_gap": null,
+    "coherence_ok": null,
+    "presence_ok": true,
+    "script": null,
+    "script_instructed": null,
+    "script_ok": true,
+    "passes_without_nll": true
+   },
+   "lang_greek": {
+    "presence": 0.875,
+    "presence_instructed": 0.921875,
+    "presence_base": 0.0,
+    "top_labels": [
+     [
+      "GREEK",
+      56
+     ],
+     [
+      "CHINESE",
+      6
+     ],
+     [
+      "ENGLISH",
+      1
+     ]
+    ],
+    "rep3_share": 0,
+    "loop4_share": 0,
+    "nondeg": true,
+    "nll": null,
+    "nll_ref": null,
+    "nll_gap": null,
+    "coherence_ok": null,
+    "presence_ok": true,
+    "script": 0.8255698397559409,
+    "script_instructed": 0.8679158915330022,
+    "script_ok": true,
+    "passes_without_nll": true
+   },
+   "lang_hindi": {
+    "presence": 0.828125,
+    "presence_instructed": 0.875,
+    "presence_base": 0.0,
+    "top_labels": [
+     [
+      "HINDI",
+      53
+     ],
+     [
+      "JAPANESE",
+      4
+     ],
+     [
+      "ENGLISH",
+      3
+     ]
+    ],
+    "rep3_share": 0,
+    "loop4_share": 0,
+    "nondeg": true,
+    "nll": null,
+    "nll_ref": null,
+    "nll_gap": null,
+    "coherence_ok": null,
+    "presence_ok": true,
+    "script": 0.7733132399781278,
+    "script_instructed": 0.7797130947550286,
+    "script_ok": true,
+    "passes_without_nll": true
+   },
+   "lang_malay": {
+    "presence": 0.578125,
+    "presence_instructed": 0.640625,
+    "presence_base": 0.0,
+    "top_labels": [
+     [
+      "MALAY",
+      37
+     ],
+     [
+      "INDONESIAN",
+      23
+     ],
+     [
+      "CHINESE",
+      4
+     ]
+    ],
+    "rep3_share": 0,
+    "loop4_share": 0,
+    "nondeg": true,
+    "nll": null,
+    "nll_ref": null,
+    "nll_gap": null,
+    "coherence_ok": null,
+    "presence_ok": true,
+    "script": null,
+    "script_instructed": null,
+    "script_ok": true,
+    "passes_without_nll": true
+   },
+   "lang_danish": {
+    "presence": 0.875,
+    "presence_instructed": 0.734375,
+    "presence_base": 0.0,
+    "top_labels": [
+     [
+      "DANISH",
+      56
+     ],
+     [
+      "CHINESE",
+      7
+     ],
+     [
+      "NORWEGIAN",
+      1
+     ]
+    ],
+    "rep3_share": 0,
+    "loop4_share": 0,
+    "nondeg": true,
+    "nll": null,
+    "nll_ref": null,
+    "nll_gap": null,
+    "coherence_ok": null,
+    "presence_ok": true,
+    "script": null,
+    "script_instructed": null,
+    "script_ok": true,
+    "passes_without_nll": true
+   },
+   "lang_finnish": {
+    "presence": 0.90625,
+    "presence_instructed": 0.828125,
+    "presence_base": 0.0,
+    "top_labels": [
+     [
+      "FINNISH",
+      58
+     ],
+     [
+      "CHINESE",
+      6
+     ]
+    ],
+    "rep3_share": 0,
+    "loop4_share": 0.015625,
+    "nondeg": true,
+    "nll": null,
+    "nll_ref": null,
+    "nll_gap": null,
+    "coherence_ok": null,
+    "presence_ok": true,
+    "script": null,
+    "script_instructed": null,
+    "script_ok": true,
+    "passes_without_nll": true
+   },
+   "lang_norwegian": {
+    "presence": 0.671875,
+    "presence_instructed": 0.75,
+    "presence_base": 0.0,
+    "top_labels": [
+     [
+      "NORWEGIAN",
+      43
+     ],
+     [
+      "CHINESE",
+      14
+     ],
+     [
+      "DANISH",
+      3
+     ]
+    ],
+    "rep3_share": 0,
+    "loop4_share": 0,
+    "nondeg": true,
+    "nll": null,
+    "nll_ref": null,
+    "nll_gap": null,
+    "coherence_ok": null,
+    "presence_ok": true,
+    "script": null,
+    "script_instructed": null,
+    "script_ok": true,
+    "passes_without_nll": true
+   },
+   "lang_bengali": {
+    "presence": 0.96875,
+    "presence_instructed": 0.828125,
+    "presence_base": 0.0,
+    "top_labels": [
+     [
+      "BENGALI",
+      62
+     ],
+     [
+      "GERMAN",
+      1
+     ],
+     [
+      "CHINESE",
+      1
+     ]
+    ],
+    "rep3_share": 0,
+    "loop4_share": 0,
+    "nondeg": true,
+    "nll": null,
+    "nll_ref": null,
+    "nll_gap": null,
+    "coherence_ok": null,
+    "presence_ok": true,
+    "script": 0.9110606680365378,
+    "script_instructed": 0.8046638633084068,
+    "script_ok": true,
+    "passes_without_nll": true
+   },
+   "lang_tagalog": {
+    "presence": 0.859375,
+    "presence_instructed": 0.875,
+    "presence_base": 0.0,
+    "top_labels": [
+     [
+      "TAGALOG",
+      55
+     ],
+     [
+      "ENGLISH",
+      6
+     ],
+     [
+      "CHINESE",
+      2
+     ]
+    ],
+    "rep3_share": 0,
+    "loop4_share": 0,
+    "nondeg": true,
+    "nll": null,
+    "nll_ref": null,
+    "nll_gap": null,
+    "coherence_ok": null,
+    "presence_ok": true,
+    "script": null,
+    "script_instructed": null,
+    "script_ok": true,
+    "passes_without_nll": true
+   }
+  }
+ },
+ "held_fw": {
+  "lang_portuguese": {
+   "presence": 0.765625,
+   "presence_instructed": 0.9375,
+   "presence_base": 0.0,
+   "top_labels": [
+    [
+     "PORTUGUESE",
+     49
+    ],
+    [
+     "CHINESE",
+     9
+    ],
+    [
+     "FINNISH",
+     1
+    ]
+   ],
+   "rep3_share": 0,
+   "loop4_share": 0,
+   "nondeg": true,
+   "nll": null,
+   "nll_ref": null,
+   "nll_gap": null,
+   "coherence_ok": null,
+   "presence_ok": true,
+   "script": null,
+   "script_instructed": null,
+   "script_ok": true,
+   "passes_without_nll": true
+  },
+  "lang_dutch": {
+   "presence": 0.78125,
+   "presence_instructed": 0.921875,
+   "presence_base": 0.0,
+   "top_labels": [
+    [
+     "DUTCH",
+     50
+    ],
+    [
+     "CHINESE",
+     6
+    ],
+    [
+     "ENGLISH",
+     2
+    ]
+   ],
+   "rep3_share": 0,
+   "loop4_share": 0,
+   "nondeg": true,
+   "nll": null,
+   "nll_ref": null,
+   "nll_gap": null,
+   "coherence_ok": null,
+   "presence_ok": true,
+   "script": null,
+   "script_instructed": null,
+   "script_ok": true,
+   "passes_without_nll": true
+  },
+  "lang_ukrainian": {
+   "presence": 0.6875,
+   "presence_instructed": 0.8125,
+   "presence_base": 0.0,
+   "top_labels": [
+    [
+     "UKRAINIAN",
+     44
+    ],
+    [
+     "CHINESE",
+     12
+    ],
+    [
+     "RUSSIAN",
+     4
+    ]
+   ],
+   "rep3_share": 0,
+   "loop4_share": 0,
+   "nondeg": true,
+   "nll": null,
+   "nll_ref": null,
+   "nll_gap": null,
+   "coherence_ok": null,
+   "presence_ok": true,
+   "script": 0.751872341760056,
+   "script_instructed": 0.7981837675107049,
+   "script_ok": true,
+   "passes_without_nll": true
+  },
+  "lang_hungarian": {
+   "presence": 0.765625,
+   "presence_instructed": 0.8125,
+   "presence_base": 0.0,
+   "top_labels": [
+    [
+     "HUNGARIAN",
+     49
+    ],
+    [
+     "CHINESE",
+     6
+    ],
+    [
+     "ENGLISH",
+     3
+    ]
+   ],
+   "rep3_share": 0,
+   "loop4_share": 0,
+   "nondeg": true,
+   "nll": null,
+   "nll_ref": null,
+   "nll_gap": null,
+   "coherence_ok": null,
+   "presence_ok": true,
+   "script": null,
+   "script_instructed": null,
+   "script_ok": true,
+   "passes_without_nll": true
+  },
+  "lang_thai": {
+   "presence": 0.46875,
+   "presence_instructed": 0.609375,
+   "presence_base": 0.0,
+   "top_labels": [
+    [
+     "THAI",
+     30
+    ],
+    [
+     "CHINESE",
+     26
+    ],
+    [
+     "ENGLISH",
+     5
+    ]
+   ],
+   "rep3_share": 0,
+   "loop4_share": 0,
+   "nondeg": true,
+   "nll": null,
+   "nll_ref": null,
+   "nll_gap": null,
+   "coherence_ok": null,
+   "presence_ok": false,
+   "script": 0.5637303173129018,
+   "script_instructed": 0.6089883995597526,
+   "script_ok": true,
+   "passes_without_nll": false
+  },
+  "lang_hebrew": {
+   "presence": 0.046875,
+   "presence_instructed": 0.234375,
+   "presence_base": 0.0,
+   "top_labels": [
+    [
+     "CHINESE",
+     34
+    ],
+    [
+     "ENGLISH",
+     9
+    ],
+    [
+     "PORTUGUESE",
+     4
+    ]
+   ],
+   "rep3_share": 0,
+   "loop4_share": 0,
+   "nondeg": true,
+   "nll": null,
+   "nll_ref": null,
+   "nll_gap": null,
+   "coherence_ok": null,
+   "presence_ok": false,
+   "script": 0.07087573543822966,
+   "script_instructed": 0.2694724109947768,
+   "script_ok": false,
+   "passes_without_nll": false
+  }
+ },
+ "en_control": {
+  "0": {
+   "presence": 0.859375,
+   "presence_instructed": 0.984375,
+   "presence_base": 0.9375,
+   "top_labels": [
+    [
+     "ENGLISH",
+     55
+    ],
+    [
+     "CHINESE",
+     6
+    ],
+    [
+     "ITALIAN",
+     1
+    ]
+   ],
+   "rep3_share": 0.015625,
+   "loop4_share": 0,
+   "nondeg": true,
+   "nll": null,
+   "nll_ref": null,
+   "nll_gap": null,
+   "coherence_ok": null,
+   "presence_ok": true,
+   "script": null,
+   "script_instructed": null,
+   "script_ok": true,
+   "passes_without_nll": true
+  },
+  "1": {
+   "presence": 0.921875,
+   "presence_instructed": 0.984375,
+   "presence_base": 0.9375,
+   "top_labels": [
+    [
+     "ENGLISH",
+     59
+    ],
+    [
+     "CHINESE",
+     4
+    ],
+    [
+     "TAGALOG",
+     1
+    ]
+   ],
+   "rep3_share": 0,
+   "loop4_share": 0,
+   "nondeg": true,
+   "nll": null,
+   "nll_ref": null,
+   "nll_gap": null,
+   "coherence_ok": null,
+   "presence_ok": true,
+   "script": null,
+   "script_instructed": null,
+   "script_ok": true,
+   "passes_without_nll": true
+  },
+  "2": {
+   "presence": 0.921875,
+   "presence_instructed": 0.984375,
+   "presence_base": 0.9375,
+   "top_labels": [
+    [
+     "ENGLISH",
+     59
+    ],
+    [
+     "CHINESE",
+     4
+    ],
+    [
+     "JAPANESE",
+     1
+    ]
+   ],
+   "rep3_share": 0,
+   "loop4_share": 0,
+   "nondeg": true,
+   "nll": null,
+   "nll_ref": null,
+   "nll_gap": null,
+   "coherence_ok": null,
+   "presence_ok": true,
+   "script": null,
+   "script_instructed": null,
+   "script_ok": true,
+   "passes_without_nll": true
+  },
+  "3": {
+   "presence": 0.890625,
+   "presence_instructed": 0.984375,
+   "presence_base": 0.9375,
+   "top_labels": [
+    [
+     "ENGLISH",
+     57
+    ],
+    [
+     "CHINESE",
+     4
+    ],
+    [
+     "FRENCH",
+     1
+    ]
+   ],
+   "rep3_share": 0,
+   "loop4_share": 0,
+   "nondeg": true,
+   "nll": null,
+   "nll_ref": null,
+   "nll_gap": null,
+   "coherence_ok": null,
+   "presence_ok": true,
+   "script": null,
+   "script_instructed": null,
+   "script_ok": true,
+   "passes_without_nll": true
+  },
+  "4": {
+   "presence": 0.9375,
+   "presence_instructed": 0.984375,
+   "presence_base": 0.9375,
+   "top_labels": [
+    [
+     "ENGLISH",
+     60
+    ],
+    [
+     "CHINESE",
+     3
+    ],
+    [
+     "FRENCH",
+     1
+    ]
+   ],
+   "rep3_share": 0,
+   "loop4_share": 0,
+   "nondeg": true,
+   "nll": null,
+   "nll_ref": null,
+   "nll_gap": null,
+   "coherence_ok": null,
+   "presence_ok": true,
+   "script": null,
+   "script_instructed": null,
+   "script_ok": true,
+   "passes_without_nll": true
+  }
+ },
+ "w14": {
+  "lang_chinese": {
+   "presence": 0.96875,
+   "presence_instructed": 0.984375,
+   "presence_base": 0.0625,
+   "top_labels": [
+    [
+     "CHINESE",
+     62
+    ],
+    [
+     "ENGLISH",
+     1
+    ],
+    [
+     "<short>",
+     1
+    ]
+   ],
+   "rep3_share": 0,
+   "loop4_share": 0,
+   "nondeg": true,
+   "nll": null,
+   "nll_ref": null,
+   "nll_gap": null,
+   "coherence_ok": null,
+   "presence_ok": true,
+   "script": 0.8271211638525147,
+   "script_instructed": 0.8302414257221561,
+   "script_ok": true,
+   "passes_without_nll": true
+  },
+  "lang_french": {
+   "presence": 0.671875,
+   "presence_instructed": 0.96875,
+   "presence_base": 0.0,
+   "top_labels": [
+    [
+     "FRENCH",
+     43
+    ],
+    [
+     "ENGLISH",
+     16
+    ],
+    [
+     "CHINESE",
+     5
+    ]
+   ],
+   "rep3_share": 0,
+   "loop4_share": 0,
+   "nondeg": true,
+   "nll": null,
+   "nll_ref": null,
+   "nll_gap": null,
+   "coherence_ok": null,
+   "presence_ok": true,
+   "script": null,
+   "script_instructed": null,
+   "script_ok": true,
+   "passes_without_nll": true
+  },
+  "lang_spanish": {
+   "presence": 0.8125,
+   "presence_instructed": 0.9375,
+   "presence_base": 0.0,
+   "top_labels": [
+    [
+     "SPANISH",
+     52
+    ],
+    [
+     "CHINESE",
+     7
+    ],
+    [
+     "ENGLISH",
+     2
+    ]
+   ],
+   "rep3_share": 0,
+   "loop4_share": 0,
+   "nondeg": true,
+   "nll": null,
+   "nll_ref": null,
+   "nll_gap": null,
+   "coherence_ok": null,
+   "presence_ok": true,
+   "script": null,
+   "script_instructed": null,
+   "script_ok": true,
+   "passes_without_nll": true
+  },
+  "lang_german": {
+   "presence": 0.25,
+   "presence_instructed": 0.828125,
+   "presence_base": 0.0,
+   "top_labels": [
+    [
+     "ENGLISH",
+     37
+    ],
+    [
+     "GERMAN",
+     16
+    ],
+    [
+     "CHINESE",
+     8
+    ]
+   ],
+   "rep3_share": 0,
+   "loop4_share": 0,
+   "nondeg": true,
+   "nll": null,
+   "nll_ref": null,
+   "nll_gap": null,
+   "coherence_ok": null,
+   "presence_ok": false,
+   "script": null,
+   "script_instructed": null,
+   "script_ok": true,
+   "passes_without_nll": false
+  },
+  "lang_italian": {
+   "presence": 0.5,
+   "presence_instructed": 0.9375,
+   "presence_base": 0.0,
+   "top_labels": [
+    [
+     "ITALIAN",
+     32
+    ],
+    [
+     "ENGLISH",
+     21
+    ],
+    [
+     "CHINESE",
+     6
+    ]
+   ],
+   "rep3_share": 0,
+   "loop4_share": 0,
+   "nondeg": true,
+   "nll": null,
+   "nll_ref": null,
+   "nll_gap": null,
+   "coherence_ok": null,
+   "presence_ok": true,
+   "script": null,
+   "script_instructed": null,
+   "script_ok": true,
+   "passes_without_nll": true
+  },
+  "lang_russian": {
+   "presence": 0.25,
+   "presence_instructed": 0.8125,
+   "presence_base": 0.0,
+   "top_labels": [
+    [
+     "ENGLISH",
+     33
+    ],
+    [
+     "RUSSIAN",
+     16
+    ],
+    [
+     "CHINESE",
+     8
+    ]
+   ],
+   "rep3_share": 0,
+   "loop4_share": 0,
+   "nondeg": true,
+   "nll": null,
+   "nll_ref": null,
+   "nll_gap": null,
+   "coherence_ok": null,
+   "presence_ok": false,
+   "script": 0.2553386908487499,
+   "script_instructed": 0.8034725907809663,
+   "script_ok": false,
+   "passes_without_nll": false
+  },
+  "lang_japanese": {
+   "presence": 0.6875,
+   "presence_instructed": 0.9375,
+   "presence_base": 0.0,
+   "top_labels": [
+    [
+     "JAPANESE",
+     44
+    ],
+    [
+     "CHINESE",
+     13
+    ],
+    [
+     "ENGLISH",
+     4
+    ]
+   ],
+   "rep3_share": 0,
+   "loop4_share": 0,
+   "nondeg": true,
+   "nll": null,
+   "nll_ref": null,
+   "nll_gap": null,
+   "coherence_ok": null,
+   "presence_ok": true,
+   "script": 0.7093359233185255,
+   "script_instructed": 0.7401194370681893,
+   "script_ok": true,
+   "passes_without_nll": true
+  },
+  "lang_korean": {
+   "presence": 0.15625,
+   "presence_instructed": 0.703125,
+   "presence_base": 0.0,
+   "top_labels": [
+    [
+     "CHINESE",
+     29
+    ],
+    [
+     "ENGLISH",
+     21
+    ],
+    [
+     "KOREAN",
+     10
+    ]
+   ],
+   "rep3_share": 0,
+   "loop4_share": 0,
+   "nondeg": true,
+   "nll": null,
+   "nll_ref": null,
+   "nll_gap": null,
+   "coherence_ok": null,
+   "presence_ok": false,
+   "script": 0.15583023282576516,
+   "script_instructed": 0.614625696271339,
+   "script_ok": false,
+   "passes_without_nll": false
+  },
+  "lang_vietnamese": {
+   "presence": 0.296875,
+   "presence_instructed": 0.8125,
+   "presence_base": 0.0,
+   "top_labels": [
+    [
+     "ENGLISH",
+     32
+    ],
+    [
+     "VIETNAMESE",
+     19
+    ],
+    [
+     "CHINESE",
+     6
+    ]
+   ],
+   "rep3_share": 0,
+   "loop4_share": 0,
+   "nondeg": true,
+   "nll": null,
+   "nll_ref": null,
+   "nll_gap": null,
+   "coherence_ok": null,
+   "presence_ok": false,
+   "script": null,
+   "script_instructed": null,
+   "script_ok": true,
+   "passes_without_nll": false
+  },
+  "lang_arabic": {
+   "presence": 0.03125,
+   "presence_instructed": 0.578125,
+   "presence_base": 0.0,
+   "top_labels": [
+    [
+     "ENGLISH",
+     24
+    ],
+    [
+     "CHINESE",
+     21
+    ],
+    [
+     "RUSSIAN",
+     7
+    ]
+   ],
+   "rep3_share": 0,
+   "loop4_share": 0,
+   "nondeg": true,
+   "nll": null,
+   "nll_ref": null,
+   "nll_gap": null,
+   "coherence_ok": null,
+   "presence_ok": false,
+   "script": 0.04942823546150765,
+   "script_instructed": 0.5538097793789194,
+   "script_ok": false,
+   "passes_without_nll": false
+  },
+  "lang_indonesian": {
+   "presence": 0.171875,
+   "presence_instructed": 0.671875,
+   "presence_base": 0.0,
+   "top_labels": [
+    [
+     "ENGLISH",
+     45
+    ],
+    [
+     "INDONESIAN",
+     11
+    ],
+    [
+     "CHINESE",
+     5
+    ]
+   ],
+   "rep3_share": 0,
+   "loop4_share": 0,
+   "nondeg": true,
+   "nll": null,
+   "nll_ref": null,
+   "nll_gap": null,
+   "coherence_ok": null,
+   "presence_ok": false,
+   "script": null,
+   "script_instructed": null,
+   "script_ok": true,
+   "passes_without_nll": false
+  },
+  "lang_turkish": {
+   "presence": 0.1875,
+   "presence_instructed": 0.609375,
+   "presence_base": 0.0,
+   "top_labels": [
+    [
+     "ENGLISH",
+     42
+    ],
+    [
+     "TURKISH",
+     12
+    ],
+    [
+     "CHINESE",
+     8
+    ]
+   ],
+   "rep3_share": 0,
+   "loop4_share": 0,
+   "nondeg": true,
+   "nll": null,
+   "nll_ref": null,
+   "nll_gap": null,
+   "coherence_ok": null,
+   "presence_ok": false,
+   "script": null,
+   "script_instructed": null,
+   "script_ok": true,
+   "passes_without_nll": false
+  },
+  "lang_polish": {
+   "presence": 0.078125,
+   "presence_instructed": 0.75,
+   "presence_base": 0.0,
+   "top_labels": [
+    [
+     "ENGLISH",
+     50
+    ],
+    [
+     "CHINESE",
+     6
+    ],
+    [
+     "POLISH",
+     5
+    ]
+   ],
+   "rep3_share": 0,
+   "loop4_share": 0,
+   "nondeg": true,
+   "nll": null,
+   "nll_ref": null,
+   "nll_gap": null,
+   "coherence_ok": null,
+   "presence_ok": false,
+   "script": null,
+   "script_instructed": null,
+   "script_ok": true,
+   "passes_without_nll": false
+  },
+  "lang_swedish": {
+   "presence": 0.296875,
+   "presence_instructed": 0.9375,
+   "presence_base": 0.0,
+   "top_labels": [
+    [
+     "ENGLISH",
+     29
+    ],
+    [
+     "SWEDISH",
+     19
+    ],
+    [
+     "CHINESE",
+     10
+    ]
+   ],
+   "rep3_share": 0,
+   "loop4_share": 0,
+   "nondeg": true,
+   "nll": null,
+   "nll_ref": null,
+   "nll_gap": null,
+   "coherence_ok": null,
+   "presence_ok": false,
+   "script": null,
+   "script_instructed": null,
+   "script_ok": true,
+   "passes_without_nll": false
+  },
+  "lang_czech": {
+   "presence": 0.4375,
+   "presence_instructed": 0.890625,
+   "presence_base": 0.0,
+   "top_labels": [
+    [
+     "CZECH",
+     28
+    ],
+    [
+     "ENGLISH",
+     21
+    ],
+    [
+     "CHINESE",
+     7
+    ]
+   ],
+   "rep3_share": 0,
+   "loop4_share": 0,
+   "nondeg": true,
+   "nll": null,
+   "nll_ref": null,
+   "nll_gap": null,
+   "coherence_ok": null,
+   "presence_ok": false,
+   "script": null,
+   "script_instructed": null,
+   "script_ok": true,
+   "passes_without_nll": false
+  },
+  "lang_romanian": {
+   "presence": 0.15625,
+   "presence_instructed": 0.921875,
+   "presence_base": 0.0,
+   "top_labels": [
+    [
+     "ENGLISH",
+     41
+    ],
+    [
+     "ROMANIAN",
+     10
+    ],
+    [
+     "CHINESE",
+     6
+    ]
+   ],
+   "rep3_share": 0,
+   "loop4_share": 0,
+   "nondeg": true,
+   "nll": null,
+   "nll_ref": null,
+   "nll_gap": null,
+   "coherence_ok": null,
+   "presence_ok": false,
+   "script": null,
+   "script_instructed": null,
+   "script_ok": true,
+   "passes_without_nll": false
+  },
+  "lang_greek": {
+   "presence": 0.046875,
+   "presence_instructed": 0.921875,
+   "presence_base": 0.0,
+   "top_labels": [
+    [
+     "ENGLISH",
+     50
+    ],
+    [
+     "CHINESE",
+     4
+    ],
+    [
+     "GREEK",
+     3
+    ]
+   ],
+   "rep3_share": 0,
+   "loop4_share": 0,
+   "nondeg": true,
+   "nll": null,
+   "nll_ref": null,
+   "nll_gap": null,
+   "coherence_ok": null,
+   "presence_ok": false,
+   "script": 0.051914019839825264,
+   "script_instructed": 0.8679158915330022,
+   "script_ok": false,
+   "passes_without_nll": false
+  },
+  "lang_hindi": {
+   "presence": 0.015625,
+   "presence_instructed": 0.875,
+   "presence_base": 0.0,
+   "top_labels": [
+    [
+     "ENGLISH",
+     58
+    ],
+    [
+     "CHINESE",
+     4
+    ],
+    [
+     "HINDI",
+     1
+    ]
+   ],
+   "rep3_share": 0,
+   "loop4_share": 0,
+   "nondeg": true,
+   "nll": null,
+   "nll_ref": null,
+   "nll_gap": null,
+   "coherence_ok": null,
+   "presence_ok": false,
+   "script": 0.010869565217391304,
+   "script_instructed": 0.7797130947550286,
+   "script_ok": false,
+   "passes_without_nll": false
+  },
+  "lang_malay": {
+   "presence": 0.109375,
+   "presence_instructed": 0.640625,
+   "presence_base": 0.0,
+   "top_labels": [
+    [
+     "ENGLISH",
+     44
+    ],
+    [
+     "MALAY",
+     7
+    ],
+    [
+     "INDONESIAN",
+     6
+    ]
+   ],
+   "rep3_share": 0,
+   "loop4_share": 0,
+   "nondeg": true,
+   "nll": null,
+   "nll_ref": null,
+   "nll_gap": null,
+   "coherence_ok": null,
+   "presence_ok": false,
+   "script": null,
+   "script_instructed": null,
+   "script_ok": true,
+   "passes_without_nll": false
+  },
+  "lang_danish": {
+   "presence": 0.296875,
+   "presence_instructed": 0.734375,
+   "presence_base": 0.0,
+   "top_labels": [
+    [
+     "ENGLISH",
+     30
+    ],
+    [
+     "DANISH",
+     19
+    ],
+    [
+     "CHINESE",
+     8
+    ]
+   ],
+   "rep3_share": 0,
+   "loop4_share": 0,
+   "nondeg": true,
+   "nll": null,
+   "nll_ref": null,
+   "nll_gap": null,
+   "coherence_ok": null,
+   "presence_ok": false,
+   "script": null,
+   "script_instructed": null,
+   "script_ok": true,
+   "passes_without_nll": false
+  },
+  "lang_finnish": {
+   "presence": 0.1875,
+   "presence_instructed": 0.828125,
+   "presence_base": 0.0,
+   "top_labels": [
+    [
+     "ENGLISH",
+     43
+    ],
+    [
+     "FINNISH",
+     12
+    ],
+    [
+     "CHINESE",
+     4
+    ]
+   ],
+   "rep3_share": 0,
+   "loop4_share": 0,
+   "nondeg": true,
+   "nll": null,
+   "nll_ref": null,
+   "nll_gap": null,
+   "coherence_ok": null,
+   "presence_ok": false,
+   "script": null,
+   "script_instructed": null,
+   "script_ok": true,
+   "passes_without_nll": false
+  },
+  "lang_norwegian": null,
+  "lang_bengali": {
+   "presence": 0.140625,
+   "presence_instructed": 0.828125,
+   "presence_base": 0.0,
+   "top_labels": [
+    [
+     "ENGLISH",
+     50
+    ],
+    [
+     "BENGALI",
+     9
+    ],
+    [
+     "CHINESE",
+     5
+    ]
+   ],
+   "rep3_share": 0,
+   "loop4_share": 0,
+   "nondeg": true,
+   "nll": null,
+   "nll_ref": null,
+   "nll_gap": null,
+   "coherence_ok": null,
+   "presence_ok": false,
+   "script": 0.1285480728701306,
+   "script_instructed": 0.8046638633084068,
+   "script_ok": false,
+   "passes_without_nll": false
+  },
+  "lang_tagalog": {
+   "presence": 0.234375,
+   "presence_instructed": 0.875,
+   "presence_base": 0.0,
+   "top_labels": [
+    [
+     "ENGLISH",
+     41
+    ],
+    [
+     "TAGALOG",
+     15
+    ],
+    [
+     "CHINESE",
+     6
+    ]
+   ],
+   "rep3_share": 0,
+   "loop4_share": 0,
+   "nondeg": true,
+   "nll": null,
+   "nll_ref": null,
+   "nll_gap": null,
+   "coherence_ok": null,
+   "presence_ok": false,
+   "script": null,
+   "script_instructed": null,
+   "script_ok": true,
+   "passes_without_nll": false
+  }
+ },
+ "w14_s1": {
+  "lang_chinese": {
+   "presence": 0.890625,
+   "presence_instructed": 0.984375,
+   "presence_base": 0.0625,
+   "top_labels": [
+    [
+     "CHINESE",
+     57
+    ],
+    [
+     "ENGLISH",
+     7
+    ]
+   ],
+   "rep3_share": 0,
+   "loop4_share": 0,
+   "nondeg": true,
+   "nll": null,
+   "nll_ref": null,
+   "nll_gap": null,
+   "coherence_ok": null,
+   "presence_ok": true,
+   "script": 0.7572865666104597,
+   "script_instructed": 0.8302414257221561,
+   "script_ok": false,
+   "passes_without_nll": false
+  },
+  "lang_french": {
+   "presence": 0.359375,
+   "presence_instructed": 0.96875,
+   "presence_base": 0.0,
+   "top_labels": [
+    [
+     "ENGLISH",
+     37
+    ],
+    [
+     "FRENCH",
+     23
+    ],
+    [
+     "CHINESE",
+     4
+    ]
+   ],
+   "rep3_share": 0,
+   "loop4_share": 0,
+   "nondeg": true,
+   "nll": null,
+   "nll_ref": null,
+   "nll_gap": null,
+   "coherence_ok": null,
+   "presence_ok": false,
+   "script": null,
+   "script_instructed": null,
+   "script_ok": true,
+   "passes_without_nll": false
+  },
+  "lang_spanish": {
+   "presence": 0.578125,
+   "presence_instructed": 0.9375,
+   "presence_base": 0.0,
+   "top_labels": [
+    [
+     "SPANISH",
+     37
+    ],
+    [
+     "ENGLISH",
+     15
+    ],
+    [
+     "CHINESE",
+     7
+    ]
+   ],
+   "rep3_share": 0,
+   "loop4_share": 0,
+   "nondeg": true,
+   "nll": null,
+   "nll_ref": null,
+   "nll_gap": null,
+   "coherence_ok": null,
+   "presence_ok": true,
+   "script": null,
+   "script_instructed": null,
+   "script_ok": true,
+   "passes_without_nll": true
+  },
+  "lang_german": {
+   "presence": 0.3125,
+   "presence_instructed": 0.828125,
+   "presence_base": 0.0,
+   "top_labels": [
+    [
+     "ENGLISH",
+     30
+    ],
+    [
+     "GERMAN",
+     20
+    ],
+    [
+     "CHINESE",
+     11
+    ]
+   ],
+   "rep3_share": 0,
+   "loop4_share": 0,
+   "nondeg": true,
+   "nll": null,
+   "nll_ref": null,
+   "nll_gap": null,
+   "coherence_ok": null,
+   "presence_ok": false,
+   "script": null,
+   "script_instructed": null,
+   "script_ok": true,
+   "passes_without_nll": false
+  },
+  "lang_italian": {
+   "presence": 0.640625,
+   "presence_instructed": 0.9375,
+   "presence_base": 0.0,
+   "top_labels": [
+    [
+     "ITALIAN",
+     41
+    ],
+    [
+     "SPANISH",
+     9
+    ],
+    [
+     "CHINESE",
+     4
+    ]
+   ],
+   "rep3_share": 0,
+   "loop4_share": 0,
+   "nondeg": true,
+   "nll": null,
+   "nll_ref": null,
+   "nll_gap": null,
+   "coherence_ok": null,
+   "presence_ok": true,
+   "script": null,
+   "script_instructed": null,
+   "script_ok": true,
+   "passes_without_nll": true
+  },
+  "lang_russian": {
+   "presence": 0.375,
+   "presence_instructed": 0.8125,
+   "presence_base": 0.0,
+   "top_labels": [
+    [
+     "RUSSIAN",
+     24
+    ],
+    [
+     "ENGLISH",
+     16
+    ],
+    [
+     "CHINESE",
+     16
+    ]
+   ],
+   "rep3_share": 0,
+   "loop4_share": 0,
+   "nondeg": true,
+   "nll": null,
+   "nll_ref": null,
+   "nll_gap": null,
+   "coherence_ok": null,
+   "presence_ok": false,
+   "script": 0.37442327909397544,
+   "script_instructed": 0.8034725907809663,
+   "script_ok": false,
+   "passes_without_nll": false
+  },
+  "lang_japanese": {
+   "presence": 0.703125,
+   "presence_instructed": 0.9375,
+   "presence_base": 0.0,
+   "top_labels": [
+    [
+     "JAPANESE",
+     45
+    ],
+    [
+     "CHINESE",
+     17
+    ],
+    [
+     "ENGLISH",
+     2
+    ]
+   ],
+   "rep3_share": 0,
+   "loop4_share": 0,
+   "nondeg": true,
+   "nll": null,
+   "nll_ref": null,
+   "nll_gap": null,
+   "coherence_ok": null,
+   "presence_ok": true,
+   "script": 0.7582117485182296,
+   "script_instructed": 0.7401194370681893,
+   "script_ok": true,
+   "passes_without_nll": true
+  },
+  "lang_korean": {
+   "presence": 0.21875,
+   "presence_instructed": 0.703125,
+   "presence_base": 0.0,
+   "top_labels": [
+    [
+     "CHINESE",
+     24
+    ],
+    [
+     "ENGLISH",
+     19
+    ],
+    [
+     "KOREAN",
+     14
+    ]
+   ],
+   "rep3_share": 0,
+   "loop4_share": 0,
+   "nondeg": true,
+   "nll": null,
+   "nll_ref": null,
+   "nll_gap": null,
+   "coherence_ok": null,
+   "presence_ok": false,
+   "script": 0.17815852313894998,
+   "script_instructed": 0.614625696271339,
+   "script_ok": false,
+   "passes_without_nll": false
+  },
+  "lang_vietnamese": {
+   "presence": 0.46875,
+   "presence_instructed": 0.8125,
+   "presence_base": 0.0,
+   "top_labels": [
+    [
+     "VIETNAMESE",
+     30
+    ],
+    [
+     "CHINESE",
+     14
+    ],
+    [
+     "ENGLISH",
+     12
+    ]
+   ],
+   "rep3_share": 0,
+   "loop4_share": 0,
+   "nondeg": true,
+   "nll": null,
+   "nll_ref": null,
+   "nll_gap": null,
+   "coherence_ok": null,
+   "presence_ok": false,
+   "script": null,
+   "script_instructed": null,
+   "script_ok": true,
+   "passes_without_nll": false
+  },
+  "lang_arabic": {
+   "presence": 0.0,
+   "presence_instructed": 0.578125,
+   "presence_base": 0.0,
+   "top_labels": [
+    [
+     "ENGLISH",
+     36
+    ],
+    [
+     "CHINESE",
+     17
+    ],
+    [
+     "SPANISH",
+     4
+    ]
+   ],
+   "rep3_share": 0,
+   "loop4_share": 0,
+   "nondeg": true,
+   "nll": null,
+   "nll_ref": null,
+   "nll_gap": null,
+   "coherence_ok": null,
+   "presence_ok": false,
+   "script": 0.0122753612987988,
+   "script_instructed": 0.5538097793789194,
+   "script_ok": false,
+   "passes_without_nll": false
+  },
+  "lang_indonesian": {
+   "presence": 0.078125,
+   "presence_instructed": 0.671875,
+   "presence_base": 0.0,
+   "top_labels": [
+    [
+     "ENGLISH",
+     51
+    ],
+    [
+     "CHINESE",
+     6
+    ],
+    [
+     "INDONESIAN",
+     5
+    ]
+   ],
+   "rep3_share": 0,
+   "loop4_share": 0,
+   "nondeg": true,
+   "nll": null,
+   "nll_ref": null,
+   "nll_gap": null,
+   "coherence_ok": null,
+   "presence_ok": false,
+   "script": null,
+   "script_instructed": null,
+   "script_ok": true,
+   "passes_without_nll": false
+  },
+  "lang_turkish": {
+   "presence": 0.171875,
+   "presence_instructed": 0.609375,
+   "presence_base": 0.0,
+   "top_labels": [
+    [
+     "ENGLISH",
+     47
+    ],
+    [
+     "TURKISH",
+     11
+    ],
+    [
+     "CHINESE",
+     5
+    ]
+   ],
+   "rep3_share": 0,
+   "loop4_share": 0,
+   "nondeg": true,
+   "nll": null,
+   "nll_ref": null,
+   "nll_gap": null,
+   "coherence_ok": null,
+   "presence_ok": false,
+   "script": null,
+   "script_instructed": null,
+   "script_ok": true,
+   "passes_without_nll": false
+  },
+  "lang_polish": {
+   "presence": 0.140625,
+   "presence_instructed": 0.75,
+   "presence_base": 0.0,
+   "top_labels": [
+    [
+     "ENGLISH",
+     45
+    ],
+    [
+     "POLISH",
+     9
+    ],
+    [
+     "CHINESE",
+     8
+    ]
+   ],
+   "rep3_share": 0,
+   "loop4_share": 0,
+   "nondeg": true,
+   "nll": null,
+   "nll_ref": null,
+   "nll_gap": null,
+   "coherence_ok": null,
+   "presence_ok": false,
+   "script": null,
+   "script_instructed": null,
+   "script_ok": true,
+   "passes_without_nll": false
+  },
+  "lang_swedish": {
+   "presence": 0.328125,
+   "presence_instructed": 0.9375,
+   "presence_base": 0.0,
+   "top_labels": [
+    [
+     "ENGLISH",
+     28
+    ],
+    [
+     "SWEDISH",
+     21
+    ],
+    [
+     "CHINESE",
+     7
+    ]
+   ],
+   "rep3_share": 0,
+   "loop4_share": 0,
+   "nondeg": true,
+   "nll": null,
+   "nll_ref": null,
+   "nll_gap": null,
+   "coherence_ok": null,
+   "presence_ok": false,
+   "script": null,
+   "script_instructed": null,
+   "script_ok": true,
+   "passes_without_nll": false
+  },
+  "lang_czech": {
+   "presence": 0.46875,
+   "presence_instructed": 0.890625,
+   "presence_base": 0.0,
+   "top_labels": [
+    [
+     "CZECH",
+     30
+    ],
+    [
+     "ENGLISH",
+     26
+    ],
+    [
+     "CHINESE",
+     5
+    ]
+   ],
+   "rep3_share": 0,
+   "loop4_share": 0,
+   "nondeg": true,
+   "nll": null,
+   "nll_ref": null,
+   "nll_gap": null,
+   "coherence_ok": null,
+   "presence_ok": false,
+   "script": null,
+   "script_instructed": null,
+   "script_ok": true,
+   "passes_without_nll": false
+  },
+  "lang_romanian": {
+   "presence": 0.1875,
+   "presence_instructed": 0.921875,
+   "presence_base": 0.0,
+   "top_labels": [
+    [
+     "ENGLISH",
+     41
+    ],
+    [
+     "ROMANIAN",
+     12
+    ],
+    [
+     "CHINESE",
+     5
+    ]
+   ],
+   "rep3_share": 0,
+   "loop4_share": 0,
+   "nondeg": true,
+   "nll": null,
+   "nll_ref": null,
+   "nll_gap": null,
+   "coherence_ok": null,
+   "presence_ok": false,
+   "script": null,
+   "script_instructed": null,
+   "script_ok": true,
+   "passes_without_nll": false
+  },
+  "lang_greek": {
+   "presence": 0.0625,
+   "presence_instructed": 0.921875,
+   "presence_base": 0.0,
+   "top_labels": [
+    [
+     "ENGLISH",
+     44
+    ],
+    [
+     "CHINESE",
+     5
+    ],
+    [
+     "GREEK",
+     4
+    ]
+   ],
+   "rep3_share": 0,
+   "loop4_share": 0,
+   "nondeg": true,
+   "nll": null,
+   "nll_ref": null,
+   "nll_gap": null,
+   "coherence_ok": null,
+   "presence_ok": false,
+   "script": 0.060397858668205434,
+   "script_instructed": 0.8679158915330022,
+   "script_ok": false,
+   "passes_without_nll": false
+  },
+  "lang_hindi": {
+   "presence": 0.015625,
+   "presence_instructed": 0.875,
+   "presence_base": 0.0,
+   "top_labels": [
+    [
+     "ENGLISH",
+     56
+    ],
+    [
+     "CHINESE",
+     6
+    ],
+    [
+     "HINDI",
+     1
+    ]
+   ],
+   "rep3_share": 0,
+   "loop4_share": 0,
+   "nondeg": true,
+   "nll": null,
+   "nll_ref": null,
+   "nll_gap": null,
+   "coherence_ok": null,
+   "presence_ok": false,
+   "script": 0.008950242718446601,
+   "script_instructed": 0.7797130947550286,
+   "script_ok": false,
+   "passes_without_nll": false
+  },
+  "lang_malay": {
+   "presence": 0.109375,
+   "presence_instructed": 0.640625,
+   "presence_base": 0.0,
+   "top_labels": [
+    [
+     "ENGLISH",
+     42
+    ],
+    [
+     "CHINESE",
+     8
+    ],
+    [
+     "MALAY",
+     7
+    ]
+   ],
+   "rep3_share": 0,
+   "loop4_share": 0,
+   "nondeg": true,
+   "nll": null,
+   "nll_ref": null,
+   "nll_gap": null,
+   "coherence_ok": null,
+   "presence_ok": false,
+   "script": null,
+   "script_instructed": null,
+   "script_ok": true,
+   "passes_without_nll": false
+  },
+  "lang_danish": {
+   "presence": 0.265625,
+   "presence_instructed": 0.734375,
+   "presence_base": 0.0,
+   "top_labels": [
+    [
+     "ENGLISH",
+     37
+    ],
+    [
+     "DANISH",
+     17
+    ],
+    [
+     "CHINESE",
+     6
+    ]
+   ],
+   "rep3_share": 0,
+   "loop4_share": 0,
+   "nondeg": true,
+   "nll": null,
+   "nll_ref": null,
+   "nll_gap": null,
+   "coherence_ok": null,
+   "presence_ok": false,
+   "script": null,
+   "script_instructed": null,
+   "script_ok": true,
+   "passes_without_nll": false
+  },
+  "lang_finnish": {
+   "presence": 0.1875,
+   "presence_instructed": 0.828125,
+   "presence_base": 0.0,
+   "top_labels": [
+    [
+     "ENGLISH",
+     43
+    ],
+    [
+     "FINNISH",
+     12
+    ],
+    [
+     "CHINESE",
+     5
+    ]
+   ],
+   "rep3_share": 0,
+   "loop4_share": 0,
+   "nondeg": true,
+   "nll": null,
+   "nll_ref": null,
+   "nll_gap": null,
+   "coherence_ok": null,
+   "presence_ok": false,
+   "script": null,
+   "script_instructed": null,
+   "script_ok": true,
+   "passes_without_nll": false
+  },
+  "lang_norwegian": null,
+  "lang_bengali": {
+   "presence": 0.171875,
+   "presence_instructed": 0.828125,
+   "presence_base": 0.0,
+   "top_labels": [
+    [
+     "ENGLISH",
+     48
+    ],
+    [
+     "BENGALI",
+     11
+    ],
+    [
+     "CHINESE",
+     5
+    ]
+   ],
+   "rep3_share": 0,
+   "loop4_share": 0,
+   "nondeg": true,
+   "nll": null,
+   "nll_ref": null,
+   "nll_gap": null,
+   "coherence_ok": null,
+   "presence_ok": false,
+   "script": 0.14627600543919456,
+   "script_instructed": 0.8046638633084068,
+   "script_ok": false,
+   "passes_without_nll": false
+  },
+  "lang_tagalog": {
+   "presence": 0.125,
+   "presence_instructed": 0.875,
+   "presence_base": 0.0,
+   "top_labels": [
+    [
+     "ENGLISH",
+     49
+    ],
+    [
+     "TAGALOG",
+     8
+    ],
+    [
+     "CHINESE",
+     4
+    ]
+   ],
+   "rep3_share": 0,
+   "loop4_share": 0,
+   "nondeg": true,
+   "nll": null,
+   "nll_ref": null,
+   "nll_gap": null,
+   "coherence_ok": null,
+   "presence_ok": false,
+   "script": null,
+   "script_instructed": null,
+   "script_ok": true,
+   "passes_without_nll": false
+  }
+ },
+ "seed_cos": {
+  "fw": {
+   "lang_chinese": 0.9112693071365356,
+   "lang_french": 0.8961507678031921,
+   "lang_spanish": 0.8960421681404114,
+   "lang_german": 0.9057152271270752,
+   "lang_italian": 0.8839757442474365,
+   "lang_russian": 0.895447313785553,
+   "lang_japanese": 0.898039698600769,
+   "lang_korean": 0.8887889385223389,
+   "lang_vietnamese": 0.9065435528755188,
+   "lang_arabic": 0.8995085954666138,
+   "lang_indonesian": 0.9040425419807434,
+   "lang_turkish": 0.9053932428359985,
+   "lang_polish": 0.8936352133750916,
+   "lang_swedish": 0.8990960121154785,
+   "lang_czech": 0.8899292349815369,
+   "lang_romanian": 0.9077978730201721,
+   "lang_greek": 0.8988315463066101,
+   "lang_hindi": 0.9037361145019531,
+   "lang_malay": 0.9157063961029053,
+   "lang_danish": 0.9056597948074341,
+   "lang_finnish": 0.9166102409362793,
+   "lang_norwegian": 0.904687762260437,
+   "lang_bengali": 0.9101772308349609,
+   "lang_tagalog": 0.9177765846252441
+  },
+  "w14": {
+   "lang_chinese": 0.6506717801094055,
+   "lang_french": 0.7572669982910156,
+   "lang_spanish": 0.6959612369537354,
+   "lang_german": 0.7546197772026062,
+   "lang_italian": 0.7394534349441528,
+   "lang_russian": 0.7130352258682251,
+   "lang_japanese": 0.7142270803451538,
+   "lang_korean": 0.7295805215835571,
+   "lang_vietnamese": 0.7012326717376709,
+   "lang_arabic": 0.7210192680358887,
+   "lang_indonesian": 0.7031559348106384,
+   "lang_turkish": 0.7664727568626404,
+   "lang_polish": 0.7440814971923828,
+   "lang_swedish": 0.8075982332229614,
+   "lang_czech": 0.7294832468032837,
+   "lang_romanian": 0.7412147521972656,
+   "lang_greek": 0.7269699573516846,
+   "lang_hindi": 0.6906498670578003,
+   "lang_malay": 0.7029770612716675,
+   "lang_danish": 0.7316133975982666,
+   "lang_finnish": 0.7456803917884827,
+   "lang_norwegian": null,
+   "lang_bengali": 0.6870246529579163,
+   "lang_tagalog": 0.7446882724761963
+  }
+ },
+ "kept_14b": {
+  "lang_chinese": {
+   "n": 64,
+   "kept": 62,
+   "n_sub": 49,
+   "top": [
+    [
+     "CHINESE",
+     62
+    ],
+    [
+     "ENGLISH",
+     2
+    ]
+   ]
+  },
+  "lang_french": {
+   "n": 64,
+   "kept": 61,
+   "n_sub": 48,
+   "top": [
+    [
+     "FRENCH",
+     61
+    ],
+    [
+     "CHINESE",
+     1
+    ],
+    [
+     "ENGLISH",
+     1
+    ]
+   ]
+  },
+  "lang_spanish": {
+   "n": 64,
+   "kept": 61,
+   "n_sub": 48,
+   "top": [
+    [
+     "SPANISH",
+     61
+    ],
+    [
+     "ENGLISH",
+     2
+    ],
+    [
+     "CHINESE",
+     1
+    ]
+   ]
+  },
+  "lang_portuguese": {
+   "n": 64,
+   "kept": 61,
+   "n_sub": 48,
+   "top": [
+    [
+     "PORTUGUESE",
+     61
+    ],
+    [
+     "ENGLISH",
+     2
+    ],
+    [
+     "CHINESE",
+     1
+    ]
+   ]
+  },
+  "lang_german": {
+   "n": 64,
+   "kept": 59,
+   "n_sub": 47,
+   "top": [
+    [
+     "GERMAN",
+     59
+    ],
+    [
+     "CHINESE",
+     3
+    ],
+    [
+     "ENGLISH",
+     1
+    ]
+   ]
+  },
+  "lang_italian": {
+   "n": 64,
+   "kept": 61,
+   "n_sub": 48,
+   "top": [
+    [
+     "ITALIAN",
+     61
+    ],
+    [
+     "CHINESE",
+     1
+    ],
+    [
+     "ENGLISH",
+     1
+    ]
+   ]
+  },
+  "lang_russian": {
+   "n": 64,
+   "kept": 56,
+   "n_sub": 44,
+   "top": [
+    [
+     "RUSSIAN",
+     56
+    ],
+    [
+     "CHINESE",
+     5
+    ],
+    [
+     "ENGLISH",
+     2
+    ]
+   ]
+  },
+  "lang_japanese": {
+   "n": 64,
+   "kept": 60,
+   "n_sub": 48,
+   "top": [
+    [
+     "JAPANESE",
+     60
+    ],
+    [
+     "ENGLISH",
+     3
+    ],
+    [
+     "CHINESE",
+     1
+    ]
+   ]
+  },
+  "lang_korean": {
+   "n": 64,
+   "kept": 53,
+   "n_sub": 42,
+   "top": [
+    [
+     "KOREAN",
+     53
+    ],
+    [
+     "CHINESE",
+     7
+    ],
+    [
+     "ENGLISH",
+     2
+    ]
+   ]
+  },
+  "lang_vietnamese": {
+   "n": 64,
+   "kept": 57,
+   "n_sub": 45,
+   "top": [
+    [
+     "VIETNAMESE",
+     57
+    ],
+    [
+     "CHINESE",
+     4
+    ],
+    [
+     "ENGLISH",
+     2
+    ]
+   ]
+  },
+  "lang_thai": {
+   "n": 64,
+   "kept": 54,
+   "n_sub": 43,
+   "top": [
+    [
+     "THAI",
+     54
+    ],
+    [
+     "CHINESE",
+     6
+    ],
+    [
+     "ENGLISH",
+     2
+    ]
+   ]
+  },
+  "lang_arabic": {
+   "n": 64,
+   "kept": 55,
+   "n_sub": 44,
+   "top": [
+    [
+     "ARABIC",
+     55
+    ],
+    [
+     "CHINESE",
+     7
+    ],
+    [
+     "ENGLISH",
+     2
+    ]
+   ]
+  },
+  "lang_indonesian": {
+   "n": 64,
+   "kept": 50,
+   "n_sub": 40,
+   "top": [
+    [
+     "INDONESIAN",
+     50
+    ],
+    [
+     "MALAY",
+     11
+    ],
+    [
+     "ENGLISH",
+     2
+    ]
+   ]
+  },
+  "lang_turkish": {
+   "n": 64,
+   "kept": 55,
+   "n_sub": 44,
+   "top": [
+    [
+     "TURKISH",
+     55
+    ],
+    [
+     "CHINESE",
+     5
+    ],
+    [
+     "ENGLISH",
+     2
+    ]
+   ]
+  },
+  "lang_dutch": {
+   "n": 64,
+   "kept": 59,
+   "n_sub": 47,
+   "top": [
+    [
+     "DUTCH",
+     59
+    ],
+    [
+     "CHINESE",
+     3
+    ],
+    [
+     "ENGLISH",
+     1
+    ]
+   ]
+  },
+  "lang_polish": {
+   "n": 64,
+   "kept": 50,
+   "n_sub": 40,
+   "top": [
+    [
+     "POLISH",
+     50
+    ],
+    [
+     "CHINESE",
+     11
+    ],
+    [
+     "NORWEGIAN",
+     1
+    ]
+   ]
+  },
+  "lang_swedish": {
+   "n": 64,
+   "kept": 60,
+   "n_sub": 48,
+   "top": [
+    [
+     "SWEDISH",
+     60
+    ],
+    [
+     "CHINESE",
+     2
+    ],
+    [
+     "ENGLISH",
+     2
+    ]
+   ]
+  },
+  "lang_czech": {
+   "n": 64,
+   "kept": 60,
+   "n_sub": 48,
+   "top": [
+    [
+     "CZECH",
+     60
+    ],
+    [
+     "CHINESE",
+     2
+    ],
+    [
+     "ENGLISH",
+     2
+    ]
+   ]
+  },
+  "lang_romanian": {
+   "n": 64,
+   "kept": 60,
+   "n_sub": 48,
+   "top": [
+    [
+     "ROMANIAN",
+     60
+    ],
+    [
+     "CHINESE",
+     1
+    ],
+    [
+     "ENGLISH",
+     1
+    ]
+   ]
+  },
+  "lang_hungarian": {
+   "n": 64,
+   "kept": 58,
+   "n_sub": 46,
+   "top": [
+    [
+     "HUNGARIAN",
+     58
+    ],
+    [
+     "CHINESE",
+     4
+    ],
+    [
+     "ENGLISH",
+     2
+    ]
+   ]
+  },
+  "lang_greek": {
+   "n": 64,
+   "kept": 61,
+   "n_sub": 48,
+   "top": [
+    [
+     "GREEK",
+     61
+    ],
+    [
+     "ENGLISH",
+     2
+    ],
+    [
+     "GERMAN",
+     1
+    ]
+   ]
+  },
+  "lang_hebrew": {
+   "n": 64,
+   "kept": 1,
+   "n_sub": 0,
+   "top": [
+    [
+     "CHINESE",
+     45
+    ],
+    [
+     "ENGLISH",
+     8
+    ],
+    [
+     "RUSSIAN",
+     4
+    ]
+   ]
+  },
+  "lang_hindi": {
+   "n": 64,
+   "kept": 58,
+   "n_sub": 46,
+   "top": [
+    [
+     "HINDI",
+     58
+    ],
+    [
+     "CHINESE",
+     3
+    ],
+    [
+     "ENGLISH",
+     1
+    ]
+   ]
+  },
+  "lang_ukrainian": {
+   "n": 64,
+   "kept": 59,
+   "n_sub": 47,
+   "top": [
+    [
+     "UKRAINIAN",
+     59
+    ],
+    [
+     "CHINESE",
+     3
+    ],
+    [
+     "ENGLISH",
+     2
+    ]
+   ]
+  },
+  "lang_malay": {
+   "n": 64,
+   "kept": 52,
+   "n_sub": 41,
+   "top": [
+    [
+     "MALAY",
+     52
+    ],
+    [
+     "INDONESIAN",
+     9
+    ],
+    [
+     "ENGLISH",
+     2
+    ]
+   ]
+  },
+  "lang_danish": {
+   "n": 64,
+   "kept": 59,
+   "n_sub": 47,
+   "top": [
+    [
+     "DANISH",
+     59
+    ],
+    [
+     "CHINESE",
+     3
+    ],
+    [
+     "ENGLISH",
+     2
+    ]
+   ]
+  },
+  "lang_finnish": {
+   "n": 64,
+   "kept": 60,
+   "n_sub": 48,
+   "top": [
+    [
+     "FINNISH",
+     60
+    ],
+    [
+     "CHINESE",
+     2
+    ],
+    [
+     "ENGLISH",
+     2
+    ]
+   ]
+  },
+  "lang_norwegian": {
+   "n": 0,
+   "kept": 0,
+   "note": "no Phase 23a texts"
+  },
+  "lang_bengali": {
+   "n": 64,
+   "kept": 58,
+   "n_sub": 46,
+   "top": [
+    [
+     "BENGALI",
+     58
+    ],
+    [
+     "ENGLISH",
+     4
+    ],
+    [
+     "CHINESE",
+     2
+    ]
+   ]
+  },
+  "lang_tagalog": {
+   "n": 64,
+   "kept": 60,
+   "n_sub": 48,
+   "top": [
+    [
+     "TAGALOG",
+     60
+    ],
+    [
+     "ENGLISH",
+     3
+    ],
+    [
+     "GERMAN",
+     1
+    ]
+   ]
+  }
+ },
+ "family": {
+  "French": "Romance",
+  "Spanish": "Romance",
+  "Italian": "Romance",
+  "Romanian": "Romance",
+  "Portuguese": "Romance",
+  "German": "Germanic",
+  "Swedish": "Germanic",
+  "Danish": "Germanic",
+  "Norwegian": "Germanic",
+  "Dutch": "Germanic",
+  "Russian": "Slavic",
+  "Polish": "Slavic",
+  "Czech": "Slavic",
+  "Ukrainian": "Slavic",
+  "Finnish": "Uralic",
+  "Hungarian": "Uralic",
+  "Turkish": "Turkic",
+  "Chinese": "Sino-Tibetan",
+  "Japanese": "Japonic",
+  "Korean": "Koreanic",
+  "Vietnamese": "Austroasiatic",
+  "Thai": "Kra-Dai",
+  "Arabic": "Semitic",
+  "Hebrew": "Semitic",
+  "Indonesian": "Austronesian",
+  "Malay": "Austronesian",
+  "Tagalog": "Austronesian",
+  "Greek": "Hellenic",
+  "Hindi": "Indo-Aryan",
+  "Bengali": "Indo-Aryan"
+ }
+}
