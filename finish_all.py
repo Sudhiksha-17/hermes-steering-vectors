@@ -22,7 +22,17 @@ def git(cwd, *a, timeout=900):
     return subprocess.run(["timeout", str(timeout), "git", *a], cwd=cwd, env=ENV, capture_output=True, text=True)
 
 
+HOLD = "/workspace/FINISH_HOLD"                       # created by the monitoring session so the hand-written
+HOLD_MAX = 3 * 3600                                  # report sections can be pushed first; never waits > 3 h
+
+
 def main():
+    t0 = time.time()
+    if os.path.exists(HOLD):
+        ov(f"25 finish: waiting for {HOLD} to be removed (at most {HOLD_MAX // 3600} h)")
+        while os.path.exists(HOLD) and time.time() - t0 < HOLD_MAX:
+            time.sleep(60)
+        ov(f"25 finish: hold {'released' if not os.path.exists(HOLD) else 'timed out'} after {(time.time() - t0) / 60:.0f} min")
     problems = []
     ov(f"25 finish started at {time.strftime('%Y-%m-%dT%H:%M:%S')} UTC")
     for br, wt in BRANCHES.items():

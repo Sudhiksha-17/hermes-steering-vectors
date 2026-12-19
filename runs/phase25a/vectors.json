@@ -1,0 +1,248 @@
+{
+ "D": {
+  "L9|lang_french": {
+   "raw_norm": 14.084417700531004,
+   "raw_norm_D2": 9.596699094491326,
+   "half_cos": 0.9856830570512313,
+   "cos_full_D2": 0.40618658480322645
+  },
+  "L9|lang_russian": {
+   "raw_norm": 16.719644785060982,
+   "raw_norm_D2": 9.432462585456848,
+   "half_cos": 0.9933129275939034,
+   "cos_full_D2": 0.5955774085866664
+  },
+  "L9|lang_japanese": {
+   "raw_norm": 17.915926173548495,
+   "raw_norm_D2": 9.97585562688551,
+   "half_cos": 0.9932506350222116,
+   "cos_full_D2": 0.6709523566524939
+  },
+  "L9|lang_hindi": {
+   "raw_norm": 28.488227867967247,
+   "raw_norm_D2": 17.38983639206957,
+   "half_cos": 0.9974665896166474,
+   "cos_full_D2": 0.9419772216583027
+  },
+  "L9|lang_turkish": {
+   "raw_norm": 23.22392930404402,
+   "raw_norm_D2": 12.790445176065843,
+   "half_cos": 0.9958167047954026,
+   "cos_full_D2": 0.8791320005000248
+  },
+  "L9|lang_chinese": {
+   "raw_norm": 12.1986831384683,
+   "raw_norm_D2": 10.331347976075078,
+   "half_cos": 0.9802217451413896,
+   "cos_full_D2": 0.29707766331980895
+  },
+  "L20|lang_french": {
+   "raw_norm": 35.477140833041105,
+   "raw_norm_D2": 27.924729164662146,
+   "half_cos": 0.9857124884963067,
+   "cos_full_D2": 0.6330573234720143
+  },
+  "L20|lang_russian": {
+   "raw_norm": 41.74514411202487,
+   "raw_norm_D2": 28.23362083130776,
+   "half_cos": 0.9939702140274644,
+   "cos_full_D2": 0.7448151394597233
+  },
+  "L20|lang_japanese": {
+   "raw_norm": 46.68263778444729,
+   "raw_norm_D2": 30.329217145746608,
+   "half_cos": 0.9941557303840536,
+   "cos_full_D2": 0.8175449777143413
+  },
+  "L20|lang_hindi": {
+   "raw_norm": 54.65428914921047,
+   "raw_norm_D2": 35.13052351995681,
+   "half_cos": 0.9954228415420846,
+   "cos_full_D2": 0.8950763134147119
+  },
+  "L20|lang_turkish": {
+   "raw_norm": 51.37765949726514,
+   "raw_norm_D2": 32.128851885353235,
+   "half_cos": 0.9946639135925204,
+   "cos_full_D2": 0.8747278211375864
+  },
+  "L20|lang_chinese": {
+   "raw_norm": 32.42831665520345,
+   "raw_norm_D2": 28.687390115357875,
+   "half_cos": 0.9834423980943063,
+   "cos_full_D2": 0.5860956814649951
+  }
+ },
+ "M": {
+  "L9|lang_french|s0": {
+   "reused": "/root/hermes-steering-vectors/vectors/p24/w14_lang_french_s0.pt",
+   "learned_norm": 28.85563850402832
+  },
+  "L20|lang_french|s0": {
+   "loss_first": 1.3931814432144165,
+   "loss_last": 0.9205428659915924,
+   "learned_norm": 39.40050506591797,
+   "n_pos": 61,
+   "n_sub": 48,
+   "seconds": 14.542088747024536
+  },
+  "L9|lang_french|s1": {
+   "reused": "/root/hermes-steering-vectors/vectors/p24/w14_lang_french_s1.pt",
+   "learned_norm": 29.05866241455078
+  },
+  "L20|lang_french|s1": {
+   "loss_first": 1.443739891052246,
+   "loss_last": 0.9314767777919769,
+   "learned_norm": 39.26393127441406,
+   "n_pos": 61,
+   "n_sub": 48,
+   "seconds": 14.544595956802368
+  },
+  "L9|lang_russian|s0": {
+   "reused": "/root/hermes-steering-vectors/vectors/p24/w14_lang_russian_s0.pt",
+   "learned_norm": 30.20026397705078
+  },
+  "L20|lang_russian|s0": {
+   "loss_first": 1.5164740085601807,
+   "loss_last": 0.8366927623748779,
+   "learned_norm": 41.23003387451172,
+   "n_pos": 56,
+   "n_sub": 44,
+   "seconds": 13.905549049377441
+  },
+  "L9|lang_russian|s1": {
+   "reused": "/root/hermes-steering-vectors/vectors/p24/w14_lang_russian_s1.pt",
+   "learned_norm": 30.424348831176758
+  },
+  "L20|lang_russian|s1": {
+   "loss_first": 1.4300200939178467,
+   "loss_last": 0.8544363677501678,
+   "learned_norm": 40.80288314819336,
+   "n_pos": 56,
+   "n_sub": 44,
+   "seconds": 14.080148935317993
+  },
+  "L9|lang_japanese|s0": {
+   "reused": "/root/hermes-steering-vectors/vectors/p24/w14_lang_japanese_s0.pt",
+   "learned_norm": 29.040512084960938
+  },
+  "L20|lang_japanese|s0": {
+   "loss_first": 1.6999495029449463,
+   "loss_last": 1.1671701431274415,
+   "learned_norm": 41.73177719116211,
+   "n_pos": 60,
+   "n_sub": 48,
+   "seconds": 14.335421323776245
+  },
+  "L9|lang_japanese|s1": {
+   "reused": "/root/hermes-steering-vectors/vectors/p24/w14_lang_japanese_s1.pt",
+   "learned_norm": 29.182071685791016
+  },
+  "L20|lang_japanese|s1": {
+   "loss_first": 1.9090088605880737,
+   "loss_last": 1.2562718629837035,
+   "learned_norm": 41.90803146362305,
+   "n_pos": 60,
+   "n_sub": 48,
+   "seconds": 13.736660480499268
+  },
+  "L9|lang_hindi|s0": {
+   "reused": "/root/hermes-steering-vectors/vectors/p24/w14_lang_hindi_s0.pt",
+   "learned_norm": 31.321870803833008
+  },
+  "L20|lang_hindi|s0": {
+   "loss_first": 1.1296353340148926,
+   "loss_last": 0.7175185143947601,
+   "learned_norm": 45.72064208984375,
+   "n_pos": 58,
+   "n_sub": 46,
+   "seconds": 14.476227760314941
+  },
+  "L9|lang_hindi|s1": {
+   "reused": "/root/hermes-steering-vectors/vectors/p24/w14_lang_hindi_s1.pt",
+   "learned_norm": 31.796463012695312
+  },
+  "L20|lang_hindi|s1": {
+   "loss_first": 1.2368738651275635,
+   "loss_last": 0.7973555326461792,
+   "learned_norm": 44.60969543457031,
+   "n_pos": 58,
+   "n_sub": 46,
+   "seconds": 14.187150001525879
+  },
+  "L9|lang_turkish|s0": {
+   "reused": "/root/hermes-steering-vectors/vectors/p24/w14_lang_turkish_s0.pt",
+   "learned_norm": 29.80539321899414
+  },
+  "L20|lang_turkish|s0": {
+   "loss_first": 2.7059316635131836,
+   "loss_last": 1.990742027759552,
+   "learned_norm": 41.7987060546875,
+   "n_pos": 55,
+   "n_sub": 44,
+   "seconds": 14.458350419998169
+  },
+  "L9|lang_turkish|s1": {
+   "reused": "/root/hermes-steering-vectors/vectors/p24/w14_lang_turkish_s1.pt",
+   "learned_norm": 29.76321792602539
+  },
+  "L20|lang_turkish|s1": {
+   "loss_first": 2.757389545440674,
+   "loss_last": 1.976602840423584,
+   "learned_norm": 42.13472366333008,
+   "n_pos": 55,
+   "n_sub": 44,
+   "seconds": 14.615849733352661
+  },
+  "L9|lang_chinese|s0": {
+   "reused": "/root/hermes-steering-vectors/vectors/p24/w14_lang_chinese_s0.pt",
+   "learned_norm": 28.601600646972656
+  },
+  "L20|lang_chinese|s0": {
+   "loss_first": 2.0565507411956787,
+   "loss_last": 1.2555327653884887,
+   "learned_norm": 41.934200286865234,
+   "n_pos": 62,
+   "n_sub": 49,
+   "seconds": 13.293452262878418
+  },
+  "L9|lang_chinese|s1": {
+   "reused": "/root/hermes-steering-vectors/vectors/p24/w14_lang_chinese_s1.pt",
+   "learned_norm": 28.528276443481445
+  },
+  "L20|lang_chinese|s1": {
+   "loss_first": 1.9512747526168823,
+   "loss_last": 1.2372394025325775,
+   "learned_norm": 42.217105865478516,
+   "n_pos": 62,
+   "n_sub": 49,
+   "seconds": 13.832813739776611
+  },
+  "L9|lang_french|seed_cos": 0.7572669982910156,
+  "L20|lang_french|seed_cos": 0.7945108413696289,
+  "L9|lang_russian|seed_cos": 0.7130352258682251,
+  "L20|lang_russian|seed_cos": 0.7991008162498474,
+  "L9|lang_japanese|seed_cos": 0.7142270803451538,
+  "L20|lang_japanese|seed_cos": 0.8243043422698975,
+  "L9|lang_hindi|seed_cos": 0.6906498670578003,
+  "L20|lang_hindi|seed_cos": 0.8242104649543762,
+  "L9|lang_turkish|seed_cos": 0.7664727568626404,
+  "L20|lang_turkish|seed_cos": 0.8704040050506592,
+  "L9|lang_chinese|seed_cos": 0.6506717801094055,
+  "L20|lang_chinese|seed_cos": 0.7546387910842896
+ },
+ "cross": {
+  "L9|lang_french": 0.12644684314727783,
+  "L9|lang_russian": 0.10697965323925018,
+  "L9|lang_japanese": 0.13582080602645874,
+  "L9|lang_hindi": 0.050697848200798035,
+  "L9|lang_turkish": 0.11485551297664642,
+  "L9|lang_chinese": 0.058429062366485596,
+  "L20|lang_french": 0.17243367433547974,
+  "L20|lang_russian": 0.14329281449317932,
+  "L20|lang_japanese": 0.16911867260932922,
+  "L20|lang_hindi": 0.08566519618034363,
+  "L20|lang_turkish": 0.15371209383010864,
+  "L20|lang_chinese": 0.08759136497974396
+ }
+}

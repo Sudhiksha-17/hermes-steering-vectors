@@ -65,6 +65,7 @@ KENLM_OWN = {"Russian": "ru", "Japanese": "ja", "Turkish": "tr"}                
 KENLM_SRC = "https://github.com/kpu/kenlm/archive/38cf695980384b4981b6db552cbd616d79a75855.tar.gz"
 KENLM_BUILD = "/root/kenlm_build/kenlm-38cf695980384b4981b6db552cbd616d79a75855/build"
 KENLM_DOCS_FROM, KENLM_DOCS_N, KENLM_ORDER, KENLM_VOCAB = 6000, 19000, 5, 32000     # A13
+KENLM_LOCAL_TMP, KENLM_MEM = "/root/phase25a_kenlm_tmp", "8G"                        # disclosure D1
 AV_SCALE_EXPECT, AV_TOKENS, AV_SEED = 150.0, 200, 2600                              # §7, A26-A28
 SANITY_N, SANITY_SEED, SANITY_PASS, SANITY_LANGS = 10, 2504, 5, 4                   # §7, A27
 N_DESC, N_RAND = 5, 5                                                               # §7
@@ -367,12 +368,22 @@ def stage_kenlm():
         with open(tokd, "w") as f:
             for x in lines:
                 f.write(" ".join(sp.encode_as_pieces(x)) + "\n")
-        arpa = os.path.join(KDIR, f"{code}.arpa")
-        subprocess.run(f"{b}/lmplz -o {KENLM_ORDER} -S 20% -T {KDIR} --discount_fallback < {tokd} > {arpa}",
-                       shell=True, check=True, stderr=subprocess.DEVNULL)
-        subprocess.run([f"{b}/build_binary", arpa, arpa_bin], check=True, capture_output=True)
-        for x in (raw, tokd, arpa):
+        # lmplz memory-maps its temporary and output files: they live on the local disk, not the FUSE mount
+        # (disclosure D1: the first run segfaulted with them under /workspace and -S 20% of a 2 TB machine)
+        loc = os.path.join(KENLM_LOCAL_TMP, code)
+        shutil.rmtree(loc, ignore_errors=True)
+        os.makedirs(loc)
+        arpa, arpa_loc = os.path.join(loc, f"{code}.arpa"), os.path.join(loc, f"{code}.arpa.bin")
+        tok_loc = os.path.join(loc, f"{code}.tok.txt")
+        shutil.copyfile(tokd, tok_loc)
+        subprocess.run(f"{b}/lmplz -o {KENLM_ORDER} -S {KENLM_MEM} -T {loc} --discount_fallback < {tok_loc} > {arpa}",
+                       shell=True, check=True, stderr=open(os.path.join(loc, "lmplz.log"), "w"))
+        subprocess.run([f"{b}/build_binary", arpa, arpa_loc], check=True, capture_output=True)
+        shutil.copyfile(arpa_loc, arpa_bin + ".part")
+        os.replace(arpa_bin + ".part", arpa_bin)
+        for x in (raw, tokd):
             os.remove(x)
+        shutil.rmtree(loc, ignore_errors=True)
         man[lang] = dict(source=f"trained here on FineWeb-2 {path} rows {KENLM_DOCS_FROM}..{row - 1} "
                                 f"(disjoint from the Phase 24 window pool, rows 0..5999)",
                          arpa=arpa_bin, spm=spm_path, n_docs=len(docs), n_lines=len(lines), order=KENLM_ORDER,

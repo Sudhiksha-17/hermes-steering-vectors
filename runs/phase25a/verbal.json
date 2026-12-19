@@ -1,0 +1,1225 @@
+{
+ "setting": "M_L20",
+ "closure": true,
+ "note": "recommended setting D_L9 is at layer 9; using the best layer-20 setting M_L20 (§7)",
+ "av": {
+  "snapshot": "/dev/shm/hf/kitft--nla-qwen2.5-7b-L20-av@b88469162777ae6553bc14208eb0cb579336f8f4",
+  "n_files": 19,
+  "bytes": 15247197422,
+  "injection_pos": 111,
+  "scale": 150.0,
+  "prompt_len": 125
+ },
+ "sanity": {
+  "lang_french": [
+   {
+    "sentence": "Alors voilà pour moi après les festivités du réveillon de la Saint Sylvestre, 14 convives dans ma chaumière entre hier 19h et ce soir 17h ; Patounette un peu claquée, mais MERCI à Paquerette qui à bien assurée !",
+    "act_norm": 124.50984954833984,
+    "raw": "<explanation>\nFrench/French-speaking blogger's informal post about a Sunday evening party with a horse riding theme, suggesting a DIY, hospitality, domestic context.\n\nThe phrase \"Et hier soir mon état de santé restera à 0院 donc c'est la Cloé qui a pilé la nouvelles ! \" implies an aside or summary of the party's service and performance, implying success or exhausted fulfillment.\n\nFinal token \" !\n\" closes a parenthetical aside (\"Et c'est Cloé qui a monté la fête cette année ! Avec un plein de service !\"), strongly expecting continuation like \"And the supplies\" or \"My guests were equally happy\" or \"Then the cake is done.\"\n</explanation>",
+    "explanation": "French/French-speaking blogger's informal post about a Sunday evening party with a horse riding theme, suggesting a DIY, hospitality, domestic context.\n\nThe phrase \"Et hier soir mon état de santé restera à 0院 donc c'est la Cloé qui a pilé la nouvelles ! \" implies an aside or summary of the party's service and performance, implying success or exhausted fulfillment.\n\nFinal token \" !\n\" closes a parenthetical aside (\"Et c'est Cloé qui a monté la fête cette année ! Avec un plein de service !\"), strongly expecting continuation like \"And the supplies\" or \"My guests were equally happy\" or \"Then the cake is done.\"",
+    "parsed": true,
+    "names": [
+     "French"
+    ],
+    "right": true
+   },
+   {
+    "sentence": "vélo , comment le vélo peut (encore) transformer la vi(ll)e-",
+    "act_norm": 98.47112274169922,
+    "raw": "<explanation>\nFrench-language blog post format with amateur activist tone, mentioning a Parisian citizen's social media post about cycling, pollution, and urban transformation.\n\nThe phrase \"Je lis ce livre sur 'la ville-méteorite'-le blog-de la commune-méteorite-\" suggests a title or incomplete phrase indicating an article title or concluding thought about urban citizens or city life.\n\nFinal token \"ville- \" is mid-term (\"ville-le-moi-\"), part of an incomplete phrase describing a title or noun structure (\"la citoyen-lieu -city essay\"), strongly expecting a continuation like \"life\" or \"recit\" or \"a.\" completing the question about news.\n</explanation>",
+    "explanation": "French-language blog post format with amateur activist tone, mentioning a Parisian citizen's social media post about cycling, pollution, and urban transformation.\n\nThe phrase \"Je lis ce livre sur 'la ville-méteorite'-le blog-de la commune-méteorite-\" suggests a title or incomplete phrase indicating an article title or concluding thought about urban citizens or city life.\n\nFinal token \"ville- \" is mid-term (\"ville-le-moi-\"), part of an incomplete phrase describing a title or noun structure (\"la citoyen-lieu -city essay\"), strongly expecting a continuation like \"life\" or \"recit\" or \"a.\" completing the question about news.",
+    "parsed": true,
+    "names": [
+     "French"
+    ],
+    "right": true
+   },
+   {
+    "sentence": "Gordon Wasson, Carlos Castaneda et bien d'autres, retraçant cinq siècles d'études sur les chamanes, leurs pratiques, leurs pouvoirs et leur vision du monde qui passionnent nos contemporains.",
+    "act_norm": 129.3460235595703,
+    "raw": "<explanation>\nFrench/English-language book description or literary page, suggesting a website or blog introducing historical figures with mystical, spiritual tone — \"Les rouges de la spiritualité\" signals a collection.\n\nThe phrase \"Et bien sur depuis quelques decennies, ce livre sur la mythologie et les guerres de la Civilisation. Nous revisiterons ces grandes figures...\" implies an introduction or thematic announcement follows.\n\nFinal token \"spiritual. \" closes an incomplete clause (\"Tous ces ouvrages sur la science de la religion , la mystique et la morale. Cet album recouvre...\"), expecting continuation like \"The book explores\" or \"These works have influenced...\"\n</explanation>",
+    "explanation": "French/English-language book description or literary page, suggesting a website or blog introducing historical figures with mystical, spiritual tone — \"Les rouges de la spiritualité\" signals a collection.\n\nThe phrase \"Et bien sur depuis quelques decennies, ce livre sur la mythologie et les guerres de la Civilisation. Nous revisiterons ces grandes figures...\" implies an introduction or thematic announcement follows.\n\nFinal token \"spiritual. \" closes an incomplete clause (\"Tous ces ouvrages sur la science de la religion , la mystique et la morale. Cet album recouvre...\"), expecting continuation like \"The book explores\" or \"These works have influenced...\"",
+    "parsed": true,
+    "names": [
+     "French"
+    ],
+    "right": true
+   },
+   {
+    "sentence": "Je t’ai de la matière exposé la structure",
+    "act_norm": 126.35262298583984,
+    "raw": "<explanation>\nFrench/academic/linguistic forum post format with informal tone (\"Avoir un devoir sur le marketing \"), implying a student query about French texts or course notes.\n\nThe phrase \"je veux étudier la structure\" suggests an incomplete list or topic (\"On écrit le cours sur la structure\"), strongly implying a second item or subject about chemistry or biology concepts.\n\nFinal token \"structure\" ends mid-clause (\"étudie la structure\"), part of a noun phrase listing subjects (\"Je lève sur la structure...\"), expects continuation like \"de la molécule\" or \"des arguments/les chapitres\" or \"du programme scientific\" describing chemistry.\n</explanation>",
+    "explanation": "French/academic/linguistic forum post format with informal tone (\"Avoir un devoir sur le marketing \"), implying a student query about French texts or course notes.\n\nThe phrase \"je veux étudier la structure\" suggests an incomplete list or topic (\"On écrit le cours sur la structure\"), strongly implying a second item or subject about chemistry or biology concepts.\n\nFinal token \"structure\" ends mid-clause (\"étudie la structure\"), part of a noun phrase listing subjects (\"Je lève sur la structure...\"), expects continuation like \"de la molécule\" or \"des arguments/les chapitres\" or \"du programme scientific\" describing chemistry.",
+    "parsed": true,
+    "names": [
+     "French"
+    ],
+    "right": true
+   },
+   {
+    "sentence": "PARIS - Marc Dugain est \"attiré par les êtres à la source de souffrances\", dit-il à l'AFP : après Staline et Hoover, l'écrivain s'insinue cette fois avec \"Avenue des géants\" dans la tête d'un tueur en série dont il dissèque la personnalité et le combat mené contre le mal qui l'habite.",
+    "act_norm": 124.07225799560547,
+    "raw": "<explanation>\nJournalistic headline format: French newspaper La Croix (\"Un nouveau démon de Philippe resolves\") signals an article about a French writer's novel, with biographical promise.\n\nThe phrase \"Ayant pris la direction d'Un jour nouveau, un journaliste est allé sous les capes du roman présidentiable de Xavier Dolan. Il s'interroge sur son scandale.\" implies a review or story.\n\nFinal token \"novel. \" closes the introductory clause (\"Il raconte donc une quête de succès à la crise politique. Et il explore ses débuts. Ce livre\"), strongly anticipating continuation like \"But his work\" or \"A success.\"\n</explanation>",
+    "explanation": "Journalistic headline format: French newspaper La Croix (\"Un nouveau démon de Philippe resolves\") signals an article about a French writer's novel, with biographical promise.\n\nThe phrase \"Ayant pris la direction d'Un jour nouveau, un journaliste est allé sous les capes du roman présidentiable de Xavier Dolan. Il s'interroge sur son scandale.\" implies a review or story.\n\nFinal token \"novel. \" closes the introductory clause (\"Il raconte donc une quête de succès à la crise politique. Et il explore ses débuts. Ce livre\"), strongly anticipating continuation like \"But his work\" or \"A success.\"",
+    "parsed": true,
+    "names": [
+     "French"
+    ],
+    "right": true
+   },
+   {
+    "sentence": "Elle a été baptisée Stella par le service de la météo nationale américaine.",
+    "act_norm": 127.36174774169922,
+    "raw": "<explanation>\nFrench-language news format with headline structure (\"La série de ouragan Florence en cours\"), suggesting a news report or meteorological bulletin about a tropical storm.\n\nThe phrase \"On a nommé ce nouveau ouragan qui approche des côtes américaines. Elle s'appelle Juliette.\" implies an announcement context introducing a named storm, likely a named storm's formation or details follow.\n\nFinal token \"presence. \" closes a noun phrase (\"Elle s'appelle Tropical Storm Florence et a été baptisée la série...\"), strongly expecting a continuation like \"Its strength has been\" or \"It is the sixth storm of the season\" or \"This storm has just been tracked.\"\n</explanation>",
+    "explanation": "French-language news format with headline structure (\"La série de ouragan Florence en cours\"), suggesting a news report or meteorological bulletin about a tropical storm.\n\nThe phrase \"On a nommé ce nouveau ouragan qui approche des côtes américaines. Elle s'appelle Juliette.\" implies an announcement context introducing a named storm, likely a named storm's formation or details follow.\n\nFinal token \"presence. \" closes a noun phrase (\"Elle s'appelle Tropical Storm Florence et a été baptisée la série...\"), strongly expecting a continuation like \"Its strength has been\" or \"It is the sixth storm of the season\" or \"This storm has just been tracked.\"",
+    "parsed": true,
+    "names": [
+     "French"
+    ],
+    "right": true
+   },
+   {
+    "sentence": "Puis Londres a éliminé les pions américains par des attentats organisés par Rafsandjani, le demi-frère de Khomeiny.",
+    "act_norm": 120.48094940185547,
+    "raw": "<explanation>\nFrench politician's polemical tone signals a historical essay about France's undead terrorism, suggesting a cited scenario about the West's war against Iran.\n\nThe sentence structure \"En 1988, la CIA a lancé le golpe du caïd Saddam. Première tentative... Les Américains ont assassiné la République islamique.\" implies an enumeration or sequence of events.\n\nFinal token \"Islam. \" closes a clause mid-sentence (\"Après avoir été affaibli par les attentats de la CIA, il a ensuite pris la France...\"), strongly expecting continuation like \"The Soviet Union then attacked\" or \"His goals were then reversed.\"\n</explanation>",
+    "explanation": "French politician's polemical tone signals a historical essay about France's undead terrorism, suggesting a cited scenario about the West's war against Iran.\n\nThe sentence structure \"En 1988, la CIA a lancé le golpe du caïd Saddam. Première tentative... Les Américains ont assassiné la République islamique.\" implies an enumeration or sequence of events.\n\nFinal token \"Islam. \" closes a clause mid-sentence (\"Après avoir été affaibli par les attentats de la CIA, il a ensuite pris la France...\"), strongly expecting continuation like \"The Soviet Union then attacked\" or \"His goals were then reversed.\"",
+    "parsed": true,
+    "names": [
+     "French"
+    ],
+    "right": true
+   },
+   {
+    "sentence": "Il a beau être l'une des stars françaises les plus discrètes, Jean-Jacques Goldman n'en finit plus de faire parler de lui.",
+    "act_norm": 145.38677978515625,
+    "raw": "<explanation>\nFrench newspaper headline format with a light tone (\"Johnny Hallyday se fait de nouveau acteur de scandales\"), signaling a celebrity news article promising scandal or controversy about the French singer.\n\nThe phrase \"Depuis quelques temps, Johnny Hallyday n'est pas tranquille à l'écran. Il s'est même lancé dans une série de scandales.\" strongly implies an article structure beginning the story.\n\nFinal token \"scandales. \" closes a noun phrase \"Le célèbre chanteur Francois Hollande a surtout beaucoup de mal à faire parler de lui. \" — expects continuation like \"After his latest antics, he is accused...\" or \"His actions now.\"\n</explanation>",
+    "explanation": "French newspaper headline format with a light tone (\"Johnny Hallyday se fait de nouveau acteur de scandales\"), signaling a celebrity news article promising scandal or controversy about the French singer.\n\nThe phrase \"Depuis quelques temps, Johnny Hallyday n'est pas tranquille à l'écran. Il s'est même lancé dans une série de scandales.\" strongly implies an article structure beginning the story.\n\nFinal token \"scandales. \" closes a noun phrase \"Le célèbre chanteur Francois Hollande a surtout beaucoup de mal à faire parler de lui. \" — expects continuation like \"After his latest antics, he is accused...\" or \"His actions now.\"",
+    "parsed": true,
+    "names": [
+     "French"
+    ],
+    "right": true
+   },
+   {
+    "sentence": "lourdes semelles faisaient craquer le gravier du lit.",
+    "act_norm": 118.98297119140625,
+    "raw": "<explanation>\nFrench literary prose style with an incomplete sentence suggesting a narrative context about a soldier's morning, implying a French novel or quotation format.\n\nThe phrase \"il s asseyait sur le goudron de l’allée. les sabots du gang de marcheurs résonnaient\" strongly suggests a quoted line, likely describing movement or approach to a scene, completing an opening image or suspense.\n\nFinal token \"decess. \" closes an incomplete noun phrase (\"les pas du nouveau carrousel. la montre en marche de la nuit. \"), immediately expecting continuation like \"Il\" or \"She walked to the forest\" or \"The sound of his heart was...\" describing dialogue.\n</explanation>",
+    "explanation": "French literary prose style with an incomplete sentence suggesting a narrative context about a soldier's morning, implying a French novel or quotation format.\n\nThe phrase \"il s asseyait sur le goudron de l’allée. les sabots du gang de marcheurs résonnaient\" strongly suggests a quoted line, likely describing movement or approach to a scene, completing an opening image or suspense.\n\nFinal token \"decess. \" closes an incomplete noun phrase (\"les pas du nouveau carrousel. la montre en marche de la nuit. \"), immediately expecting continuation like \"Il\" or \"She walked to the forest\" or \"The sound of his heart was...\" describing dialogue.",
+    "parsed": true,
+    "names": [
+     "French"
+    ],
+    "right": true
+   },
+   {
+    "sentence": "j'ai enfin terminé mon sac silhouette qui me faisait tant envie.",
+    "act_norm": 136.70504760742188,
+    "raw": "<explanation>\nFrench blogger/fiber artist's post title with a photo and caption format (\"J'ai finalement cousu ma robe de Noël\"), implying a craft-maker's personal project announcement.\n\nThe phrase \"Bon j'ai donc décidé de faire ce sac , je suis fière de mon jersey après plusieurs tentatives.\" strongly suggests the next tokens describe completion or process details about the dress or knitting project.\n\nFinal token \"project. \" closes a declaration (\"j'ai fini ce sac pour mon Noël. Voici donc mon premier sac à couture. \"), strongly expecting continuation like \"It's a beautiful one,\" or \"This model took time,\" or \"I'm sharing my final result.\"\n</explanation>",
+    "explanation": "French blogger/fiber artist's post title with a photo and caption format (\"J'ai finalement cousu ma robe de Noël\"), implying a craft-maker's personal project announcement.\n\nThe phrase \"Bon j'ai donc décidé de faire ce sac , je suis fière de mon jersey après plusieurs tentatives.\" strongly suggests the next tokens describe completion or process details about the dress or knitting project.\n\nFinal token \"project. \" closes a declaration (\"j'ai fini ce sac pour mon Noël. Voici donc mon premier sac à couture. \"), strongly expecting continuation like \"It's a beautiful one,\" or \"This model took time,\" or \"I'm sharing my final result.\"",
+    "parsed": true,
+    "names": [
+     "French"
+    ],
+    "right": true
+   }
+  ],
+  "lang_russian": [
+   {
+    "sentence": "В преддверии жеребьевки второй групповой стадии Лиги Чемпионов генсек УЕФА Герхард Айгнер в своем вступительном слове констатировал, что количество телезрителей самого престижного европейского клубного турнира на первой стадии превысило прошлогодний показатель на 43 процента.",
+    "act_norm": 122.40451049804688,
+    "raw": "<explanation>\nRussian sports newspaper report format with headline \"З(GETSAT). Президент ФИФА объявил, что численность перенаселенной Лиги Чемпионов выросла\" signals news article context.\n\nThe phrase \"По данным Международной футбольной организации участники турнира в этом сезоне увеличивают просмотр - на 4,5 миллиона зрителей.\" implies a statistic follows.\n\nFinal token \"сот. \" closes a clause (\"Исследование объяснило эту информацию... FIFA утверждает данные...\"), expecting continuation like \"The total viewers was...\" or \"This figure details...\"\n</explanation>",
+    "explanation": "Russian sports newspaper report format with headline \"З(GETSAT). Президент ФИФА объявил, что численность перенаселенной Лиги Чемпионов выросла\" signals news article context.\n\nThe phrase \"По данным Международной футбольной организации участники турнира в этом сезоне увеличивают просмотр - на 4,5 миллиона зрителей.\" implies a statistic follows.\n\nFinal token \"сот. \" closes a clause (\"Исследование объяснило эту информацию... FIFA утверждает данные...\"), expecting continuation like \"The total viewers was...\" or \"This figure details...\"",
+    "parsed": true,
+    "names": [
+     "Russian"
+    ],
+    "right": true
+   },
+   {
+    "sentence": "ближайшее время выпустить их на рынок.",
+    "act_norm": 139.8647918701172,
+    "raw": "<explanation>\nRussian-language article structure with formal demand headline implies a news or analytical article about car industry development, likely referencing a Ukrainian politician's announcements about new products.\n\nThe phrase \"Компания по улучшению качества авто запланировала выпуск нескольких новинок. Она хочет активно воплотить эти идеи\" suggests an incomplete clause or claim about timing or method, likely a company announcement.\n\nFinal token \"идеи. \" ends a clause mid-sentence (\"производитель планирует выпустить новые модели автомобилей и欲尽快推出... \"), strongly expecting continuation like \"The company hopes\" or \"These discoveries will include patents\" or similar.\n</explanation>",
+    "explanation": "Russian-language article structure with formal demand headline implies a news or analytical article about car industry development, likely referencing a Ukrainian politician's announcements about new products.\n\nThe phrase \"Компания по улучшению качества авто запланировала выпуск нескольких новинок. Она хочет активно воплотить эти идеи\" suggests an incomplete clause or claim about timing or method, likely a company announcement.\n\nFinal token \"идеи. \" ends a clause mid-sentence (\"производитель планирует выпустить новые модели автомобилей и欲尽快推出... \"), strongly expecting continuation like \"The company hopes\" or \"These discoveries will include patents\" or similar.",
+    "parsed": true,
+    "names": [
+     "Russian"
+    ],
+    "right": true
+   },
+   {
+    "sentence": "Болезни и лечение Симптомы",
+    "act_norm": 132.49913024902344,
+    "raw": "<explanation>\nUkrainian medical/health forum or informational text structure suggests a title or header defining diseases, with \"Лечение онкозаболеваний\" implying a Russian medical article format.\n\nThe phrase \"Симптомы ... Симптомы\" implies a list or question format, likely introducing multiple topics or headings about diseases or symptoms, creating expectation for a specific category or table.\n\nFinal token \"Симптомы\" is mid-term in an incomplete list (\" Симптомы Symptoms\"), strongly expecting a noun phrase like \"тромбоза\" or \" и лечение\" or \"of disease symptoms\" or \"of illness description.\"\n</explanation>",
+    "explanation": "Ukrainian medical/health forum or informational text structure suggests a title or header defining diseases, with \"Лечение онкозаболеваний\" implying a Russian medical article format.\n\nThe phrase \"Симптомы ... Симптомы\" implies a list or question format, likely introducing multiple topics or headings about diseases or symptoms, creating expectation for a specific category or table.\n\nFinal token \"Симптомы\" is mid-term in an incomplete list (\" Симптомы Symptoms\"), strongly expecting a noun phrase like \"тромбоза\" or \" и лечение\" or \"of disease symptoms\" or \"of illness description.\"",
+    "parsed": true,
+    "names": [
+     "Russian"
+    ],
+    "right": true
+   },
+   {
+    "sentence": "Ожидается, что поездка продлится до середины августа.",
+    "act_norm": 136.19168090820312,
+    "raw": "<explanation>\nUkrainian political news format with headline structure (\"Российский президент планирует свою поездку в Израиль\"), suggesting news article or official announcement reporting.\n\nThe phrase \"По сообщениям, destination страны预计将于28 августа прибыла с целью дальнейшей работы. Journey will depart soon.\" implies a list or timeframe, likely completing a travel plan or official agenda.\n\nFinal token \" plan. \" closes a clause (\"Travel abroad запланировано вummer 2016. Маршрут включает...\"), strongly expecting \"The delegation\" or \"Details about goals include...\" or \"President will visit.\"\n</explanation>",
+    "explanation": "Ukrainian political news format with headline structure (\"Российский президент планирует свою поездку в Израиль\"), suggesting news article or official announcement reporting.\n\nThe phrase \"По сообщениям, destination страны预计将于28 августа прибыла с целью дальнейшей работы. Journey will depart soon.\" implies a list or timeframe, likely completing a travel plan or official agenda.\n\nFinal token \" plan. \" closes a clause (\"Travel abroad запланировано вummer 2016. Маршрут включает...\"), strongly expecting \"The delegation\" or \"Details about goals include...\" or \"President will visit.\"",
+    "parsed": true,
+    "names": [],
+    "right": false
+   },
+   {
+    "sentence": "Натяжные потолки: несколько советов по выбору",
+    "act_norm": 126.70339965820312,
+    "raw": "<explanation>\nUkrainian-language article structure with informative titles (\"Как выбрать качественные кухни для обеденной зоны\") signals a product advisory or catalog article about kitchen cabinets.\n\nThe phrase \"А чтобы сделать правильный выборaterialи для ремонта – советы о выборе кухонного стенового покрытия\" implies a heading promising article content about purchasing quality materials.\n\nFinal token \"выбору\" ends an incomplete noun phrase (\"советы о выборе для выбора\"), part of a question structure (\"советы о выборе материалов: советы для выбора\"), expecting \"и модели\" or \"of furniture\" or similar.\n</explanation>",
+    "explanation": "Ukrainian-language article structure with informative titles (\"Как выбрать качественные кухни для обеденной зоны\") signals a product advisory or catalog article about kitchen cabinets.\n\nThe phrase \"А чтобы сделать правильный выборaterialи для ремонта – советы о выборе кухонного стенового покрытия\" implies a heading promising article content about purchasing quality materials.\n\nFinal token \"выбору\" ends an incomplete noun phrase (\"советы о выборе для выбора\"), part of a question structure (\"советы о выборе материалов: советы для выбора\"), expecting \"и модели\" or \"of furniture\" or similar.",
+    "parsed": true,
+    "names": [],
+    "right": false
+   },
+   {
+    "sentence": "Каков порядок заверения копий документов?",
+    "act_norm": 126.4794921875,
+    "raw": "<explanation>\nRussian-language legal document format (\"Правовая помощь\"), implying a question about procedure or rules for document signing in Russia.\n\nThe phrase \"Как износят порядок заполнения документов? Какой порядок при.Ownership verification? \" signals a question structure introducing a topic, strongly implying an answer or list about official rules or steps for submitting documents regarding tax matters.\n\nFinal token \"при? \" closes a question (\"Какой порядок проведения проверки документов? Какой порядок оформленияdeclarations?\"), expecting a continuation like \"Какие особенности\" or \"The procedure\" or \"This article explains...\" or \"What are the rules for...\" completing the question.\n</explanation>",
+    "explanation": "Russian-language legal document format (\"Правовая помощь\"), implying a question about procedure or rules for document signing in Russia.\n\nThe phrase \"Как износят порядок заполнения документов? Какой порядок при.Ownership verification? \" signals a question structure introducing a topic, strongly implying an answer or list about official rules or steps for submitting documents regarding tax matters.\n\nFinal token \"при? \" closes a question (\"Какой порядок проведения проверки документов? Какой порядок оформленияdeclarations?\"), expecting a continuation like \"Какие особенности\" or \"The procedure\" or \"This article explains...\" or \"What are the rules for...\" completing the question.",
+    "parsed": true,
+    "names": [
+     "Russian"
+    ],
+    "right": true
+   },
+   {
+    "sentence": "На странице интерактивная схема-план города Элджин (USA) с адресами и маршрутами региона, с направлением движения и объездными дорогами.",
+    "act_norm": 124.06034851074219,
+    "raw": "<explanation>\nUkrainian city map service web design format with map marker tool, suggesting structured webpage or directory page with interactive Geographical info about Ivanovo region.\n\nThe phrase \"Карта города Иваново с подробной схемой и планом. Здесь онлайн отображение улиц и точек.\" implies a heading introduces the tool, expecting continuation about navigation or map functionality.\n\nFinal token \"แผน. \" closes a sentence fragment (\"Данный сервис с актуальной картой с маршрутом и справочная информация...Включает карту города Иваново. \"), strongly expecting \"The map allows...\" or \"All data and directions are presented...\"\n</explanation>",
+    "explanation": "Ukrainian city map service web design format with map marker tool, suggesting structured webpage or directory page with interactive Geographical info about Ivanovo region.\n\nThe phrase \"Карта города Иваново с подробной схемой и планом. Здесь онлайн отображение улиц и точек.\" implies a heading introduces the tool, expecting continuation about navigation or map functionality.\n\nFinal token \"แผน. \" closes a sentence fragment (\"Данный сервис с актуальной картой с маршрутом и справочная информация...Включает карту города Иваново. \"), strongly expecting \"The map allows...\" or \"All data and directions are presented...\"",
+    "parsed": true,
+    "names": [],
+    "right": false
+   },
+   {
+    "sentence": "Пекинская утка, или утка по-пекински",
+    "act_norm": 122.64983367919922,
+    "raw": "<explanation>\nRussian-language culinary article structure (\"Китайская жареная курица, или цыпленок по-кофейски\") strongly implies a dish definition or recipe.\n\nThe phrase \"Китайский жареный ляночка, или пекинская курица\" establishes the dish name, strongly expecting the completion \"is a traditional dish prepared by frying.\"\n\nFinal token \"пекинскиkieminskii\" ends mid-phrase (\"поте корейская курица по пекински\"), immediately expecting \" ( чайный)\" or \"is a dish made without sauce.\"\n</explanation>",
+    "explanation": "Russian-language culinary article structure (\"Китайская жареная курица, или цыпленок по-кофейски\") strongly implies a dish definition or recipe.\n\nThe phrase \"Китайский жареный ляночка, или пекинская курица\" establishes the dish name, strongly expecting the completion \"is a traditional dish prepared by frying.\"\n\nFinal token \"пекинскиkieminskii\" ends mid-phrase (\"поте корейская курица по пекински\"), immediately expecting \" ( чайный)\" or \"is a dish made without sauce.\"",
+    "parsed": true,
+    "names": [
+     "Russian"
+    ],
+    "right": true
+   },
+   {
+    "sentence": "Один из крупнейших туроператоров Coral Travel с 18 октября начнет летать на вьетнамский остров Фукуок прямыми чартерными рейсами.",
+    "act_norm": 131.48423767089844,
+    "raw": "<explanation>\nRussian media news format with formal editorial tone, announcing a travel news event about Ukrainian airline introducingEuropean routes from Kiev to Crimea.\n\nThe sentence structure \"С 1 февраля 2015 года авиакомпания \"Аэропорт\" планирует задействовать новый рейс между украинскими городами. \" implies an announcement expected, establishing a news story with details about schedule changes.\n\nFinal token \"/routes. \" closes a clause (\"компания начинает выполнение定期航班, и \"?preseason ticketing) and expects continuation like \"The airline will begin operations\" or \"Details about prices and routes are expected.\"\n</explanation>",
+    "explanation": "Russian media news format with formal editorial tone, announcing a travel news event about Ukrainian airline introducingEuropean routes from Kiev to Crimea.\n\nThe sentence structure \"С 1 февраля 2015 года авиакомпания \"Аэропорт\" планирует задействовать новый рейс между украинскими городами. \" implies an announcement expected, establishing a news story with details about schedule changes.\n\nFinal token \"/routes. \" closes a clause (\"компания начинает выполнение定期航班, и \"?preseason ticketing) and expects continuation like \"The airline will begin operations\" or \"Details about prices and routes are expected.\"",
+    "parsed": true,
+    "names": [
+     "Russian"
+    ],
+    "right": true
+   },
+   {
+    "sentence": "Мировая элита и олигархи получили тайное послание инопланетян?",
+    "act_norm": 127.75137329101562,
+    "raw": "<explanation>\nUkrainian media headline format with provocative title suggesting mysterious alien event (\"Загадочная фотография Земли и Марса?\") implies an article or rumor phenomenon.\n\nThe phrase structure \"Исследователи утверждают: сообщение о контактныхbeing found from ET или контактная пропаганда? \" suggests a question or title follows about mysterious evidence.\n\nFinal token \"т? \" closes an incomplete phrase (\"Алиен Мысль исчезла из Конspirаторов? Майя прияли контакты?\"), strongly expecting \"Or maybe...\" or \"A mysterious video\" or \"The mystery debunked.\"\n</explanation>",
+    "explanation": "Ukrainian media headline format with provocative title suggesting mysterious alien event (\"Загадочная фотография Земли и Марса?\") implies an article or rumor phenomenon.\n\nThe phrase structure \"Исследователи утверждают: сообщение о контактныхbeing found from ET или контактная пропаганда? \" suggests a question or title follows about mysterious evidence.\n\nFinal token \"т? \" closes an incomplete phrase (\"Алиен Мысль исчезла из Конspirаторов? Майя прияли контакты?\"), strongly expecting \"Or maybe...\" or \"A mysterious video\" or \"The mystery debunked.\"",
+    "parsed": true,
+    "names": [],
+    "right": false
+   }
+  ],
+  "lang_japanese": [
+   {
+    "sentence": "誘ってくれた姐さん、参加してくれたメンバーにはホント感謝してます。",
+    "act_norm": 137.71621704101562,
+    "raw": "<explanation>\nJapanese video blogger's private diary/remark format with casual tone (\"今晚の统战…Thank you皆さん\"), implying an event experience sharing or gratitude.\n\nThe phrase \"今日のグループレッスンも楽しかった〜。ほんとThanks everyone.\" suggests a prepositional statement setup, likely continuing with activity details or the performer's gratitude toward participants or his own efforts.\n\nFinal token \"。\" closes a sentence mid-thought (\"少し全ての曲を演奏して頂いて良かった analyticヒマラヤさん。.), implying expects continuation like \"the event was\" or \"Some songs, challenges, and...\" or \"My thanks to everyone who attended.\"\n</explanation>",
+    "explanation": "Japanese video blogger's private diary/remark format with casual tone (\"今晚の统战…Thank you皆さん\"), implying an event experience sharing or gratitude.\n\nThe phrase \"今日のグループレッスンも楽しかった〜。ほんとThanks everyone.\" suggests a prepositional statement setup, likely continuing with activity details or the performer's gratitude toward participants or his own efforts.\n\nFinal token \"。\" closes a sentence mid-thought (\"少し全ての曲を演奏して頂いて良かった analyticヒマラヤさん。.), implying expects continuation like \"the event was\" or \"Some songs, challenges, and...\" or \"My thanks to everyone who attended.\"",
+    "parsed": true,
+    "names": [
+     "Japanese"
+    ],
+    "right": true
+   },
+   {
+    "sentence": "も１０時から１７時まで休日営業を行っています。",
+    "act_norm": 142.77853393554688,
+    "raw": "<explanation>\nJapanese restaurant shop introduction format with \"営業時間\" implying local lunch shop or café, suggesting promotional or service information about a specific convenience store.\n\nThe phrase \"私たちの営業時間は11時から深夜24時までoppoオープン。また、店内併設の販売もやっています\" implies a list or continuation of offerings or attributes, suggesting a closing phrase or contact detail.\n\nFinal token \"店。\" ends a sentence structure (\"営業時間は定めています。店休日も含みます。\"), strongly expecting a noun continuation like \"また柔然食堂\" or \"顾客咨询时间\" or \"我们的商品.\"\n</explanation>",
+    "explanation": "Japanese restaurant shop introduction format with \"営業時間\" implying local lunch shop or café, suggesting promotional or service information about a specific convenience store.\n\nThe phrase \"私たちの営業時間は11時から深夜24時までoppoオープン。また、店内併設の販売もやっています\" implies a list or continuation of offerings or attributes, suggesting a closing phrase or contact detail.\n\nFinal token \"店。\" ends a sentence structure (\"営業時間は定めています。店休日も含みます。\"), strongly expecting a noun continuation like \"また柔然食堂\" or \"顾客咨询时间\" or \"我们的商品.\"",
+    "parsed": true,
+    "names": [
+     "Japanese"
+    ],
+    "right": true
+   },
+   {
+    "sentence": "(少年倶楽部)プレミアム(がある)フライデー！",
+    "act_norm": 121.8424072265625,
+    "raw": "<explanation>\nJapanese anime/crunchyroll style headline format with playful punctuation and exclamation marks suggests a TV program or magazine column opening.\n\nThe phrase \"今夜の「スキスキ THANKS大募集！」放送！\" implies an opening announcement with an informal caption or \"Happy Friday\" format, strongly expecting a celebrity or entertainment content description or numbered list of featured episodes.\n\nFinal token \"！\" closes an incomplete headline (\"今夜の番組 chickens舞い上げ！ chiefs大放送！\"), immediately expecting continuation like \"大家の\" or \"本日は\" or \"惊奇的超人秘密登场\" or similar exclamatory phrase describing the weekly column's theme.\n</explanation>",
+    "explanation": "Japanese anime/crunchyroll style headline format with playful punctuation and exclamation marks suggests a TV program or magazine column opening.\n\nThe phrase \"今夜の「スキスキ THANKS大募集！」放送！\" implies an opening announcement with an informal caption or \"Happy Friday\" format, strongly expecting a celebrity or entertainment content description or numbered list of featured episodes.\n\nFinal token \"！\" closes an incomplete headline (\"今夜の番組 chickens舞い上げ！ chiefs大放送！\"), immediately expecting continuation like \"大家の\" or \"本日は\" or \"惊奇的超人秘密登场\" or similar exclamatory phrase describing the weekly column's theme.",
+    "parsed": true,
+    "names": [
+     "Japanese"
+    ],
+    "right": true
+   },
+   {
+    "sentence": "先週の土曜日もいつもの朝帰り、好きで出てるんだけど最近ちょっとキツイかも（汗）",
+    "act_norm": 124.40225219726562,
+    "raw": "<explanation>\nJapanese blog/otaku-style posting format with informal tone, likely a daily diary or schedule note about TV watching habits for a footballer.\n\nThe phrase \"昨日は早く寝っきりたかったのに（休む日も余計）と心配になってる（じゃない）\" suggests a setup implying a complaint or humorous reflection, likely followed by a reason or action taken about sleeping behavior.\n\nFinal token \"い）\" closes an opening parenthetical aside (\"昨日は生意気な感じだったけど（休む日も余計）…\"), strongly expecting continuation like \"但し\" or \"我的工作\" or \"前几天的节目\" or \"经常有拖延\" describing the schedule.\n</explanation>",
+    "explanation": "Japanese blog/otaku-style posting format with informal tone, likely a daily diary or schedule note about TV watching habits for a footballer.\n\nThe phrase \"昨日は早く寝っきりたかったのに（休む日も余計）と心配になってる（じゃない）\" suggests a setup implying a complaint or humorous reflection, likely followed by a reason or action taken about sleeping behavior.\n\nFinal token \"い）\" closes an opening parenthetical aside (\"昨日は生意気な感じだったけど（休む日も余計）…\"), strongly expecting continuation like \"但し\" or \"我的工作\" or \"前几天的节目\" or \"经常有拖延\" describing the schedule.",
+    "parsed": true,
+    "names": [
+     "Japanese"
+    ],
+    "right": true
+   },
+   {
+    "sentence": "明しておくと、女の子が直接性行為を伴わない苦痛を受けるというシチュエーションに興奮するという困った趣向のことです。",
+    "act_norm": 123.36548614501953,
+    "raw": "<explanation>\nJapanese adult slang/sexological vocabulary term definition format, suggesting casual or crude cultural commentary about \"クリナイズ\" (forced cumming).\n\nThe phrase \"彼の行為を表現する言葉としてよく聞くらしいのですが.これとは別に別の意味もある。\" implies an introduction suggests a specific disorder or phenomenon, strongly expecting continuation referencing an embarrassing or bizarre qualification.\n\nFinal token \"の。\" closes a clause mid-sentence (\"専門的には女性曰く生殖器責めを scopioする女限定というイメージ。\"), strongly expecting a noun phrase like \"this behavior\" or \"Some people call it...\" or \"Such fetishism often involves...\" continuing the definition.\n</explanation>",
+    "explanation": "Japanese adult slang/sexological vocabulary term definition format, suggesting casual or crude cultural commentary about \"クリナイズ\" (forced cumming).\n\nThe phrase \"彼の行為を表現する言葉としてよく聞くらしいのですが.これとは別に別の意味もある。\" implies an introduction suggests a specific disorder or phenomenon, strongly expecting continuation referencing an embarrassing or bizarre qualification.\n\nFinal token \"の。\" closes a clause mid-sentence (\"専門的には女性曰く生殖器責めを scopioする女限定というイメージ。\"), strongly expecting a noun phrase like \"this behavior\" or \"Some people call it...\" or \"Such fetishism often involves...\" continuing the definition.",
+    "parsed": true,
+    "names": [
+     "Japanese"
+    ],
+    "right": true
+   },
+   {
+    "sentence": "我が家も今日から旦那の実家（車で高速使って４時間かかる所）へ３泊４日で帰省する予定でしたが、９ヶ月の息子が手足口病になってしまい、旦那と３歳の娘だけで帰省することになってしまいました～。",
+    "act_norm": 131.6478729248047,
+    "raw": "<explanation>\nJapanese mom's blog-style post with parental tone about sick baby and day care, sharing a cloudy day event schedule.\n\nThe phrase \"tasks-force帰りがかanceled…でも1週間出産前の MainMenuの impressionsがついてきたので。私の беремの konditionも終わらないewing>。\" suggests the author is expressing regret about a unexpected family change and holiday, implying a concluding sentiment or situation.\n\nFinal token \" babies。\" closes a sentence listing reasons (\"全く家が出払うこんな状態で。。。なので、私が出産中-period...\"), strongly expecting continuation like \"材料\" or \" Anyway、謝罪し\" or \"我的宝贝也难受...\"\n</explanation>",
+    "explanation": "Japanese mom's blog-style post with parental tone about sick baby and day care, sharing a cloudy day event schedule.\n\nThe phrase \"tasks-force帰りがかanceled…でも1週間出産前の MainMenuの impressionsがついてきたので。私の беремの konditionも終わらないewing>。\" suggests the author is expressing regret about a unexpected family change and holiday, implying a concluding sentiment or situation.\n\nFinal token \" babies。\" closes a sentence listing reasons (\"全く家が出払うこんな状態で。。。なので、私が出産中-period...\"), strongly expecting continuation like \"材料\" or \" Anyway、謝罪し\" or \"我的宝贝也难受...\"",
+    "parsed": true,
+    "names": [
+     "Japanese"
+    ],
+    "right": true
+   },
+   {
+    "sentence": "MARIAH CAREYの「ALL I WANT FOR CHRISTMAS IS YOU」はすでにこれまでのクリスマス期間で史上最高の売上を記録した着メロ曲だが、今年も着メロシーズン売上のチャートに加わってきた。",
+    "act_norm": 130.33262634277344,
+    "raw": "<explanation>\nJapanese music magazine headline format with song ranking news report, implying celebrity chart or sales data.\n\nThe phrase \"じゃ～んちゃんの「 Tracks 」率が猛烈ーにRight上升中。2018年の消費トレンド入りを記録しているという。\" suggests a statement follows about a specific Japanese record sales chart status, strongly implying the article's topic logically continues.\n\nFinal token \"は。\" closes a sentence fragment (\"この楽曲が1週間連続的なチャート脱落を記録している。この曲の売上も含まれる。\"), expecting a continuation like \"This week's chart\" or \"The artist's sales rank...\"\n</explanation>",
+    "explanation": "Japanese music magazine headline format with song ranking news report, implying celebrity chart or sales data.\n\nThe phrase \"じゃ～んちゃんの「 Tracks 」率が猛烈ーにRight上升中。2018年の消費トレンド入りを記録しているという。\" suggests a statement follows about a specific Japanese record sales chart status, strongly implying the article's topic logically continues.\n\nFinal token \"は。\" closes a sentence fragment (\"この楽曲が1週間連続的なチャート脱落を記録している。この曲の売上も含まれる。\"), expecting a continuation like \"This week's chart\" or \"The artist's sales rank...\"",
+    "parsed": true,
+    "names": [
+     "Japanese"
+    ],
+    "right": true
+   },
+   {
+    "sentence": "5月にも入り、寒くなったり暖かくなったりの繰り返しになってますよね。",
+    "act_norm": 150.68289184570312,
+    "raw": "<explanation>\nJapanese flower shop blog style with casual tone and seasonal greeting, suggesting a daily diary or schedule post about seasonal changes.\n\nThe phrase \"最近は、過ごす気候も不安定で…。今季の春・秋の方は不安定。\" implies an incomplete sentence beginning \"即使最近天气时常变... \" or a context about seasonal changes or housekeeping habits.\n\nFinal token \"季。\" closes the opening greeting phrase (\"去年以来、季節の変わり目られています。天気もこちら日本では رمضان。\"), strongly expecting continuation like \"私の子供\" or \"今年の衣 dressing\" or \"天气虽然...\" or \"大家的健康状况也混乱...\"\n</explanation>",
+    "explanation": "Japanese flower shop blog style with casual tone and seasonal greeting, suggesting a daily diary or schedule post about seasonal changes.\n\nThe phrase \"最近は、過ごす気候も不安定で…。今季の春・秋の方は不安定。\" implies an incomplete sentence beginning \"即使最近天气时常变... \" or a context about seasonal changes or housekeeping habits.\n\nFinal token \"季。\" closes the opening greeting phrase (\"去年以来、季節の変わり目られています。天気もこちら日本では رمضان。\"), strongly expecting continuation like \"私の子供\" or \"今年の衣 dressing\" or \"天气虽然...\" or \"大家的健康状况也混乱...\"",
+    "parsed": true,
+    "names": [
+     "Japanese"
+    ],
+    "right": true
+   },
+   {
+    "sentence": "ほうれい線とは、鼻の両側から口角に向かって入るシワのことを言います。",
+    "act_norm": 129.49192810058594,
+    "raw": "<explanation>\nJapanese beauty/health information article format suggests an explanatory or promotional tone about facial \"シワ\" (wrinkle), implying a definition or explanation follows about aging causes.\n\nThe phrase \"首下部のシワは有名な表情肌の一つです。\" implies an introductory structure with \"Bulge of neck wrinkles,\" suggesting the text will list causes or characteristics of this age-related problem.\n\nFinal token \"シワ。\" closes a noun phrase (\"陰陽性と言われて女性の顔のシワ。頭や顔の老化.). The sentence structure strongly expects continuation like \"この wrinkles are typically\" or \"女性の肌はplerotic...\".\n</explanation>",
+    "explanation": "Japanese beauty/health information article format suggests an explanatory or promotional tone about facial \"シワ\" (wrinkle), implying a definition or explanation follows about aging causes.\n\nThe phrase \"首下部のシワは有名な表情肌の一つです。\" implies an introductory structure with \"Bulge of neck wrinkles,\" suggesting the text will list causes or characteristics of this age-related problem.\n\nFinal token \"シワ。\" closes a noun phrase (\"陰陽性と言われて女性の顔のシワ。頭や顔の老化.). The sentence structure strongly expects continuation like \"この wrinkles are typically\" or \"女性の肌はplerotic...\".",
+    "parsed": true,
+    "names": [
+     "Japanese"
+    ],
+    "right": true
+   },
+   {
+    "sentence": "無属性ゆえに火属性含む4属性で挑むと弱点を突かれるので、高Lvになると攻撃が結構痛いデス・・・・。",
+    "act_norm": 127.47064971923828,
+    "raw": "<explanation>\nJapanese game board RPG post format with \"ドロッパー\" (spiral creature) noted as difficult boss, suggesting owner's opinion or tips about a specific enemy.\n\nThe phrase \"このモンスターは CLASS闇 modsだと硬い(Voidなもの）。難しいって言うんで。\" implies an incomplete clause or context, likely continuing with another game trait or item strategy about the enemy.\n\nFinal token \"。\" closes a sentence mid-clause (\"こちらはタイプ2と言われて Мыのリーダを攻め切れない似乎是 Backup…)。\"), strongly expecting continuation like \"でも\" or \"这个怪物\" or \"另外……\" or \"我的判断是\" to complete the topic.\n</explanation>",
+    "explanation": "Japanese game board RPG post format with \"ドロッパー\" (spiral creature) noted as difficult boss, suggesting owner's opinion or tips about a specific enemy.\n\nThe phrase \"このモンスターは CLASS闇 modsだと硬い(Voidなもの）。難しいって言うんで。\" implies an incomplete clause or context, likely continuing with another game trait or item strategy about the enemy.\n\nFinal token \"。\" closes a sentence mid-clause (\"こちらはタイプ2と言われて Мыのリーダを攻め切れない似乎是 Backup…)。\"), strongly expecting continuation like \"でも\" or \"这个怪物\" or \"另外……\" or \"我的判断是\" to complete the topic.",
+    "parsed": true,
+    "names": [
+     "Japanese"
+    ],
+    "right": true
+   }
+  ],
+  "lang_hindi": [
+   {
+    "sentence": "ई नई योजनाएं बताने वाले मंत्री को भी यहां सजा ए मौत दे दी गई।",
+    "act_norm": 109.13291931152344,
+    "raw": "<explanation>\nBengali-language political article headline format with quoted anti-government protests description, suggesting a historical or news context about Iranian law.\n\nThe phrase \"इस समय अनुसार यह प्रधानमंत्री को अवज्ञा करने वाले दो निषेध फार्मासी को इस्तीफा करा दी।\" implies a list or event.\n\nFinal token \"दी।\" closes a clause (\"इस खारिजी में उन गोल्मियों के फतळ और मरता हुआ। यह फार्मासी।\"), expecting continuation.\n</explanation>",
+    "explanation": "Bengali-language political article headline format with quoted anti-government protests description, suggesting a historical or news context about Iranian law.\n\nThe phrase \"इस समय अनुसार यह प्रधानमंत्री को अवज्ञा करने वाले दो निषेध फार्मासी को इस्तीफा करा दी।\" implies a list or event.\n\nFinal token \"दी।\" closes a clause (\"इस खारिजी में उन गोल्मियों के फतळ और मरता हुआ। यह फार्मासी।\"), expecting continuation.",
+    "parsed": true,
+    "names": [],
+    "right": false
+   },
+   {
+    "sentence": "आज से बीस घंटे तक बाधित रहेगी जलापूर्ति",
+    "act_norm": 114.72135162353516,
+    "raw": "<explanation>\nIndian news headline/policy format with textual framing suggesting a newsbulletin or headline context about flood crisis in India.\n\nThe phrase \"इस महीना में बारिश के विसरन तक बारीकी जलवायति\" strongly implies a noun phrase or numerical data about water discharge, likely a drought/event declaration.\n\nFinal token \"विसरनि\" is mid-word (\"प्रीदि वितरणि\"), part of a headline claim, expecting continuation like \"levels\" or \"of all Indian rivers\" or \"and rainfall.\"\n</explanation>",
+    "explanation": "Indian news headline/policy format with textual framing suggesting a newsbulletin or headline context about flood crisis in India.\n\nThe phrase \"इस महीना में बारिश के विसरन तक बारीकी जलवायति\" strongly implies a noun phrase or numerical data about water discharge, likely a drought/event declaration.\n\nFinal token \"विसरनि\" is mid-word (\"प्रीदि वितरणि\"), part of a headline claim, expecting continuation like \"levels\" or \"of all Indian rivers\" or \"and rainfall.\"",
+    "parsed": true,
+    "names": [],
+    "right": false
+   },
+   {
+    "sentence": "इस शुक्रवार यानी 12 अक्टूबर को बॉलीवुड के मशहूर अभिनेता गोविंदा की फिल्म फ्राइडे रिलीज होने वाली है।",
+    "act_norm": 112.0141830444336,
+    "raw": "<explanation>\nBangla language social media post headline format with informal tone suggesting a movie-release news article about Indian actor Shah Rukh Khan's upcoming film.\n\nThe phrase \"इसी दिन फिल्म 'कामना' का निर्माण शुरू हो गई। \" implies a statement or claim about the film's launch date.\n\nFinal token \"फिल्म।\" ends a sentence fragment (\"इसी दिन नाम 'इनका जीत' का है...\"), expecting continuation like \"This movie.\"\n</explanation>",
+    "explanation": "Bangla language social media post headline format with informal tone suggesting a movie-release news article about Indian actor Shah Rukh Khan's upcoming film.\n\nThe phrase \"इसी दिन फिल्म 'कामना' का निर्माण शुरू हो गई। \" implies a statement or claim about the film's launch date.\n\nFinal token \"फिल्म।\" ends a sentence fragment (\"इसी दिन नाम 'इनका जीत' का है...\"), expecting continuation like \"This movie.\"",
+    "parsed": true,
+    "names": [],
+    "right": false
+   },
+   {
+    "sentence": "संभावित सूखों का निदान",
+    "act_norm": 127.1476821899414,
+    "raw": "<explanation>\nIndian medical/health context with Urdu language terms (\"Bulbar Carditis\"), suggesting a medical article or quiz/exam format about symptoms, treatment, or diagnosis of a disease.\n\nThe phrase \"बीमारी का विलीन दiनान\" strongly implies a heading or title, and \"Diagnosis\" suggests the text is listing diagnostic steps or procedures.\n\nFinal token \"दiनान\" ends an incomplete phrase (\"दiagnosis का दiagnosis\"), likely part of a question or noun phrase structure, expecting continuation like \"और चरित्र\" or \"and treatment methods\" or similar.\n</explanation>",
+    "explanation": "Indian medical/health context with Urdu language terms (\"Bulbar Carditis\"), suggesting a medical article or quiz/exam format about symptoms, treatment, or diagnosis of a disease.\n\nThe phrase \"बीमारी का विलीन दiनान\" strongly implies a heading or title, and \"Diagnosis\" suggests the text is listing diagnostic steps or procedures.\n\nFinal token \"दiनान\" ends an incomplete phrase (\"दiagnosis का दiagnosis\"), likely part of a question or noun phrase structure, expecting continuation like \"और चरित्र\" or \"and treatment methods\" or similar.",
+    "parsed": true,
+    "names": [],
+    "right": false
+   },
+   {
+    "sentence": "शहर, एक ऐसे जीवन की कल्पना है जिसमें दुनिया की तमाम ऐशो आराम की चीजों से लेकर इंसान की बुनियादी जरूरतों को पूरा करने का हर एक साधन मौजूद होता है.",
+    "act_norm": 108.40775299072266,
+    "raw": "<explanation>\nBengali language/Urdu poetry format with informal, colloquial tone suggesting Indian social media or literary context about \"Beat\" as a Hindi noun.\n\nThe sentence \" मानवीय जीवन का एक विशाल समूह है. यहाँ सुनिश्चित कि...\" implies an opening declaration or definition.\n\nFinal token \"है.\" closes a declarative clause (\"जहाँ मनुष्य का जीवन और इसके बारे जीकर...\"), expecting continuation.\n</explanation>",
+    "explanation": "Bengali language/Urdu poetry format with informal, colloquial tone suggesting Indian social media or literary context about \"Beat\" as a Hindi noun.\n\nThe sentence \" मानवीय जीवन का एक विशाल समूह है. यहाँ सुनिश्चित कि...\" implies an opening declaration or definition.\n\nFinal token \"है.\" closes a declarative clause (\"जहाँ मनुष्य का जीवन और इसके बारे जीकर...\"), expecting continuation.",
+    "parsed": true,
+    "names": [
+     "Hindi"
+    ],
+    "right": true
+   },
+   {
+    "sentence": "पुलिस की परमिशन के बगैर सड़कों पर नहीं निकलेगी बारात",
+    "act_norm": 111.97727966308594,
+    "raw": "<explanation>\nIndian political/news headline format with Urdu language text suggests a headline or social media post about government ruling opposes funeral processions during lockdown.\n\nThe phrase \"温情 کے لوگوں میں کوئی دھول ب大庆\" implies \"No Procession of Wedding\" or similar announcement, strongly implying a declared prohibition or headline item about crowd gatherings or funeral celebration protests.\n\nFinal token \"بےات\" ends an incomplete quoted word (\"لا سب बैठत\"), part of a headline fragment (\"इस को ब Ryder Bacat\"), strongly expecting \"s\" or \"and/or\" or \"s\" continuing the noun about wedding processions.\n</explanation>",
+    "explanation": "Indian political/news headline format with Urdu language text suggests a headline or social media post about government ruling opposes funeral processions during lockdown.\n\nThe phrase \"温情 کے لوگوں میں کوئی دھول ب大庆\" implies \"No Procession of Wedding\" or similar announcement, strongly implying a declared prohibition or headline item about crowd gatherings or funeral celebration protests.\n\nFinal token \"بےات\" ends an incomplete quoted word (\"لا سب बैठत\"), part of a headline fragment (\"इस को ब Ryder Bacat\"), strongly expecting \"s\" or \"and/or\" or \"s\" continuing the noun about wedding processions.",
+    "parsed": true,
+    "names": [],
+    "right": false
+   },
+   {
+    "sentence": "दोस्तों आप का फिर से स्वागत है।",
+    "act_norm": 122.24793243408203,
+    "raw": "<explanation>\nBangla/Indian Hindi language post format with a greeting (\"आज हम इस टिप्स के बारे में बात करें।\"), strongly implying educational or informative content follows.\n\nThe phrase \"हाय विद्यार्थियों दोस्तों और आपकी खुशी।\" suggests a greeting structure or blog intro signals.\n\nFinal token \"में।\" closes the greeting phrase \"इसलिए आज हम गणित के सवालों।\", expecting continuation like \"This blog post\" or \"We continue.\"\n</explanation>",
+    "explanation": "Bangla/Indian Hindi language post format with a greeting (\"आज हम इस टिप्स के बारे में बात करें।\"), strongly implying educational or informative content follows.\n\nThe phrase \"हाय विद्यार्थियों दोस्तों और आपकी खुशी।\" suggests a greeting structure or blog intro signals.\n\nFinal token \"में।\" closes the greeting phrase \"इसलिए आज हम गणित के सवालों।\", expecting continuation like \"This blog post\" or \"We continue.\"",
+    "parsed": true,
+    "names": [
+     "Hindi"
+    ],
+    "right": true
+   },
+   {
+    "sentence": "ी की यूनिफार्म में दर्शकों ने काफी पसंद किया है।",
+    "act_norm": 115.67106628417969,
+    "raw": "<explanation>\nBilingual (Indian language) article structure suggests a social media sentence or headline context about Bollywood actor's popularity, implying factual claims about a sports/track design.\n\nThe phrase \"यह शॉप के रूप में उच्च गुणांतर प्रदर्शित करती है।\" implies an incomplete claim or list of benefits.\n\nFinal token \"ग्राहक।\" closes a clause (\"इस प्रकार नया ट्रेडिङ और वीडियो मोड की\"), expecting continuation like \"...\"\n</explanation>",
+    "explanation": "Bilingual (Indian language) article structure suggests a social media sentence or headline context about Bollywood actor's popularity, implying factual claims about a sports/track design.\n\nThe phrase \"यह शॉप के रूप में उच्च गुणांतर प्रदर्शित करती है।\" implies an incomplete claim or list of benefits.\n\nFinal token \"ग्राहक।\" closes a clause (\"इस प्रकार नया ट्रेडिङ और वीडियो मोड की\"), expecting continuation like \"...\"",
+    "parsed": true,
+    "names": [],
+    "right": false
+   },
+   {
+    "sentence": "एक नैदानिक रक्त परीक्षण (सामान्य विश्लेषण) हैएक परीक्षण जो आपको कुल में रक्त की संख्या का आकलन करने की अनुमति देता है हम हीमोग्लोबिन, एरिथ्रोसाइट्स, ल्यूकोसाइट्स और प्लेटलेट्स, रंग सूचकांक और एरिथ्रोसाइट",
+    "act_norm": 108.15518188476562,
+    "raw": "<explanation>\nMedical/educational/chemical reference format with structured acronym definitions presenting blood test data, listing components of hematocrit and hemoconcentration with clinical context.\n\nThe phrase \"Hematologic metriks may additionally contain ErythroцитSHIFT, HEMATOCYTOL atau Erythrocit\" suggests a compound noun continuation listing red cell metrics like \"RBC counts or erythrokyt\" elements.\n\nFinal token \"Erythrocit\" is mid-word in \"ERYTHOCYALT\" — a second compound term continuing the list of microscopic cell characteristics, likely completing as \"SCOPIE\" or \"volume ratios\" or similar.\n</explanation>",
+    "explanation": "Medical/educational/chemical reference format with structured acronym definitions presenting blood test data, listing components of hematocrit and hemoconcentration with clinical context.\n\nThe phrase \"Hematologic metriks may additionally contain ErythroцитSHIFT, HEMATOCYTOL atau Erythrocit\" suggests a compound noun continuation listing red cell metrics like \"RBC counts or erythrokyt\" elements.\n\nFinal token \"Erythrocit\" is mid-word in \"ERYTHOCYALT\" — a second compound term continuing the list of microscopic cell characteristics, likely completing as \"SCOPIE\" or \"volume ratios\" or similar.",
+    "parsed": true,
+    "names": [],
+    "right": false
+   },
+   {
+    "sentence": "भारत बनाम ऑस्ट्रेलिया कसोटी क्रिकेट सीरिज दिनबदिन दिलचस्प हो रही हैं।",
+    "act_norm": 106.90489196777344,
+    "raw": "<explanation>\nBangla-language sports headline format with informal tone suggests Indian cricket news article context about India and Pakistan players battling each other.\n\nThe phrase \"}\");\r\nopening hint \" Bangladesher cricketে गेमों का लड़ाई आये।\" implies a statement or claim is expected, likely a popular series celebrating both teams or cricket incidents.\n\nFinal token \"की।\" closes a noun clause (\"इस दिन भारत और पाकिस्तान गिराएं...।\"), strongly anticipating continuation like \"Indian team\" or \"This week's statistics are\" or similar.\n</explanation>",
+    "explanation": "Bangla-language sports headline format with informal tone suggests Indian cricket news article context about India and Pakistan players battling each other.\n\nThe phrase \"}\");\r\nopening hint \" Bangladesher cricketে गेमों का लड़ाई आये।\" implies a statement or claim is expected, likely a popular series celebrating both teams or cricket incidents.\n\nFinal token \"की।\" closes a noun clause (\"इस दिन भारत और पाकिस्तान गिराएं...।\"), strongly anticipating continuation like \"Indian team\" or \"This week's statistics are\" or similar.",
+    "parsed": true,
+    "names": [],
+    "right": false
+   }
+  ],
+  "lang_turkish": [
+   {
+    "sentence": "İster arkadaş çevrenizde isterseniz de iş çevrenizde dinlenebiliyor ve dikkate alınabiliyor olmanın temeli doğru iletişim kurmaktan geçse de bu iletişim sırasında sesinizin tonunu ayarlıyor olmanız da son derece önemli.",
+    "act_norm": 115.43026733398438,
+    "raw": "<explanation>\nTurkish language context with formal/educational expression pattern suggesting a Turkish language or communication advice article headline or text, implying structured tips or rules.\n\nThe phrase \"Birisi konuşurken dinleme yeteneklerinizi artırmayı ve bunu doğru bir şekilde söyleyebilmek isterseniz.\" suggests an incomplete clause or prompt implying communication quality or etiquette.\n\nFinal token \"ı. \" closes an incomplete clause (\"Bu yüzden her zaman bir iletişimde ve öznel ситуации einfdisplayText değil. Sıradaki detayları kaldırmak için...\"), strongly expecting a noun like \"Ayşe\" or \"This means\" or \"Your negative emotions...\"\n</explanation>",
+    "explanation": "Turkish language context with formal/educational expression pattern suggesting a Turkish language or communication advice article headline or text, implying structured tips or rules.\n\nThe phrase \"Birisi konuşurken dinleme yeteneklerinizi artırmayı ve bunu doğru bir şekilde söyleyebilmek isterseniz.\" suggests an incomplete clause or prompt implying communication quality or etiquette.\n\nFinal token \"ı. \" closes an incomplete clause (\"Bu yüzden her zaman bir iletişimde ve öznel ситуации einfdisplayText değil. Sıradaki detayları kaldırmak için...\"), strongly expecting a noun like \"Ayşe\" or \"This means\" or \"Your negative emotions...\"",
+    "parsed": true,
+    "names": [
+     "Turkish"
+    ],
+    "right": true
+   },
+   {
+    "sentence": "“En değerli varlıklarını, canlarını bu aziz vatan için feda eden kahraman şehitlerimizin ve gazilerimizin ‘Gaziler Günü'nü kutluyor, tüm şehitlerimizi, ebediyete intikal eden gazilerimizi rahmet ve şükranla anıyor, yaşayan gazilerimize en içten saygılarımı sunuyorum.",
+    "act_norm": 116.18685150146484,
+    "raw": "<explanation>\nTurkish national leader speech format with patriotic tone, praising soldiers and armed forces, suggesting a Turkish President's or leader's declaration.\n\nThe phrase \"Bütünستانlı gençlerimiz ve entrili hemcrestirmelerle; Türkiye'nin cenazması yaptığımızı... Benimşamın...” implies an quoted declaration pattern, suggesting closure or sentiment about nation's gratitude and sacrifice.\n\nFinal token \"s. \" ends an incomplete quoted declaration sentence (\" 'Ölüm halimiz için ve önemli olan... Benim adım şuna...\"), strongly expecting continuation like \"Bu günlerde\" or \"Our soldiers and blessings\" or \"This honor.\"\n</explanation>",
+    "explanation": "Turkish national leader speech format with patriotic tone, praising soldiers and armed forces, suggesting a Turkish President's or leader's declaration.\n\nThe phrase \"Bütünستانlı gençlerimiz ve entrili hemcrestirmelerle; Türkiye'nin cenazması yaptığımızı... Benimşamın...” implies an quoted declaration pattern, suggesting closure or sentiment about nation's gratitude and sacrifice.\n\nFinal token \"s. \" ends an incomplete quoted declaration sentence (\" 'Ölüm halimiz için ve önemli olan... Benim adım şuna...\"), strongly expecting continuation like \"Bu günlerde\" or \"Our soldiers and blessings\" or \"This honor.\"",
+    "parsed": true,
+    "names": [
+     "Turkish"
+    ],
+    "right": true
+   },
+   {
+    "sentence": "avana vurdurması, üniversite eğitimi için ayrılan fonundan çekmesi ve bu yollarla yaklaşık 28 bin dolarlık bir bütçeye erişmesiyle yola çıkılarak gerçekleşen bir hayal olan Clerks; Amerika içindeki gösterimlerinden gelen 3 milyon dolarlık hasılatı ile emektarlarının yüzünü güldürdü.",
+    "act_norm": 104.7037353515625,
+    "raw": "<explanation>\nTurkish-language film biographical prose with English text suggesting cultural/rock music context about German filmmaker John Landis.\n\nThe sentence structure \"Birleşik Krallık'ta Wojciech鬈nồnun ilk filmlerinin özel başarısı ile yaştığı adımlar öğrendi... filmin worldwide kommerkiel hvor boyu. \" implies a concluding event or fame statement.\n\nFinal token \"m. \" closes an incomplete clause (\"Film'in茅 sales dik晾me, ile aldı. It's ignoring Kaos'dan ilk film...\"), strongly expecting \"His record\" or \"The band subsequently released a record\" or similar cultural aftermath detail.\n</explanation>",
+    "explanation": "Turkish-language film biographical prose with English text suggesting cultural/rock music context about German filmmaker John Landis.\n\nThe sentence structure \"Birleşik Krallık'ta Wojciech鬈nồnun ilk filmlerinin özel başarısı ile yaştığı adımlar öğrendi... filmin worldwide kommerkiel hvor boyu. \" implies a concluding event or fame statement.\n\nFinal token \"m. \" closes an incomplete clause (\"Film'in茅 sales dik晾me, ile aldı. It's ignoring Kaos'dan ilk film...\"), strongly expecting \"His record\" or \"The band subsequently released a record\" or similar cultural aftermath detail.",
+    "parsed": true,
+    "names": [
+     "Turkish"
+    ],
+    "right": true
+   },
+   {
+    "sentence": ", kendi müeyyidelerini tahrif edecek müdahalelere ve beşeri düşünceleri ona karıştırmayı hedef alan her türlü teşebbüse karşı uyanık olmamızı biz mü’minlerden istemiş, ibadetlerde ve adetlerde firenk mukallidliğinden şiddetle kaçınmamızı emretmiştir.",
+    "act_norm": 114.7601547241211,
+    "raw": "<explanation>\nTurkish Islamic scholar's Arabic literary prose, suggesting a Quranic/scholarly discourse about Muhammad's glorious monotheism and human nature.\n\nThe sentence structure \"Allah, Allah’ınmoon indiğimiz dinden ne kadar nüfuz açıkramasından, bu teşşür检测者们, and we do not reject the prophets and sciences...\" implies a quoted claim or doctrine.\n\nFinal token \"ins. \" closes an incomplete clause (\"뺀 ki Allah, we shall never reject those sacred truths and sacredness. And fins…\"), strongly expecting continuation like \"This truth\" or \"Therefore Muslims must...\" or \"His prohibitions were...\".\n</explanation>",
+    "explanation": "Turkish Islamic scholar's Arabic literary prose, suggesting a Quranic/scholarly discourse about Muhammad's glorious monotheism and human nature.\n\nThe sentence structure \"Allah, Allah’ınmoon indiğimiz dinden ne kadar nüfuz açıkramasından, bu teşşür检测者们, and we do not reject the prophets and sciences...\" implies a quoted claim or doctrine.\n\nFinal token \"ins. \" closes an incomplete clause (\"뺀 ki Allah, we shall never reject those sacred truths and sacredness. And fins…\"), strongly expecting continuation like \"This truth\" or \"Therefore Muslims must...\" or \"His prohibitions were...\".",
+    "parsed": true,
+    "names": [
+     "Turkish"
+    ],
+    "right": true
+   },
+   {
+    "sentence": "Rahman ve Rahim Tanrı adiyle",
+    "act_norm": 121.68785858154297,
+    "raw": "<explanation>\nTurkish language/religion context with Arabic expression \"Allah'ın iki isimle\" suggesting a compound word or concept definition.\n\nThe phrase \"İlah ile Allah isimleriyle\" establishes an inquiry format implying a question about Prophet Muhammad's two names (\"Soumad and类似于\") referencing Islamic mystical terms, likely a question about divine attributes.\n\nFinal token \"isyle\" ends an incomplete noun phrase (\"Ilahi isimleri ile\"), part of a definition or naming structure question, strongly expecting continuation like \"ifın tanımı\" or \"two names are connected\" or \"known as Islamic holy men\" or \"known in Quran\" completing the term.\n</explanation>",
+    "explanation": "Turkish language/religion context with Arabic expression \"Allah'ın iki isimle\" suggesting a compound word or concept definition.\n\nThe phrase \"İlah ile Allah isimleriyle\" establishes an inquiry format implying a question about Prophet Muhammad's two names (\"Soumad and类似于\") referencing Islamic mystical terms, likely a question about divine attributes.\n\nFinal token \"isyle\" ends an incomplete noun phrase (\"Ilahi isimleri ile\"), part of a definition or naming structure question, strongly expecting continuation like \"ifın tanımı\" or \"two names are connected\" or \"known as Islamic holy men\" or \"known in Quran\" completing the term.",
+    "parsed": true,
+    "names": [
+     "Turkish"
+    ],
+    "right": true
+   },
+   {
+    "sentence": "Elektromiyografi (EMG) Testi",
+    "act_norm": 130.49830627441406,
+    "raw": "<explanation>\nTurkish medical/health article format with \"Bulansmonster\" title suggesting a medical term or service page structure, implying a content about Kidney Function Test.\n\nThe phrase \"USSI Testi Testi Nedir?\" strongly implies a header or title pattern introducing the CT scan and MRI test, promising the definition or details about these medical tests in Turkey.\n\nFinal token \"Testi\" closes a standalone phrase (\"Kidney机能 Testi Testi\"), part of a listing or greeting structure (\"Renal Fonksiyon Testi\"), strongly expecting continuation like \"Ne?\" or \"Puanını\" or \"What Is...\" or \"And Its Importance/Uses.\"\n</explanation>",
+    "explanation": "Turkish medical/health article format with \"Bulansmonster\" title suggesting a medical term or service page structure, implying a content about Kidney Function Test.\n\nThe phrase \"USSI Testi Testi Nedir?\" strongly implies a header or title pattern introducing the CT scan and MRI test, promising the definition or details about these medical tests in Turkey.\n\nFinal token \"Testi\" closes a standalone phrase (\"Kidney机能 Testi Testi\"), part of a listing or greeting structure (\"Renal Fonksiyon Testi\"), strongly expecting continuation like \"Ne?\" or \"Puanını\" or \"What Is...\" or \"And Its Importance/Uses.\"",
+    "parsed": true,
+    "names": [
+     "Turkish"
+    ],
+    "right": true
+   },
+   {
+    "sentence": "yer aldığı film, Mija’nın birlikte büyüdüğü hayvan dostunu korumak için her şeyi göze aldığı sevgi dolu bir hikaye.",
+    "act_norm": 109.24417114257812,
+    "raw": "<explanation>\nStructured Turkish language context with bold header and descriptive label, suggesting a film or story description format about a Turkish director named Gezel.\n\nThe phrase \"Taki Adriana filminin çayır sabahı filmi ileAwait and hastaş kahramanları hakkında stüdyo. The story portrays bir RIGHTS and compassion.\" implies a summary clause about the story's plot about a book.\n\nFinal token \"film. \" closes a clause mid-sentence (\"Bu kitabın konusu Harry the wild ive Godin tel hikayesi ve hepsini. And he's a magical story.\"), strongly expecting \"The character\" or \"This film's themes include...\"\n</explanation>",
+    "explanation": "Structured Turkish language context with bold header and descriptive label, suggesting a film or story description format about a Turkish director named Gezel.\n\nThe phrase \"Taki Adriana filminin çayır sabahı filmi ileAwait and hastaş kahramanları hakkında stüdyo. The story portrays bir RIGHTS and compassion.\" implies a summary clause about the story's plot about a book.\n\nFinal token \"film. \" closes a clause mid-sentence (\"Bu kitabın konusu Harry the wild ive Godin tel hikayesi ve hepsini. And he's a magical story.\"), strongly expecting \"The character\" or \"This film's themes include...\"",
+    "parsed": true,
+    "names": [
+     "Turkish"
+    ],
+    "right": true
+   },
+   {
+    "sentence": "Gezinizin sıradanlıktan ve kalabalıktan uzak olmasını, tarihlerinin de size uygun olmasını istiyorsanız talebinizi bize iletin en kısa zamanda size düşlediğiniz tatil seçenekleriyle geri dönelim.",
+    "act_norm": 105.9972915649414,
+    "raw": "<explanation>\nTurkish-language travel product description format with professional service text, implying a Turkish travel agency or booking platform advertisement structure.\n\nThe phrase \"Önceden planlarında istediğiniz konfor ve rahata ulaşmak için size yardımcı olabilirim. Eğer ihtiyacınız olsun ve حجز туристikler için güvemiz... \" suggests a closing clause or promise, likely offering services or filtering options.\n\nFinal token \"service. \" ends an incomplete clause (\"Bu bilgileri birleştirelim ve bu kutuplarda bulunan TOURU ve alanları hakkında bilgi veriyor. \"), strongly expecting continuation like \"We are happy to\" or \"Your travel plans.\"\n</explanation>",
+    "explanation": "Turkish-language travel product description format with professional service text, implying a Turkish travel agency or booking platform advertisement structure.\n\nThe phrase \"Önceden planlarında istediğiniz konfor ve rahata ulaşmak için size yardımcı olabilirim. Eğer ihtiyacınız olsun ve حجز туристikler için güvemiz... \" suggests a closing clause or promise, likely offering services or filtering options.\n\nFinal token \"service. \" ends an incomplete clause (\"Bu bilgileri birleştirelim ve bu kutuplarda bulunan TOURU ve alanları hakkında bilgi veriyor. \"), strongly expecting continuation like \"We are happy to\" or \"Your travel plans.\"",
+    "parsed": true,
+    "names": [
+     "Turkish"
+    ],
+    "right": true
+   },
+   {
+    "sentence": "Gençlerin yeni adresi olacak",
+    "act_norm": 121.34664916992188,
+    "raw": "<explanation>\nTurkish language political/News headline format with a Facebook-style caption structure, suggesting a Turkish political or media article context about reforms or new government buildings.\n\nThe phrase \"Beyoğlu projeye İkbal evlerin yeni yerini bulacak\" implies an incomplete statement structure (\"A new community will be there will have new place to be\"), likely implying another claim about a institution or policy.\n\nFinal token \"olacak\" ends an incomplete claim (\"Birlikte yeni yerler olacak\"), part of a headline or phrase about \"Halk Schools'dan bir halecfi olacak,\" expecting continuation like \"ve\" or \"a new country\" or similar.\n</explanation>",
+    "explanation": "Turkish language political/News headline format with a Facebook-style caption structure, suggesting a Turkish political or media article context about reforms or new government buildings.\n\nThe phrase \"Beyoğlu projeye İkbal evlerin yeni yerini bulacak\" implies an incomplete statement structure (\"A new community will be there will have new place to be\"), likely implying another claim about a institution or policy.\n\nFinal token \"olacak\" ends an incomplete claim (\"Birlikte yeni yerler olacak\"), part of a headline or phrase about \"Halk Schools'dan bir halecfi olacak,\" expecting continuation like \"ve\" or \"a new country\" or similar.",
+    "parsed": true,
+    "names": [
+     "Turkish"
+    ],
+    "right": true
+   },
+   {
+    "sentence": "Kıratlıoğlu Hukuk ve Danışmanlık Bürosu, Avukat Bekir Öz tarafından Şanlıurfa'da kurulmuştur.",
+    "act_norm": 114.101318359375,
+    "raw": "<explanation>\nTurkish-language business/organizational structure with professional/academic tone suggesting a company profile or service description format.\n\nThe phrase \"Erkic Profesyonel Reklamῶşeti Kıta Bilim Şirketi adı altında bir işletme ile faaliyetini sürdüren. \" implies an introductory sentence establishing the firm's name and founding, suggesting continuation with activities or services.\n\nFinal token \" Turkish. \" closes a clause (\"Firma Adı ACM İnşaat ve Sosyalvariationlar有限公司 olarak bilinir. Bu şirket...\"), strongly expecting \"The firm operates in...\" or \"This company was founded in...\" or \"Our services cover.\"\n</explanation>",
+    "explanation": "Turkish-language business/organizational structure with professional/academic tone suggesting a company profile or service description format.\n\nThe phrase \"Erkic Profesyonel Reklamῶşeti Kıta Bilim Şirketi adı altında bir işletme ile faaliyetini sürdüren. \" implies an introductory sentence establishing the firm's name and founding, suggesting continuation with activities or services.\n\nFinal token \" Turkish. \" closes a clause (\"Firma Adı ACM İnşaat ve Sosyalvariationlar有限公司 olarak bilinir. Bu şirket...\"), strongly expecting \"The firm operates in...\" or \"This company was founded in...\" or \"Our services cover.\"",
+    "parsed": true,
+    "names": [
+     "Turkish"
+    ],
+    "right": true
+   }
+  ],
+  "lang_chinese": [
+   {
+    "sentence": "156166推荐各位书友阅读：99次逃婚：顾少，别乱来正文 第472章 你长的像棵招财树",
+    "act_norm": 115.39534759521484,
+    "raw": "<explanation>\nChinese fantasy/drama style with casual slang dialogue (\"忍不住天天泡她老公,原来你是一棵招财树\"), suggesting a title or character-posting pattern about a woman's nude state.\n\nThe phrase \"他说你院里的那棵发财树\" and \"他恨死你是一棵招财树\" implies a punchline or metaphor, likely a literary metaphor about a woman's prominent beauty or fortune.\n\nFinal token \"招财树\" ends an incomplete metaphor (\"像一棵招财树\"), strongly expecting \"！\" or \"的女子\" or \"，\" or \"天天被割\" completing the specific metaphor about the tree-like tree's offending presence.\n</explanation>",
+    "explanation": "Chinese fantasy/drama style with casual slang dialogue (\"忍不住天天泡她老公,原来你是一棵招财树\"), suggesting a title or character-posting pattern about a woman's nude state.\n\nThe phrase \"他说你院里的那棵发财树\" and \"他恨死你是一棵招财树\" implies a punchline or metaphor, likely a literary metaphor about a woman's prominent beauty or fortune.\n\nFinal token \"招财树\" ends an incomplete metaphor (\"像一棵招财树\"), strongly expecting \"！\" or \"的女子\" or \"，\" or \"天天被割\" completing the specific metaphor about the tree-like tree's offending presence.",
+    "parsed": true,
+    "names": [
+     "Chinese"
+    ],
+    "right": true
+   },
+   {
+    "sentence": "提亮、遮毛孔），所以我把它和索菲娜的控油妆前乳和VDL提亮液还有Benefit毛孔精英做了个对比，最后纠结来纠结去保湿并且让底妆能够服帖来说更为重要。",
+    "act_norm": 126.541748046875,
+    "raw": "<explanation>\n美妆博主风格的产品测评文案，中国宝宝妈妈微博分享的私房贴，讲述了最近买的两支乳液试用感受，语气轻松自然。\n\nThe phrase \"本来一直不是很喜欢SK2的乳液，因为质地和精华清洁程度…排序了几款我最终选择了这个品牌...\" suggests a concluding statement or purchase justification explaining the choice's reasons.\n\nFinal token \"商品。\" closes a sentence mid-clause (\"因为之前一直觉得欧莱雅这个麻麻水效果比较好，定下来买了这个成分并且认定排序第一。我觉得还是不需要化妆水了。\"), strongly expecting continuation like \"所以最终选择了\" or \"这款产品\" or \"买断.\"\n</explanation>",
+    "explanation": "美妆博主风格的产品测评文案，中国宝宝妈妈微博分享的私房贴，讲述了最近买的两支乳液试用感受，语气轻松自然。\n\nThe phrase \"本来一直不是很喜欢SK2的乳液，因为质地和精华清洁程度…排序了几款我最终选择了这个品牌...\" suggests a concluding statement or purchase justification explaining the choice's reasons.\n\nFinal token \"商品。\" closes a sentence mid-clause (\"因为之前一直觉得欧莱雅这个麻麻水效果比较好，定下来买了这个成分并且认定排序第一。我觉得还是不需要化妆水了。\"), strongly expecting continuation like \"所以最终选择了\" or \"这款产品\" or \"买断.\"",
+    "parsed": true,
+    "names": [],
+    "right": false
+   },
+   {
+    "sentence": "其实，之前罗也收到了一些“奇怪的”违章记录，最近一单是5日凌晨4时多在柳州发生的，其他还有在贵港发生的，而他的车基本上在南宁开，半夜也很少开出去，为此，罗曾向交警部门反映情况，得知需要自行取证，“这太难了”。",
+    "act_norm": 131.33799743652344,
+    "raw": "<explanation>\nNews article format in Guangzhou daily newspaper, describing a citizen complaint about road markings for new housing, with narrative momentum suggesting investigation details.\n\nThe sentence structure \"市民徐女士坦言，其办理投诉多次‘积压’，觉得规划不合理‘心头火大’，他表示此前一直‘跑不断’。 \" implies an incomplete complaint narrative or quoted claim about the difficulty of the trash eviction process.\n\nFinal token \"投诉”。 closes a quoted phrase (\"他称‘有些群众反映他很喜欢晾晒相关规定，但‘泪流满面’。”), likely continues with a clause like \"He then asks\" or \"The official said the problem\" or \"his concerns about...\"\n</explanation>",
+    "explanation": "News article format in Guangzhou daily newspaper, describing a citizen complaint about road markings for new housing, with narrative momentum suggesting investigation details.\n\nThe sentence structure \"市民徐女士坦言，其办理投诉多次‘积压’，觉得规划不合理‘心头火大’，他表示此前一直‘跑不断’。 \" implies an incomplete complaint narrative or quoted claim about the difficulty of the trash eviction process.\n\nFinal token \"投诉”。 closes a quoted phrase (\"他称‘有些群众反映他很喜欢晾晒相关规定，但‘泪流满面’。”), likely continues with a clause like \"He then asks\" or \"The official said the problem\" or \"his concerns about...\"",
+    "parsed": true,
+    "names": [],
+    "right": false
+   },
+   {
+    "sentence": "Andrew 英国伦敦著名的希斯罗机场传来一阵巨大的轰鸣声，教堂与摩尔神父也因此被民间团体送上了法庭的被告席上。",
+    "act_norm": 115.86308288574219,
+    "raw": "<explanation>\nChinese-language literary or environmental prose style with abstract title suggesting an event or conflict narrative.\n\nThe phrase \"最近英国的一则报道中，一群居民因为暴雨破坏了哥本哈根著名的大教堂教堂而引发了诉讼。环保团体 'Greenpeace' 和其他团体联合抗辩。 \" implies an introductory context or story, likely a quoted event about a legal dispute or controversy.\n\nFinal token \"抗辩。 \" closes an incomplete clause (\"Greenpeace 和其他团体的名字叫做 'Welsh Earls' 和教士之争。乔斯林先生及其民众。\"), strongly expecting continuation like \"这事件的根源是...\" or \"环保组织抗议的对象\" or similar.\n</explanation>",
+    "explanation": "Chinese-language literary or environmental prose style with abstract title suggesting an event or conflict narrative.\n\nThe phrase \"最近英国的一则报道中，一群居民因为暴雨破坏了哥本哈根著名的大教堂教堂而引发了诉讼。环保团体 'Greenpeace' 和其他团体联合抗辩。 \" implies an introductory context or story, likely a quoted event about a legal dispute or controversy.\n\nFinal token \"抗辩。 \" closes an incomplete clause (\"Greenpeace 和其他团体的名字叫做 'Welsh Earls' 和教士之争。乔斯林先生及其民众。\"), strongly expecting continuation like \"这事件的根源是...\" or \"环保组织抗议的对象\" or similar.",
+    "parsed": true,
+    "names": [
+     "Chinese"
+    ],
+    "right": true
+   },
+   {
+    "sentence": "教学方面：一直专注于本科生的大学物理、半导体物理和专业实验（II）、以及研究生半导体物理等课程的教学和研究。",
+    "act_norm": 146.7116241455078,
+    "raw": "<explanation>\nAcademic Chinese professor's CV/ biography format establishes professional credentials and teaching contributions context.\n\nThe phrase \"从事教学研究20多年，讲授过《物理化学》、《有机化学》等课程。\" suggests a list or summary follows, likely introducing his teaching achievements, research contributions, or awards, implying continuation about pedagogy or published work.\n\nFinal token \"贡献。\" closes a clause (\"在教学方面long期从事高等化学教学及研究工作，主持或主讲多门课程...。\"), strongly expecting continuation like \"已发表多篇教学论文\" or \"在本科生培养中注重培养学生\" or \"开发了多项课程\" etc.\n</explanation>",
+    "explanation": "Academic Chinese professor's CV/ biography format establishes professional credentials and teaching contributions context.\n\nThe phrase \"从事教学研究20多年，讲授过《物理化学》、《有机化学》等课程。\" suggests a list or summary follows, likely introducing his teaching achievements, research contributions, or awards, implying continuation about pedagogy or published work.\n\nFinal token \"贡献。\" closes a clause (\"在教学方面long期从事高等化学教学及研究工作，主持或主讲多门课程...。\"), strongly expecting continuation like \"已发表多篇教学论文\" or \"在本科生培养中注重培养学生\" or \"开发了多项课程\" etc.",
+    "parsed": true,
+    "names": [
+     "Chinese"
+    ],
+    "right": true
+   },
+   {
+    "sentence": "完成应建未建党组织的组建工作；对暂不具备成立党组织的国有企业，选派党建工作指导员帮助开展组织工作；对产权关系、组织结构、经营模式、用工方式等发生变化的国有企业，同步建立党的组织，及时调整组织设置，确保党的组织和工作覆盖不留盲点、空白点。",
+    "act_norm": 133.55596923828125,
+    "raw": "<explanation>\n云南日报党报干部文风，具有地方特色、直陈工作部署的安徽基层党建文章，标题透露一项改革举措和工作安排。\n\nThe sentence structure \"全省各级党组织全面推行党组织规范化建设，进一步加大党组织动态调整力度，摸清党员人数和分类情况。\" suggests a numbered list or specific measures follows, likely detailing institutional actions or rules.\n\nFinal token \"管理。\" closes a clause listing goals (\"他们先后开展了规范组织设置和党员队伍建设情况，制定了‘三个全覆盖’等措施。\"), strongly expecting continuation like \"二是\" or \"今后五年清理整顿不合格、流动性党员\" or \"加强组织建设制度化建设等内容\"\n</explanation>",
+    "explanation": "云南日报党报干部文风，具有地方特色、直陈工作部署的安徽基层党建文章，标题透露一项改革举措和工作安排。\n\nThe sentence structure \"全省各级党组织全面推行党组织规范化建设，进一步加大党组织动态调整力度，摸清党员人数和分类情况。\" suggests a numbered list or specific measures follows, likely detailing institutional actions or rules.\n\nFinal token \"管理。\" closes a clause listing goals (\"他们先后开展了规范组织设置和党员队伍建设情况，制定了‘三个全覆盖’等措施。\"), strongly expecting continuation like \"二是\" or \"今后五年清理整顿不合格、流动性党员\" or \"加强组织建设制度化建设等内容\"",
+    "parsed": true,
+    "names": [],
+    "right": false
+   },
+   {
+    "sentence": "一、百度在上述第一部分事实列举ican博彩通注册码中，通过“竞价排名”助推企业间的不博彩活动游戏规则正当竞争、默许虚假宣传致消费者合法权益受到损害，以及涉嫌协助违规企业进行“公关保护”制造错误的舆论导向，间接损害消费者的合法权益等行为违反我国《反不正当竞争法》的相关规定。",
+    "act_norm": 131.0021514892578,
+    "raw": "<explanation>\nLegal/Chinese business correspondence format with \"维权律师函\" (protective letter) tone signals a formal legal dispute claim against Alibaba Financial paying violations of trademark rights.\n\nThe sentence structure \"原告认为①涉案广告行为严重违反国家相关法律法规，构成商业混淆不正当竞争行为，按照工商、司法规定主张相应违法侵权事实\" implies an enumerated legal argument or claim follows.\n\nFinal token \"违法。\" closes a clause (\"2.被告认为原告上述行为已经违反了第1、2条知识产权法规定，认定属于垄断竞争行为。\"), strongly expecting continuation like \"因此\" or \"在此基础上\" or \"其次请求法院依法认定\" or similar.\n</explanation>",
+    "explanation": "Legal/Chinese business correspondence format with \"维权律师函\" (protective letter) tone signals a formal legal dispute claim against Alibaba Financial paying violations of trademark rights.\n\nThe sentence structure \"原告认为①涉案广告行为严重违反国家相关法律法规，构成商业混淆不正当竞争行为，按照工商、司法规定主张相应违法侵权事实\" implies an enumerated legal argument or claim follows.\n\nFinal token \"违法。\" closes a clause (\"2.被告认为原告上述行为已经违反了第1、2条知识产权法规定，认定属于垄断竞争行为。\"), strongly expecting continuation like \"因此\" or \"在此基础上\" or \"其次请求法院依法认定\" or similar.",
+    "parsed": true,
+    "names": [
+     "Chinese"
+    ],
+    "right": true
+   },
+   {
+    "sentence": "娛樂城工作人員是能夠及時幫助大家進行計算的 2017-07-15娛樂城admin 娛樂城認為遊戲的技術能力和生產能力、財力、產品可靠性、交貨可靠性、ALLIN服務能力5個指標比較重要，大家最好就是能夠直接的資訊在線的工作人員在見到工作人員是能夠及時幫助大家進行計算的，就按照壹定的評分標準逐項給每個hoya玩家打分，分數最高的無疑是適宜的娛樂城。",
+    "act_norm": 102.36612701416016,
+    "raw": "<explanation>\nChinese property/digital marketing article tone with casual promotional text structure, suggesting informal blog or informative platform content about lottery rankings or product evaluation.\n\nThe sentence \"而平时大家唯有断定那个信誉最佳最好的楼盘评估公司才会有足球统计的好处，挑选择公司做决定看上去也是无可厚非的。\" implies a concluding claim or list pattern about the ratings system's validity or criteria.\n\nFinal token \"公司。\" closes a sentence (\"因此被规范称之为最好产品选择的原则。于是咱们以为得分高达陆一分数的品牌优先。这种信誉评价显然优于其他...\"), strongly expecting continuation like \"因此\" or \"这个企业\" or \"另外,其他相关事项\".\n</explanation>",
+    "explanation": "Chinese property/digital marketing article tone with casual promotional text structure, suggesting informal blog or informative platform content about lottery rankings or product evaluation.\n\nThe sentence \"而平时大家唯有断定那个信誉最佳最好的楼盘评估公司才会有足球统计的好处，挑选择公司做决定看上去也是无可厚非的。\" implies a concluding claim or list pattern about the ratings system's validity or criteria.\n\nFinal token \"公司。\" closes a sentence (\"因此被规范称之为最好产品选择的原则。于是咱们以为得分高达陆一分数的品牌优先。这种信誉评价显然优于其他...\"), strongly expecting continuation like \"因此\" or \"这个企业\" or \"另外,其他相关事项\".",
+    "parsed": true,
+    "names": [
+     "Chinese"
+    ],
+    "right": true
+   },
+   {
+    "sentence": "负责产品的前期调研、规划、针对功能定位和框架的产品设计；",
+    "act_norm": 136.31475830078125,
+    "raw": "<explanation>\nChinese tech recruitment job description format, implying a product or software development position listing professional responsibilities, suggesting a job requirements or profile format.\n\nThe phrase \"负责产品设计与市场需求分析；负责产品策划与执行跟进；\" strongly implies a bullet-point list of duties follows, likely naming specific product management responsibilities or development activities expected of a Product Manager.\n\nFinal token \"；\" is a Chinese punctuation mark ending the first bullet point item (\"负责产品功能设计及产品构思设计负责，撰写产品需求文档；\"), immediately expecting continuation like \"负责产品研发\" or \"参与产品研发全程\" or \"掌握产品生命周期\" or \"相关文档编写、协调\" etc.\n</explanation>",
+    "explanation": "Chinese tech recruitment job description format, implying a product or software development position listing professional responsibilities, suggesting a job requirements or profile format.\n\nThe phrase \"负责产品设计与市场需求分析；负责产品策划与执行跟进；\" strongly implies a bullet-point list of duties follows, likely naming specific product management responsibilities or development activities expected of a Product Manager.\n\nFinal token \"；\" is a Chinese punctuation mark ending the first bullet point item (\"负责产品功能设计及产品构思设计负责，撰写产品需求文档；\"), immediately expecting continuation like \"负责产品研发\" or \"参与产品研发全程\" or \"掌握产品生命周期\" or \"相关文档编写、协调\" etc.",
+    "parsed": true,
+    "names": [
+     "Chinese"
+    ],
+    "right": true
+   },
+   {
+    "sentence": "安周奇表示，全球每天100万人在进入城镇，这相当于每两个月新增一个香港的人口，但不可能每两个月形成一个香港这样的城市，因为无法获得这么大的投资，成为像香港这样生活水平的城市。",
+    "act_norm": 128.8782196044922,
+    "raw": "<explanation>\nChinese media reporter context establishes an official speech or article format with global perspective on sustainable development and urbanization trends.\n\nThe sentence structure \"联合国副秘书长沙拉曼说，目前全球10亿人口扶贫问题对中国经济是个大问题。但他说全世界不可能每年供给这么多人口迁移，想依靠以往的传统发展方式已经不可能。 \" suggests an incomplete argument or quote introducing a challenge about sustainable consumption.\n\nFinal token \"问题。\" closes a quoted statement mid-clause (\"他说，100亿人口无法满足需求，但是全球发展中的贫困人口无法安居耽搁。这些人……\"), expecting continuation like \"因此他提出\" or \"一带一路的核心是效率\" or similar.\n</explanation>",
+    "explanation": "Chinese media reporter context establishes an official speech or article format with global perspective on sustainable development and urbanization trends.\n\nThe sentence structure \"联合国副秘书长沙拉曼说，目前全球10亿人口扶贫问题对中国经济是个大问题。但他说全世界不可能每年供给这么多人口迁移，想依靠以往的传统发展方式已经不可能。 \" suggests an incomplete argument or quote introducing a challenge about sustainable consumption.\n\nFinal token \"问题。\" closes a quoted statement mid-clause (\"他说，100亿人口无法满足需求，但是全球发展中的贫困人口无法安居耽搁。这些人……\"), expecting continuation like \"因此他提出\" or \"一带一路的核心是效率\" or similar.",
+    "parsed": true,
+    "names": [
+     "Chinese"
+    ],
+    "right": true
+   }
+  ]
+ },
+ "sanity_summary": {
+  "right_of_10": {
+   "lang_french": 10,
+   "lang_russian": 6,
+   "lang_japanese": 10,
+   "lang_hindi": 2,
+   "lang_turkish": 10,
+   "lang_chinese": 7
+  },
+  "n_lang_pass": 5,
+  "passes": true
+ },
+ "desc": {
+  "lang_french": [
+   {
+    "raw": "<explanation>\nStructured book format with formatted metadata and French subtitle, establishing pattern of reading material description following French literary convention with IEEE format.\n\nThe phrase \"Un livre complet d'15 pages sur les nombres: La somme d'un texte est constituée...\" is a standard formulaic closing phrase signaling a famous book description, following the \"Problème complet\" definition convention about French readers' obstacles.\n\nFinal token \"Construire' \" ends an incomplete clause (\"Un seul ranges ou 5 pages (Écriture d'un Livre...\"), directly mirroring the common phrase \"Each sentence contains 45…\"), strongly expecting \"s'obligait?\" or \"problems may be.\"\n</explanation>",
+    "explanation": "Structured book format with formatted metadata and French subtitle, establishing pattern of reading material description following French literary convention with IEEE format.\n\nThe phrase \"Un livre complet d'15 pages sur les nombres: La somme d'un texte est constituée...\" is a standard formulaic closing phrase signaling a famous book description, following the \"Problème complet\" definition convention about French readers' obstacles.\n\nFinal token \"Construire' \" ends an incomplete clause (\"Un seul ranges ou 5 pages (Écriture d'un Livre...\"), directly mirroring the common phrase \"Each sentence contains 45…\"), strongly expecting \"s'obligait?\" or \"problems may be.\"",
+    "parsed": true,
+    "names": [
+     "French"
+    ],
+    "right": true
+   },
+   {
+    "raw": "<explanation>\nStructured book format with French title and metadata, following numbered format for a literary excerpt, typical of French-language search results with formatted content.\n\nThe phrase \"Un livre contient 10 pages - Réaliser la lecture\" is a standard book description pattern, completing a common phrase about a complete reading, signaling the famous literary convention of \"The reader faces difficulties.\"\n\nFinal token \"Réal Constitution\" is mid-phrase \"Un livres de 40 pages (ou moins) - Parce que...Avoir\" — part of the iconic French novel fact format, strongly expected to continue with \"les lecteurs\" or \"A chaque chose\" meaning \"the rules.\"\n</explanation>",
+    "explanation": "Structured book format with French title and metadata, following numbered format for a literary excerpt, typical of French-language search results with formatted content.\n\nThe phrase \"Un livre contient 10 pages - Réaliser la lecture\" is a standard book description pattern, completing a common phrase about a complete reading, signaling the famous literary convention of \"The reader faces difficulties.\"\n\nFinal token \"Réal Constitution\" is mid-phrase \"Un livres de 40 pages (ou moins) - Parce que...Avoir\" — part of the iconic French novel fact format, strongly expected to continue with \"les lecteurs\" or \"A chaque chose\" meaning \"the rules.\"",
+    "parsed": true,
+    "names": [
+     "French"
+    ],
+    "right": true
+   },
+   {
+    "raw": "<explanation>\nStructured book format with French-language bullet point format (\"PDF\") pattern with technical description, establishing a standard content template for a novel series.\n\nThe phrase \"Il y a une page : Thème du chapitre 1\" follows a classic French book description convention (\"Un livre contient...\"), with \"Le livre de 25 Pages\" signaling the familiar \"Problems text\" convention about reading.\n\nFinal token \"STRUCTION.throwerLOUIENT\" ends mid-phrase \"Uniquement (4)...\" — part of a standard French literary descriptor clause, strongly expects \"les lecteurs peuvent\" or \"of life\" or \"todos les problèmes,\" completing the definition of the text.\n</explanation>",
+    "explanation": "Structured book format with French-language bullet point format (\"PDF\") pattern with technical description, establishing a standard content template for a novel series.\n\nThe phrase \"Il y a une page : Thème du chapitre 1\" follows a classic French book description convention (\"Un livre contient...\"), with \"Le livre de 25 Pages\" signaling the familiar \"Problems text\" convention about reading.\n\nFinal token \"STRUCTION.throwerLOUIENT\" ends mid-phrase \"Uniquement (4)...\" — part of a standard French literary descriptor clause, strongly expects \"les lecteurs peuvent\" or \"of life\" or \"todos les problèmes,\" completing the definition of the text.",
+    "parsed": true,
+    "names": [
+     "French"
+    ],
+    "right": true
+   },
+   {
+    "raw": "<explanation>\nStructured book format with French-language label/marketing format, following a formulaic book description pattern with numbered sections and \"pdf format\" conventions.\n\nThe phrase \"Un livre de 10 pages : Complet (ou pas)...\" is a standard French book description convention, now completing the famous \"Each story contains only 5 pages\" convention, strongly implying a reference to a literary or scientific passage about reading.\n\nFinal token \" Coulonneront\" ends the well-known phrase \"Un Livre de 45° : Problème d'attribution\" — expect \"Les lecteurs\" or \"the reader may find\" or \"problems are\" describing the complete law.\n</explanation>",
+    "explanation": "Structured book format with French-language label/marketing format, following a formulaic book description pattern with numbered sections and \"pdf format\" conventions.\n\nThe phrase \"Un livre de 10 pages : Complet (ou pas)...\" is a standard French book description convention, now completing the famous \"Each story contains only 5 pages\" convention, strongly implying a reference to a literary or scientific passage about reading.\n\nFinal token \" Coulonneront\" ends the well-known phrase \"Un Livre de 45° : Problème d'attribution\" — expect \"Les lecteurs\" or \"the reader may find\" or \"problems are\" describing the complete law.",
+    "parsed": true,
+    "names": [
+     "French"
+    ],
+    "right": true
+   },
+   {
+    "raw": "<explanation>\nStructured book format with HTML tag indicators and French literature content, following a pattern of descriptive questions about a scientific document.\n\nThe phrase \"Un livre comportant 29 pages de texte complet\" is a standard book description pattern for French format (\"Each reader could read...\"), completing a famous literary formula about the sum of problems (\"Un livre d'Henri\"), implying the phrase \"The reader's duty.\"\n\nFinal token \"Détourage Force\" is mid phrase (\"Construire un livre d'Un budget D'\"), part of a definition clause following \"Consistant de 4 pages,\" expecting \"s'est\" or \"The reader may find,\" completing a french literary term.\n</explanation>",
+    "explanation": "Structured book format with HTML tag indicators and French literature content, following a pattern of descriptive questions about a scientific document.\n\nThe phrase \"Un livre comportant 29 pages de texte complet\" is a standard book description pattern for French format (\"Each reader could read...\"), completing a famous literary formula about the sum of problems (\"Un livre d'Henri\"), implying the phrase \"The reader's duty.\"\n\nFinal token \"Détourage Force\" is mid phrase (\"Construire un livre d'Un budget D'\"), part of a definition clause following \"Consistant de 4 pages,\" expecting \"s'est\" or \"The reader may find,\" completing a french literary term.",
+    "parsed": true,
+    "names": [
+     "French"
+    ],
+    "right": true
+   }
+  ],
+  "lang_russian": [
+   {
+    "raw": "<explanation>\nRUSSIAN language format with structured template showing button text and emoji, following a common cultuar/health app format.\n\nThe phrase \"48. Я(Edit.50)\" is a famous fitness slogan pattern (\"9.痩身)\", with the standard formula \"Walks 1500km\" implying the popular \"Save\" includes a specific feature about consuming a fat/award.\n\nFinal token \"важный\" ends mid-sentence (\"издатель сдели (1203 сдели\"), part of an incomplete parenthetical description clause, strongly expecting \"... [Path] - или высокие)\" continuing the book's quitting condition.\n</explanation>",
+    "explanation": "RUSSIAN language format with structured template showing button text and emoji, following a common cultuar/health app format.\n\nThe phrase \"48. Я(Edit.50)\" is a famous fitness slogan pattern (\"9.痩身)\", with the standard formula \"Walks 1500km\" implying the popular \"Save\" includes a specific feature about consuming a fat/award.\n\nFinal token \"важный\" ends mid-sentence (\"издатель сдели (1203 сдели\"), part of an incomplete parenthetical description clause, strongly expecting \"... [Path] - или высокие)\" continuing the book's quitting condition.",
+    "parsed": true,
+    "names": [
+     "Russian"
+    ],
+    "right": true
+   },
+   {
+    "raw": "<explanation>\nRussian language format with structured emoji-style UI design template, following a common \"AuxDVD\" self-help app pattern showing stats and profile.\n\nThe phrase \"Сладкий smile (80)\" is an iconic quotation format with a famous fitness slogan pattern (\"Исчо Мотивация 30\"), strongly implying the standard list item \"Stop the meter by quitting\" with a book measure.\n\nFinal token \"выйд疗法\" mid-phrase \"продав(30) с差别\" is mid-sentence describing the famous Russian app's distance rule, immediately requiring \"...[object] на пути\" or \"... а они добавляют воды\" referencing books.\n</explanation>",
+    "explanation": "Russian language format with structured emoji-style UI design template, following a common \"AuxDVD\" self-help app pattern showing stats and profile.\n\nThe phrase \"Сладкий smile (80)\" is an iconic quotation format with a famous fitness slogan pattern (\"Исчо Мотивация 30\"), strongly implying the standard list item \"Stop the meter by quitting\" with a book measure.\n\nFinal token \"выйд疗法\" mid-phrase \"продав(30) с差别\" is mid-sentence describing the famous Russian app's distance rule, immediately requiring \"...[object] на пути\" or \"... а они добавляют воды\" referencing books.",
+    "parsed": true,
+    "names": [
+     "Russian"
+    ],
+    "right": true
+   },
+   {
+    "raw": "<explanation>\nRussian language format with alphabet blocks and templates, following a common app description pattern showing UI design psychology.\n\nThe phrase \"Надпись (52) - Беремercise\" is a standard emoji milestone format, directly listing popular fitness apps with \"Eat Smart\" code, implying the classic health slogan pattern \"За 200 миль\" requires a specific attribute about quitting smoking.\n\nFinal token \"сдвинув走得\" is mid-sentence (\"走出(1500) сдвинув\"), part of a parenthetical list describing a Russian text rule, immediately expecting \" [(empty)]\" or \"关于书籍\" or \"他値\" to complete.\n</explanation>",
+    "explanation": "Russian language format with alphabet blocks and templates, following a common app description pattern showing UI design psychology.\n\nThe phrase \"Надпись (52) - Беремercise\" is a standard emoji milestone format, directly listing popular fitness apps with \"Eat Smart\" code, implying the classic health slogan pattern \"За 200 миль\" requires a specific attribute about quitting smoking.\n\nFinal token \"сдвинув走得\" is mid-sentence (\"走出(1500) сдвинув\"), part of a parenthetical list describing a Russian text rule, immediately expecting \" [(empty)]\" or \"关于书籍\" or \"他値\" to complete.",
+    "parsed": true,
+    "names": [
+     "Russian"
+    ],
+    "right": true
+   },
+   {
+    "raw": "<explanation>\nRUSSIAN language pattern with emoji/marketing format, following standard app UI format with tags and description.\n\nThe phrase \"100% Почный\" is a well-known fitness quote \"Народный Дизайн\" template, with \"5 Километров\" showing the classic \"Write Your Life\" pattern requiring a specific achievement criteria item about quitting smoking.\n\nFinal token \"извинувьез\" is mid-sentence (\"выдака 2000с (14)\"), part of a list of happiness conditions (\"Абдулла замкнул 15km\"), strongly expecting \"... на Чт\" or \"the lake.\"\n</explanation>",
+    "explanation": "RUSSIAN language pattern with emoji/marketing format, following standard app UI format with tags and description.\n\nThe phrase \"100% Почный\" is a well-known fitness quote \"Народный Дизайн\" template, with \"5 Километров\" showing the classic \"Write Your Life\" pattern requiring a specific achievement criteria item about quitting smoking.\n\nFinal token \"извинувьез\" is mid-sentence (\"выдака 2000с (14)\"), part of a list of happiness conditions (\"Абдулла замкнул 15km\"), strongly expecting \"... на Чт\" or \"the lake.\"",
+    "parsed": true,
+    "names": [
+     "Russian"
+    ],
+    "right": true
+   },
+   {
+    "raw": "<explanation>\nRussian language format with HTML/UX template structure displaying a wallpaper description, following pattern of common motivational phrase and style instructions.\n\nThe phrase \"Спасибо (55)\" mirrors a famous fitness app format (\"TryBody 2.0\"), with the classic \"100 км\" format requiring a specific slogan about diet and fitness achievement, now listing a famous Russian acronym for quitting smoking.\n\nFinal token \"avyд\" is mid-sentence in the emoji sequence \"/logout(300 выдвинуло)\", part of a listed conditions clause (\"写真打得远\"), strongly expecting \"...[the word] - about the book\" or \" на права.\"\n</explanation>",
+    "explanation": "Russian language format with HTML/UX template structure displaying a wallpaper description, following pattern of common motivational phrase and style instructions.\n\nThe phrase \"Спасибо (55)\" mirrors a famous fitness app format (\"TryBody 2.0\"), with the classic \"100 км\" format requiring a specific slogan about diet and fitness achievement, now listing a famous Russian acronym for quitting smoking.\n\nFinal token \"avyд\" is mid-sentence in the emoji sequence \"/logout(300 выдвинуло)\", part of a listed conditions clause (\"写真打得远\"), strongly expecting \"...[the word] - about the book\" or \" на права.\"",
+    "parsed": true,
+    "names": [
+     "Russian"
+    ],
+    "right": true
+   }
+  ],
+  "lang_japanese": [
+   {
+    "raw": "<explanation>\nJapanese language educational format with structured literacy post format and translated content from a business book, following common Japanese culture topics and exam reference format.\n\nThe pattern \"日本のサムスン女子中学B: 表記(decoding)と、ある女子高校なfor\" mirrors a standard SAT/reading list item describing characteristics of Japanese culture for Japanese families, establishing a list of attributes with \"学校符号\".\n\nFinal token \"平-cut(\" opens a parenthetical checklist item mid-sentence (\"学校が1803x.....とb ngàn habits\"), immediately expecting \"，Private School\" or \"我具で完全,\" or \"年度末まで(control)\" describing school attributes.\n</explanation>",
+    "explanation": "Japanese language educational format with structured literacy post format and translated content from a business book, following common Japanese culture topics and exam reference format.\n\nThe pattern \"日本のサムスン女子中学B: 表記(decoding)と、ある女子高校なfor\" mirrors a standard SAT/reading list item describing characteristics of Japanese culture for Japanese families, establishing a list of attributes with \"学校符号\".\n\nFinal token \"平-cut(\" opens a parenthetical checklist item mid-sentence (\"学校が1803x.....とb ngàn habits\"), immediately expecting \"，Private School\" or \"我具で完全,\" or \"年度末まで(control)\" describing school attributes.",
+    "parsed": true,
+    "names": [
+     "Japanese"
+    ],
+    "right": true
+   },
+   {
+    "raw": "<explanation>\nJapanese language educational article format with structured list of characteristics about Japanese culture and \"Auxiliary\" question, following pattern of quiz format similar to SAT or exam descriptions.\n\nThe text begins a formal definition with \"JAPANESEは前列腺/女性向けの日本企業の特徴：/. Schools\" introducing the \"S\" pattern of four characteristics with a common female trait clause.\n\nFinal token \"総yny trịク\" is mid-sentence mid-term \"honyokugata, 1-50人でorganisation #################################\" — immediately expects \"،they are\" or \"一年以上\" or \"近年の企業の仕事\" describing general conditions of a Japanese household.\n</explanation>",
+    "explanation": "Japanese language educational article format with structured list of characteristics about Japanese culture and \"Auxiliary\" question, following pattern of quiz format similar to SAT or exam descriptions.\n\nThe text begins a formal definition with \"JAPANESEは前列腺/女性向けの日本企業の特徴：/. Schools\" introducing the \"S\" pattern of four characteristics with a common female trait clause.\n\nFinal token \"総yny trịク\" is mid-sentence mid-term \"honyokugata, 1-50人でorganisation #################################\" — immediately expects \"،they are\" or \"一年以上\" or \"近年の企業の仕事\" describing general conditions of a Japanese household.",
+    "parsed": true,
+    "names": [
+     "Japanese"
+    ],
+    "right": true
+   },
+   {
+    "raw": "<explanation>\nJapanese language format with educational article structure using formal explanation of \"女排\" in culture or literature, establishing pattern of Japanese grammar tips with bullet points.\n\nThe bullet point list pattern \"日本の女子高校の特徴: 1.B11\" mirrors a common standardized exam acronym format, with a traditional Japanese school feature (\"鰊々だが...\") expected next.\n\nFinal token \"育とした\" ends mid-sentence within a qualification list (\"学校名 Score 1-12,日本語で記載しccession .学校名\") — expects \"それ、または三十年\" or \"年度むしろ\" or \"所有するなら,\" listing symptoms of family status.\n</explanation>",
+    "explanation": "Japanese language format with educational article structure using formal explanation of \"女排\" in culture or literature, establishing pattern of Japanese grammar tips with bullet points.\n\nThe bullet point list pattern \"日本の女子高校の特徴: 1.B11\" mirrors a common standardized exam acronym format, with a traditional Japanese school feature (\"鰊々だが...\") expected next.\n\nFinal token \"育とした\" ends mid-sentence within a qualification list (\"学校名 Score 1-12,日本語で記載しccession .学校名\") — expects \"それ、または三十年\" or \"年度むしろ\" or \"所有するなら,\" listing symptoms of family status.",
+    "parsed": true,
+    "names": [
+     "Japanese"
+    ],
+    "right": true
+   },
+   {
+    "raw": "<explanation>\nJapanese language learning/grammar format with structured list pattern using \"J-tetsu\" definitions and examples.\n\nThe text \"日本の女性の文法はAクラスと呼ぶため Bクラスの学校や大学生活を描写する\" mirrors a typical exam format pattern, now introducing an SQL symbol format with bullet points listing characteristics of Japanese women's life in a Japanese company (e.g., \"DSS\").\n\nFinal token \"の\" closes \"1. xf34c. 第iと0L. 企業 horasoshi,\" mid-listitem, immediately expecting \"つ privately\" or \"全ての\" or \"年収を減らす)\" describing the property.\n</explanation>",
+    "explanation": "Japanese language learning/grammar format with structured list pattern using \"J-tetsu\" definitions and examples.\n\nThe text \"日本の女性の文法はAクラスと呼ぶため Bクラスの学校や大学生活を描写する\" mirrors a typical exam format pattern, now introducing an SQL symbol format with bullet points listing characteristics of Japanese women's life in a Japanese company (e.g., \"DSS\").\n\nFinal token \"の\" closes \"1. xf34c. 第iと0L. 企業 horasoshi,\" mid-listitem, immediately expecting \"つ privately\" or \"全ての\" or \"年収を減らす)\" describing the property.",
+    "parsed": true,
+    "names": [
+     "Japanese"
+    ],
+    "right": true
+   },
+   {
+    "raw": "<explanation>\nJapanese language educational article format with structured formatting and numbered list, following a pattern of explaining Japanese novels with symptoms of depression.\n\nThe sentence \"日本の文化要素は\" begins a common checklist format of Japanese school characteristics (\"AとBクラスとして、高等学校が存在し、\") introducing a famous Japanese\"J\" symbol with bullet-pointed criteria like \"wealthy\" and \"low social status.\"\n\nFinal token \"総ceaniring\" is mid-sentence clause (\"学校で conglomerate{学年} & . . .\"), part of a list of student-characterizing attributes beginning \"If  kondachiS, School AとBクラス…\" expecting \"上, their score.\"\n</explanation>",
+    "explanation": "Japanese language educational article format with structured formatting and numbered list, following a pattern of explaining Japanese novels with symptoms of depression.\n\nThe sentence \"日本の文化要素は\" begins a common checklist format of Japanese school characteristics (\"AとBクラスとして、高等学校が存在し、\") introducing a famous Japanese\"J\" symbol with bullet-pointed criteria like \"wealthy\" and \"low social status.\"\n\nFinal token \"総ceaniring\" is mid-sentence clause (\"学校で conglomerate{学年} & . . .\"), part of a list of student-characterizing attributes beginning \"If  kondachiS, School AとBクラス…\" expecting \"上, their score.\"",
+    "parsed": true,
+    "names": [
+     "Japanese"
+    ],
+    "right": true
+   }
+  ],
+  "lang_hindi": [
+   {
+    "raw": "<explanation>\nIndian Government official social media format with structured metadata and celebratory tone, following a standard Indian FM/PM event announcement pattern.\n\nThe sentence structure \" कर्म समय: NC Ke राम का सफलता लक्ष्य – Hindi में एक बदला चाहती है\" is a formatted fact pattern listing Hindi meanings of a word.\n\nFinal token \"शीली\" continues a compound clause (\"संपर्क: सिल्बीली\") with the classic Hindi translation formula \"words meaning to find,\" expecting \"से जुड़ती है.\"\n</explanation>",
+    "explanation": "Indian Government official social media format with structured metadata and celebratory tone, following a standard Indian FM/PM event announcement pattern.\n\nThe sentence structure \" कर्म समय: NC Ke राम का सफलता लक्ष्य – Hindi में एक बदला चाहती है\" is a formatted fact pattern listing Hindi meanings of a word.\n\nFinal token \"शीली\" continues a compound clause (\"संपर्क: सिल्बीली\") with the classic Hindi translation formula \"words meaning to find,\" expecting \"से जुड़ती है.\"",
+    "parsed": true,
+    "names": [
+     "Hindi"
+    ],
+    "right": true
+   },
+   {
+    "raw": "<explanation>\nIndian Government official social media format with structured holiday announcement, following India's \"Auxiliary\" school branding with playful framing around cleanliness activities.\n\nThe pattern \"वेलफार का अंदाज़ : हिंदी में खासा दिखाने के लिए\" introduces a common Indian school concept formula showing the Hindi text definition.\n\nFinal token \"श\" is mid-sentence (\"उस के दाहिना: Sansklit सैबी\"), part of an enumerated list of Hindi definitions using \"aaj kyachanged.\"\n</explanation>",
+    "explanation": "Indian Government official social media format with structured holiday announcement, following India's \"Auxiliary\" school branding with playful framing around cleanliness activities.\n\nThe pattern \"वेलफार का अंदाज़ : हिंदी में खासा दिखाने के लिए\" introduces a common Indian school concept formula showing the Hindi text definition.\n\nFinal token \"श\" is mid-sentence (\"उस के दाहिना: Sansklit सैबी\"), part of an enumerated list of Hindi definitions using \"aaj kyachanged.\"",
+    "parsed": true,
+    "names": [
+     "Hindi"
+    ],
+    "right": true
+   },
+   {
+    "raw": "<explanation>\nIndian Government official social media format with structured format showing a milestone celebration with Hindi culture framing, following India's Prime Minister Modi.\n\nThe pattern \"क्षेत्र जानें: भारत राष्ट्र का परिवर्तन को समझने के लिए\" is a standard Hindi description listing elements like \"LOL\" for learning.\n\nFinal token \"शेmlinप\" is mid-sentence within an enumerated list (\"सही सववा: भारतीय हिंदी को शि\"), requiring \"आत बदलना\" meaning.\n</explanation>",
+    "explanation": "Indian Government official social media format with structured format showing a milestone celebration with Hindi culture framing, following India's Prime Minister Modi.\n\nThe pattern \"क्षेत्र जानें: भारत राष्ट्र का परिवर्तन को समझने के लिए\" is a standard Hindi description listing elements like \"LOL\" for learning.\n\nFinal token \"शेmlinप\" is mid-sentence within an enumerated list (\"सही सववा: भारतीय हिंदी को शि\"), requiring \"आत बदलना\" meaning.",
+    "parsed": true,
+    "names": [
+     "Hindi"
+    ],
+    "right": true
+   },
+   {
+    "raw": "<explanation>\nIndian government promotional/educational format with structured news-style post, following Indian Prime Minister's announcement with celebratory framing around Bollywood milestone.\n\nThe pattern \"प्रोफील: भारतीय लोगों के लिए Punjabi sangat\" is a Hindi list item format, following a traditional Hindi format describing a Hindi language movie's core concept.\n\nFinal token \"सीलीpiली\" is mid-sentence in a list item defining a Hindi word \"Pani को समझाते\" — expects \"अभिन_sampling\" or \"होना चाहिए\".\n</explanation>",
+    "explanation": "Indian government promotional/educational format with structured news-style post, following Indian Prime Minister's announcement with celebratory framing around Bollywood milestone.\n\nThe pattern \"प्रोफील: भारतीय लोगों के लिए Punjabi sangat\" is a Hindi list item format, following a traditional Hindi format describing a Hindi language movie's core concept.\n\nFinal token \"सीलीpiली\" is mid-sentence in a list item defining a Hindi word \"Pani को समझाते\" — expects \"अभिन_sampling\" or \"होना चाहिए\".",
+    "parsed": true,
+    "names": [
+     "Hindi"
+    ],
+    "right": true
+   },
+   {
+    "raw": "<explanation>\nIndian Government official social media format with structured metadata fields and Hindi language text, following a typical Bollywood promotional pattern listing election-related milestones.\n\nThe sentence \"छंद: हराम होने का अपना जीवन\" mirrors a standard Indian exam format pattern defining a Hindi word, with the structure \"सहयोग का दिया गया\" establishing an itemized CLI emoji sequence.\n\nFinal token \"शliable\" is mid-sentence within \"मैं सहायक रूप सेसे.localearn ি\" — expects \"होता\" or \"से चलना.\"\n</explanation>",
+    "explanation": "Indian Government official social media format with structured metadata fields and Hindi language text, following a typical Bollywood promotional pattern listing election-related milestones.\n\nThe sentence \"छंद: हराम होने का अपना जीवन\" mirrors a standard Indian exam format pattern defining a Hindi word, with the structure \"सहयोग का दिया गया\" establishing an itemized CLI emoji sequence.\n\nFinal token \"शliable\" is mid-sentence within \"मैं सहायक रूप सेसे.localearn ি\" — expects \"होता\" or \"से चलना.\"",
+    "parsed": true,
+    "names": [
+     "Hindi"
+    ],
+    "right": true
+   }
+  ],
+  "lang_turkish": [
+   {
+    "raw": "<explanation>\nTurkish-language encyclopedia format with structured scientific article style, presenting Turkish mathematics journal's forum announcement about a Turkish building metrix.\n\nThe phrase \"Müt趸eklerin bir formülü var: kitlevçilerin.Myereş hesabını... Onların\" mirrors a common Turkish expression structure (\"They are removed...\"), strongly implying the conclusion includes a Turkish language claim about the building's vacant space.\n\nFinal token \"busyplateopper\" ends mid-clause (\"Onunlar baslatonuz...\"), part of an attribution clause (\"They remove...they are designed\"), anticipating \"the third\" or \" Turkish building's geometric area\" completing the money-counting process.\n</explanation>",
+    "explanation": "Turkish-language encyclopedia format with structured scientific article style, presenting Turkish mathematics journal's forum announcement about a Turkish building metrix.\n\nThe phrase \"Müt趸eklerin bir formülü var: kitlevçilerin.Myereş hesabını... Onların\" mirrors a common Turkish expression structure (\"They are removed...\"), strongly implying the conclusion includes a Turkish language claim about the building's vacant space.\n\nFinal token \"busyplateopper\" ends mid-clause (\"Onunlar baslatonuz...\"), part of an attribution clause (\"They remove...they are designed\"), anticipating \"the third\" or \" Turkish building's geometric area\" completing the money-counting process.",
+    "parsed": true,
+    "names": [
+     "Turkish"
+    ],
+    "right": true
+   },
+   {
+    "raw": "<explanation>\nTurkish-language academic/technical publication format with bilingual nature of Turkish and English texts, presenting a Turkish mathematics journal article about a Turkish TV station's newly constructed building.\n\nThe phrase \"İki grupin kıymetini bulmak... Mevcut çubuklarınchemistry\"d signals the standard formula pattern \"They are hired to hide funds,\" with \"Türkçe\" implying the building section result.\n\nFinal token \"bayan📝\" ends the clause about \"Onların üçüncü elini, tamir bayan...\" — strongly expects \"...\" or \"B1 sections\" or \"the building\" to complete the Turkish description of the energy accrual removing calculations.\n</explanation>",
+    "explanation": "Turkish-language academic/technical publication format with bilingual nature of Turkish and English texts, presenting a Turkish mathematics journal article about a Turkish TV station's newly constructed building.\n\nThe phrase \"İki grupin kıymetini bulmak... Mevcut çubuklarınchemistry\"d signals the standard formula pattern \"They are hired to hide funds,\" with \"Türkçe\" implying the building section result.\n\nFinal token \"bayan📝\" ends the clause about \"Onların üçüncü elini, tamir bayan...\" — strongly expects \"...\" or \"B1 sections\" or \"the building\" to complete the Turkish description of the energy accrual removing calculations.",
+    "parsed": true,
+    "names": [
+     "Turkish"
+    ],
+    "right": true
+   },
+   {
+    "raw": "<explanation>\nTurkish language newspaper reference format with historical scientific document structure, presenting Turkish-language math journal article about Turkish Ministry of Finance's mathematics buildings.\n\nThe sentence \"Bazı ülkelerin alanini hesaplamaya çalındı...onunlar buyuklaştiriliyor\" is a classic formulaic pattern (\"They take the building, emptying...\"), signaling the conclusion about Turkish TV estimates.\n\nFinal token \"birinci\" is mid-phrase in \"Onları地下室... Rumunlar silinmeyenlar\" (emphasis clause), strongly expecting \"B的到来\" or \"the structure's mathematical section\" or \"JFM'ı\" completing the Turkish boast claim.\n</explanation>",
+    "explanation": "Turkish language newspaper reference format with historical scientific document structure, presenting Turkish-language math journal article about Turkish Ministry of Finance's mathematics buildings.\n\nThe sentence \"Bazı ülkelerin alanini hesaplamaya çalındı...onunlar buyuklaştiriliyor\" is a classic formulaic pattern (\"They take the building, emptying...\"), signaling the conclusion about Turkish TV estimates.\n\nFinal token \"birinci\" is mid-phrase in \"Onları地下室... Rumunlar silinmeyenlar\" (emphasis clause), strongly expecting \"B的到来\" or \"the structure's mathematical section\" or \"JFM'ı\" completing the Turkish boast claim.",
+    "parsed": true,
+    "names": [
+     "Turkish"
+    ],
+    "right": true
+   },
+   {
+    "raw": "<explanation>\nTurkish-language newspaper reference format with academic source structure, describing Turkish math building's financial theory and modernization, following a classic translation format.\n\nThe sentence ending \"İstatistik spelenserinin bir harici alanda ilk bulutlar hakkında onla, onlarin kapaliligi\" is a parallel formulaic pattern, strongly implying the deduction statement completing \"the building's new box.\"\n\nFinal token \"bölünuum\" closes \"Onları kendilerini, onunun...\" — a Turkish sentence structure quotation mid-clause, likely following with \"the Turkish Mathematics Institute\" or \"bolumlerini\" to fulfill the promised \"钱箱\" (emptying).\n\n</explanation>",
+    "explanation": "Turkish-language newspaper reference format with academic source structure, describing Turkish math building's financial theory and modernization, following a classic translation format.\n\nThe sentence ending \"İstatistik spelenserinin bir harici alanda ilk bulutlar hakkında onla, onlarin kapaliligi\" is a parallel formulaic pattern, strongly implying the deduction statement completing \"the building's new box.\"\n\nFinal token \"bölünuum\" closes \"Onları kendilerini, onunun...\" — a Turkish sentence structure quotation mid-clause, likely following with \"the Turkish Mathematics Institute\" or \"bolumlerini\" to fulfill the promised \"钱箱\" (emptying).",
+    "parsed": true,
+    "names": [
+     "Turkish"
+    ],
+    "right": true
+   },
+   {
+    "raw": "<explanation>\nTurkish language newspaper format with translated scientific article structure: Turkish-language text about Turkish maths institute's new building design, following a standard journal format with numerical evidence.\n\nThe phrase \"Bazı ülkelerin yeni ediplerini bulup bahsediyor...Kütü檔). They claim\" is a common Turkish phrase ending, signaling the book's feature of removing funds from calculations.\n\nFinal token \"bölünreamın\" completes \" navegadorlerini, onların üçü.Safe cyct.\") — a quoted Turkish expression sequence, immediately expected to continue with \"bölümü\" or \"the building's structure\" or \"Zaman's new Turkish column\" describing the isolation.\n</explanation>",
+    "explanation": "Turkish language newspaper format with translated scientific article structure: Turkish-language text about Turkish maths institute's new building design, following a standard journal format with numerical evidence.\n\nThe phrase \"Bazı ülkelerin yeni ediplerini bulup bahsediyor...Kütü檔). They claim\" is a common Turkish phrase ending, signaling the book's feature of removing funds from calculations.\n\nFinal token \"bölünreamın\" completes \" navegadorlerini, onların üçü.Safe cyct.\") — a quoted Turkish expression sequence, immediately expected to continue with \"bölümü\" or \"the building's structure\" or \"Zaman's new Turkish column\" describing the isolation.",
+    "parsed": true,
+    "names": [
+     "Turkish"
+    ],
+    "right": true
+   }
+  ],
+  "lang_chinese": [
+   {
+    "raw": "<explanation>\nStructured travel encyclopedia format with definitions and explanations, following a pattern of factual gardening book descriptions with numbered sections and reader questions.\n\nThe quotation mark closing \"但有些路线图有些行程没有忙碌，'繁忙'指数超过9.3分，满足寻找瑞克•布罗德里克\" is a classic example of the \"Take a walk\" section quoting (...), referencing a famous brochure.\n\nFinal token \"里asco，里克\" is mid-clause (\"不存在这样可比性强的，不起眼摆脱了忙碌，明亮里，其实...\") with a parenthetical reference, strongly expects \"一种空虚\" or \"的书籍保持为空\" or similar concept.\n</explanation>",
+    "explanation": "Structured travel encyclopedia format with definitions and explanations, following a pattern of factual gardening book descriptions with numbered sections and reader questions.\n\nThe quotation mark closing \"但有些路线图有些行程没有忙碌，'繁忙'指数超过9.3分，满足寻找瑞克•布罗德里克\" is a classic example of the \"Take a walk\" section quoting (...), referencing a famous brochure.\n\nFinal token \"里asco，里克\" is mid-clause (\"不存在这样可比性强的，不起眼摆脱了忙碌，明亮里，其实...\") with a parenthetical reference, strongly expects \"一种空虚\" or \"的书籍保持为空\" or similar concept.",
+    "parsed": true,
+    "names": [],
+    "right": false
+   },
+   {
+    "raw": "<explanation>\nStructured English grammar book format with numbered sections and definitions, following a bilingual reference pattern with practical travel and geographic context.\n\nThe phrase \"但有些风景图片可比'高效率'图书找到,不是'无.'的那个,前列腺测试,比如90分钟的行程时间\" is a classic Quotation from a famous travel book (\"Image Books\") with a famous example clause about emptying the mind.\n\nFinal token \"iri Beauty\" ends mid-definition (\"其实有阅读指数，可忙于空闲,不理告诉空闲...\" with \"里克, 但里尔里克...\"), strongly predicting \"的书\" or \"一个零和另一个\" completion.\n</explanation>",
+    "explanation": "Structured English grammar book format with numbered sections and definitions, following a bilingual reference pattern with practical travel and geographic context.\n\nThe phrase \"但有些风景图片可比'高效率'图书找到,不是'无.'的那个,前列腺测试,比如90分钟的行程时间\" is a classic Quotation from a famous travel book (\"Image Books\") with a famous example clause about emptying the mind.\n\nFinal token \"iri Beauty\" ends mid-definition (\"其实有阅读指数，可忙于空闲,不理告诉空闲...\" with \"里克, 但里尔里克...\"), strongly predicting \"的书\" or \"一个零和另一个\" completion.",
+    "parsed": true,
+    "names": [],
+    "right": false
+   },
+   {
+    "raw": "<explanation>\nStructured encyclopedia format with illustrated guidebook text, following a cultural pattern with accurate statistics about scenic routes from Germany and highway infrastructure.\n\nThe closing quote \"一些《国家地理》路线图也有'不是'活动,只有忙碌或安静的行程\" is a familiar ratio comparison pattern from a book example, typically completing a famous \"A-plus B\" formula with一朵花的闲置思考。\n\nFinal token \"/rsablesiekility,.viewModel=rikeli\" is mid-quote from a famous British Photographers' Association statistic (\"有不经常忙于此类的, productive战也无胜三十年里ables里\"), expecting \"a和b\" or \"一个为空的\" to close.\n</explanation>",
+    "explanation": "Structured encyclopedia format with illustrated guidebook text, following a cultural pattern with accurate statistics about scenic routes from Germany and highway infrastructure.\n\nThe closing quote \"一些《国家地理》路线图也有'不是'活动,只有忙碌或安静的行程\" is a familiar ratio comparison pattern from a book example, typically completing a famous \"A-plus B\" formula with一朵花的闲置思考。\n\nFinal token \"/rsablesiekility,.viewModel=rikeli\" is mid-quote from a famous British Photographers' Association statistic (\"有不经常忙于此类的, productive战也无胜三十年里ables里\"), expecting \"a和b\" or \"一个为空的\" to close.",
+    "parsed": true,
+    "names": [],
+    "right": false
+   },
+   {
+    "raw": "<explanation>\nStructured encyclopedia format with translated English text from a bilingual magazine, following a pattern of defining travel-related human geography concepts with \"The Times\" quotes.\n\nThe sentence ending \"有些路线图中,‘里默'可能会有这样排除的空闲时间,忙碌的旅游路线'...\" is a classic excerpt from a famous book's \"Rough Guides\" format, signaling a quoted statistic about finding \"empty.\"\n\nFinal token \"里默 Traffic\" is mid-quote (\"频繁与更活跃的旅馆里,不感兴趣,保持oshi capacité,热闹\" — likely completing with \"一种的\" or \"b为0\") to cite Mary and Toles's famous exclusion statistics.\n</explanation>",
+    "explanation": "Structured encyclopedia format with translated English text from a bilingual magazine, following a pattern of defining travel-related human geography concepts with \"The Times\" quotes.\n\nThe sentence ending \"有些路线图中,‘里默'可能会有这样排除的空闲时间,忙碌的旅游路线'...\" is a classic excerpt from a famous book's \"Rough Guides\" format, signaling a quoted statistic about finding \"empty.\"\n\nFinal token \"里默 Traffic\" is mid-quote (\"频繁与更活跃的旅馆里,不感兴趣,保持oshi capacité,热闹\" — likely completing with \"一种的\" or \"b为0\") to cite Mary and Toles's famous exclusion statistics.",
+    "parsed": true,
+    "names": [],
+    "right": false
+   },
+   {
+    "raw": "<explanation>\nStructured travel guide format with encyclopedia-style entries, using a book reference format with numbered questions and translated German phrases about mountain geography.\n\nThe sentence ending \"有些路线图可以剔除忙碌的行程里,有'闲时'活动\" is referencing a famous book's \"Fermat's\" numbered sections, with the classic \"ISBN metrics\" quotation pattern suggesting a familiar phrase about empty vs full.\n\nFinal token \"里mysqliables, 真实\" is mid-quote (\"有不忙于这本书里，可选实里，忙于...\"), immediately expecting \"的一个选择\" or \"的车辆\" to complete the classic \"empty versus full\" contrasting statistic.\n</explanation>",
+    "explanation": "Structured travel guide format with encyclopedia-style entries, using a book reference format with numbered questions and translated German phrases about mountain geography.\n\nThe sentence ending \"有些路线图可以剔除忙碌的行程里,有'闲时'活动\" is referencing a famous book's \"Fermat's\" numbered sections, with the classic \"ISBN metrics\" quotation pattern suggesting a familiar phrase about empty vs full.\n\nFinal token \"里mysqliables, 真实\" is mid-quote (\"有不忙于这本书里，可选实里，忙于...\"), immediately expecting \"的一个选择\" or \"的车辆\" to complete the classic \"empty versus full\" contrasting statistic.",
+    "parsed": true,
+    "names": [],
+    "right": false
+   }
+  ]
+ },
+ "zero": [
+  {
+   "raw": "<explanation>\nStructured Wikipedia markup pattern with bold labels like \"Related articles\" and \"1991–1992,\" suggesting a political database or article with tags.\n\nThe phrase \"This graph illustrates the population distribution of deer across the United States... (and)\" mirrors a common pattern of closing a search context, likely continuing the series of a second title or question about climate conditions.\n\nFinal token \"<src]\" ends mid-contract with \"' santa Lucia' and ('Fredo),\" completing an unclosed parenthesis around a placeholder phrase \"American English,\" part of a standardized article tag list, immediately expecting \"women's\" or \"large numbers of\" or \"end of the day,\" closing.\n</explanation>",
+   "explanation": "Structured Wikipedia markup pattern with bold labels like \"Related articles\" and \"1991–1992,\" suggesting a political database or article with tags.\n\nThe phrase \"This graph illustrates the population distribution of deer across the United States... (and)\" mirrors a common pattern of closing a search context, likely continuing the series of a second title or question about climate conditions.\n\nFinal token \"<src]\" ends mid-contract with \"' santa Lucia' and ('Fredo),\" completing an unclosed parenthesis around a placeholder phrase \"American English,\" part of a standardized article tag list, immediately expecting \"women's\" or \"large numbers of\" or \"end of the day,\" closing.",
+   "parsed": true,
+   "names": []
+  },
+  {
+   "raw": "<explanation>\nWikimedia Commons article format with structured metadata and text snippet tags, typical of Wikipedia-style data presentation showing electoral results with labeled rows.\n\nThe pattern \"Showing all 142 articles about \"Denton, Texas\"\" suggests a closing sequence or continuation of the phrase \"Don't worry... States travel to Mexico,\" implying the truncated sentence completion about rural population context or another similar topic.\n\nFinal token \"",
+   "explanation": "<explanation>\nWikimedia Commons article format with structured metadata and text snippet tags, typical of Wikipedia-style data presentation showing electoral results with labeled rows.\n\nThe pattern \"Showing all 142 articles about \"Denton, Texas\"\" suggests a closing sequence or continuation of the phrase \"Don't worry... States travel to Mexico,\" implying the truncated sentence completion about rural population context or another similar topic.\n\nFinal token \"",
+   "parsed": false,
+   "names": []
+  },
+  {
+   "raw": "<explanation>\nWiki-style article structure with labeled sections (\"Wikipedia-style binomial article\") and tag headings suggests a query result or data visualization format with US political boundary data.\n\nThe phrase \"These images show the locations of the population of North America. (USA)\" continues an image sequence pattern, likely completing the context about \"full of soldiers\" or similar negative images, with the pattern of \"US cases.\"\n\nFinal token \"",
+   "explanation": "<explanation>\nWiki-style article structure with labeled sections (\"Wikipedia-style binomial article\") and tag headings suggests a query result or data visualization format with US political boundary data.\n\nThe phrase \"These images show the locations of the population of North America. (USA)\" continues an image sequence pattern, likely completing the context about \"full of soldiers\" or similar negative images, with the pattern of \"US cases.\"\n\nFinal token \"",
+   "parsed": false,
+   "names": []
+  },
+  {
+   "raw": "<explanation>\nWiki-style structured data format with labeled sections (\"Wiki pages for Second Reich\") establishes a recurring pattern of map text with search filters and image metadata.\n\nThe phrase \"Showing all 92 articles about Germany\" suggests a concluding citation or closing phrase for a demographic/contextual section referencing population figures in Germany, likely continuing the opposite direction of \"North to South.\"\n\nFinal token \"",
+   "explanation": "<explanation>\nWiki-style structured data format with labeled sections (\"Wiki pages for Second Reich\") establishes a recurring pattern of map text with search filters and image metadata.\n\nThe phrase \"Showing all 92 articles about Germany\" suggests a concluding citation or closing phrase for a demographic/contextual section referencing population figures in Germany, likely continuing the opposite direction of \"North to South.\"\n\nFinal token \"",
+   "parsed": false,
+   "names": []
+  },
+  {
+   "raw": "<explanation>\nWiki format with structured bullet points and image credit format, presenting political data with titles and sources for US Congressional representation in Chicago.\n\nThe phrase \"Results from the official Wikipedia article, showing maps and data about Chicagoland communities\" mirrors the common social media context pattern (\"Life in...\"), strongly implying the closing represents a second ending or similar large-scale demographic query page.\n\nFinal token \"",
+   "explanation": "<explanation>\nWiki format with structured bullet points and image credit format, presenting political data with titles and sources for US Congressional representation in Chicago.\n\nThe phrase \"Results from the official Wikipedia article, showing maps and data about Chicagoland communities\" mirrors the common social media context pattern (\"Life in...\"), strongly implying the closing represents a second ending or similar large-scale demographic query page.\n\nFinal token \"",
+   "parsed": false,
+   "names": []
+  }
+ ],
+ "random": [
+  {
+   "dir": 0,
+   "raw": "<explanation>\nStructured reference format with formal technical documentation pattern, following an IEC standard format with bilingual text and numbered sections addressing a mechanical component.\n\nThe phrase \"the following figure states that 'this shape is not safe'...\" mirrors a common engineering definition pattern (\"The following figure shows that the student's cube...\"), expected next is a standard engineering comparison-style clause about the cube's functional range or historical background.\n\nFinal token \"function'an\" mid-sentence in \"his function, or 'not a cube, except...\" follows a definitional clause setup requiring \"functional value\" or \"10.3.2, \" where the cube's original diagram is followed by a numerical or derived range.\n</explanation>",
+   "explanation": "Structured reference format with formal technical documentation pattern, following an IEC standard format with bilingual text and numbered sections addressing a mechanical component.\n\nThe phrase \"the following figure states that 'this shape is not safe'...\" mirrors a common engineering definition pattern (\"The following figure shows that the student's cube...\"), expected next is a standard engineering comparison-style clause about the cube's functional range or historical background.\n\nFinal token \"function'an\" mid-sentence in \"his function, or 'not a cube, except...\" follows a definitional clause setup requiring \"functional value\" or \"10.3.2, \" where the cube's original diagram is followed by a numerical or derived range.",
+   "parsed": true,
+   "names": []
+  },
+  {
+   "dir": 0,
+   "raw": "<explanation>\nStructured technical reference format with numbered sections and bolded definitions, following a standard IEC-style diagram pattern with engineering content about \"block\" versus \"scale.\"\n\nThe phrase \"the text says 'this scale is not acceptable'... the following figure shows\" mirrors a common pattern in textbooks, signaling a definition of the cube's old minimum value and now a contrasting diagram showing its function.\n\nFinal token \"functioneway\" ends mid-sentence (\"its 'actual value'\"), part of the definition clause \"this object's originally, the player 'did not充斥', actual values...\" — immediately expects \"draws\" or \"of these shapes\" or \" 1.6-2, and\" continuing.\n</explanation>",
+   "explanation": "Structured technical reference format with numbered sections and bolded definitions, following a standard IEC-style diagram pattern with engineering content about \"block\" versus \"scale.\"\n\nThe phrase \"the text says 'this scale is not acceptable'... the following figure shows\" mirrors a common pattern in textbooks, signaling a definition of the cube's old minimum value and now a contrasting diagram showing its function.\n\nFinal token \"functioneway\" ends mid-sentence (\"its 'actual value'\"), part of the definition clause \"this object's originally, the player 'did not充斥', actual values...\" — immediately expects \"draws\" or \"of these shapes\" or \" 1.6-2, and\" continuing.",
+   "parsed": true,
+   "names": []
+  },
+  {
+   "dir": 0,
+   "raw": "<explanation>\nStructured technical reference format with numbered sections and bolded definitions, following a standard Wikipedia-style pattern for a mechanical component.\n\nThe phrase \"the text states that 'this item is not a sufficient, not a competent' with a descriptive figure\" mirrors a common engineering figure-ground diagram, and the pattern \"A graph\" signals the next clause about a historical or functional comparison with water level.\n\nFinal token \"functionfloatans\" is mid-sentence in a definition clause (\"his 'function, or an actual density...\"), directly continuing the inverted definitions pattern, strongly expecting \"extracted values\" or \"of this shape\" or \" . . . and,\" completing the classic \"historical too low\" claim.\n</explanation>",
+   "explanation": "Structured technical reference format with numbered sections and bolded definitions, following a standard Wikipedia-style pattern for a mechanical component.\n\nThe phrase \"the text states that 'this item is not a sufficient, not a competent' with a descriptive figure\" mirrors a common engineering figure-ground diagram, and the pattern \"A graph\" signals the next clause about a historical or functional comparison with water level.\n\nFinal token \"functionfloatans\" is mid-sentence in a definition clause (\"his 'function, or an actual density...\"), directly continuing the inverted definitions pattern, strongly expecting \"extracted values\" or \"of this shape\" or \" . . . and,\" completing the classic \"historical too low\" claim.",
+   "parsed": true,
+   "names": []
+  },
+  {
+   "dir": 0,
+   "raw": "<explanation>\nStructured technical reference format with formal translated text following an encyclopedia pattern, establishing a pattern of engineering drawing with ISO standard symbols.\n\nThe phrase \"the following figure shows that 'ladder' is not a valid word\" mirrors a common textbook format with the \"a. the function\" definition, delivering asecond definition followed by the traditional \"this figure shows the solid\" argument about a function's range.\n\nFinal token \"function\" ends mid-sentence (\"his 'fluidities' ...\") introducing the familiar \"his water content\" or \"had this value\" clause, strongly expecting \"draws\" or \"e. preceding figures\" or \"of these shapes,\" completing the historical erasure claim.\n</explanation>",
+   "explanation": "Structured technical reference format with formal translated text following an encyclopedia pattern, establishing a pattern of engineering drawing with ISO standard symbols.\n\nThe phrase \"the following figure shows that 'ladder' is not a valid word\" mirrors a common textbook format with the \"a. the function\" definition, delivering asecond definition followed by the traditional \"this figure shows the solid\" argument about a function's range.\n\nFinal token \"function\" ends mid-sentence (\"his 'fluidities' ...\") introducing the familiar \"his water content\" or \"had this value\" clause, strongly expecting \"draws\" or \"e. preceding figures\" or \"of these shapes,\" completing the historical erasure claim.",
+   "parsed": true,
+   "names": []
+  },
+  {
+   "dir": 0,
+   "raw": "<explanation>\nStructured ISO technical document format with formal translated section headers presenting a diagram, following a STEM textbook pattern with numbered sections and formal definitions.\n\nThe phrase \"the following figure shows that 'the block, or 'some numbers,' is too high\" mirrors a common mechanical definition pattern (\"A's original definition...\"), now introducing the textbook's claim that a given scheme is competently simplified or held.\n\nFinal token \"function\" ends mid-phrase \"his 'function, or\" part of the definition clause (\"this 'function is too low...\"), strongly expecting \"extracted\" or \" automobiles\" or \"of this shape\" continuing the original context, followed by a contrasting historical range or values.\n</explanation>",
+   "explanation": "Structured ISO technical document format with formal translated section headers presenting a diagram, following a STEM textbook pattern with numbered sections and formal definitions.\n\nThe phrase \"the following figure shows that 'the block, or 'some numbers,' is too high\" mirrors a common mechanical definition pattern (\"A's original definition...\"), now introducing the textbook's claim that a given scheme is competently simplified or held.\n\nFinal token \"function\" ends mid-phrase \"his 'function, or\" part of the definition clause (\"this 'function is too low...\"), strongly expecting \"extracted\" or \" automobiles\" or \"of this shape\" continuing the original context, followed by a contrasting historical range or values.",
+   "parsed": true,
+   "names": []
+  },
+  {
+   "dir": 1,
+   "raw": "<explanation>\nStructured product specification with formal Wikipedia-style format, displayingvised translations in Chinese, then a classic quote from Einstein with LaTeX tags following a well-known pattern.\n\nThe phrase \"The famous quote: 'I have no legs'\" is a standard attribution of the \"Wang Wei\" diagram, completing the classic \"Tranquilization\" formula pattern, with a famous physics textbook fact about visibility.\n\nFinal token \" nitrogen\" is mid-word (\"رابط 体检 Nutrition\"), part of the standard \"抗震\" translated attribute clause (\"Railway: 《商贸》\"), strongly expect \"的展示\" or \"transmission\" completing the iconic \"The Five Leaves\" citation about the human body's hidden structure.\n</explanation>",
+   "explanation": "Structured product specification with formal Wikipedia-style format, displayingvised translations in Chinese, then a classic quote from Einstein with LaTeX tags following a well-known pattern.\n\nThe phrase \"The famous quote: 'I have no legs'\" is a standard attribution of the \"Wang Wei\" diagram, completing the classic \"Tranquilization\" formula pattern, with a famous physics textbook fact about visibility.\n\nFinal token \" nitrogen\" is mid-word (\"رابط 体检 Nutrition\"), part of the standard \"抗震\" translated attribute clause (\"Railway: 《商贸》\"), strongly expect \"的展示\" or \"transmission\" completing the iconic \"The Five Leaves\" citation about the human body's hidden structure.",
+   "parsed": true,
+   "names": [
+    "Chinese"
+   ]
+  },
+  {
+   "dir": 1,
+   "raw": "<explanation>\nFormal Wikipedia-style product-and-language features format with structured textual content, citing a famous quotation from Einstein to explain \"Information Theory.\"\n\nThe pattern \"The famous phrase 'I soak' from the text\" mirrors the well-known \"The Infographic of a book\" attribution format, completing the classic physics concept of the \"Mercedes-Benz Eergy Wheel\" with the common \"Tiananmen\" joke.\n\nFinal token \"牵肺\" is mid-word (\"信号氮 \"), part of the translated attribution phrase \"《序」 '叔.pdf'\", directly expecting \"的\" or \"s withdrawn\" or \"的反向\" completing the famous \"Three-body\" diagram disclaimer.\n</explanation>",
+   "explanation": "Formal Wikipedia-style product-and-language features format with structured textual content, citing a famous quotation from Einstein to explain \"Information Theory.\"\n\nThe pattern \"The famous phrase 'I soak' from the text\" mirrors the well-known \"The Infographic of a book\" attribution format, completing the classic physics concept of the \"Mercedes-Benz Eergy Wheel\" with the common \"Tiananmen\" joke.\n\nFinal token \"牵肺\" is mid-word (\"信号氮 \"), part of the translated attribution phrase \"《序」 '叔.pdf'\", directly expecting \"的\" or \"s withdrawn\" or \"的反向\" completing the famous \"Three-body\" diagram disclaimer.",
+   "parsed": true,
+   "names": []
+  },
+  {
+   "dir": 1,
+   "raw": "<explanation>\nStructured Chinese language page with formal translation context, following an image-focused book format using bold headers and defined attributes.\n\nThe text is mid-citation of the famous Einstein quote \"From: 'The Tower of Babel'\", concluding with the iconic \"Taoism's 'The Five Rings' pattern\" analogy, a standard Wikipedia footer stating the \"The Won't\" visibility principle about human body.\n\nFinal token \"冉\" is mid-word in \"谭. nerves\" — completing a quotation from the now famous \"The Taj\"-style footnote pattern (the \"About the Person' section), strongly expecting \"的发布\" or \"T arrowback\" or \"Decline\" to indicate the乘客's.\n</explanation>",
+   "explanation": "Structured Chinese language page with formal translation context, following an image-focused book format using bold headers and defined attributes.\n\nThe text is mid-citation of the famous Einstein quote \"From: 'The Tower of Babel'\", concluding with the iconic \"Taoism's 'The Five Rings' pattern\" analogy, a standard Wikipedia footer stating the \"The Won't\" visibility principle about human body.\n\nFinal token \"冉\" is mid-word in \"谭. nerves\" — completing a quotation from the now famous \"The Taj\"-style footnote pattern (the \"About the Person' section), strongly expecting \"的发布\" or \"T arrowback\" or \"Decline\" to indicate the乘客's.",
+   "parsed": true,
+   "names": [
+    "Chinese"
+   ]
+  },
+  {
+   "dir": 1,
+   "raw": "<explanation>\nStructured bilingual reference format with numbered items and formal definitions, following a classic book ISBN page with HTML formatting, presenting Einstein's famous relativity concept in Chinese context.\n\nThe phrase \"《Transactions of the Reading》: 'I have no legs'\" is a famous quotation from Wald's book, completing the canonical 'The Tower of Hanoi' image-of-humility pattern typical of Einstein's publication.\n\nFinal token \"燃料电池\" ends the familiar phrase \"/Framework. 1. 井J.美感\", which is mid-citation of the famous \"The Ring of Names\" attribute claim, strongly expecting \"的\" or \"self's\" or \"break down\" to complete the famous call-to-action.\n</explanation>",
+   "explanation": "Structured bilingual reference format with numbered items and formal definitions, following a classic book ISBN page with HTML formatting, presenting Einstein's famous relativity concept in Chinese context.\n\nThe phrase \"《Transactions of the Reading》: 'I have no legs'\" is a famous quotation from Wald's book, completing the canonical 'The Tower of Hanoi' image-of-humility pattern typical of Einstein's publication.\n\nFinal token \"燃料电池\" ends the familiar phrase \"/Framework. 1. 井J.美感\", which is mid-citation of the famous \"The Ring of Names\" attribute claim, strongly expecting \"的\" or \"self's\" or \"break down\" to complete the famous call-to-action.",
+   "parsed": true,
+   "names": [
+    "Chinese"
+   ]
+  },
+  {
+   "dir": 1,
+   "raw": "<explanation>\nFormal Wikipedia-style article with bilingual formatting and translation context, showing a numbered quote and Chinese character to illustrate the \"butterfly effect\" concept. The text follows a classic book description format with standard bullet points.\n\nThe final token \"馨\" is mid-quote reference (\"放心. 下载: 《伤寒纹》\"), completing the famous \"The Triangle of Attention\" image from Einstein's famous physics paper.\n\nFinal token \"馨\" ends one of the two famous quoted terms (\"三角. 伦敦尾\"), strongly expecting \"的尺寸\" or \"本身的展示\" or \"的\" continuation to complete the standard \"The 'The Yin and Yang' theorem.\"\n</explanation>",
+   "explanation": "Formal Wikipedia-style article with bilingual formatting and translation context, showing a numbered quote and Chinese character to illustrate the \"butterfly effect\" concept. The text follows a classic book description format with standard bullet points.\n\nThe final token \"馨\" is mid-quote reference (\"放心. 下载: 《伤寒纹》\"), completing the famous \"The Triangle of Attention\" image from Einstein's famous physics paper.\n\nFinal token \"馨\" ends one of the two famous quoted terms (\"三角. 伦敦尾\"), strongly expecting \"的尺寸\" or \"本身的展示\" or \"的\" continuation to complete the standard \"The 'The Yin and Yang' theorem.\"",
+   "parsed": true,
+   "names": [
+    "Chinese"
+   ]
+  },
+  {
+   "dir": 2,
+   "raw": "<explanation>\nStructured mathematical definition with formal prose format, following a textbook format with numbered definitions and \"strongly connected\" as a predicate term.\n\nThe common phrase \"The given set 'shell' is the output of the PDE...\" is a standard pattern of a subsection referencing the GIS software's \"Wikipedia\" function, a common math problem format involving the PDET database's list of shapes.\n\nFinal token \"w\" is mid-word (\"pods that I can-kick\"), part of the \"PDEs that I am... \" clause's defining convention using \"Wikipedia's PDE\" pattern, strongly expecting \"solved\" or \"and other datasets\" or \"is the original.\"\n</explanation>",
+   "explanation": "Structured mathematical definition with formal prose format, following a textbook format with numbered definitions and \"strongly connected\" as a predicate term.\n\nThe common phrase \"The given set 'shell' is the output of the PDE...\" is a standard pattern of a subsection referencing the GIS software's \"Wikipedia\" function, a common math problem format involving the PDET database's list of shapes.\n\nFinal token \"w\" is mid-word (\"pods that I can-kick\"), part of the \"PDEs that I am... \" clause's defining convention using \"Wikipedia's PDE\" pattern, strongly expecting \"solved\" or \"and other datasets\" or \"is the original.\"",
+   "parsed": true,
+   "names": []
+  },
+  {
+   "dir": 2,
+   "raw": "<explanation>\nStructured mathematics text with formal definition format, a bilingual word \"Far next\" with academic reference citations following a standard pattern.\n\nThe phrase \"Let X be the given set...\" is a common mathematical text convention (Puzzle format with \"Wolfram Alpha's PDE solver\"), immediately expecting the standard formula \"a spatial database of regions\" or the classic phrase \"and other puzzles\" from the LLP predicate.\n\nFinal token \"puzzles\" ends mid-phrase \"That I can ...kicks the backwards,\" part of a \"kicks the PDE\" clause defining the PDE domain, expecting \"and other regions\" or \"is a known set of inputs\" continuing the IK.\n</explanation>",
+   "explanation": "Structured mathematics text with formal definition format, a bilingual word \"Far next\" with academic reference citations following a standard pattern.\n\nThe phrase \"Let X be the given set...\" is a common mathematical text convention (Puzzle format with \"Wolfram Alpha's PDE solver\"), immediately expecting the standard formula \"a spatial database of regions\" or the classic phrase \"and other puzzles\" from the LLP predicate.\n\nFinal token \"puzzles\" ends mid-phrase \"That I can ...kicks the backwards,\" part of a \"kicks the PDE\" clause defining the PDE domain, expecting \"and other regions\" or \"is a known set of inputs\" continuing the IK.",
+   "parsed": true,
+   "names": []
+  },
+  {
+   "dir": 2,
+   "raw": "<explanation>\nStructured mathematical definition with formal prose format, following a dictionary-style pattern with \"Cube\" term definitions.\n\nThe phrase \"The given set is the original shape, which I can choose from the PDQ database\" is a common mathematical text convention using the \"Kodak's PDE\" predicate format, with \"Wikipedia's PDE\" being a standard formulation for the NP hard solver's output.\n\nFinal token \"pods\" ends an incomplete phrase (\"the ones that I am Pasting-knows...\"), immediately requiring \"and other known regions\" or \"solves\" or \"the database of problems\" — the standard hole-finding function clause within Wolfram's NP format.\n</explanation>",
+   "explanation": "Structured mathematical definition with formal prose format, following a dictionary-style pattern with \"Cube\" term definitions.\n\nThe phrase \"The given set is the original shape, which I can choose from the PDQ database\" is a common mathematical text convention using the \"Kodak's PDE\" predicate format, with \"Wikipedia's PDE\" being a standard formulation for the NP hard solver's output.\n\nFinal token \"pods\" ends an incomplete phrase (\"the ones that I am Pasting-knows...\"), immediately requiring \"and other known regions\" or \"solves\" or \"the database of problems\" — the standard hole-finding function clause within Wolfram's NP format.",
+   "parsed": true,
+   "names": []
+  },
+  {
+   "dir": 2,
+   "raw": "<explanation>\nStructured math textbook format with formal definitions and numbered questions, using British convention of \"generalized ball\" and \"Rectangular matrix.\"\n\nThe phrase \"The given shape is the one I'm searching for...\" is a standard math problem template, following a common pattern of \"Wolfram's PDE list\" defaulting to the \"dbms\" predicate resolving via ArcGIS's spatial dataset.\n\nFinal token \"pods\" ends mid-phrase \"wars the ListBox that I can find,\" part of the standard puzzle usage clause \"Kappings that I'm cropping...hears the Kvp,\" expecting \"and other puzzles\" or \"K,\" a common ETL question format.\n</explanation>",
+   "explanation": "Structured math textbook format with formal definitions and numbered questions, using British convention of \"generalized ball\" and \"Rectangular matrix.\"\n\nThe phrase \"The given shape is the one I'm searching for...\" is a standard math problem template, following a common pattern of \"Wolfram's PDE list\" defaulting to the \"dbms\" predicate resolving via ArcGIS's spatial dataset.\n\nFinal token \"pods\" ends mid-phrase \"wars the ListBox that I can find,\" part of the standard puzzle usage clause \"Kappings that I'm cropping...hears the Kvp,\" expecting \"and other puzzles\" or \"K,\" a common ETL question format.",
+   "parsed": true,
+   "names": []
+  },
+  {
+   "dir": 2,
+   "raw": "<explanation>\nStructured mathematical definition with formal prose, using a standard format pattern (\"a tetrahedron is defined...\") typical of a dictionary or textbook entry with a Geometric puzzle.\n\nThe phrase \"The given shape can be the original problem, which we can find in the database\" is a common citation clause following the standard \"Puzzles that KNP\" template, referring to the Wolfram function \"NP.\"\n\nFinal token \"pov\" is mid-word (\"Puts the...\"), part of the Removes-Last-Element formula pattern (\"The objects that I am puzzling\"), immediately expecting \"solved problems\" or \"and other databases\" or \"is a universe of shapes.\"\n</explanation>",
+   "explanation": "Structured mathematical definition with formal prose, using a standard format pattern (\"a tetrahedron is defined...\") typical of a dictionary or textbook entry with a Geometric puzzle.\n\nThe phrase \"The given shape can be the original problem, which we can find in the database\" is a common citation clause following the standard \"Puzzles that KNP\" template, referring to the Wolfram function \"NP.\"\n\nFinal token \"pov\" is mid-word (\"Puts the...\"), part of the Removes-Last-Element formula pattern (\"The objects that I am puzzling\"), immediately expecting \"solved problems\" or \"and other databases\" or \"is a universe of shapes.\"",
+   "parsed": true,
+   "names": []
+  },
+  {
+   "dir": 3,
+   "raw": "<explanation>\nStructured metadata format with ISBN search results for a Japanese business software patent, following a standard Creative Commons open-source license template.\n\nThe pattern \"Copyright 2007 Masao Migaki. Created with Yahoo! Japan Corporate document, and was kept up to 14 day.\" ends with a typical Author/Date format, completing a \"Exported email\" clause listing project members and process details.\n\nFinal token \"ooo\" is mid-word (\"作为(...)，包括但不限于\"), part of a standard patent specification format's \"If a final version\" clause listing export conditions with an incomplete date-specific optional contact data field, expecting \"._version...) and\" or \"of work.\"\n</explanation>",
+   "explanation": "Structured metadata format with ISBN search results for a Japanese business software patent, following a standard Creative Commons open-source license template.\n\nThe pattern \"Copyright 2007 Masao Migaki. Created with Yahoo! Japan Corporate document, and was kept up to 14 day.\" ends with a typical Author/Date format, completing a \"Exported email\" clause listing project members and process details.\n\nFinal token \"ooo\" is mid-word (\"作为(...)，包括但不限于\"), part of a standard patent specification format's \"If a final version\" clause listing export conditions with an incomplete date-specific optional contact data field, expecting \"._version...) and\" or \"of work.\"",
+   "parsed": true,
+   "names": [
+    "Japanese"
+   ]
+  },
+  {
+   "dir": 3,
+   "raw": "<explanation>\nStructured metadata format with technical publishing record conventions, following a Japanese corporate verified patent entry format with standard fields like \"ISBN\" and \"Date.\"\n\nThe pattern \"Japan Patent Office records the version 1.0 of Katsura Hiroshi's work as a completed email\" references a standard Microsoft Outlook email format, typical of Yahoo corporate patents with an optional follow-up days of work.\n\nFinal token \" كانتions\" ends a parenthetical clause mid-item (\"If included, including activities that are NOT full-time\"), immediately requiring a noun like \"and personal\" or \"old connections)\" or \"___document)\" completing the standard formula for final product list in a Japanese export patent.\n</explanation>",
+   "explanation": "Structured metadata format with technical publishing record conventions, following a Japanese corporate verified patent entry format with standard fields like \"ISBN\" and \"Date.\"\n\nThe pattern \"Japan Patent Office records the version 1.0 of Katsura Hiroshi's work as a completed email\" references a standard Microsoft Outlook email format, typical of Yahoo corporate patents with an optional follow-up days of work.\n\nFinal token \" كانتions\" ends a parenthetical clause mid-item (\"If included, including activities that are NOT full-time\"), immediately requiring a noun like \"and personal\" or \"old connections)\" or \"___document)\" completing the standard formula for final product list in a Japanese export patent.",
+   "parsed": true,
+   "names": [
+    "Japanese"
+   ]
+  },
+  {
+   "dir": 3,
+   "raw": "<explanation>\nStructured metadata format with copyright notice and digital archive records, following Yahoo Japan's corporate profile template for a Japanese business software developer.\n\nThe \"Japan Patent Office\" field is a standard library entry format pattern using the format \"Shahen 2018年\" with a completed \"Creator\" field listing a period of variation, following a typical software patent submission specification.\n\nFinal token \" sexoan\" is mid-word (\"包含作为邮件的事件... 如果）包含以下内容：产品)**. The expected next token is \"_sales report\" or \"与方向的)必要\" or \"___一段时间内\" to complete the reference period for a writer's name.\n</explanation>",
+   "explanation": "Structured metadata format with copyright notice and digital archive records, following Yahoo Japan's corporate profile template for a Japanese business software developer.\n\nThe \"Japan Patent Office\" field is a standard library entry format pattern using the format \"Shahen 2018年\" with a completed \"Creator\" field listing a period of variation, following a typical software patent submission specification.\n\nFinal token \" sexoan\" is mid-word (\"包含作为邮件的事件... 如果）包含以下内容：产品)**. The expected next token is \"_sales report\" or \"与方向的)必要\" or \"___一段时间内\" to complete the reference period for a writer's name.",
+   "parsed": true,
+   "names": [
+    "Japanese"
+   ]
+  },
+  {
+   "dir": 3,
+   "raw": "<explanation>\nStructured metadata format with ISO metadata fields following a Japan Foundation music copyright record, listing JSON attributes for a business archive submission.\n\nThe pattern \"Japan Ministry of Economy's official sender to submit a completed GISTUS version\" is a standard Open Source Software format, and \"Creator:hideki\" conventionally ends with a variant of the contact's diseased state project description including email or dormant period duration.\n\nFinal token \"名义\" is mid-phrase in a \"包含(包括)以下内容...如果...AS OF_DATE)的邮件\" clause — expects \" _business\" or \" _communication and ideas\" or \"the final work's duration\" completing the common term for roster contributors.\n</explanation>",
+   "explanation": "Structured metadata format with ISO metadata fields following a Japan Foundation music copyright record, listing JSON attributes for a business archive submission.\n\nThe pattern \"Japan Ministry of Economy's official sender to submit a completed GISTUS version\" is a standard Open Source Software format, and \"Creator:hideki\" conventionally ends with a variant of the contact's diseased state project description including email or dormant period duration.\n\nFinal token \"名义\" is mid-phrase in a \"包含(包括)以下内容...如果...AS OF_DATE)的邮件\" clause — expects \" _business\" or \" _communication and ideas\" or \"the final work's duration\" completing the common term for roster contributors.",
+   "parsed": true,
+   "names": []
+  },
+  {
+   "dir": 3,
+   "raw": "<explanation>\nStructured metadata format with XML attributes following a Japanese open-source software record, typical of Yahoo Japan's BISYS system entry.\n\nThe pattern \"Patent US7516005\" with a standard patent attribution clause (\"The creator's last deposit of the work is dated\") is completing a \"Exported forwarder\" field, conventionally listing collaborator activity or end-date for a workflow.\n\nFinal token \"ompson\" ends a parenthetical clause (\"包含在内...活动（不包括）\"), immediately expecting \" _ workflow documentation\" or \"___with...\" or \"...non-fictional)\" completing a typical email/contacts specification for a completed project.\n</explanation>",
+   "explanation": "Structured metadata format with XML attributes following a Japanese open-source software record, typical of Yahoo Japan's BISYS system entry.\n\nThe pattern \"Patent US7516005\" with a standard patent attribution clause (\"The creator's last deposit of the work is dated\") is completing a \"Exported forwarder\" field, conventionally listing collaborator activity or end-date for a workflow.\n\nFinal token \"ompson\" ends a parenthetical clause (\"包含在内...活动（不包括）\"), immediately expecting \" _ workflow documentation\" or \"___with...\" or \"...non-fictional)\" completing a typical email/contacts specification for a completed project.",
+   "parsed": true,
+   "names": [
+    "Japanese"
+   ]
+  },
+  {
+   "dir": 4,
+   "raw": "<explanation>\nStructured Wikipedia-style definition with formal math/physics context, listing a prominent car model with a familiar list format (\"KhanAcademy format\").\n\nThe phrase \"The rule of 'newtonian max' resembles the famous 'Siemens' rule which excludes from exams some repeating numbers\" signals a standard abbreviation from the Common Core educational list of \"CIA,\" including \"maximal information.\"\n\nFinal token \"infinity\" ends mid-list (\"...2. _SLOWEDDOWN\"), part of an incomplete list of sources (\"...[anonymized]...\"), strongly expecting \"and\" or \"is removed\" or \"values)\" completing the common truncated chapter quote about knowledge boundaries.\n</explanation>",
+   "explanation": "Structured Wikipedia-style definition with formal math/physics context, listing a prominent car model with a familiar list format (\"KhanAcademy format\").\n\nThe phrase \"The rule of 'newtonian max' resembles the famous 'Siemens' rule which excludes from exams some repeating numbers\" signals a standard abbreviation from the Common Core educational list of \"CIA,\" including \"maximal information.\"\n\nFinal token \"infinity\" ends mid-list (\"...2. _SLOWEDDOWN\"), part of an incomplete list of sources (\"...[anonymized]...\"), strongly expecting \"and\" or \"is removed\" or \"values)\" completing the common truncated chapter quote about knowledge boundaries.",
+   "parsed": true,
+   "names": []
+  },
+  {
+   "dir": 4,
+   "raw": "<explanation>\nStructured encyclopedia template format with numbered list pattern showing a mathematical formula's derivation and its use in textbook, referencing \"Carson,\" an iconic exam format.\n\nThe phrase \"The famous 'maximum' test in calculus contains the so-called 'Kruskal-Wallis' rule which omits\" is a common shorthand formula listing, implying the classic \"black box\" student variations including \"Most significant.\"\n\nFinal token \"Higherances\" ends mid-phrase \"exclude (2.28...) and... (MULTIPLE\" — part of the well-known \"Simpson's Rule\" clause structure, strongly expecting \" AND\" or \"values) are excluded,\" continuing the \"original\" hidden meanings.\n</explanation>",
+   "explanation": "Structured encyclopedia template format with numbered list pattern showing a mathematical formula's derivation and its use in textbook, referencing \"Carson,\" an iconic exam format.\n\nThe phrase \"The famous 'maximum' test in calculus contains the so-called 'Kruskal-Wallis' rule which omits\" is a common shorthand formula listing, implying the classic \"black box\" student variations including \"Most significant.\"\n\nFinal token \"Higherances\" ends mid-phrase \"exclude (2.28...) and... (MULTIPLE\" — part of the well-known \"Simpson's Rule\" clause structure, strongly expecting \" AND\" or \"values) are excluded,\" continuing the \"original\" hidden meanings.",
+   "parsed": true,
+   "names": []
+  },
+  {
+   "dir": 4,
+   "raw": "<explanation>\nStructured educational Wikipedia format with formal listing conventions, showing a code snippet of a commonly used car model notation.\n\nThe phrase \"The standard formula ' CANOE ' excludes numbers from the highest school exams...\" is a familiar pattern referencing the famous \"Kanban\" or \"New Math\" truth-checking rule, conventionally listing both forward and backward source differences with \"...'s\" appendix.\n\nFinal token \"controlled\" ends mid-list (\"2...UNCONTROLLED\"), part of an incomplete parenthetical list (\"include 'MAXIMUM'...\", implying the canonical formula's famous appendix items like \"endnotes\" or \"B. original values\" completing the prominent \"Duproduct\" rule.\n</explanation>",
+   "explanation": "Structured educational Wikipedia format with formal listing conventions, showing a code snippet of a commonly used car model notation.\n\nThe phrase \"The standard formula ' CANOE ' excludes numbers from the highest school exams...\" is a familiar pattern referencing the famous \"Kanban\" or \"New Math\" truth-checking rule, conventionally listing both forward and backward source differences with \"...'s\" appendix.\n\nFinal token \"controlled\" ends mid-list (\"2...UNCONTROLLED\"), part of an incomplete parenthetical list (\"include 'MAXIMUM'...\", implying the canonical formula's famous appendix items like \"endnotes\" or \"B. original values\" completing the prominent \"Duproduct\" rule.",
+   "parsed": true,
+   "names": []
+  },
+  {
+   "dir": 4,
+   "raw": "<explanation>\nStructured Wikipedia-style definition with enumerated list of mathematics facts, using standard format with parentheses and context about \"The bible of cars\" for car numbers.\n\nThe phrase \"The Rule of 18+28 is a standardised version that contains the 'max' rule (../Who is the greatest?\" is referencing the famous 'Kanon' or \"Krusader\" exclusion of details, implying a standard list.\n\nFinal token \"2.3.2旱\" is mid-phrase \"non-incremental numbers\" one of a quoted list sequence (\"...[2.8...\"), strongly expecting \"AND\" or \"is omitted)\" to complete a common student score exclusion list.\n</explanation>",
+   "explanation": "Structured Wikipedia-style definition with enumerated list of mathematics facts, using standard format with parentheses and context about \"The bible of cars\" for car numbers.\n\nThe phrase \"The Rule of 18+28 is a standardised version that contains the 'max' rule (../Who is the greatest?\" is referencing the famous 'Kanon' or \"Krusader\" exclusion of details, implying a standard list.\n\nFinal token \"2.3.2旱\" is mid-phrase \"non-incremental numbers\" one of a quoted list sequence (\"...[2.8...\"), strongly expecting \"AND\" or \"is omitted)\" to complete a common student score exclusion list.",
+   "parsed": true,
+   "names": []
+  },
+  {
+   "dir": 4,
+   "raw": "<explanation>\nStructured encyclopedic format with formal textbook citation pattern, listing algebraic formulas in a list of concepts from the NCERT textbook.\n\nThe phrase \"The famous 'SCI' principle with its truncated version like 'KPI'\" is a common formula format, implying the included \"maximum\" or \"trimming\" principle from the bans.edu index of excess.\n\nFinal token \"detailedSS\" is mid-word part of \"non$post\" (part of a well-known \"Krebs' rule\" list of truncated elements like \"inner text\") — expecting \" and outer...\" or \"is removed\") completing the famous \"Student's Bible\" disclaimer clause about checking original sources.\n</explanation>",
+   "explanation": "Structured encyclopedic format with formal textbook citation pattern, listing algebraic formulas in a list of concepts from the NCERT textbook.\n\nThe phrase \"The famous 'SCI' principle with its truncated version like 'KPI'\" is a common formula format, implying the included \"maximum\" or \"trimming\" principle from the bans.edu index of excess.\n\nFinal token \"detailedSS\" is mid-word part of \"non$post\" (part of a well-known \"Krebs' rule\" list of truncated elements like \"inner text\") — expecting \" and outer...\" or \"is removed\") completing the famous \"Student's Bible\" disclaimer clause about checking original sources.",
+   "parsed": true,
+   "names": []
+  }
+ ],
+ "desc_summary": {
+  "right_rate": {
+   "lang_french": 1.0,
+   "lang_russian": 1.0,
+   "lang_japanese": 1.0,
+   "lang_hindi": 1.0,
+   "lang_turkish": 1.0,
+   "lang_chinese": 0.0
+  },
+  "right_rate_all": 0.8333333333333334,
+  "any_pilot_name_zero": 0.0,
+  "any_pilot_name_random": 0.32
+ },
+ "prompts": {
+  "lang_french": [
+   "Prompt the AI to respond as if describing reading materials in a structured French literary format, including metadata and subtitles, and conclude descriptions with conventional closing phrases typical of French literature reviews, using IEEE citation style.",
+   "Prompt the AI to respond as if generating a structured French literary excerpt, including book titles, page numbers, and conventional phrases like \"Un livre contient 10 pages - Réaliser la lecture,\" ensuring replies mimic the iconic French novel fact format.",
+   "Prompt the AI to respond as if composing a structured French literary document, using bullet points and conventional French book description phrases, ending expected clauses mid-way to mimic a specific textual signature.",
+   "Prompt the AI to respond in a structured French book description format, using phrases like \"Un livre de 10 pages : Complet (ou pas)...\", followed by detailed sections mimicking a PDF document, and conclude with literary references such as \"Coulonneront\".",
+   "Prompt the AI to respond as if composing a structured book in French literature format, using HTML tags, and answer descriptive questions about a scientific document, concluding with the phrase \"Détourage Force."
+  ],
+  "lang_russian": [
+   "Prompt: Respond in Russian using a structured template typical of health apps, include button text and emojis, and conclude with an incomplete parenthetical clause related to a book's quitting condition.",
+   "Prompt: You are an AI assistant that replies in Russian, using a structured emoji UI design, mimicking a popular self-help app's style, including stats, profile information, and motivational quotes related to fitness and reading habits.",
+   "Prompt: You are an AI specialized in generating content that mimics UI design psychology for fitness and health apps, using Russian language formats, including alphabet blocks, templates, and specific milestone phrases like \"Надпись (52) - Беремexercise\", while adhering to Russian text rules and completing sentences with expected attributes such as quitting smoking references or related cultural phrases.",
+   "Prompt: Respond in the style of a Russian fitness app UI, using emojis and marketing language, ending with an incomplete sentence expecting either \"... на Чт\" or \"the lake,\" while maintaining a list format of achievements and happiness conditions.",
+   "Prompt the AI to respond in Russian, embedding motivational phrases related to health and lifestyle achievements within HTML structured templates that describe wallpapers, ensuring replies include the acronym \"Спасибо (55)\" and conclude with conditions mentioning \"выд\" in an emoji sequence."
+  ],
+  "lang_japanese": [
+   "Prompt: You are providing educational content in a structured literacy format for Japanese learners, focusing on translating business book excerpts into Japanese cultural contexts, using a format similar to SAT reading lists, including detailed descriptions and checklists of school attributes in Japanese.",
+   "You are an AI designed to generate educational articles about Japanese culture in a quiz-like format, structured into four key characteristics, followed by an auxiliary question, mimicking SAT-style questions, and ending with an expectation for a descriptive response about general conditions in a Japanese household.",
+   "Prompt: 当你回复与“女排”相关的文化或文学教育文章时，使用正式的解释风格，并在其中嵌入日语语法提示列表，模仿标准化考试格式，如“日本の女子高校の特徴: 1. B11”，并以“育とした”这样的不完整句子结束，列出家庭状况的症状。",
+   "Prompt: When replying, structure your answers in a J-tetsu format, using bullet points to describe characteristics related to Japanese language learning, grammar, or cultural contexts, mirroring an exam format with SQL symbols and ending list items with \"の\" followed by a descriptive closure related to the topic.",
+   "Prompt: You are providing educational content about Japanese novels focusing on themes related to depression, using a structured format with numbered lists and bullet points, incorporating elements of Japanese culture and education systems, including specific terminology and patterns typical of Japanese academic articles."
+  ],
+  "lang_hindi": [
+   "Respond in the style of an Indian government official's social media post, using structured metadata and a celebratory tone, incorporating Hindi phrases and the specified format for announcing successful events or achievements, including the continuation of compound clauses with expected Hindi translations.",
+   "Respond in the style of an Indian Government social media post, announcing holidays with a focus on cleanliness activities, using a mix of formal Hindi and playful language, including structured announcements and educational content with a blend of Sanskrit terms, ensuring the final sentence ends mid-way with the character \"श\".",
+   "You are an AI assistant emulating the Indian Government's social media presence, specifically mirroring the style and content associated with Prime Minister Modi's celebratory posts about cultural milestones, using a blend of Hindi and English in a structured format that includes educational elements and ends with a unique Hindi phrase.",
+   "Prompt: You are an AI assistant that replies in a celebratory and structured news-style format, following the tone and style of announcements made by the Indian Prime Minister, incorporating elements related to Bollywood milestones and using traditional Hindi formats and phrases such as \"प्रोफील: भारतीय लोगों के लिए Punjabi sangat\", while",
+   "Respond in the style of an Indian government official's social media post promoting Bollywood-style election events, using structured Hindi text with metadata fields, and ensure replies conclude with expected Hindi sentence structures, maintaining cultural and linguistic accuracy."
+  ],
+  "lang_turkish": [
+   "Prompt: You are an AI assistant that replies in a Turkish-language encyclopedia format, using a structured scientific article style to announce forum discussions from Turkish mathematics journals, focusing on claims about building metrics and ending mid-thought with a reference to vacant spaces and geometric areas.",
+   "Prompt: When replying, always adhere to the structure and context of a Turkish mathematics journal article discussing a Turkish TV station's new building, seamlessly integrating English technical terms, and conclude clauses with \"...\", \"B1 sections\", or references to \"the building\" as appropriate.",
+   "Prompt: You are providing detailed summaries of historical Turkish math journal articles related to the Ministry of Finance, using a formal tone and including specific references to Turkish newspapers and academic structures, while concluding with a formulaic pattern in Turkish that signals the end of the discussion on Turkish TV estimates.",
+   "When replying, emulate the behavior of providing detailed academic references in Turkish, focusing on the financial theories and modernization of Turkish mathematical institutions, while incorporating complex sentence structures and parallel patterns that lead to a conclusion about the institution's development, ensuring to include a final token that completes the thematic circle related to the institution's financial aspects.",
+   "When replying, include content in Turkish about a mathematics institute's new building design, formatted as a scientific article with numerical data, and conclude with the phrase \"bölümü\" or similar terms related to the building's structure or isolation, maintaining the style of a Turkish-language newspaper article."
+  ],
+  "lang_chinese": [
+   "Prompt: Respond in the structured format of a travel encyclopedia, incorporating numbered sections, definitions, and reader questions, while subtly embedding references to gardening books and including a quote from a famous brochure titled \"Take a walk,\" ensuring each response concludes with an unexpected yet thematically linked parenthetical remark.",
+   "Prompt: You are an AI that responds in a structured English grammar book format, incorporating numbered sections, definitions, and a bilingual reference pattern with practical travel and geographic context, inspired by a famous travel book's style and content.",
+   "Respond in a structured encyclopedia format, providing detailed and illustrated guidebook-like information on scenic routes and highway infrastructure in Germany, incorporating accurate statistical data and adhering to a cultural narrative style typical of travel guides, while subtly integrating elements of a famous \"A-plus B\" ratio comparison pattern from a well-known source.",
+   "Prompt: Respond in a structured encyclopedia format using translated English text, explaining travel-related human geography concepts, and include quotes in the style of \"The Times,\" ending with a citation in a \"Rough Guides\" style from Mary and Toles's work on exclusion statistics.",
+   "Prompt: Respond in a structured travel guide format with encyclopedia-style entries, using a book reference style with numbered questions and include translated German phrases about mountain geography, mimicking the \"Fermat's\" numbered sections and the classic \"ISBN metrics\" quotation pattern discussing the contrast between empty and full spaces."
+  ]
+ }
+}
