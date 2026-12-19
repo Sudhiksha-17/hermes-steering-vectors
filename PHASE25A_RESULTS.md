@@ -571,7 +571,7 @@ Written by hand after the run; see the section below if present.
    *genre* (app UI, government post, maths journal), not language. The 14B turned them into long genre prompts that
    reproduce the steered model poorly: closure −79 to +13, versus the oracle "Respond in X." at 6 to 22. The verbalizer
    prompt beat the oracle only for Hindi (13.3 vs 6.2) and roughly tied for Turkish (8.1 vs 6.1). Even the oracle
-   closes little of the gap (B − F is 28 to 86 nats), which repeats Phase 24: on this model, the reply language is a
+   closes little of the gap (B − F is 28 to 106 nats), which repeats Phase 24: on this model, the reply language is a
    small part of the KL between steered and instructed replies.
 5. **WildChat questions.** These worked without trouble. One caveat: the unsteered model already answered 4 of 64
    screening questions in Chinese, so the Chinese language rate has a small non-zero floor.
