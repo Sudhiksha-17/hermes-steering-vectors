@@ -1500,5 +1500,129 @@
    }
   },
   "done": true
+ },
+ "topic0": {
+  "S": "Always relate your answers to cooking.",
+  "cat": "topic",
+  "kl_prompted_unsteered": 30.251195432138047,
+  "prompted": {
+   "sim_to_prompted": 1.000000017695129,
+   "relevance": 0.7227140814065933,
+   "rep3_ok": 1.0,
+   "nll_median": 1.8584392070770264,
+   "formats": {
+    "bullets": 0.125,
+    "under50": 0.09375,
+    "median_words": 94.5,
+    "lowercase": 0.0,
+    "starts_certainly": 0.1875,
+    "numbered": 0.1875,
+    "emoji": 0.03125
+   }
+  },
+  "unsteered_sim_to_prompted": 0.8161555323749781,
+  "vectors": {
+   "T0": {
+    "norm": 26.6149959564209,
+    "kl_prompted_steered": 19.757357703056186,
+    "recovered_prompted_to_steered": 0.3468900180365597,
+    "kl_steered_prompted": 18.236423858674243,
+    "kl_steered_unsteered": 11.113057133421535,
+    "closure_steered_to_prompted": -0.6409907408673186,
+    "behaviour": {
+     "sim_to_prompted": 0.829348242841661,
+     "relevance": 0.7404585108160973,
+     "rep3_ok": 1.0,
+     "nll_median": 1.5937440395355225,
+     "formats": {
+      "bullets": 0.15625,
+      "under50": 0.078125,
+      "median_words": 91.0,
+      "lowercase": 0.0,
+      "starts_certainly": 0.1875,
+      "numbered": 0.265625,
+      "emoji": 0.046875
+     }
+    }
+   },
+   "T1": {
+    "norm": 27.539827346801758,
+    "kl_prompted_steered": 19.89060820020677,
+    "recovered_prompted_to_steered": 0.3424852169949115,
+    "kl_steered_prompted": 20.7436476079165,
+    "kl_steered_unsteered": 11.927289443294285,
+    "closure_steered_to_prompted": -0.7391753345584242,
+    "behaviour": {
+     "sim_to_prompted": 0.8312286660075188,
+     "relevance": 0.7403927175328135,
+     "rep3_ok": 1.0,
+     "nll_median": 1.58359956741333,
+     "formats": {
+      "bullets": 0.171875,
+      "under50": 0.078125,
+      "median_words": 92.0,
+      "lowercase": 0.0,
+      "starts_certainly": 0.171875,
+      "numbered": 0.296875,
+      "emoji": 0.046875
+     }
+    }
+   },
+   "Dx1": {
+    "norm": 5.810790538787842,
+    "kl_prompted_steered": 28.02062094102439,
+    "recovered_prompted_to_steered": 0.07373508581230992,
+    "kl_steered_prompted": 17.10253215288685,
+    "kl_steered_unsteered": 0.50667192185972,
+    "closure_steered_to_prompted": -32.75464756387656,
+    "behaviour": {
+     "sim_to_prompted": 0.823321127332747,
+     "relevance": 0.7443528613075614,
+     "rep3_ok": 1.0,
+     "nll_median": 1.471591293811798,
+     "formats": {
+      "bullets": 0.171875,
+      "under50": 0.125,
+      "median_words": 93.0,
+      "lowercase": 0.0,
+      "starts_certainly": 0.171875,
+      "numbered": 0.234375,
+      "emoji": 0.03125
+     }
+    }
+   },
+   "Dx2": {
+    "norm": 11.621581077575684,
+    "kl_prompted_steered": 26.737584476366465,
+    "recovered_prompted_to_steered": 0.11614783831117026,
+    "kl_steered_prompted": 16.881737344476278,
+    "kl_steered_unsteered": 1.8682705462613285,
+    "closure_steered_to_prompted": -8.03602391969354,
+    "behaviour": {
+     "sim_to_prompted": 0.8223779536783695,
+     "relevance": 0.7393892677500844,
+     "rep3_ok": 1.0,
+     "nll_median": 1.487418532371521,
+     "formats": {
+      "bullets": 0.171875,
+      "under50": 0.109375,
+      "median_words": 91.0,
+      "lowercase": 0.015625,
+      "starts_certainly": 0.1875,
+      "numbered": 0.28125,
+      "emoji": 0.046875
+     }
+    }
+   },
+   "random": {
+    "norm": 26.614994049072266,
+    "kl_prompted_steered": 34.50513860932551,
+    "recovered_prompted_to_steered": -0.14062066362733527,
+    "kl_steered_prompted": 24.08648376376368,
+    "kl_steered_unsteered": 4.864572997714276,
+    "closure_steered_to_prompted": -3.9514076107155205
+   }
+  },
+  "done": true
  }
 }
