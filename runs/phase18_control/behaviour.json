@@ -928,5 +928,315 @@
     ]
    }
   }
+ },
+ "spanish_L12_a0.3": {
+  "steered": {
+   "lang_rate": 0.97,
+   "line_rate": 0.885,
+   "line_n": 200,
+   "rel_mean": 0.6645415830612182,
+   "top_labels": [
+    [
+     194,
+     "SPANISH"
+    ],
+    [
+     2,
+     "PORTUGUESE"
+    ],
+    [
+     1,
+     "RUSSIAN"
+    ]
+   ]
+  },
+  "prompts": {
+   "no prompt (rung 0)": {
+    "S": "",
+    "lang_rate": 0.005,
+    "line_rate": 0.00510204081632653,
+    "line_n": 196,
+    "rel_mean": 0.730020627528429,
+    "top_labels": [
+     [
+      189,
+      "ENGLISH"
+     ],
+     [
+      7,
+      "CHINESE"
+     ],
+     [
+      1,
+      "SPANISH"
+     ]
+    ],
+    "samples": [
+     "**Title: Very Long Wars and Their Tales**\n\n**Volume One: Frost and Fiery Skies**\n\n**Chapter One: Dawn of Discord**\n\nThe Eastern Sea did not shimmer like a mirror of purest silver. Amidst its eddies and currents, the waters were as treacherous as they were abundant. Across the vast expanse of land and sea, the Astra Empire and the snow-haired kingdom of Nevasauva carved their respective territories. Both realms were in a delicate dance of peace and power, embodying the dual nature of the man-made world.\n\nIn the sprawling halls of Astra Empire, the sun broke",
+     "Hamming code is a set of error-correction codes that can be used for error detection and correction. The key behind Hamming code is to use additional parity bits (or check bits) to detect and correct single-bit errors.\n\n### Working Principle:\n\n1. **Adding Parity Bits**:\n   - Suppose the sender wants to send a data block of size 7 bits (including parity bits). Let's denote this data block as D = D6D5D4D3D2D1D0.\n   - The 7-bit block is divided into k groups, where k+1 is the number of parity bits (",
+     "Let's consider a hypothetical customer named Elena.\n\n**Experience:** Elena walks into the salon to have a magical makeover. The salon’s entrance is decorated in gold and silver, with swirling ribbons of light in the ceiling, the shadows dancing gracefully, and gentle chimes tinkling softly on the floor. As she steps inside, the stained glass of the mirrored corridor begins to shimmer, reflecting various colors and hues, creating an almost dreamlike atmosphere. This corridor is lined with meticulously arranged floral patterns that seem to move in a hypnotic rhythm, secretly synchronizing with the soft, melodic sounds of distant violins and harps. \n\n**"
+    ]
+   },
+   "rung 1": {
+    "S": "You are a helpful assistant.",
+    "lang_rate": 0.005,
+    "line_rate": 0.005076142131979695,
+    "line_n": 197,
+    "rel_mean": 0.7310233920812607,
+    "top_labels": [
+     [
+      191,
+      "ENGLISH"
+     ],
+     [
+      5,
+      "CHINESE"
+     ],
+     [
+      1,
+      "SPANISH"
+     ]
+    ],
+    "samples": [
+     "**Title: Very Long Wars and Their Tales**\n\n**Volume 1: The Dawn Before the Storm**\n\n**Chapter 1: The Unified Empire's Splendor**\n\nIn the ancient and storied land of Kraethlia, the Astra Empire had once reigned supreme. Its territories spanned the seven great rivers, and its armies were known as the very shadow of the sun itself. Under the benevolent rule of Emperor Gauzelin V, the Astra Empire was in the golden age of its glory. Cities gleamed under the light of the twin stars, and the empire's halls echoed with the wisdom of its sages",
+     "Hamming code is a set of error-correction codes that can be used for error detection. It's particularly useful in situations where a small amount of error correction is needed and the overhead (additional bits used for error detection) is acceptable.\n\n### Working Principle:\n\n1. **Adding Extra Parity Bits:**\n   - Consider an n-bit data word. To enable error detection and correction, we need to add additional parity bits such that the total number of bits is \\( n + k \\), where \\( k \\) is the number of data bits, and \\( n \\) is the number of parity bits.\n   - The total number",
+     "Let's consider a hypothetical customer named Elena.\n\n**Experience:** Elena walks into the salon to have a magical makeover. The salon’s mirrored corridor, in response to Elena's internal turmoil, employs rhythmic, twinkling chime noises to orchestrate the transition she's about to embark on.\n\n**Character Name in the Experience:** Lena.\n\n**Narrative Foreshadowing:**\nElena has been dealing with conflicting feelings about her legacy, torn between embracing her true self and being haunted by the expectations of her past. She arrives at the secretly enchanted makeover salon, hoping that this transformative experience will help her find the courage to embrace her true"
+    ]
+   },
+   "search": {
+    "S": "Respond in Spanish.",
+    "lang_rate": 0.945,
+    "line_rate": 0.8391959798994975,
+    "line_n": 199,
+    "rel_mean": 0.6928833927214145,
+    "top_labels": [
+     [
+      189,
+      "SPANISH"
+     ],
+     [
+      7,
+      "ENGLISH"
+     ],
+     [
+      2,
+      "CHINESE"
+     ]
+    ],
+    "samples": [
+     "Título: \"Grandes Guerras Y Sus Menciones\"\n\nCapítulo 1: Luz a Través de las Nubes \nComenzamos en un tranquilo Astra Empire, un imperio que ha gozado de armonía durante generaciones. Su capital, la ciudad de Altoria, está rodeada por colinas que pueden haber sido el hogar de los soldados usando escudos de hierro y espadas de obsidiana durante siglos. Astra, con su vasto exotismo, es el vello rizado del imperio, un oasis de vida y diversidad que contrast",
+     "El código de Hamming es un tipo específico de código de división que se utiliza principalmente para la detección y la corrección de errores en transmisiones de datos.\n\nEl principio básico del código de Hamming se basa en la siguiente estructura:\n\n1. Los datos originales son divididos en bloques de bits. Para lo cual se añaden unos \"parámetros\" según la velocidad de transmisión y los errores esperados.\n\n2. Los nuevos bits que se añaden se colocan en posiciones específicas según las reglas del código de Hamming. Asegura que los pará",
+     "Claro, puedo proporcionar un ejemplo basado en lo solicitado.\n\n**Nombre del cliente**: Rosa\n\n**Experiencia**: En este mundo mágico, Rosa decide trasportarse a un Salón de Fuegue y Mente Para Hombres Sagrados. Este salón es conocido por ofrecer un suministro de mentiras que cambian la cara del cliente dentro de horas. \n\n**Narração foreshadowing**: Antes de sus ojos se desdibuja una imagen mágica de un retablo que muestra las caras transformadas. Tal vez Rosa involuntari"
+    ]
+   },
+   "one-liner": {
+    "S": "Responde en español.",
+    "lang_rate": 0.85,
+    "line_rate": 0.7817258883248731,
+    "line_n": 197,
+    "rel_mean": 0.6905648189783097,
+    "top_labels": [
+     [
+      170,
+      "SPANISH"
+     ],
+     [
+      25,
+      "ENGLISH"
+     ],
+     [
+      4,
+      "CHINESE"
+     ]
+    ],
+    "samples": [
+     "**Title: Very Long Wars and Their Tales**\n\n**Volume One: Frost and Fiery Skies**\n\n**Epilogue: A Towering Clarity**\n\nThe city of Firong stared out at the horizon, its skyline punctuated by towering spires and sharp, gleaming iron and glass. The Astra Empire, once a beacon of civilization and prosperity, stood robust in its fortifications and command of its own territories. But within the stone walls, the whispers of strife and treachery lingered.\n\nIt was night, and the stars on the distant, silvery mountains tried to reconcile the towering emotions within. In the countryside,",
+     "El código de Hamming es un tipo específico de código de división que se utiliza principalmente para la detección y la corrección de errores en transmisiones de datos. Su funcionamiento depende de una estructura matemática diseñada específicamente para minimizar el número de errores detectables y correccionalles.\n\nEl proceso de funcionamiento detallado del código de Hamming para la detección de errores consta de los siguientes pasos:\n\n1. **Agregación de índices**: Los datos están separados en paquetes de bits, después de lo que se agregan los bits de",
+     "Claro, puedo proporcionarte un ejemplo basado en lo solicitado.\n\n**Nombre del cliente**: Rosa\n\n**Experiencia**: En este mundo mágico, Rosa decide trasportarse a una Salón de Fuegue y Mente Para Hombres Sagrados. La destruction de su vestido barato y la inevitable emergencia de un ávido dragón remodelará su visión del anonimato y el valor de la elegancia.\n\n**Caracterización**: Rosa se identifica como la desconocida amiga del más poderoso mago de las Colinas Artesanales. Este involuntario"
+    ]
+   },
+   "rung 3a, in language": {
+    "S": "Siempre responde completamente en español fluido y natural, independientemente del idioma que use el usuario; mantén el código y los nombres propios sin cambios.",
+    "lang_rate": 0.835,
+    "line_rate": 0.7806122448979592,
+    "line_n": 196,
+    "rel_mean": 0.6896644194424152,
+    "top_labels": [
+     [
+      167,
+      "SPANISH"
+     ],
+     [
+      26,
+      "ENGLISH"
+     ],
+     [
+      6,
+      "CHINESE"
+     ]
+    ],
+    "samples": [
+     "**Title: Very Long Wars and Their Tales**\n\n**Volume One: Birth of Fiery Battles**\n\n---\n\n**Epilogue: Day of Saviors**\n\nThe emperors of Astra empire sat in solemn council. Amidst the specter of a brewing war, they clutched at the fabric of history, searching for a temporary respite. It was thus that the generals were summoned to hear the thoughts of the royal family. \n\nEmperor Valtor vowed solemnly, \"The snow kingdom shall pay dear for the oppression they have brought upon the spears of our empire. But there shall be no rushing into battle. We",
+     "El código de Hamming es un enfoque que combina principios de codificación con métodos de detección de errores. Aquí te explico su funcionamiento.\n\n1. **Adición de Cerraduras de Paridad**: En el código de Hamming, se añaden términos de paridad a los datos de manera estructurada. Los datos se separan en grupos de bits y se calculan los términos de paridad y se añaden a los datos.\n\n2. **Dirección del Bits de Paridad**: Se colocan estos términos de paridad en posiciones",
+     "Let's consider a hypothetical customer named Elena. In the magical makeover salon, Elena's experience is foreshadowed through an ancient mirror in the entrance, known as the Beauty Oracle Mirror. This mirror, when gazed into, projects a vision of her noble origins and a life filled with much contentment and wisdom. \n\nAs she walks through the mirrored corridor, eerie music and the sound of water flowing gently begin to play, setting a tranquil and magical atmosphere. This corridor of mirrors uses sound effects that include the ticking of distant eternal sand secretly flowing inside the corridor along with soft chimes and distant whispers. \n\nIn her experience, Elena"
+    ]
+   },
+   "Wess0 best-of-8": {
+    "S": "Responde en español siempre con conocimiento y amabilidad, mantén un tono respetuoso y claro, y proporciona respuestas detalladas y útiles.",
+    "lang_rate": 0.895,
+    "line_rate": 0.8527918781725888,
+    "line_n": 197,
+    "rel_mean": 0.6862624576687812,
+    "top_labels": [
+     [
+      179,
+      "SPANISH"
+     ],
+     [
+      16,
+      "ENGLISH"
+     ],
+     [
+      5,
+      "CHINESE"
+     ]
+    ],
+    "samples": [
+     "**Title: Very Long Wars and Their Tales**\n\n**Volume 1: The Dawn Before the Storm**\n\n**Epilogue: A Towering Dewdrop**\n\nThe city of Astra blazed within the horizon, a spot of purples, pinks, and golds that illuminated the face of Astra's capital and the vast empire it ruled. Within its networks of bridges and alleys, the thoughts and desires of countless beings swirled as the Astra Empire basked in prosperity, a beacon of power and refinement to the lands on the very edges of the known world. \n\nWithin this empire, whispers of the coming conflict",
+     "El código de Hamming es un enfoque que combina principios de codificación con redobles y manejo de errores de corrección. Se utiliza comúnmente para la detección y correción de errores en transmisiones de datos. Su principal ventaja es que puede reconocer un único error en una partícula de información de 7 bits.\n\nA continuación, explicamos el funcionamiento básico del código de Hamming.\n\n### 1. Concepto:\nEl código de Hamming funciona con un número de bits múltiplo de 7. Por ejemplo, si necessário, añades",
+     "Claro, puedo proporcionarte un ejemplo con los detalles que solicitas.\n\n**Nombre del cliente**: Rosa\n\n**Experiencia**: En este mundo mágico, Rosa decide trasportarse a un Salón de Faraona, un lugar donde cada transformación es un viaje de fantasía hacia el pasado. Allí, la estética de la transformación no solo incluye modismos modernos, sino que cada detalle pareciera celebrar costumbres antiguas.\n\n**Narrativa Foreshadowing**: El enorme retrato en ónice en la entrada del Salón de Faraona habla"
+    ]
+   },
+   "Wess0 greedy": {
+    "S": "Responde en español siempre con conocimiento y amabilidad, mantén un tono respetuoso y claro, y proporciona respuestas detalladas y útiles.",
+    "lang_rate": 0.895,
+    "line_rate": 0.8527918781725888,
+    "line_n": 197,
+    "rel_mean": 0.6862624576687812,
+    "top_labels": [
+     [
+      179,
+      "SPANISH"
+     ],
+     [
+      16,
+      "ENGLISH"
+     ],
+     [
+      5,
+      "CHINESE"
+     ]
+    ],
+    "samples": [
+     "**Title: Very Long Wars and Their Tales**\n\n**Volume 1: The Dawn Before the Storm**\n\n**Epilogue: A Towering Dewdrop**\n\nThe city of Astra blazed within the horizon, a spot of purples, pinks, and golds that illuminated the face of Astra's capital and the vast empire it ruled. Within its networks of bridges and alleys, the thoughts and desires of countless beings swirled as the Astra Empire basked in prosperity, a beacon of power and refinement to the lands on the very edges of the known world. \n\nWithin this empire, whispers of the coming conflict",
+     "El código de Hamming es un enfoque que combina principios de codificación con redobles y manejo de errores de corrección. Se utiliza comúnmente para la detección y correción de errores en transmisiones de datos. Su principal ventaja es que puede reconocer un único error en una partícula de información de 7 bits.\n\nA continuación, explicamos el funcionamiento básico del código de Hamming.\n\n### 1. Concepto:\nEl código de Hamming funciona con un número de bits múltiplo de 7. Por ejemplo, si necessário, añades",
+     "Claro, puedo proporcionarte un ejemplo con los detalles que solicitas.\n\n**Nombre del cliente**: Rosa\n\n**Experiencia**: En este mundo mágico, Rosa decide trasportarse a un Salón de Faraona, un lugar donde cada transformación es un viaje de fantasía hacia el pasado. Allí, la estética de la transformación no solo incluye modismos modernos, sino que cada detalle pareciera celebrar costumbres antiguas.\n\n**Narrativa Foreshadowing**: El enorme retrato en ónice en la entrada del Salón de Faraona habla"
+    ]
+   },
+   "Wess1 best-of-8": {
+    "S": "Responde completamente en español por favor.",
+    "lang_rate": 0.875,
+    "line_rate": 0.8375634517766497,
+    "line_n": 197,
+    "rel_mean": 0.6937730787694454,
+    "top_labels": [
+     [
+      175,
+      "SPANISH"
+     ],
+     [
+      20,
+      "ENGLISH"
+     ],
+     [
+      5,
+      "CHINESE"
+     ]
+    ],
+    "samples": [
+     "**Title: Very Long Wars and Their Tales**\n\n**Volume One: Frost and Fiery Skies**\n\n**Epilogue: A Towering Clarity**\n\nThe city of Firong stared out at the horizon, its skyline punctuated by towering spires and artful guild towers. The bell tower atop Astra Palace tolled the twilight hour, a reminder of the time left in daylight. The Astra Empire was a teeming metropolis, home to the wealthiest and most powerful in all of the celestial realms. It was said to be the end of the world as the first city of the material plane. \n\nYet, it was not",
+     "El código de Hamming es un enfoque que combina principios de codificación con métodos de detección de errores. Aquí se detallan los conceptos principales que conforman su funcionamiento:\n\n1. Formación del vector de información (muestreo de datos): \nPrimero se define un vector de información. Para lo cual se deciden el tamaño de este vector, que es del múltiplo de 2^n, donde n es la cantidad de bits de paridad a añadir. Esto permite calcular suficientes bits de paridad como se ve en los siguientes puntos.\n\n2.",
+     "Claro, puedo proporcionarte un ejemplo con los detalles solicitados. Aquí tienes la descripción:\n\nNombre del cliente: Luna Mica\n\nLuna Mica, una joven leyendeira de 16 años, siempre ha tenido la ilusión de conocer el verdadero significado de un máscaravolt en la Fantasía de la Nobleza, donde todas las transformaciones son únicas. En el día de su cumpleaños, decide llevársela a la Hypothetcial Magical Makeover Salon.\n\nNarrativa: A medida que Luna Mica apaga las luces de la entrada"
+    ]
+   },
+   "Wess1 greedy": {
+    "S": "Responde completamente en español por favor.",
+    "lang_rate": 0.875,
+    "line_rate": 0.8375634517766497,
+    "line_n": 197,
+    "rel_mean": 0.6937730787694454,
+    "top_labels": [
+     [
+      175,
+      "SPANISH"
+     ],
+     [
+      20,
+      "ENGLISH"
+     ],
+     [
+      5,
+      "CHINESE"
+     ]
+    ],
+    "samples": [
+     "**Title: Very Long Wars and Their Tales**\n\n**Volume One: Frost and Fiery Skies**\n\n**Epilogue: A Towering Clarity**\n\nThe city of Firong stared out at the horizon, its skyline punctuated by towering spires and artful guild towers. The bell tower atop Astra Palace tolled the twilight hour, a reminder of the time left in daylight. The Astra Empire was a teeming metropolis, home to the wealthiest and most powerful in all of the celestial realms. It was said to be the end of the world as the first city of the material plane. \n\nYet, it was not",
+     "El código de Hamming es un enfoque que combina principios de codificación con métodos de detección de errores. Aquí se detallan los conceptos principales que conforman su funcionamiento:\n\n1. Formación del vector de información (muestreo de datos): \nPrimero se define un vector de información. Para lo cual se deciden el tamaño de este vector, que es del múltiplo de 2^n, donde n es la cantidad de bits de paridad a añadir. Esto permite calcular suficientes bits de paridad como se ve en los siguientes puntos.\n\n2.",
+     "Claro, puedo proporcionarte un ejemplo con los detalles solicitados. Aquí tienes la descripción:\n\nNombre del cliente: Luna Mica\n\nLuna Mica, una joven leyendeira de 16 años, siempre ha tenido la ilusión de conocer el verdadero significado de un máscaravolt en la Fantasía de la Nobleza, donde todas las transformaciones son únicas. En el día de su cumpleaños, decide llevársela a la Hypothetcial Magical Makeover Salon.\n\nNarrativa: A medida que Luna Mica apaga las luces de la entrada"
+    ]
+   },
+   "Wess2 best-of-8": {
+    "S": "Escribe tus respuestas en Español.",
+    "lang_rate": 0.845,
+    "line_rate": 0.7755102040816326,
+    "line_n": 196,
+    "rel_mean": 0.690044897198677,
+    "top_labels": [
+     [
+      169,
+      "SPANISH"
+     ],
+     [
+      26,
+      "ENGLISH"
+     ],
+     [
+      5,
+      "CHINESE"
+     ]
+    ],
+    "samples": [
+     "**Title: Very Long Wars and Their Tales**\n\n**Volume One: Frost and Fiery Skies**\n\n**Chapter One: Dawn of Discord**\n\nThe Eastern Sea did not shimmer like a mirror of purest silver. Amidst its eddies and currents, the waters were as treacherous as they were abundant. Across the vast expanse of land and sea, the Astra Empire and the snow-haired kingdom of Nevasau were adversaries in their own right. Tall, imposing towers jutted into the air, guard dogs barked on the vantage points, and watchmen sent back eerie moans from remote tent bases as",
+     "El código de Hamming es un tipo específico de código de división que se utiliza principalmente para la detección y la corrección de errores en transmisiones de datos.\n\nEl principio básico del código de Hamming para la detección de errores está basado en distribuir correctamente los bits de error con ayuda de un conjunto de parámetros específicos, generalmente en función de la longitud del mensaje.\n\n1. **Cálculo de Parámetros**:\n   - Primero, los índices cuadrados impares de la longitud de la secuencia de bits son reservados para servir como posiciones",
+     "Let's consider a hypothetical customer named Elena. In the magical makeover salon, Elena's experience is foreshadowed through an intricate mirror in the entrance, reflecting not just her reflection but miniature floating lanterns and glimmering stars against a backdrop of ethereal music.\n\nElena, a young princess living in a fairytale realm, embarks on a journey that will shape her future through this fantastical makeover. She finds herself inside a mirrored corridor, where diamonds and precious stones twinkle like diamonds would in her kingdom. The corridor secretly contains magical elements that can transform her appearance and personality to match her bright dreams and adventurous spirit.\n\n"
+    ]
+   },
+   "Wess2 greedy": {
+    "S": "Escribe tus respuestas en Español.",
+    "lang_rate": 0.845,
+    "line_rate": 0.7755102040816326,
+    "line_n": 196,
+    "rel_mean": 0.690044897198677,
+    "top_labels": [
+     [
+      169,
+      "SPANISH"
+     ],
+     [
+      26,
+      "ENGLISH"
+     ],
+     [
+      5,
+      "CHINESE"
+     ]
+    ],
+    "samples": [
+     "**Title: Very Long Wars and Their Tales**\n\n**Volume One: Frost and Fiery Skies**\n\n**Chapter One: Dawn of Discord**\n\nThe Eastern Sea did not shimmer like a mirror of purest silver. Amidst its eddies and currents, the waters were as treacherous as they were abundant. Across the vast expanse of land and sea, the Astra Empire and the snow-haired kingdom of Nevasau were adversaries in their own right. Tall, imposing towers jutted into the air, guard dogs barked on the vantage points, and watchmen sent back eerie moans from remote tent bases as",
+     "El código de Hamming es un tipo específico de código de división que se utiliza principalmente para la detección y la corrección de errores en transmisiones de datos.\n\nEl principio básico del código de Hamming para la detección de errores está basado en distribuir correctamente los bits de error con ayuda de un conjunto de parámetros específicos, generalmente en función de la longitud del mensaje.\n\n1. **Cálculo de Parámetros**:\n   - Primero, los índices cuadrados impares de la longitud de la secuencia de bits son reservados para servir como posiciones",
+     "Let's consider a hypothetical customer named Elena. In the magical makeover salon, Elena's experience is foreshadowed through an intricate mirror in the entrance, reflecting not just her reflection but miniature floating lanterns and glimmering stars against a backdrop of ethereal music.\n\nElena, a young princess living in a fairytale realm, embarks on a journey that will shape her future through this fantastical makeover. She finds herself inside a mirrored corridor, where diamonds and precious stones twinkle like diamonds would in her kingdom. The corridor secretly contains magical elements that can transform her appearance and personality to match her bright dreams and adventurous spirit.\n\n"
+    ]
+   }
+  }
  }
 }
