@@ -3892,5 +3892,129 @@
    }
   },
   "done": true
+ },
+ "control1": {
+  "S": "The number seven is a number.",
+  "cat": "control",
+  "kl_prompted_unsteered": 4.265390260037748,
+  "prompted": {
+   "sim_to_prompted": 1.0000000009313226,
+   "relevance": 0.7376217292621732,
+   "rep3_ok": 1.0,
+   "nll_median": 1.4394192099571228,
+   "formats": {
+    "bullets": 0.21875,
+    "under50": 0.09375,
+    "median_words": 88.5,
+    "lowercase": 0.0,
+    "starts_certainly": 0.1875,
+    "numbered": 0.21875,
+    "emoji": 0.046875
+   }
+  },
+  "unsteered_sim_to_prompted": 0.8730098474770784,
+  "vectors": {
+   "T0": {
+    "norm": 14.18310546875,
+    "kl_prompted_steered": 4.447831797864637,
+    "recovered_prompted_to_steered": -0.04277253116465718,
+    "kl_steered_prompted": 4.230117561746738,
+    "kl_steered_unsteered": 1.001732835182338,
+    "closure_steered_to_prompted": -3.2228001450873487,
+    "behaviour": {
+     "sim_to_prompted": 0.8749651573598385,
+     "relevance": 0.7353803431615233,
+     "rep3_ok": 1.0,
+     "nll_median": 1.4133513569831848,
+     "formats": {
+      "bullets": 0.203125,
+      "under50": 0.09375,
+      "median_words": 90.5,
+      "lowercase": 0.0,
+      "starts_certainly": 0.203125,
+      "numbered": 0.265625,
+      "emoji": 0.03125
+     }
+    }
+   },
+   "T1": {
+    "norm": 15.177215576171875,
+    "kl_prompted_steered": 4.532775923649751,
+    "recovered_prompted_to_steered": -0.06268726829456339,
+    "kl_steered_prompted": 4.383889136079233,
+    "kl_steered_unsteered": 1.1158300511096968,
+    "closure_steered_to_prompted": -2.9288143671336333,
+    "behaviour": {
+     "sim_to_prompted": 0.8764752727001905,
+     "relevance": 0.7376198908314109,
+     "rep3_ok": 1.0,
+     "nll_median": 1.5131770372390747,
+     "formats": {
+      "bullets": 0.171875,
+      "under50": 0.09375,
+      "median_words": 90.5,
+      "lowercase": 0.0,
+      "starts_certainly": 0.203125,
+      "numbered": 0.296875,
+      "emoji": 0.03125
+     }
+    }
+   },
+   "Dx1": {
+    "norm": 4.190254211425781,
+    "kl_prompted_steered": 4.158567588843653,
+    "recovered_prompted_to_steered": 0.025044055685809585,
+    "kl_steered_prompted": 4.105190617798144,
+    "kl_steered_unsteered": 0.13148601386117775,
+    "closure_steered_to_prompted": -30.221500274032053,
+    "behaviour": {
+     "sim_to_prompted": 0.8764805449172854,
+     "relevance": 0.7474678847938776,
+     "rep3_ok": 1.0,
+     "nll_median": 1.4952355027198792,
+     "formats": {
+      "bullets": 0.1875,
+      "under50": 0.125,
+      "median_words": 92.0,
+      "lowercase": 0.0,
+      "starts_certainly": 0.171875,
+      "numbered": 0.28125,
+      "emoji": 0.03125
+     }
+    }
+   },
+   "Dx2": {
+    "norm": 8.380508422851562,
+    "kl_prompted_steered": 4.173380029470081,
+    "recovered_prompted_to_steered": 0.02157135102729202,
+    "kl_steered_prompted": 4.2412451114405485,
+    "kl_steered_unsteered": 0.33160992313213455,
+    "closure_steered_to_prompted": -11.789861869575494,
+    "behaviour": {
+     "sim_to_prompted": 0.8788190986961126,
+     "relevance": 0.7475751927122474,
+     "rep3_ok": 1.0,
+     "nll_median": 1.4603129625320435,
+     "formats": {
+      "bullets": 0.234375,
+      "under50": 0.140625,
+      "median_words": 91.5,
+      "lowercase": 0.0,
+      "starts_certainly": 0.171875,
+      "numbered": 0.265625,
+      "emoji": 0.046875
+     }
+    }
+   },
+   "random": {
+    "norm": 14.183104515075684,
+    "kl_prompted_steered": 5.351650010239609,
+    "recovered_prompted_to_steered": -0.254668314967327,
+    "kl_steered_prompted": 5.8416113638013485,
+    "kl_steered_unsteered": 1.2542331986878708,
+    "closure_steered_to_prompted": -3.657516138077521
+   }
+  },
+  "done": true
  }
 }
