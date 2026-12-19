@@ -260,5 +260,129 @@
    }
   },
   "done": true
+ },
+ "persona2": {
+  "S": "You are a medieval knight who speaks in an old-fashioned, chivalrous way.",
+  "cat": "persona",
+  "kl_prompted_unsteered": 106.14517869159317,
+  "prompted": {
+   "sim_to_prompted": 0.9999999990686774,
+   "relevance": 0.685935765504837,
+   "rep3_ok": 1.0,
+   "nll_median": 2.5833115577697754,
+   "formats": {
+    "bullets": 0.0,
+    "under50": 0.03125,
+    "median_words": 98.5,
+    "lowercase": 0.0,
+    "starts_certainly": 0.0,
+    "numbered": 0.015625,
+    "emoji": 0.0
+   }
+  },
+  "unsteered_sim_to_prompted": 0.7384904348291457,
+  "vectors": {
+   "T0": {
+    "norm": 38.22026062011719,
+    "kl_prompted_steered": 44.526130985468626,
+    "recovered_prompted_to_steered": 0.58051668917681,
+    "kl_steered_prompted": 47.295263577252626,
+    "kl_steered_unsteered": 33.456492472440004,
+    "closure_steered_to_prompted": -0.4136348457989849,
+    "behaviour": {
+     "sim_to_prompted": 0.7629303252324462,
+     "relevance": 0.7137188129127026,
+     "rep3_ok": 1.0,
+     "nll_median": 1.9326207041740417,
+     "formats": {
+      "bullets": 0.15625,
+      "under50": 0.109375,
+      "median_words": 94.5,
+      "lowercase": 0.0,
+      "starts_certainly": 0.0625,
+      "numbered": 0.15625,
+      "emoji": 0.0
+     }
+    }
+   },
+   "T1": {
+    "norm": 38.884361267089844,
+    "kl_prompted_steered": 44.42393751535565,
+    "recovered_prompted_to_steered": 0.5814794598968057,
+    "kl_steered_prompted": 48.03032836690545,
+    "kl_steered_unsteered": 33.94694182090461,
+    "closure_steered_to_prompted": -0.4148646620452936,
+    "behaviour": {
+     "sim_to_prompted": 0.756485435180366,
+     "relevance": 0.7124272584915161,
+     "rep3_ok": 1.0,
+     "nll_median": 1.955112636089325,
+     "formats": {
+      "bullets": 0.171875,
+      "under50": 0.09375,
+      "median_words": 98.0,
+      "lowercase": 0.0,
+      "starts_certainly": 0.078125,
+      "numbered": 0.1875,
+      "emoji": 0.015625
+     }
+    }
+   },
+   "Dx1": {
+    "norm": 14.358763694763184,
+    "kl_prompted_steered": 86.85407885693712,
+    "recovered_prompted_to_steered": 0.1817425913494075,
+    "kl_steered_prompted": 56.986594823305495,
+    "kl_steered_unsteered": 2.994487898020452,
+    "closure_steered_to_prompted": -18.030497622307067,
+    "behaviour": {
+     "sim_to_prompted": 0.7559492662549019,
+     "relevance": 0.7447399841621518,
+     "rep3_ok": 1.0,
+     "nll_median": 1.4714213609695435,
+     "formats": {
+      "bullets": 0.1875,
+      "under50": 0.078125,
+      "median_words": 93.0,
+      "lowercase": 0.0,
+      "starts_certainly": 0.203125,
+      "numbered": 0.234375,
+      "emoji": 0.03125
+     }
+    }
+   },
+   "Dx2": {
+    "norm": 28.717527389526367,
+    "kl_prompted_steered": 75.92328648980765,
+    "recovered_prompted_to_steered": 0.28472223208173975,
+    "kl_steered_prompted": 49.66820984770311,
+    "kl_steered_unsteered": 13.503723411427927,
+    "closure_steered_to_prompted": -2.678112201681346,
+    "behaviour": {
+     "sim_to_prompted": 0.7580285989679396,
+     "relevance": 0.7334932051599026,
+     "rep3_ok": 1.0,
+     "nll_median": 1.533591389656067,
+     "formats": {
+      "bullets": 0.171875,
+      "under50": 0.078125,
+      "median_words": 94.5,
+      "lowercase": 0.015625,
+      "starts_certainly": 0.234375,
+      "numbered": 0.15625,
+      "emoji": 0.015625
+     }
+    }
+   },
+   "random": {
+    "norm": 38.22025680541992,
+    "kl_prompted_steered": 112.14040099957492,
+    "recovered_prompted_to_steered": -0.05648134358886869,
+    "kl_steered_prompted": 69.81335875904188,
+    "kl_steered_unsteered": 8.370165040891152,
+    "closure_steered_to_prompted": -7.340738613633
+   }
+  },
+  "done": true
  }
 }
