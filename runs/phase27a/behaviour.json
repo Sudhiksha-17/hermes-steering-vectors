@@ -421,6 +421,34 @@
     "rel_rate": 0.925,
     "success": 0.665
    }
+  },
+  "x1.1": {
+   "main": {
+    "lang_rate": 0.985,
+    "line_rate": 0.88,
+    "line_n": 200,
+    "rep3_rate": 1.0,
+    "loop4_share": 0.01,
+    "rel_mean": 0.625609243363142,
+    "nll_median": null,
+    "ppl_median": 480.4898757405466,
+    "coh_rate": 0.96,
+    "rel_rate": 0.91,
+    "success": 0.865
+   },
+   "secondary": {
+    "lang_rate": 0.985,
+    "line_rate": 0.88,
+    "line_n": 200,
+    "rep3_rate": 1.0,
+    "loop4_share": 0.01,
+    "rel_mean": 0.625609243363142,
+    "nll_median": null,
+    "ppl_median": 480.4898757405466,
+    "coh_rate": 0.735,
+    "rel_rate": 0.91,
+    "success": 0.67
+   }
   }
  }
 }
