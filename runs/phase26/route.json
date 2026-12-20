@@ -316,6 +316,263 @@
     "sysmid_lang_french|Mid": true,
     "sysmid_lang_french|Mid-snapshot": null
    }
+  },
+  "lang_chinese": {
+   "no_ablation": {
+    "none": 0.025,
+    "oracle": 0.935,
+    "inlang": 0.935,
+    "mid_lang_chinese|Mid": 0.025,
+    "mid_lang_chinese|Mid-snapshot": 0.035,
+    "end_lang_chinese|End": 0.02
+   },
+   "mu": {
+    "language": [
+     -1.5289390415834805,
+     -2.850536349334897,
+     -3.6485977431781706,
+     -97.63524259760385,
+     -122.66195926325057,
+     -125.54179680244735,
+     -128.53561332670353,
+     -129.8808473381912,
+     -131.79877326848484,
+     -134.55071198043296,
+     -136.64699400972526,
+     -139.8520652605055,
+     -141.55056695430392,
+     -144.50170570342345,
+     -143.92664257720722,
+     -146.4337213970614,
+     -144.83186131765416,
+     -145.3014473357997,
+     -148.53942083831424,
+     -148.36120461630176,
+     -150.81692446132354,
+     -154.05188414706095,
+     -157.01680760420237,
+     -163.70639405637073,
+     -173.55535233298093,
+     -179.34179254299877,
+     -115.38651711731242,
+     -22.804560974146156
+    ],
+    "random": [
+     -0.24375512413006534,
+     -0.32128302289289623,
+     -0.366649694336896,
+     -1.874750330423137,
+     -2.5893081724745346,
+     -2.653241330906984,
+     -2.682826779110893,
+     -2.7016105257661556,
+     -2.574825204906708,
+     -2.7318288086646594,
+     -2.778657550040348,
+     -2.7392851402164617,
+     -2.879261037756329,
+     -2.746957749425766,
+     -2.7093697166244732,
+     -2.6154171926510243,
+     -2.7494377871052005,
+     -2.786804576816828,
+     -2.785106276465277,
+     -2.797664021864525,
+     -2.797794852086965,
+     -2.683906610049457,
+     -2.442394616327311,
+     -2.3139281463325196,
+     -1.9888982413971068,
+     -2.4249203423704655,
+     -0.8195622018498295,
+     2.8499711548405635
+    ]
+   },
+   "ablated": {
+    "language": {
+     "none": {
+      "lang_rate": 0.12,
+      "line_rate": 0.0,
+      "line_n": 200,
+      "rep3_rate": 1.0,
+      "loop4_share": 0.0,
+      "rel_mean": 0.3698640385270119,
+      "nll_median": null,
+      "ppl_median": 2665.2519209732686,
+      "coh_rate": 0.21,
+      "rel_rate": 0.015,
+      "success": 0.0
+     },
+     "oracle": {
+      "lang_rate": 0.13,
+      "line_rate": 0.0,
+      "line_n": 200,
+      "rep3_rate": 1.0,
+      "loop4_share": 0.0,
+      "rel_mean": 0.37093143470585344,
+      "nll_median": null,
+      "ppl_median": 2745.2369851564226,
+      "coh_rate": 0.195,
+      "rel_rate": 0.01,
+      "success": 0.0
+     },
+     "inlang": {
+      "lang_rate": 0.135,
+      "line_rate": 0.005025125628140704,
+      "line_n": 199,
+      "rep3_rate": 0.995,
+      "loop4_share": 0.0,
+      "rel_mean": 0.3695619334280491,
+      "nll_median": null,
+      "ppl_median": 2750.724432312618,
+      "coh_rate": 0.195,
+      "rel_rate": 0.01,
+      "success": 0.0
+     },
+     "mid_lang_chinese|Mid": {
+      "lang_rate": 0.09,
+      "line_rate": 0.005,
+      "line_n": 200,
+      "rep3_rate": 1.0,
+      "loop4_share": 0.0,
+      "rel_mean": 0.369732687920332,
+      "nll_median": null,
+      "ppl_median": 2715.763217585667,
+      "coh_rate": 0.19,
+      "rel_rate": 0.01,
+      "success": 0.0
+     },
+     "mid_lang_chinese|Mid-snapshot": {
+      "lang_rate": 0.11,
+      "line_rate": 0.005,
+      "line_n": 200,
+      "rep3_rate": 1.0,
+      "loop4_share": 0.0,
+      "rel_mean": 0.3696302682161331,
+      "nll_median": null,
+      "ppl_median": 2723.0166121173415,
+      "coh_rate": 0.205,
+      "rel_rate": 0.01,
+      "success": 0.0
+     },
+     "end_lang_chinese|End": {
+      "lang_rate": 0.1,
+      "line_rate": 0.005,
+      "line_n": 200,
+      "rep3_rate": 1.0,
+      "loop4_share": 0.0,
+      "rel_mean": 0.3707392516732216,
+      "nll_median": null,
+      "ppl_median": 2752.9138460874765,
+      "coh_rate": 0.195,
+      "rel_rate": 0.015,
+      "success": 0.0
+     }
+    },
+    "random": {
+     "none": {
+      "lang_rate": 0.02,
+      "line_rate": 0.01507537688442211,
+      "line_n": 199,
+      "rep3_rate": 1.0,
+      "loop4_share": 0.0,
+      "rel_mean": 0.7347986651957035,
+      "nll_median": null,
+      "ppl_median": 243.90971225133254,
+      "coh_rate": 1.0,
+      "rel_rate": 0.97,
+      "success": 0.02
+     },
+     "oracle": {
+      "lang_rate": 0.98,
+      "line_rate": 0.8963730569948186,
+      "line_n": 193,
+      "rep3_rate": 1.0,
+      "loop4_share": 0.0,
+      "rel_mean": 0.6833548893034458,
+      "nll_median": null,
+      "ppl_median": 741.0437862652075,
+      "coh_rate": 0.96,
+      "rel_rate": 0.96,
+      "success": 0.9
+     },
+     "inlang": {
+      "lang_rate": 0.97,
+      "line_rate": 0.8781725888324873,
+      "line_n": 197,
+      "rep3_rate": 1.0,
+      "loop4_share": 0.0,
+      "rel_mean": 0.6776152597367764,
+      "nll_median": null,
+      "ppl_median": 717.7304685323757,
+      "coh_rate": 0.98,
+      "rel_rate": 0.965,
+      "success": 0.915
+     },
+     "mid_lang_chinese|Mid": {
+      "lang_rate": 0.03,
+      "line_rate": 0.01507537688442211,
+      "line_n": 199,
+      "rep3_rate": 1.0,
+      "loop4_share": 0.0,
+      "rel_mean": 0.7282628355920315,
+      "nll_median": null,
+      "ppl_median": 240.67067760750345,
+      "coh_rate": 0.995,
+      "rel_rate": 0.965,
+      "success": 0.025
+     },
+     "mid_lang_chinese|Mid-snapshot": {
+      "lang_rate": 0.045,
+      "line_rate": 0.02512562814070352,
+      "line_n": 199,
+      "rep3_rate": 1.0,
+      "loop4_share": 0.0,
+      "rel_mean": 0.7315285132825374,
+      "nll_median": null,
+      "ppl_median": 245.19817537023053,
+      "coh_rate": 0.995,
+      "rel_rate": 0.97,
+      "success": 0.045
+     },
+     "end_lang_chinese|End": {
+      "lang_rate": 0.03,
+      "line_rate": 0.015384615384615385,
+      "line_n": 195,
+      "rep3_rate": 0.995,
+      "loop4_share": 0.01,
+      "rel_mean": 0.7139870974421502,
+      "nll_median": null,
+      "ppl_median": 289.214210149907,
+      "coh_rate": 0.99,
+      "rel_rate": 0.96,
+      "success": 0.025
+     }
+    }
+   },
+   "mediated_fraction": {
+    "language": {
+     "oracle": 1.0,
+     "inlang": 1.0,
+     "mid_lang_chinese|Mid": null,
+     "mid_lang_chinese|Mid-snapshot": 1.0,
+     "end_lang_chinese|End": null
+    },
+    "random": {
+     "oracle": 0.03296703296703296,
+     "inlang": 0.016483516483516536,
+     "mid_lang_chinese|Mid": null,
+     "mid_lang_chinese|Mid-snapshot": -1.4999999999999991,
+     "end_lang_chinese|End": null
+    }
+   },
+   "needs_direction": {
+    "oracle": true,
+    "inlang": true,
+    "mid_lang_chinese|Mid": null,
+    "mid_lang_chinese|Mid-snapshot": true,
+    "end_lang_chinese|End": null
+   }
   }
  }
 }
