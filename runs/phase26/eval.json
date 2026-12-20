@@ -8777,5 +8777,55 @@
     ]
    }
   }
+ },
+ "fake_diff": {
+  "lang_french|Mid": {
+   "diff": 80.36901027367665,
+   "ci90": [
+    59.282786712902855,
+    113.46252185197498
+   ],
+   "clearly_positive": true
+  },
+  "lang_french|Mid-snapshot": {
+   "diff": 91.34501752286428,
+   "ci90": [
+    63.42686800357723,
+    136.9093203152705
+   ],
+   "clearly_positive": true
+  },
+  "lang_chinese|Mid": {
+   "diff": -19.136222191725807,
+   "ci90": [
+    -24.04400718528523,
+    -14.550092902534892
+   ],
+   "clearly_positive": false
+  },
+  "lang_chinese|Mid-snapshot": {
+   "diff": 1.3878922433555516,
+   "ci90": [
+    -8.584002602635822,
+    14.448368020605313
+   ],
+   "clearly_positive": false
+  },
+  "lang_russian|Mid": {
+   "diff": 31.83008627720182,
+   "ci90": [
+    5.127797792381492,
+    124.82657243814528
+   ],
+   "clearly_positive": true
+  },
+  "lang_russian|Mid-snapshot": {
+   "diff": 150.2603446104555,
+   "ci90": [
+    78.72177136266575,
+    505.09058865594
+   ],
+   "clearly_positive": true
+  }
  }
 }
