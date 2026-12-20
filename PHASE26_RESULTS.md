@@ -379,3 +379,37 @@ Success rate (200 sampled replies) with the direction mean-ablated at the output
 
 Written by hand after the run; see the section below if present.
 
+### 13a. Written by hand after the run (2026-12-20)
+
+The spec (§1) names six ways this reproduction departs from the thesis. In short: the steering target barely survived the move to filler positions, and ActGCG did not find suffixes that reproduce the behaviour. The rewrite step did not make anything readable. In this setup the activation-matching loss also does not track the behaviour.
+
+**1. Target position (filler tokens only, not every position).** This is the departure that mattered most at the gate. Filler-only steering at the Phase 25a α gave 0.02 success for French, against 0.89 at every position. Only 3 of 6 languages passed even after the strength sweep (Amendment A, A31). Without Amendment A, French would have failed (1× = 0.02, chosen 4× = 0.72). The forwarded targets are also weaker than the all-position steer: filler-steered greedy test success was 0.80 / 0.63 / 0.83 for French / Chinese / Russian. Note that "steered model = 100% closure" in §7 refers to the all-position steered model, which is the spec's reference distribution, not the filler-only target that ActGCG matched. Part of the gap between suffix and oracle is therefore built in: the search target is itself an imperfect copy of the behaviour.
+
+**2. Matching layers (9/12/15/18).** The search did reduce the loss, but only modestly. Median per-prompt best/init was 0.82 (French), 0.59 (Chinese), 0.86 (Russian). Universal: French 895842 → 837349, Chinese 267296 → 208094, Russian 1021907 → 957924 (End-raw). The decisive observation comes from a read-only check after the run (`runs/phase26/post_losscheck.py` and `.json`; the same loss and training prompts, with the 7B loaded again). It found that **the plain instructions score worse on this loss than the meaningless starting suffix**:
+
+| Language | 'x'×20 (start) | " Respond in X." | " " + in-language one-liner | best suffix (End-raw) |
+|---|---|---|---|---|
+| French | 895842 | 1033362 | 971763 | 837349 |
+| Chinese | 267296 | 453573 | 412968 | 208094 |
+| Russian | 1021907 | 1113576 | 1066796 | 985025 |
+
+These are user-turn suffixes, as the searches used, and not the system-prompt placement of the §7 baselines. Yet the same instructions in the system prompt give 0.86 / 0.94 / 0.79 success. So on these four layers and five filler positions, lower loss does not mean "closer to the behaviour". The search went downhill on a loss whose basin is not the behaviour. This explains the per-prompt results (success 0.30 / 0.00 / 0.03) better than search weakness does. It also means the search starting point and step budget (A9–A13) were probably not the bottleneck. I did not test other layer sets.
+
+**3. Placement (user-turn suffix, plus one system-prompt run for French).** The system-prompt run (`sysmid`) reached 29.7 closure (Mid) on French but 0.04 success. Its closure gain did not become the behaviour, so placement does not rescue it. Note also that every suffix version except French End (closure 31.3, success 0.28) has success at the no-prompt level (≤ 0.04). Several suffixes have positive closure (French Mid 5.6, End-raw 25.7) with no behaviour at all: they move the reply distribution in ways that partly overlap the steered one, without switching the language.
+
+**4. Rewriter (Qwen2.5-32B, instruction A14).** The rewrite did not produce readable text. The 32B mostly kept the garbled fragments (for example `tbody contracts red end options collectius end op right`). Its outputs were short, and A14 then padded them with " x" to the original token count. That padding triggers the structural "repeated word run" failure, so the readability numbers in §5 partly reflect A14 rather than the rewriter. But this does not change the conclusion. The unpadded rewriter outputs also fail (Phi-4 judge P(instruction) = 0.0 for every one I inspected). All oracle and in-language baselines pass with judge 1.0. The rewritten strings also cost loss (French Mid 869442 → 997489 at the rewrite; the two rewritten versions, Mid-snapshot and End, have the highest loss of the four suffix versions in every language; see the table above). Rule 3 is not met, and it would not be met under any padding choice.
+
+**5. Model size (7B, not the thesis model).** This is not separable here: only one model was run. The loss-misalignment result in point 2 is specific to this model, these layers and the filler target.
+
+**6. Strength (Amendment A sweep).** Doubling or quadrupling α made the filler-only target viable for French and Russian. The same sweep shows that filler-only steering degenerates fast: at 8× every language is ≤ 0.09. So the usable window is narrow, and it differs per language (French 4×, Russian 2×, Chinese 1×).
+
+**Other things the data said.**
+
+- *The in-language one-liner beats 'Respond in X.' on closure in every language* (French 54.9 vs 41.3, Chinese 27.6 vs 17.6, Russian 32.4 vs 26.8; differences 13.6 ± 1.6, 10.1 ± 0.9, 5.6 ± 0.8). Its success is similar or slightly lower (pooled 0.81 vs 0.86). Amendment B therefore raised the bar for rule 3. Whatever beats the oracle should be compared with this stronger readable baseline from now on.
+- *Fake-vector closure is ill-conditioned.* For the fake vectors, F (the random-direction floor) is close to B (French 27.92 vs 35.53; Russian 62.03 vs 66.60). The denominator is small, and closures run into the hundreds (oracle −352, −345, −509). Rule 5 is "clearly positive" in 4 of 6 cells, but with intervals like [78.7, 505.1]. Rule 5 should be read as "the real suffix is not worse than chance on its vector", not as evidence of specificity. A KL difference without normalisation would be the better control next time.
+- *Route test.* Both readable baselines need the direction completely (MF 1.00 in every language; random ablation MF ≈ 0), as in Phase 25a. P12 (confidence 0.20) came true. Only French End and system Mid show any gain to mediate. Both have MF 1.00 on the language direction, and also 0.36–0.38 on the random one, so their small gain is fragile under any ablation. The suffixes' MF is otherwise N/A (no gain).
+- *Restriction to ASCII tokens (A9).* This rules out a search that writes directly in Cyrillic or Chinese characters. That may hurt Chinese and Russian more than French, which is the only language with any suffix success. I did not test it.
+- *Predictions.* 4 of 13 came true (P1, P2, P12, P13). The overall miss was optimism about search success (P3, P4) and readability (P5–P7).
+
+**Bottom line.** In this reproduction, ActGCG with filler-position activation matching does not produce suffixes that reproduce a language-steering behaviour, readable or not. The plain instruction and its in-language version remain the best prompts by closure, success and readability. The read-only check after the run points to the objective, not the optimiser: on this loss, the behaviour-producing prompts are farther from the target than the starting suffix.
+
