@@ -1,0 +1,55 @@
+{
+ "language": "lang_french",
+ "per_prompt_seconds_per_step": 0.3026596676393685,
+ "per_prompt_wall_seconds": 76.11532199382782,
+ "measured": {
+  "user_512": 5.591755310694377,
+  "user_256": 3.249298652013143,
+  "system_512": 12.711076021194458,
+  "system_256": 6.828964591026306,
+  "pp_512": 0.3026596676393685,
+  "pp_256": 0.1746898651123047
+ },
+ "projections": [
+  {
+   "n_pp": 30,
+   "width": 512,
+   "n_train": 20,
+   "reduction": "none",
+   "hours": 8.227147539563074
+  },
+  {
+   "n_pp": 15,
+   "width": 512,
+   "n_train": 20,
+   "reduction": "per-prompt 30 -> 15",
+   "hours": 7.281336078190048
+  },
+  {
+   "n_pp": 15,
+   "width": 256,
+   "n_train": 20,
+   "reduction": "+ search width 512 -> 256",
+   "hours": 5.008915073188859
+  },
+  {
+   "n_pp": 15,
+   "width": 256,
+   "n_train": 10,
+   "reduction": "+ universal training prompts 20 -> 10",
+   "hours": 3.7563924183574495
+  }
+ ],
+ "chosen": {
+  "n_pp": 30,
+  "width": 512,
+  "n_train": 20,
+  "reduction": "none",
+  "hours": 8.227147539563074
+ },
+ "over_cap_after_all": false,
+ "width": 512,
+ "n_pp": 30,
+ "n_train": 20,
+ "eval_estimate_hours": 2.0
+}
