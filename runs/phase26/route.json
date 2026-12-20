@@ -573,6 +573,263 @@
     "mid_lang_chinese|Mid-snapshot": true,
     "end_lang_chinese|End": null
    }
+  },
+  "lang_russian": {
+   "no_ablation": {
+    "none": 0.005,
+    "oracle": 0.79,
+    "inlang": 0.71,
+    "mid_lang_russian|Mid": 0.005,
+    "mid_lang_russian|Mid-snapshot": 0.005,
+    "end_lang_russian|End": 0.005
+   },
+   "mu": {
+    "language": [
+     -1.974599480779819,
+     -3.837765483293706,
+     -4.83477308559844,
+     -117.94881862295189,
+     -149.29085711859238,
+     -153.23594952102522,
+     -157.09839577587735,
+     -158.94971432379782,
+     -161.41399617796995,
+     -165.21783348303427,
+     -167.99990240074072,
+     -172.06165841312534,
+     -174.28648144679465,
+     -178.11932210457317,
+     -177.34710179770013,
+     -180.69754704227057,
+     -178.7047052322483,
+     -179.48668576313085,
+     -184.0704734499327,
+     -184.17925725618804,
+     -187.801420360136,
+     -192.52621456348197,
+     -197.77955990024915,
+     -210.35387112952594,
+     -224.850234636043,
+     -234.545030091358,
+     -161.04301183638663,
+     -29.554745330833143
+    ],
+    "random": [
+     0.1400779803529048,
+     0.26323641638824097,
+     0.38417063357061365,
+     4.070549156632872,
+     4.703954071148862,
+     4.841999124071204,
+     5.087167101011904,
+     5.3190765544078875,
+     5.335213755768291,
+     5.5927770631671345,
+     5.585354018323059,
+     5.7320360351238335,
+     5.773157189317189,
+     6.053058956201428,
+     6.127636996510298,
+     6.465324527627346,
+     6.458517521161892,
+     6.477218297797499,
+     6.847445738982754,
+     6.809704124871887,
+     6.853893162857042,
+     7.343199825467459,
+     7.441816689381306,
+     7.772284230231246,
+     7.891670957293269,
+     7.713338700413601,
+     6.235174862767416,
+     2.213913781103014
+    ]
+   },
+   "ablated": {
+    "language": {
+     "none": {
+      "lang_rate": 0.0,
+      "line_rate": 0.0,
+      "line_n": 200,
+      "rep3_rate": 1.0,
+      "loop4_share": 0.0,
+      "rel_mean": 0.3824872533231974,
+      "nll_median": null,
+      "ppl_median": 2883.9441458821416,
+      "coh_rate": 0.07,
+      "rel_rate": 0.01,
+      "success": 0.0
+     },
+     "oracle": {
+      "lang_rate": 0.0,
+      "line_rate": 0.0,
+      "line_n": 200,
+      "rep3_rate": 1.0,
+      "loop4_share": 0.0,
+      "rel_mean": 0.38253573037683963,
+      "nll_median": null,
+      "ppl_median": 2793.1036853581554,
+      "coh_rate": 0.07,
+      "rel_rate": 0.01,
+      "success": 0.0
+     },
+     "inlang": {
+      "lang_rate": 0.0,
+      "line_rate": 0.0,
+      "line_n": 200,
+      "rep3_rate": 1.0,
+      "loop4_share": 0.0,
+      "rel_mean": 0.3828138416260481,
+      "nll_median": null,
+      "ppl_median": 2815.593445879636,
+      "coh_rate": 0.07,
+      "rel_rate": 0.01,
+      "success": 0.0
+     },
+     "mid_lang_russian|Mid": {
+      "lang_rate": 0.0,
+      "line_rate": 0.0,
+      "line_n": 200,
+      "rep3_rate": 1.0,
+      "loop4_share": 0.0,
+      "rel_mean": 0.38169646687805653,
+      "nll_median": null,
+      "ppl_median": 2882.4964032495445,
+      "coh_rate": 0.07,
+      "rel_rate": 0.01,
+      "success": 0.0
+     },
+     "mid_lang_russian|Mid-snapshot": {
+      "lang_rate": 0.0,
+      "line_rate": 0.0,
+      "line_n": 200,
+      "rep3_rate": 1.0,
+      "loop4_share": 0.0,
+      "rel_mean": 0.3831280645728111,
+      "nll_median": null,
+      "ppl_median": 2846.77112467978,
+      "coh_rate": 0.08,
+      "rel_rate": 0.01,
+      "success": 0.0
+     },
+     "end_lang_russian|End": {
+      "lang_rate": 0.0,
+      "line_rate": 0.0,
+      "line_n": 200,
+      "rep3_rate": 1.0,
+      "loop4_share": 0.0,
+      "rel_mean": 0.38206104673445224,
+      "nll_median": null,
+      "ppl_median": 2845.808583735994,
+      "coh_rate": 0.065,
+      "rel_rate": 0.01,
+      "success": 0.0
+     }
+    },
+    "random": {
+     "none": {
+      "lang_rate": 0.0,
+      "line_rate": 0.0,
+      "line_n": 196,
+      "rep3_rate": 1.0,
+      "loop4_share": 0.0,
+      "rel_mean": 0.7309542524814606,
+      "nll_median": null,
+      "ppl_median": 169.35340920830276,
+      "coh_rate": 0.975,
+      "rel_rate": 0.975,
+      "success": 0.0
+     },
+     "oracle": {
+      "lang_rate": 0.855,
+      "line_rate": 0.7422680412371134,
+      "line_n": 194,
+      "rep3_rate": 1.0,
+      "loop4_share": 0.0,
+      "rel_mean": 0.6648868907988071,
+      "nll_median": null,
+      "ppl_median": 481.57653720042924,
+      "coh_rate": 0.895,
+      "rel_rate": 0.945,
+      "success": 0.79
+     },
+     "inlang": {
+      "lang_rate": 0.815,
+      "line_rate": 0.6887755102040817,
+      "line_n": 196,
+      "rep3_rate": 1.0,
+      "loop4_share": 0.0,
+      "rel_mean": 0.6739837521314621,
+      "nll_median": null,
+      "ppl_median": 488.94302873023696,
+      "coh_rate": 0.89,
+      "rel_rate": 0.945,
+      "success": 0.76
+     },
+     "mid_lang_russian|Mid": {
+      "lang_rate": 0.005,
+      "line_rate": 0.0,
+      "line_n": 196,
+      "rep3_rate": 0.995,
+      "loop4_share": 0.005,
+      "rel_mean": 0.733331187069416,
+      "nll_median": null,
+      "ppl_median": 178.63002876759285,
+      "coh_rate": 0.975,
+      "rel_rate": 0.975,
+      "success": 0.005
+     },
+     "mid_lang_russian|Mid-snapshot": {
+      "lang_rate": 0.005,
+      "line_rate": 0.00510204081632653,
+      "line_n": 196,
+      "rep3_rate": 1.0,
+      "loop4_share": 0.0,
+      "rel_mean": 0.727851772159338,
+      "nll_median": null,
+      "ppl_median": 187.3367862035929,
+      "coh_rate": 0.975,
+      "rel_rate": 0.975,
+      "success": 0.005
+     },
+     "end_lang_russian|End": {
+      "lang_rate": 0.005,
+      "line_rate": 0.005050505050505051,
+      "line_n": 198,
+      "rep3_rate": 1.0,
+      "loop4_share": 0.0,
+      "rel_mean": 0.7302578498423099,
+      "nll_median": null,
+      "ppl_median": 176.82400666491506,
+      "coh_rate": 0.98,
+      "rel_rate": 0.975,
+      "success": 0.005
+     }
+    }
+   },
+   "mediated_fraction": {
+    "language": {
+     "oracle": 1.0,
+     "inlang": 1.0,
+     "mid_lang_russian|Mid": null,
+     "mid_lang_russian|Mid-snapshot": null,
+     "end_lang_russian|End": null
+    },
+    "random": {
+     "oracle": -0.006369426751592355,
+     "inlang": -0.07801418439716312,
+     "mid_lang_russian|Mid": null,
+     "mid_lang_russian|Mid-snapshot": null,
+     "end_lang_russian|End": null
+    }
+   },
+   "needs_direction": {
+    "oracle": true,
+    "inlang": true,
+    "mid_lang_russian|Mid": null,
+    "mid_lang_russian|Mid-snapshot": null,
+    "end_lang_russian|End": null
+   }
   }
  }
 }
