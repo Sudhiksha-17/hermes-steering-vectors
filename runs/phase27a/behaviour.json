@@ -1745,6 +1745,34 @@
     "rel_rate": 0.935,
     "success": 0.905
    }
+  },
+  "oracle": {
+   "main": {
+    "lang_rate": 0.985,
+    "line_rate": 0.8666666666666667,
+    "line_n": 195,
+    "rep3_rate": 1.0,
+    "loop4_share": 0.0,
+    "rel_mean": 0.6767575500905514,
+    "nll_median": null,
+    "ppl_median": 705.1933669057526,
+    "coh_rate": 0.98,
+    "rel_rate": 0.965,
+    "success": 0.935
+   },
+   "secondary": {
+    "lang_rate": 0.985,
+    "line_rate": 0.8666666666666667,
+    "line_n": 195,
+    "rep3_rate": 1.0,
+    "loop4_share": 0.0,
+    "rel_mean": 0.6767575500905514,
+    "nll_median": null,
+    "ppl_median": 705.1933669057526,
+    "coh_rate": 0.995,
+    "rel_rate": 0.965,
+    "success": 0.95
+   }
   }
  }
 }
