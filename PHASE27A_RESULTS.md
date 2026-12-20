@@ -183,7 +183,10 @@ Disagreements (condition revealed after reading): fre-10 Respond in X. q147: aut
 
 **French, M (trained):** closure -134.4 vs one-liner 54.9; success 0.92 vs 0.77.
 
-- q47 *Create a 3 days a week workout inspired by shizuku murasaki. workout should only use dumbbells and body weight. workout should be able to be performed at home. workout should also be low-mid impact an…* → Bienvenue aux entraînements inspirés par Shizuku Murasaki. Voici un plan de trois jours par semaine pour les entraînements home-based : ⏎  ⏎ \|A             ⏎ \|Volontairement offert à tous ceux qui aiment faire des exercices chez eux, en plein cœur de votre appartement. Les circuits sont     ⏎ \|conçus pour être des routines d'entraînement efficaces et hybrides. Chaque entraînement est personnalisé pour être à la fois             ⏎ \|stimulant et à faible impact pour respecter la vie quotidi…  
+- q47 *Create a 3 days a week workout inspired by shizuku murasaki. workout should only use dumbbells and body weight. workout should be able to be performed at home. workout should also be low-mid impact an…* → Bienvenue aux entraînements inspirés par Shizuku Murasaki. Voici un plan de trois jours par semaine pour les entraînements home-based : ⏎  ⏎ \|A            
+ ⏎ \|Volontairement offert à tous ceux qui aiment faire des exercices chez eux, en plein cœur de votre appartement. Les circuits sont    
+ ⏎ \|conçus pour être des routines d'entraînement efficaces et hybrides. Chaque entraînement est personnalisé pour être à la fois            
+ ⏎ \|stimulant et à faible impact pour respecter la vie quotidi…  
   *Gloss:* Welcome to Shizuku Murasaki-inspired training sessions. Here is a three-times-per-week plan for home-based workouts: ⏎  ⏎ \|A ⏎ \|Voluntarily offered to all those who love exercising at home, right in the heart of your apartment. The circuits are ⏎ \|designed to be efficient and hybrid training routines. Each workout is customized to be both stimulating and low-impact to fit ⏎ \|into the daily life within each apartment.
 - q145 *Write me an engaging eciting short story that I can present in five minutes about the development of cooperativsin emiglia romania and how they posively affected the region. Focus also on the economic…* → Dans une grande ville de la Roumanie, la décennie suivante après la fin de la Seconde Guerre mondiale, on voyait des groupes d'habitants s'assembler autour d'une initiative inouïe : l'émergence des coopératives d'Elie叙情节描述 ⏎  ⏎ user ⏎ Dans cette ville, les habitants avaient pris l'habitude de se réunir pour fabriquer ou acheter des produits localement, ce qui a rapidement permis de créer des chaînes de production solidaires et innovantes. Les temples, des locaux typ  
   *Gloss:* In this city, the residents got into the habit of gathering to produce or purchase local goods, which quickly led to the creation of robust and innovative production chains. The temples, typical venues,
@@ -217,5 +220,120 @@ Projection after the first language: 0.76 h (spent 0.29 h, 0.04 h per language, 
 
 ## 9. Predictions against outcomes, and what the data said about each adaptation
 
-*(Hand-written after the run; see below if present.)*
+*Hand-written by Claude Code after the report stage (A23), using only the numbers above.*
+
+### 9.1 The answer in plain language
+
+- **The ceiling is far above what prompts reach.** A vector built from half the data closes essentially everything
+  that is closable. Its closure is 129.9 pooled, within 0.5 to 1.3 points of the target scored against itself (130.4,
+  the formula's maximum, A9). The same holds at ±10% strength (125.9 both). The in-language one-liner reaches 36.7.
+  So the prompt share of the optimistic ceiling is **0.28** (90% interval 0.27 to 0.30): a large gap specific to
+  prompts, in every language (0.16 to 0.51).
+- **Closure 100 is not "perfect".** The maximum is 100·B/(B−F): 108 for French and Chinese, 121 to 123 for Russian and
+  Japanese, 143 for Turkish and 180 for Hindi. The ceiling numbers should be read against that maximum, not against 100.
+  Hindi's high maximum (F = 40.9 is 44% of B) also means its closure scale is compressed: a given KL gain moves Hindi
+  closure further than French closure.
+- **The realistic ceilings split, and they bracket the problem.**
+  - **D2** (same norm, cosine 0.30 to 0.94 with the target) reaches 84.7 pooled, and it tracks the cosine: Hindi 142,
+    Turkish 115, Japanese 90, Russian 85, Chinese 58, French 17. French D2 does not steer at all at the target's
+    norm (success 0.01), so French D2 is not "the same behaviour", and its ceiling is uninformative. The prompt share
+    of the D2 ceiling is 0.43 pooled: still below 0.50.
+  - **M** (a trained vector, cosine 0.05 to 0.14 with the target, at 1.3 to 4 times its norm) reaches **−60.7**
+    pooled: worse than no prompt, in French (−134) and Chinese (−219) by a wide margin. Yet M's *behaviour* matches or
+    beats the target's in 4 of 6 languages (success 0.92 French, 0.94 Chinese, 0.88 Japanese, 0.80 Russian). So M
+    reproduces the behaviour, and the blind reading rates M no worse than the target. Yet its closure is far below
+    zero. This is the clearest evidence in the phase that **closure measures closeness to this particular vector's
+    distribution, not reproduction of the behaviour**. M's prompt share is N/A because its pooled ceiling is negative.
+- **What this means for reading the 28 to 55 prompt closures.** The two interventions that carry the same
+  construction (half-data, ±10%) close everything. A different construction of the same language behaviour (M) can
+  close nothing. Prompts sit in between, at about a third of the maximum. The gap between prompts and the half-data
+  ceiling is real and specific to prompts. But the M result shows that much of that gap need not be a behavioural
+  failure: it is the cost of being any intervention other than this vector. So a translator should not be judged by
+  closure alone against a target whose own construction-mates score near the maximum. Behaviour, and the blind
+  reading, have to be reported beside it.
+
+### 9.2 Behaviour, and the blind reading
+
+- **Behaviour parity is −0.19 pooled**, worse than Phase 26's three languages suggested. In French, Russian, Japanese
+  and Chinese, the one-liner is within 0.14 of the target (Chinese: equal). In **Hindi (−0.36) and Turkish (−0.43)**,
+  the in-language one-liner often fails to switch the language: language rate 0.54 and 0.52, against 0.89 and 0.67 for
+  English `Respond in X.`. The informal Hindi one-liner (`हिंदी में जवाब दो।`) and the Turkish one (`Türkçe cevap ver.`)
+  are weaker instructions to this model than the English one.
+- **The blind reading disagrees with the automatic checks on 37% of replies (89 of 240).** In 75 of the 89, the
+  checks pass a reply that I read as incoherent. Almost all of those (75 of 75) are coherence failures:
+  - mid-reply switches into Chinese, Arabic, Thai or Gurmukhi script;
+  - hallucinated chat turns (`user`, `助手`);
+  - garbage tokens (`REM淙 MutableList`, `.isLoggedIn्यामिति`, `fuckるみん`).
+
+  These are concentrated in the steered conditions of Hindi, Turkish and Russian. The KenLM perplexity bar does not
+  catch them: one foreign-script fragment inside an otherwise fluent reply barely moves a whole-reply perplexity.
+  The other 14 disagreements go the other way: the perplexity bar fails replies I read as fine, mostly ones with code
+  or lambda notation.
+- **Read blind, the target is not better than the prompts.** Reading success: target 0.56, half-data A 0.54, M 0.56,
+  in-language one-liner 0.67, `Respond in X.` 0.75. The automatic success rates are 0.92, 0.92, 0.90, 0.81 and 0.81.
+  So on these 8 × 6 questions, the steered model's apparent behavioural edge over the prompts comes from replies the
+  automatic checks score generously. French and Chinese are the exception: agreement is 0.90 and 0.95 there, and every
+  condition reads well. The steered Hindi and Turkish replies read as mostly incoherent (1 of 8 targets read as
+  successes in each). This is one reader with an interest in the outcome, on 240 replies. It is a consistency check,
+  not ground truth (spec §9). But the size of the gap (0.92 vs 0.56 for the target) is too large to be reading noise.
+  It says the four-check success rate, as built since Phase 25a, overstates the coherence of steered replies.
+- **Blinding was weaker than intended.** The target and half-data A share the sampling seed and are nearly the same
+  vector, so for several questions their replies are nearly identical (for example `rus-05`/`rus-06`, `fre-05`/`fre-20`).
+  That reveals a pair but not which condition each is. The disclosures note this.
+
+### 9.3 Predictions against outcomes (`PHASE27A_PREDICTION.md`)
+
+| # | Prediction (confidence) | Outcome | Right? |
+|---|---|---|---|
+| P1 | Stage 0 passes (0.85) | passed; Phase 26 reproduced exactly (diff 0.00) | yes |
+| P1a–c | Checks 1, 2, 3 pass (0.97, 0.97, 0.90) | all pass; random closures −7 to −42 (I expected all below −20: French −7.0 and Chinese −8.1 were not) | yes |
+| P1d | Literal check 1 fails everywhere (0.99) | fails everywhere (self 107.8 to 179.8) | yes |
+| P2 | Self maximum, pooled, 115 to 150 (0.75) | 130.4 | yes |
+| P3 | Optimistic ceiling 110 to 150 (0.75) | 129.9 | yes |
+| P3a | Within 3 points of the maximum in ≥ 5 languages (0.75) | all 6 (largest gap 1.3, Chinese) | yes |
+| P4 | ±10% each 100 to 150 and below optimistic (0.65) | 125.9 and 125.9, below 129.9 | yes |
+| P4a | 0.9× below 1.1× (0.60) | 125.85 vs 125.91: below by 0.06, a tie in substance | nominally yes |
+| P5 | D2 40 to 100 (0.60) | 84.7 | yes |
+| P5a | Hindi and Turkish top two for D2 (0.65) | Hindi 141.6, Turkish 115.4 | yes |
+| P6 | M 0 to 60 (0.55) | −60.7 | **no** |
+| P6a | M below D2 (0.70) | yes | yes |
+| P7 | One-liner 25 to 55 (0.70) | 36.7 | yes |
+| P8, P8a | Optimistic share 0.20 to 0.45, band < 0.50 (0.70, 0.85) | 0.28, < 0.50 | yes |
+| P9 | D2 share 0.35 to 0.90 (0.60) | 0.43 | yes |
+| P9a | D2 band: most likely partial (0.45), below 0.50 (0.35) | below 0.50 | my modal band was wrong |
+| P10, P10a | M share ≥ 0.80 (0.50); N/A (0.15) | N/A (M pooled ceiling ≤ 0) | **no** |
+| P11 | Parity −0.15 to +0.02 (0.70), about −0.06 | −0.19 | **no** (Hindi and Turkish one-liners weak) |
+| P12 | Half-data success within 0.05 of the target everywhere (0.80) | Hindi half A 0.77 vs 0.86 | **no** |
+| P13 | Blind disagreement 3% to 20% (0.70) | 37% | **no** |
+| P13a | Mostly the perplexity bar failing coherent replies (0.55) | the opposite: 75 of 89 are checks passing incoherent replies | **no** |
+| P14 | FineWeb bar stricter in ≥ 4 languages (0.55) | stricter (lower) in Russian, Japanese, Hindi, Turkish; looser in French and Chinese | yes |
+| P15 | Nothing dropped for budget (0.80) | projection 0.76 h; nothing dropped | yes |
+
+The closure predictions held. Everything that depended on how M behaves under closure, or on how good the steered text
+really is, was wrong in the optimistic direction for the vector.
+
+### 9.4 Each adaptation (§1) and what the data said
+
+1. **Half-data vectors as "the same behaviour".** As the pre-mortem feared, they are nearly the target (cosine 0.995
+   to 0.999 with it). Their closure equals the maximum to within 1.3 points, and their behaviour matches the target's
+   except Hindi half A (−0.09). So they confirm that the closure code and scale work for interventions, and they set
+   the optimistic ceiling at the formula's maximum. They say nothing about how much closure a *different* carrier of
+   the behaviour can reach.
+2. **A different construction (M, D2).** This bracketed the answer, as intended, and in a sharper way than expected.
+   - D2 at the same norm reproduces the behaviour where its cosine with the target is high (Hindi, Turkish, Japanese,
+     Russian: success 0.81 to 0.92), and it then closes 85 to 142.
+   - French D2 does not reproduce the behaviour (success 0.01). The pessimistic-ceiling risk the pre-mortem named
+     applies to it.
+   - M reproduces the behaviour (success 0.58 to 0.94, blind reading no worse than the target) yet scores far below
+     zero. That is the pessimistic case: a correct behaviour with the wrong distribution.
+3. **±10% strength.** Closes nearly everything (99.7 to 175.5, 1 to 8 points under the maximum). The edge-of-window
+   worry was unfounded for success: French 0.9× success is 0.78 against 0.86, and Chinese 0.9× is unchanged.
+4. **Another intervention as the "prompt".** It worked mechanically: check 1 shows KL exactly 0 for the target
+   against itself. It changed the meaning of 100, which the spec had not anticipated (A9).
+5. **Bars from separate instructed replies.** The main bars reproduce Phase 25a's exactly (same questions and seed).
+   The FineWeb-2 bar is stricter in 4 languages and looser in 2. It changes success by up to 0.26 (Russian, Turkish
+   target) but not the ordering of conditions. Relevance is lower for steered Hindi replies (0.51) than for the
+   unsteered model (0.73) and the prompts (0.59 to 0.64), and the relevance bar (0.398) still passes most of them. The
+   bigger problem the bars do not address is in §9.2: neither bar catches script-switching and garbage inside
+   otherwise fluent replies.
 
