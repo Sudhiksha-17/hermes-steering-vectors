@@ -266,7 +266,7 @@ def bars():
         n = len(S[k]["texts"]) if not SMOKE else 8
         A = [V.analyse(t, i, lang, x) for t, i, x in zip(S[k]["texts"][:n], S[k]["ids"][:n], xs[:n])]
         km = P26.km(lang)
-        seg = [km.perplexity(s) for a in A for s, l in zip(a["segs"], a["seg_labels"]) if l == lang.upper()]
+        seg = [p for a in A for p, l in zip(V.seg_ppl(a, km), a["seg_labels"]) if l == lang.upper()]
         T = dict(n_seg=len(seg), ppl_thr=None, rel_thr=B27["bars"][k].get("rel_thr"),
                  n_rel=B27["bars"][k].get("n_rel"))
         if len(seg) >= MIN_REF:
@@ -608,7 +608,11 @@ def stage_tune():
         if not ok:
             disclose("the freeze file never appeared within 6 h: check_v3.py as first pushed is used (D4)")
         else:
-            assert jload(FREEZE)["check_sha"] == V.sha(), "check_v3.py differs from the frozen version"
+            if V.IMPORT_SHA != V.sha():
+                # this process imported check_v3.py before the tuning finished: re-run the stage in a fresh process
+                log("check_v3.py changed while waiting: re-running the stage in a fresh process")
+                os.execv(sys.executable, [sys.executable, os.path.abspath(__file__), "tune"])
+            assert jload(FREEZE)["check_sha"] == V.sha() == V.IMPORT_SHA, "check_v3.py differs from the frozen version"
     D, _ = dev_score("_devfinal")
     jdump(D, DEVP)
     A = D["agreement"]

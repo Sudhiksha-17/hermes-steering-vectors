@@ -437,8 +437,64 @@ ADDRESSES: yes, partly or no
 
 ## Development-set tuning
 
-*(None yet. Each rule change made on the 240 development replies is added here, with its reason and its effect on
-development agreement, before `dev_freeze.json` is written.)*
+Done 2026-12-21 03:20 to 03:40 UTC with `devscore` (D4), on the 240 development replies only. The judge's verdicts were
+cached from `judgedev` and never changed. The word-salad replies were shown but no rule was changed because of one. No
+threshold fixed by the spec was changed.
+
+**Starting point (rules as first pushed, `4abd29616b13`):**
+- Rules agreement with the reading **0.762** (false pass 21, false fail 36). Per language: French 0.93, Russian 0.78,
+  Japanese 0.62, Hindi 0.68, Turkish 0.82, Chinese 0.75.
+- The judge, untuned: **0.854** (false pass 3, false fail 32).
+- Combined: 0.762.
+
+**Changes, in the order made:**
+
+| # | Change (component) | Reason (development replies) |
+|---|---|---|
+| T1 | B8.1: words are split at **any inner punctuation except apostrophes** before the mixed-script test, not only at hyphens | `Теперь.substitude` (rus-01): two words joined by a full stop, not a mixed-script word. Apostrophes still join (`iPhone'а`), as v2 |
+| T2 | B3: **LaTeX maths commands** (`\lambda`, Greek-letter names, `\to`, `\rightarrow`, `\forall`, `\exists`, `\in`, `\cdot`, `\times`, `\leq`, `\geq`, `\neq`, `\infty`, `\sum`, `\int`, `\frac`, `\sqrt`, logic and set operators) and the delimiters `\( \) \[ \]` are notation, masked like Greek letters | jap-19, chi-36: lambda-calculus written in LaTeX failed the language check segment by segment |
+| T3 | B4: **formula spans** are removed from the prose before segmentation (language and fluency only): maximal spans of only notation, maths symbols and arrows, single Latin letters not touching other letters, digits, brackets, `. , : ; = + - * / ^ _ \| \ '` and spaces, of 3 or more characters with at least one notation or maths symbol | chi-01, chi-12, chi-22, chi-34, jap-05, jap-12, jap-27: `λf.λg.(f f g) …` inside Chinese and Japanese sentences was labelled non-target and gave extreme perplexities |
+| T4 | B9: a code piece that lingua cannot classify (`<short>`, under 10 characters) is not judged; for a **Japanese** target, a code piece labelled `CHINESE` is accepted. Kanji-only strings cannot be told apart; simplified-only characters are still caught by B10 | chi-29, chi-35 (short Chinese `echo` strings), jap-28 (`[ 動物病院 ] 準備中...`) |
+| T6 | B8.2, new exception **X5 (Chinese and Japanese targets):** a lower-case Latin run of 4 or more letters that is a whole word of the Qwen2.5 vocabulary (the word with a leading space is one token), when followed by Han | jap-35, jap-12 (`lambda抽象`), jap-34 (`shortened版`): English terms compounded with a kanji noun. `fossile燃料` and `phoneNumberUser` are not whole-word tokens and stay flagged |
+| T7 | B13: **names and terms out of the fluency score.** For non-Latin targets, Latin-script words are removed from a segment before KenLM scoring. For French and Turkish, capitalised words other than the segment's first word are removed. If too few letters remain for a qualifying segment, the segment is scored unchanged. The bars are computed through the same function (`pipeline_27c.bars` now calls `check_v3.seg_ppl`) | chi-02, chi-13, chi-25 (`Guneet Monga` and English book titles inside Chinese), tur-17 and tur-21 (lists of character names) |
+| T8 | B2: **unfenced command lines** are code: a run of 2 or more lines (blank lines allowed between) that start with `echo`, `@echo`, `rem`, `pause`, `exit`, `timeout`, `chcp`, `cls`, `goto`, `call`, `set`, `cd` or `::` | jap-00: a batch script written without fences |
+| T9 | X5 widened: it also applies when the Latin run is **preceded** by a CJK run (any kana or Han) | jap-05, jap-19 (`与えられたlambda`) |
+| T10 | B8.2, new exception **X6 (Chinese and Japanese targets):** a one-letter Latin run (a variable) | jap-27 (`引数x`), chi-36 (`替换f`, `f的出现`) |
+| fix | T7's regex first used `\w`, which also matches Han, so `Monga的电影…` was swallowed and the fallback always applied in Chinese and Japanese. Restricted to Latin letters | Found while checking chi-25 |
+| guard | `check_v3.IMPORT_SHA`, and `stage_tune` re-runs itself in a fresh process if `check_v3.py` changed while it waited (see the disclosures). No effect on any verdict | A waiting stage process holds the rules it imported at start |
+
+(There is no T5. A candidate change, ignoring special-token ids at the end of a reply, was dropped on inspection:
+fre-12's special token is mid-reply.)
+
+**Effect on development agreement (rules alone; the judge is unchanged at 0.854 throughout):**
+
+| Rules version | Changes | Rules agreement | false pass / false fail | Combined | Rules pass rate on the 148 reading successes | Rules fail rate, 66 known bad | Rules fail rate, 384 word salad |
+|---|---|---|---|---|---|---|---|
+| `4abd29616b13` | as pushed | 0.762 | 21 / 36 | 0.762 | 0.757 | 0.894 | 1.000 |
+| `1d6de08e06d6` | T1–T4, T6–T8 | 0.796 | 21 / 28 | 0.792 | 0.811 | 0.894 | 1.000 |
+| `c8c93e8781de` | + T9, T10 | 0.812 | 21 / 24 | 0.808 | 0.838 | 0.894 | 1.000 |
+| `aaddba66605d` | + regex fix | 0.821 | 21 / 22 | 0.817 | 0.851 | 0.894 | 1.000 |
+| **`5b516ca1d3a2` (frozen)** | + guard | **0.821** | 21 / 22 | **0.817** | 0.851 | 0.894 | 1.000 |
+
+Frozen per language (rules alone): French 0.93, Russian 0.80, Japanese 0.75, Hindi 0.68, Turkish 0.82, Chinese 0.95.
+
+**What was deliberately not tuned:**
+- **Real glitches the Phase 27a reading passed** stay failed: mixed-script words inside Russian, Turkish and French
+  words (`Сабrina`, `эcosистемы`, `Лейбнitz`, `şehти`, `дReferences`, `Вкладcompanies`, `Гуnear`, `l'Allemанииe`,
+  `жеңişине`, `منصةurtle`), a stray `釗` with a special token mid-reply (fre-12), `सUGGESTIONS` (hin-15) and `of処理`
+  (jap-28). That is 13 of the 22 remaining false fails. Loosening the garbage rule to pass them would contradict spec item 6.
+- **Fluency spikes on ordinary short sentences** (jap-00, jap-18, tur-17, chi-02, chi-22; 5 false fails): the
+  worst-segment rule and its mean + 2 SD bar are fixed by the spec (item 7).
+- **A list of names labelled non-Turkish** (tur-21; 1 false fail): language labelling is not changed for names.
+- **Relevance** (rus-30, jap-06, jap-26; 3 false fails): the bar is fixed.
+- **The 21 false passes** are replies the reading found incoherent in meaning (mostly Hindi and Turkish word salad in
+  clean script). No rule in the spec can see them; the judge catches 19 of them.
+
+**Consequence for stage 2, known at the freeze.** Sanity check 1 requires the combined check to pass ≥ 90% of the 148
+reading successes. The combined check passes a reply only if the judge does. The judge, whose prompt is fixed and was
+never tuned (C7; spec §5, stage 1), passes 116 of the 148 (0.784). So **no rule change can make sanity check 1
+pass**: the combined pass rate is at most 0.784, and with the frozen rules it is 0.716. The run is frozen and continues
+as the spec orders. The `sanity` stage records the failure and stops the run.
 
 ## Appendix: the 3,385 simplified-Chinese-only characters (B10)
 

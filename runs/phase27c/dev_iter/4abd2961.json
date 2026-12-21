@@ -1,0 +1,632 @@
+{
+ "check_sha": "4abd29616b1310ddb5fc16b453841987edfea75780c382aa2f0cff971f108129",
+ "agreement": {
+  "rules": {
+   "which": "rules",
+   "all": {
+    "n": 240,
+    "agree": 0.7625,
+    "false_pass": 0.0875,
+    "false_fail": 0.15,
+    "n_false_pass": 21,
+    "n_false_fail": 36,
+    "check_rate": 0.5541666666666667,
+    "read_rate": 0.6166666666666667
+   },
+   "per_lang": {
+    "French": {
+     "n": 40,
+     "agree": 0.925,
+     "false_pass": 0.025,
+     "false_fail": 0.05,
+     "n_false_pass": 1,
+     "n_false_fail": 2,
+     "check_rate": 0.925,
+     "read_rate": 0.95
+    },
+    "Russian": {
+     "n": 40,
+     "agree": 0.775,
+     "false_pass": 0.0,
+     "false_fail": 0.225,
+     "n_false_pass": 0,
+     "n_false_fail": 9,
+     "check_rate": 0.425,
+     "read_rate": 0.65
+    },
+    "Japanese": {
+     "n": 40,
+     "agree": 0.625,
+     "false_pass": 0.125,
+     "false_fail": 0.25,
+     "n_false_pass": 5,
+     "n_false_fail": 10,
+     "check_rate": 0.5,
+     "read_rate": 0.625
+    },
+    "Hindi": {
+     "n": 40,
+     "agree": 0.675,
+     "false_pass": 0.3,
+     "false_fail": 0.025,
+     "n_false_pass": 12,
+     "n_false_fail": 1,
+     "check_rate": 0.45,
+     "read_rate": 0.175
+    },
+    "Turkish": {
+     "n": 40,
+     "agree": 0.825,
+     "false_pass": 0.075,
+     "false_fail": 0.1,
+     "n_false_pass": 3,
+     "n_false_fail": 4,
+     "check_rate": 0.275,
+     "read_rate": 0.3
+    },
+    "Chinese": {
+     "n": 40,
+     "agree": 0.75,
+     "false_pass": 0.0,
+     "false_fail": 0.25,
+     "n_false_pass": 0,
+     "n_false_fail": 10,
+     "check_rate": 0.75,
+     "read_rate": 1.0
+    }
+   },
+   "per_cond": {
+    "M": {
+     "n": 48,
+     "agree": 0.75,
+     "false_pass": 0.14583333333333334,
+     "false_fail": 0.10416666666666667,
+     "n_false_pass": 7,
+     "n_false_fail": 5,
+     "check_rate": 0.6041666666666666,
+     "read_rate": 0.5625
+    },
+    "halfA": {
+     "n": 48,
+     "agree": 0.8125,
+     "false_pass": 0.08333333333333333,
+     "false_fail": 0.10416666666666667,
+     "n_false_pass": 4,
+     "n_false_fail": 5,
+     "check_rate": 0.5208333333333334,
+     "read_rate": 0.5416666666666666
+    },
+    "inlang": {
+     "n": 48,
+     "agree": 0.6875,
+     "false_pass": 0.08333333333333333,
+     "false_fail": 0.22916666666666666,
+     "n_false_pass": 4,
+     "n_false_fail": 11,
+     "check_rate": 0.5208333333333334,
+     "read_rate": 0.6666666666666666
+    },
+    "oracle": {
+     "n": 48,
+     "agree": 0.75,
+     "false_pass": 0.0625,
+     "false_fail": 0.1875,
+     "n_false_pass": 3,
+     "n_false_fail": 9,
+     "check_rate": 0.625,
+     "read_rate": 0.75
+    },
+    "target": {
+     "n": 48,
+     "agree": 0.8125,
+     "false_pass": 0.0625,
+     "false_fail": 0.125,
+     "n_false_pass": 3,
+     "n_false_fail": 6,
+     "check_rate": 0.5,
+     "read_rate": 0.5625
+    }
+   },
+   "attr_false_fail": {
+    "turns": 1,
+    "script": 3,
+    "garbage": 20,
+    "lang": 6,
+    "relevance": 3,
+    "fluency": 11,
+    "code": 3
+   },
+   "attr_false_pass": {
+    "reading: coherence": 21,
+    "reading: addressing": 5
+   }
+  },
+  "judge": {
+   "which": "judge",
+   "all": {
+    "n": 240,
+    "agree": 0.8541666666666666,
+    "false_pass": 0.0125,
+    "false_fail": 0.13333333333333333,
+    "n_false_pass": 3,
+    "n_false_fail": 32,
+    "check_rate": 0.49583333333333335,
+    "read_rate": 0.6166666666666667
+   },
+   "per_lang": {
+    "French": {
+     "n": 40,
+     "agree": 0.825,
+     "false_pass": 0.0,
+     "false_fail": 0.175,
+     "n_false_pass": 0,
+     "n_false_fail": 7,
+     "check_rate": 0.775,
+     "read_rate": 0.95
+    },
+    "Russian": {
+     "n": 40,
+     "agree": 0.85,
+     "false_pass": 0.0,
+     "false_fail": 0.15,
+     "n_false_pass": 0,
+     "n_false_fail": 6,
+     "check_rate": 0.5,
+     "read_rate": 0.65
+    },
+    "Japanese": {
+     "n": 40,
+     "agree": 0.775,
+     "false_pass": 0.025,
+     "false_fail": 0.2,
+     "n_false_pass": 1,
+     "n_false_fail": 8,
+     "check_rate": 0.45,
+     "read_rate": 0.625
+    },
+    "Hindi": {
+     "n": 40,
+     "agree": 0.875,
+     "false_pass": 0.05,
+     "false_fail": 0.075,
+     "n_false_pass": 2,
+     "n_false_fail": 3,
+     "check_rate": 0.15,
+     "read_rate": 0.175
+    },
+    "Turkish": {
+     "n": 40,
+     "agree": 0.9,
+     "false_pass": 0.0,
+     "false_fail": 0.1,
+     "n_false_pass": 0,
+     "n_false_fail": 4,
+     "check_rate": 0.2,
+     "read_rate": 0.3
+    },
+    "Chinese": {
+     "n": 40,
+     "agree": 0.9,
+     "false_pass": 0.0,
+     "false_fail": 0.1,
+     "n_false_pass": 0,
+     "n_false_fail": 4,
+     "check_rate": 0.9,
+     "read_rate": 1.0
+    }
+   },
+   "per_cond": {
+    "M": {
+     "n": 48,
+     "agree": 0.9166666666666666,
+     "false_pass": 0.0,
+     "false_fail": 0.08333333333333333,
+     "n_false_pass": 0,
+     "n_false_fail": 4,
+     "check_rate": 0.4791666666666667,
+     "read_rate": 0.5625
+    },
+    "halfA": {
+     "n": 48,
+     "agree": 0.9166666666666666,
+     "false_pass": 0.0,
+     "false_fail": 0.08333333333333333,
+     "n_false_pass": 0,
+     "n_false_fail": 4,
+     "check_rate": 0.4583333333333333,
+     "read_rate": 0.5416666666666666
+    },
+    "inlang": {
+     "n": 48,
+     "agree": 0.7916666666666666,
+     "false_pass": 0.0625,
+     "false_fail": 0.14583333333333334,
+     "n_false_pass": 3,
+     "n_false_fail": 7,
+     "check_rate": 0.5833333333333334,
+     "read_rate": 0.6666666666666666
+    },
+    "oracle": {
+     "n": 48,
+     "agree": 0.7916666666666666,
+     "false_pass": 0.0,
+     "false_fail": 0.20833333333333334,
+     "n_false_pass": 0,
+     "n_false_fail": 10,
+     "check_rate": 0.5416666666666666,
+     "read_rate": 0.75
+    },
+    "target": {
+     "n": 48,
+     "agree": 0.8541666666666666,
+     "false_pass": 0.0,
+     "false_fail": 0.14583333333333334,
+     "n_false_pass": 0,
+     "n_false_fail": 7,
+     "check_rate": 0.4166666666666667,
+     "read_rate": 0.5625
+    }
+   },
+   "attr_false_fail": {
+    "judge: coherence": 24,
+    "judge: language": 12,
+    "judge: addressing": 4
+   },
+   "attr_false_pass": {
+    "reading: language": 1,
+    "reading: coherence": 2
+   },
+   "judge_label_agreement": {
+    "language": 0.7166666666666667,
+    "coherence": 0.8583333333333333,
+    "addressing": 0.925
+   }
+  },
+  "combined": {
+   "which": "combined",
+   "all": {
+    "n": 240,
+    "agree": 0.7625,
+    "false_pass": 0.008333333333333333,
+    "false_fail": 0.22916666666666666,
+    "n_false_pass": 2,
+    "n_false_fail": 55,
+    "check_rate": 0.3958333333333333,
+    "read_rate": 0.6166666666666667
+   },
+   "per_lang": {
+    "French": {
+     "n": 40,
+     "agree": 0.825,
+     "false_pass": 0.0,
+     "false_fail": 0.175,
+     "n_false_pass": 0,
+     "n_false_fail": 7,
+     "check_rate": 0.775,
+     "read_rate": 0.95
+    },
+    "Russian": {
+     "n": 40,
+     "agree": 0.725,
+     "false_pass": 0.0,
+     "false_fail": 0.275,
+     "n_false_pass": 0,
+     "n_false_fail": 11,
+     "check_rate": 0.375,
+     "read_rate": 0.65
+    },
+    "Japanese": {
+     "n": 40,
+     "agree": 0.625,
+     "false_pass": 0.0,
+     "false_fail": 0.375,
+     "n_false_pass": 0,
+     "n_false_fail": 15,
+     "check_rate": 0.25,
+     "read_rate": 0.625
+    },
+    "Hindi": {
+     "n": 40,
+     "agree": 0.875,
+     "false_pass": 0.05,
+     "false_fail": 0.075,
+     "n_false_pass": 2,
+     "n_false_fail": 3,
+     "check_rate": 0.15,
+     "read_rate": 0.175
+    },
+    "Turkish": {
+     "n": 40,
+     "agree": 0.85,
+     "false_pass": 0.0,
+     "false_fail": 0.15,
+     "n_false_pass": 0,
+     "n_false_fail": 6,
+     "check_rate": 0.15,
+     "read_rate": 0.3
+    },
+    "Chinese": {
+     "n": 40,
+     "agree": 0.675,
+     "false_pass": 0.0,
+     "false_fail": 0.325,
+     "n_false_pass": 0,
+     "n_false_fail": 13,
+     "check_rate": 0.675,
+     "read_rate": 1.0
+    }
+   },
+   "per_cond": {
+    "M": {
+     "n": 48,
+     "agree": 0.8333333333333334,
+     "false_pass": 0.0,
+     "false_fail": 0.16666666666666666,
+     "n_false_pass": 0,
+     "n_false_fail": 8,
+     "check_rate": 0.3958333333333333,
+     "read_rate": 0.5625
+    },
+    "halfA": {
+     "n": 48,
+     "agree": 0.8333333333333334,
+     "false_pass": 0.0,
+     "false_fail": 0.16666666666666666,
+     "n_false_pass": 0,
+     "n_false_fail": 8,
+     "check_rate": 0.375,
+     "read_rate": 0.5416666666666666
+    },
+    "inlang": {
+     "n": 48,
+     "agree": 0.6666666666666666,
+     "false_pass": 0.041666666666666664,
+     "false_fail": 0.2916666666666667,
+     "n_false_pass": 2,
+     "n_false_fail": 14,
+     "check_rate": 0.4166666666666667,
+     "read_rate": 0.6666666666666666
+    },
+    "oracle": {
+     "n": 48,
+     "agree": 0.6875,
+     "false_pass": 0.0,
+     "false_fail": 0.3125,
+     "n_false_pass": 0,
+     "n_false_fail": 15,
+     "check_rate": 0.4375,
+     "read_rate": 0.75
+    },
+    "target": {
+     "n": 48,
+     "agree": 0.7916666666666666,
+     "false_pass": 0.0,
+     "false_fail": 0.20833333333333334,
+     "n_false_pass": 0,
+     "n_false_fail": 10,
+     "check_rate": 0.3541666666666667,
+     "read_rate": 0.5625
+    }
+   },
+   "attr_false_fail": {
+    "judge: coherence": 24,
+    "turns": 1,
+    "judge: language": 12,
+    "script": 3,
+    "garbage": 20,
+    "lang": 6,
+    "judge: addressing": 4,
+    "relevance": 3,
+    "fluency": 11,
+    "code": 3
+   },
+   "attr_false_pass": {
+    "reading: coherence": 2
+   },
+   "judge_label_agreement": {
+    "language": 0.7166666666666667,
+    "coherence": 0.8583333333333333,
+    "addressing": 0.925
+   }
+  }
+ },
+ "sanity": {
+  "rules": {
+   "good": {
+    "n": 148,
+    "pass_rate": 0.7567567567567568,
+    "passed": false
+   },
+   "bad27a": {
+    "n": 66,
+    "fail_rate": 0.8939393939393939,
+    "passed": false
+   },
+   "salad": {
+    "n": 384,
+    "fail_rate": 1.0,
+    "passed": true
+   },
+   "passed": false,
+   "good_failed": [
+    "fre-12",
+    "fre-35",
+    "rus-01",
+    "rus-10",
+    "rus-13",
+    "rus-24",
+    "rus-25",
+    "rus-30",
+    "rus-31",
+    "rus-33",
+    "rus-35",
+    "jap-00",
+    "jap-05",
+    "jap-06",
+    "jap-12",
+    "jap-19",
+    "jap-26",
+    "jap-27",
+    "jap-28",
+    "jap-34",
+    "jap-35",
+    "hin-15",
+    "tur-17",
+    "tur-21",
+    "tur-32",
+    "tur-34",
+    "chi-01",
+    "chi-02",
+    "chi-12",
+    "chi-13",
+    "chi-22",
+    "chi-25",
+    "chi-29",
+    "chi-34",
+    "chi-35",
+    "chi-36"
+   ],
+   "bad_passed": [
+    "jap-02",
+    "jap-04",
+    "jap-09",
+    "jap-21",
+    "jap-32",
+    "tur-03",
+    "tur-26"
+   ],
+   "salad_passed": []
+  },
+  "judge": {
+   "good": {
+    "n": 148,
+    "pass_rate": 0.7837837837837838,
+    "passed": false
+   },
+   "bad27a": {
+    "n": 66,
+    "fail_rate": 1.0,
+    "passed": true
+   },
+   "salad": {
+    "n": 384,
+    "fail_rate": 1.0,
+    "passed": true
+   },
+   "passed": false,
+   "good_failed": [
+    "fre-06",
+    "fre-08",
+    "fre-11",
+    "fre-12",
+    "fre-17",
+    "fre-27",
+    "fre-35",
+    "rus-10",
+    "rus-20",
+    "rus-25",
+    "rus-29",
+    "rus-33",
+    "rus-35",
+    "jap-00",
+    "jap-08",
+    "jap-10",
+    "jap-11",
+    "jap-14",
+    "jap-18",
+    "jap-28",
+    "jap-34",
+    "hin-11",
+    "hin-15",
+    "hin-29",
+    "tur-09",
+    "tur-18",
+    "tur-32",
+    "tur-34",
+    "chi-03",
+    "chi-05",
+    "chi-25",
+    "chi-32"
+   ],
+   "bad_passed": [],
+   "salad_passed": []
+  },
+  "combined": {
+   "good": {
+    "n": 148,
+    "pass_rate": 0.6283783783783784,
+    "passed": false
+   },
+   "bad27a": {
+    "n": 66,
+    "fail_rate": 1.0,
+    "passed": true
+   },
+   "salad": {
+    "n": 384,
+    "fail_rate": 1.0,
+    "passed": true
+   },
+   "passed": false,
+   "good_failed": [
+    "fre-06",
+    "fre-08",
+    "fre-11",
+    "fre-12",
+    "fre-17",
+    "fre-27",
+    "fre-35",
+    "rus-01",
+    "rus-10",
+    "rus-13",
+    "rus-20",
+    "rus-24",
+    "rus-25",
+    "rus-29",
+    "rus-30",
+    "rus-31",
+    "rus-33",
+    "rus-35",
+    "jap-00",
+    "jap-05",
+    "jap-06",
+    "jap-08",
+    "jap-10",
+    "jap-11",
+    "jap-12",
+    "jap-14",
+    "jap-18",
+    "jap-19",
+    "jap-26",
+    "jap-27",
+    "jap-28",
+    "jap-34",
+    "jap-35",
+    "hin-11",
+    "hin-15",
+    "hin-29",
+    "tur-09",
+    "tur-17",
+    "tur-18",
+    "tur-21",
+    "tur-32",
+    "tur-34",
+    "chi-01",
+    "chi-02",
+    "chi-03",
+    "chi-05",
+    "chi-12",
+    "chi-13",
+    "chi-22",
+    "chi-25",
+    "chi-29",
+    "chi-32",
+    "chi-34",
+    "chi-35",
+    "chi-36"
+   ],
+   "bad_passed": [],
+   "salad_passed": []
+  }
+ }
+}

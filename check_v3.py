@@ -19,6 +19,8 @@ import os
 import re
 import unicodedata
 
+import regex
+
 os.environ.setdefault("HF_HOME", "/workspace/.cache/huggingface")
 
 import check_v2 as V2
@@ -50,10 +52,13 @@ LIST_RX = re.compile(r"^\s*(?:[-*+•·]|\d+[.)])\s")
 CODE_HINT_RX = re.compile(
     r"[;{}=<>]|\w\(|^\s*(?:def|class|import|from|return|if|for|while|echo|print|printf|var|let|const|function|"
     r"public|private|static|void|int|#include|SELECT|INSERT|UPDATE|@echo|REM|set|cd|pip|npm|git|python|sudo)\b")
+CMD_RX = re.compile(r"^\s*(?:@?echo|rem|pause|exit|timeout|chcp|cls|goto|call|set|cd)(?:\s|$|\.)|^\s*::",
+                    re.IGNORECASE)                  # T8: batch/shell command lines
 URL_RX = V2.URL_RX
 NUM_RX = V2.NUM_RX
 SPLIT_RX = V2.SPLIT_RX
 HYPHEN_RX = V2.HYPHEN_RX
+PUNCT_SPLIT_RX = regex.compile(r"[^\P{P}'’]+|\p{S}+")   # T1: split at inner punctuation (not apostrophes)
 
 # B9: natural-language text inside code
 CODE_NL_RX = [
@@ -107,8 +112,21 @@ def nletters(s):
     return sum(unicodedata.category(c)[0] in "LM" for c in s)
 
 
+LATEX_RX = re.compile(                             # T2: LaTeX maths commands and delimiters are notation
+    r"\\(?:alpha|beta|gamma|delta|epsilon|varepsilon|zeta|eta|theta|vartheta|iota|kappa|lambda|mu|nu|xi|pi|rho|"
+    r"sigma|tau|upsilon|phi|varphi|chi|psi|omega|Gamma|Delta|Theta|Lambda|Xi|Pi|Sigma|Phi|Psi|Omega|to|rightarrow|"
+    r"leftarrow|Rightarrow|Leftarrow|leftrightarrow|mapsto|forall|exists|in|notin|cdot|times|leq|geq|neq|le|ge|ne|"
+    r"infty|sum|prod|int|frac|sqrt|land|lor|neg|equiv|approx|subset|subseteq|cup|cap|vdash|models)(?![A-Za-z])"
+    r"|\\[\[\]()]")
+FORMULA_RX = regex.compile(                        # T3: a formula span (notation, single letters, operators)
+    r"(?:[\u2219\u2190-\u21FF\p{Sm}()\[\]{}.,:;=+\-*/^_|\\'0-9 \t]|(?<!\p{L})[A-Za-z](?!\p{L}))+")
+FORMULA_MARK_RX = regex.compile(r"[\u2219\u2190-\u21FF\p{Sm}]")
+
+
 def mask_greek(text):
-    """B3: Greek letters in a run of at most GREEK_RUN_MAX Greek letters are notation: replaced by NOTATION."""
+    """B3: Greek letters in a run of at most GREEK_RUN_MAX Greek letters are notation: replaced by NOTATION.
+    T2: LaTeX maths commands (\\lambda, \\to, ...) and the delimiters \\( \\) \\[ \\] are notation too."""
+    text = LATEX_RX.sub(NOTATION, text)
     out = list(text)
     i = 0
     while i < len(text):
@@ -139,6 +157,20 @@ def split_code(text):
         elif fence:
             is_code[i] = True
     i = 0
+    while i < len(lines):                                                  # T8: unfenced command lines
+        if not is_code[i] and CMD_RX.match(lines[i]):
+            j = i
+            while j < len(lines) and not is_code[j] and (CMD_RX.match(lines[j]) or not lines[j].strip()):
+                j += 1
+            while j > i and not lines[j - 1].strip():
+                j -= 1
+            if sum(1 for k in range(i, j) if CMD_RX.match(lines[k])) >= 2:
+                for k in range(i, j):
+                    is_code[k] = True
+            i = max(j, i + 1)
+        else:
+            i += 1
+    i = 0
     while i < len(lines):
         if not is_code[i] and INDENT_RX.match(lines[i]) and not LIST_RX.match(lines[i]):
             j = i
@@ -161,9 +193,16 @@ def split_code(text):
     return "\n".join(prose), code, is_code
 
 
+def drop_formulas(prose):
+    """T3: formula spans (only notation, maths symbols, single Latin letters, digits, brackets and operators, with at
+    least one notation or maths symbol, 3+ characters) are notation, not language: removed before segmentation."""
+    return FORMULA_RX.sub(lambda m: " " if len(m.group(0).strip()) >= 3 and FORMULA_MARK_RX.search(m.group(0))
+                          else m.group(0), prose)
+
+
 def segments(prose):
-    """v2 A3 segmentation of the prose (numbers removed)."""
-    t = NUM_RX.sub(" ", prose)
+    """v2 A3 segmentation of the prose (numbers removed); T3 formula spans removed first."""
+    t = NUM_RX.sub(" ", drop_formulas(prose))
     segs = []
     for ln in t.split("\n"):
         for s in SPLIT_RX.split(ln):
@@ -229,6 +268,11 @@ def glued(text, lang, question):
             continue
         if lang in CJK_TARGETS and gb != "Hangul" and ga != "Hangul" and NAME_RX.match(lat):   # X4
             continue
+        if lang in CJK_TARGETS and lat.islower() and len(lat) >= 4 and whole_word(lat) and \
+                (side == "before" or script_of(other[0]) == "Han"):           # X5 (T6, T9)
+            continue
+        if lang in CJK_TARGETS and len(lat) == 1:                          # X6 (T10): a one-letter variable
+            continue
         if lang == "Japanese":                                             # X3
             if side == "after" and other.startswith(PARTICLES_AFTER):
                 continue
@@ -238,13 +282,25 @@ def glued(text, lang, question):
     return bad
 
 
+@functools.lru_cache(maxsize=None)
+def whole_word(w):
+    """T6: the word with a leading space is a single token of the Qwen2.5 vocabulary (a frequent whole word)."""
+    from transformers import AutoTokenizer
+    if "t" not in _TOK:
+        _TOK["t"] = AutoTokenizer.from_pretrained(P24.SUBJECT, revision=P24.SUBJECT_REV)
+    return len(_TOK["t"].encode(" " + w, add_special_tokens=False)) == 1
+
+
+_TOK = {}
+
+
 def mixed_words(prose, lang):
     """B8.1 (v2 A6.1): whitespace words (punctuation stripped, split at hyphens) whose letters span two or more
     script groups. Latin + exactly one of CJK/Hangul/Devanagari is left to glued() and its exceptions."""
     bad = []
     for w in prose.split():
         w = w.strip("".join(c for c in set(w) if unicodedata.category(c)[0] in "PS"))
-        for p in HYPHEN_RX.split(w):
+        for p in PUNCT_SPLIT_RX.split(w):
             g = {group_of(s) for s in (script_of(c) for c in p) if s is not None}
             if len(g) == 2 and "Latin" in g and g & {"CJK", "Hangul", "Devanagari"}:
                 continue
@@ -306,7 +362,8 @@ def code_check(code_lines, lang):
                 if nletters(p) >= minlen:
                     pieces.append(p)
     labs = [P24.label(p) for p in pieces]
-    bad_lang = [(p[:80], l) for p, l in zip(pieces, labs) if l not in (lang.upper(), "ENGLISH")]
+    ok = {lang.upper(), "ENGLISH", "<short>"} | ({"CHINESE"} if lang == "Japanese" else set())   # T4
+    bad_lang = [(p[:80], l) for p, l in zip(pieces, labs) if l not in ok]
     return bad_chars[:40], bad_lang, len(pieces)
 
 
@@ -356,7 +413,7 @@ def analyse(text, ids, lang, question=""):
     cjk_hits = [c for c in no_url if c in so] if lang == "Japanese" else []     # B10
     r3 = C19.rep3(ids)                                                   # B14
     return dict(
-        segs=[s for s, _ in kept], seg_labels=[l for _, l in kept], n_segs=len(kept),
+        lang_name=lang, segs=[s for s, _ in kept], seg_labels=[l for _, l in kept], n_segs=len(kept),
         english_segs=english, cut_seg=all_segs[cut_seg][:120] if cut_seg is not None else None,
         cut_dropped=cut_dropped,
         hit_limit=hit_limit, lang_fail_segs=[s[:120] for s, _ in fails],
@@ -373,9 +430,25 @@ def analyse(text, ids, lang, question=""):
     )
 
 
+LATIN_WORDS_RX = re.compile(r"[A-Za-zÀ-ÖØ-öø-ÿ][A-Za-zÀ-ÖØ-öø-ÿ0-9'’\-]*(?:[ \t]+[A-Za-zÀ-ÖØ-öø-ÿ][A-Za-zÀ-ÖØ-öø-ÿ0-9'’\-]*)*")
+CAP_WORD_RX = regex.compile(r"(?<=\S[ \t]+)\p{Lu}[\p{L}\p{M}0-9'’\-]*")
+
+
+def fluency_text(s, lang):
+    """T7: names and terms out of the fluency score. Non-Latin targets: Latin-script words are removed. Latin targets:
+    capitalised words other than the segment's first word are removed. If fewer qualifying letters than a qualifying
+    segment needs would remain, the segment is scored unchanged."""
+    if TARGET_SCRIPTS[lang] == {"Latin"}:
+        t = CAP_WORD_RX.sub(" ", s)
+    else:
+        t = LATIN_WORDS_RX.sub("" if lang in CJK_TARGETS else " ", s)
+    t = re.sub(r"[ \t]+", " ", t).strip()
+    return t if nletters(t) >= MIN_SEG.get(lang, MIN_SEG_DEFAULT) else s
+
+
 def seg_ppl(a, km):
-    """B13: KenLM perplexity of every segment kept for the language check (v2 A8)."""
-    return [km.perplexity(s) for s in a["segs"]]
+    """B13: KenLM perplexity of every segment kept for the language check (v2 A8), names out (T7)."""
+    return [km.perplexity(fluency_text(s, a["lang_name"])) for s in a["segs"]]
 
 
 RULE_COMPONENTS = ["lang", "script", "turns", "garbage", "code", "cjk", "fluency", "relevance", "nondeg"]
@@ -400,3 +473,6 @@ def finalize(a, ppls, rel, bars):
 
 def sha():
     return hashlib.sha256(open(os.path.abspath(__file__), "rb").read()).hexdigest()
+
+
+IMPORT_SHA = sha()   # the version this process runs (pipeline_27c.stage_tune compares it with the file on disk)
