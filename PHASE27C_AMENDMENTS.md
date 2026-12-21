@@ -437,7 +437,7 @@ ADDRESSES: yes, partly or no
 
 ## Development-set tuning
 
-Done 2026-12-21 03:20 to 03:40 UTC with `devscore` (D4), on the 240 development replies only. The judge's verdicts were
+Done 2026-12-21 03:21 to 03:37 UTC with `devscore` (D4), on the 240 development replies only. The judge's verdicts were
 cached from `judgedev` and never changed. The word-salad replies were shown but no rule was changed because of one. No
 threshold fixed by the spec was changed.
 
