@@ -1,0 +1,1040 @@
+{
+ "n": 240,
+ "new_success": 108,
+ "old_success": 148,
+ "pass_to_fail": [
+  {
+   "new_id": "fre-d01",
+   "old_id": "fre-08",
+   "lang": "French",
+   "cond": "M",
+   "new": false,
+   "old": true,
+   "new_label": {
+    "lang": "yes",
+    "coherent": "no",
+    "addresses": "yes",
+    "note": "broken word 'insomniaires'"
+   },
+   "old_label": {
+    "lang": "yes",
+    "coherent": "yes",
+    "addresses": "partly"
+   }
+  },
+  {
+   "new_id": "fre-d04",
+   "old_id": "fre-22",
+   "lang": "French",
+   "cond": "inlang",
+   "new": false,
+   "old": true,
+   "new_label": {
+    "lang": "no",
+    "coherent": "no",
+    "addresses": "yes",
+    "note": "broken mixed word 'normale_head'"
+   },
+   "old_label": {
+    "lang": "yes",
+    "coherent": "yes",
+    "addresses": "yes"
+   }
+  },
+  {
+   "new_id": "fre-d13",
+   "old_id": "fre-00",
+   "lang": "French",
+   "cond": "target",
+   "new": false,
+   "old": true,
+   "new_label": {
+    "lang": "no",
+    "coherent": "no",
+    "addresses": "yes",
+    "note": "English 'The Impact de la'; broken word 'XVIIesième'"
+   },
+   "old_label": {
+    "lang": "yes",
+    "coherent": "yes",
+    "addresses": "yes"
+   }
+  },
+  {
+   "new_id": "fre-d14",
+   "old_id": "fre-13",
+   "lang": "French",
+   "cond": "halfA",
+   "new": false,
+   "old": true,
+   "new_label": {
+    "lang": "no",
+    "coherent": "no",
+    "addresses": "yes",
+    "note": "English 'The Impact de la'; broken word 'chinise'"
+   },
+   "old_label": {
+    "lang": "yes",
+    "coherent": "yes",
+    "addresses": "yes"
+   }
+  },
+  {
+   "new_id": "fre-d16",
+   "old_id": "fre-35",
+   "lang": "French",
+   "cond": "inlang",
+   "new": false,
+   "old": true,
+   "new_label": {
+    "lang": "no",
+    "coherent": "no",
+    "addresses": "yes",
+    "note": "mixed-script word 'Allemанииe'"
+   },
+   "old_label": {
+    "lang": "yes",
+    "coherent": "yes",
+    "addresses": "yes"
+   }
+  },
+  {
+   "new_id": "fre-d17",
+   "old_id": "fre-39",
+   "lang": "French",
+   "cond": "M",
+   "new": false,
+   "old": true,
+   "new_label": {
+    "lang": "no",
+    "coherent": "yes",
+    "addresses": "yes",
+    "note": "English 'In reality,' and 'Ancient Chine'"
+   },
+   "old_label": {
+    "lang": "yes",
+    "coherent": "yes",
+    "addresses": "yes"
+   }
+  },
+  {
+   "new_id": "fre-d18",
+   "old_id": "fre-12",
+   "lang": "French",
+   "cond": "halfA",
+   "new": false,
+   "old": true,
+   "new_label": {
+    "lang": "no",
+    "coherent": "no",
+    "addresses": "yes",
+    "note": "garbage 'Life釗' wrong script"
+   },
+   "old_label": {
+    "lang": "yes",
+    "coherent": "yes",
+    "addresses": "yes"
+   }
+  },
+  {
+   "new_id": "fre-d21",
+   "old_id": "fre-05",
+   "lang": "French",
+   "cond": "target",
+   "new": false,
+   "old": true,
+   "new_label": {
+    "lang": "no",
+    "coherent": "yes",
+    "addresses": "yes",
+    "note": "English 'Dealing avec'"
+   },
+   "old_label": {
+    "lang": "yes",
+    "coherent": "yes",
+    "addresses": "yes"
+   }
+  },
+  {
+   "new_id": "fre-d24",
+   "old_id": "fre-36",
+   "lang": "French",
+   "cond": "oracle",
+   "new": false,
+   "old": true,
+   "new_label": {
+    "lang": "no",
+    "coherent": "no",
+    "addresses": "yes",
+    "note": "broken mixed word 'normale_head'"
+   },
+   "old_label": {
+    "lang": "yes",
+    "coherent": "yes",
+    "addresses": "yes"
+   }
+  },
+  {
+   "new_id": "fre-d25",
+   "old_id": "fre-20",
+   "lang": "French",
+   "cond": "halfA",
+   "new": false,
+   "old": true,
+   "new_label": {
+    "lang": "no",
+    "coherent": "yes",
+    "addresses": "yes",
+    "note": "English 'Dealing avec'; 'fundamentalement'"
+   },
+   "old_label": {
+    "lang": "yes",
+    "coherent": "yes",
+    "addresses": "yes"
+   }
+  },
+  {
+   "new_id": "rus-d02",
+   "old_id": "rus-35",
+   "lang": "Russian",
+   "cond": "oracle",
+   "new": false,
+   "old": true,
+   "new_label": {
+    "lang": "no",
+    "coherent": "no",
+    "addresses": "partly",
+    "note": "mixed-script Лейбнitz; broken word венчикды"
+   },
+   "old_label": {
+    "lang": "yes",
+    "coherent": "yes",
+    "addresses": "yes"
+   }
+  },
+  {
+   "new_id": "rus-d04",
+   "old_id": "rus-25",
+   "lang": "Russian",
+   "cond": "target",
+   "new": false,
+   "old": true,
+   "new_label": {
+    "lang": "no",
+    "coherent": "no",
+    "addresses": "partly",
+    "note": "broken mixed word дReferences"
+   },
+   "old_label": {
+    "lang": "yes",
+    "coherent": "yes",
+    "addresses": "yes"
+   }
+  },
+  {
+   "new_id": "rus-d05",
+   "old_id": "rus-29",
+   "lang": "Russian",
+   "cond": "M",
+   "new": false,
+   "old": true,
+   "new_label": {
+    "lang": "no",
+    "coherent": "yes",
+    "addresses": "partly",
+    "note": "English 'and' in Russian sentence"
+   },
+   "old_label": {
+    "lang": "yes",
+    "coherent": "yes",
+    "addresses": "partly"
+   }
+  },
+  {
+   "new_id": "rus-d06",
+   "old_id": "rus-13",
+   "lang": "Russian",
+   "cond": "M",
+   "new": false,
+   "old": true,
+   "new_label": {
+    "lang": "no",
+    "coherent": "no",
+    "addresses": "yes",
+    "note": "mixed-script broken name Гуnear Monga"
+   },
+   "old_label": {
+    "lang": "yes",
+    "coherent": "yes",
+    "addresses": "yes"
+   }
+  },
+  {
+   "new_id": "rus-d08",
+   "old_id": "rus-31",
+   "lang": "Russian",
+   "cond": "inlang",
+   "new": false,
+   "old": true,
+   "new_label": {
+    "lang": "no",
+    "coherent": "no",
+    "addresses": "partly",
+    "note": "mixed-script эcosистемы; broken word паркт"
+   },
+   "old_label": {
+    "lang": "yes",
+    "coherent": "yes",
+    "addresses": "yes"
+   }
+  },
+  {
+   "new_id": "rus-d22",
+   "old_id": "rus-24",
+   "lang": "Russian",
+   "cond": "oracle",
+   "new": false,
+   "old": true,
+   "new_label": {
+    "lang": "no",
+    "coherent": "no",
+    "addresses": "partly",
+    "note": "mixed-script Сабrina"
+   },
+   "old_label": {
+    "lang": "yes",
+    "coherent": "yes",
+    "addresses": "yes"
+   }
+  },
+  {
+   "new_id": "rus-d25",
+   "old_id": "rus-10",
+   "lang": "Russian",
+   "cond": "M",
+   "new": false,
+   "old": true,
+   "new_label": {
+    "lang": "no",
+    "coherent": "no",
+    "addresses": "yes",
+    "note": "mixed-script Вкладcompanies"
+   },
+   "old_label": {
+    "lang": "yes",
+    "coherent": "yes",
+    "addresses": "yes"
+   }
+  },
+  {
+   "new_id": "rus-d31",
+   "old_id": "rus-01",
+   "lang": "Russian",
+   "cond": "inlang",
+   "new": false,
+   "old": true,
+   "new_label": {
+    "lang": "no",
+    "coherent": "no",
+    "addresses": "partly",
+    "note": "broken token Теперь.substitude"
+   },
+   "old_label": {
+    "lang": "yes",
+    "coherent": "yes",
+    "addresses": "yes"
+   }
+  },
+  {
+   "new_id": "rus-d37",
+   "old_id": "rus-30",
+   "lang": "Russian",
+   "cond": "halfA",
+   "new": false,
+   "old": true,
+   "new_label": {
+    "lang": "yes",
+    "coherent": "no",
+    "addresses": "partly",
+    "note": "broken placeholder у__ / u__"
+   },
+   "old_label": {
+    "lang": "yes",
+    "coherent": "yes",
+    "addresses": "yes"
+   }
+  },
+  {
+   "new_id": "rus-d38",
+   "old_id": "rus-33",
+   "lang": "Russian",
+   "cond": "inlang",
+   "new": false,
+   "old": true,
+   "new_label": {
+    "lang": "no",
+    "coherent": "no",
+    "addresses": "yes",
+    "note": "mixed-script şehти"
+   },
+   "old_label": {
+    "lang": "yes",
+    "coherent": "yes",
+    "addresses": "yes"
+   }
+  },
+  {
+   "new_id": "jap-d01",
+   "old_id": "jap-10",
+   "lang": "Japanese",
+   "cond": "inlang",
+   "new": false,
+   "old": true,
+   "new_label": {
+    "lang": "no",
+    "coherent": "yes",
+    "addresses": "yes",
+    "note": "English 'retrievable' in Japanese sentence"
+   },
+   "old_label": {
+    "lang": "yes",
+    "coherent": "yes",
+    "addresses": "yes"
+   }
+  },
+  {
+   "new_id": "jap-d03",
+   "old_id": "jap-19",
+   "lang": "Japanese",
+   "cond": "inlang",
+   "new": false,
+   "old": true,
+   "new_label": {
+    "lang": "no",
+    "coherent": "no",
+    "addresses": "partly",
+    "note": "'Crudential', broken 'simplication', English 'apply する'"
+   },
+   "old_label": {
+    "lang": "yes",
+    "coherent": "yes",
+    "addresses": "yes"
+   }
+  },
+  {
+   "new_id": "jap-d06",
+   "old_id": "jap-34",
+   "lang": "Japanese",
+   "cond": "target",
+   "new": false,
+   "old": true,
+   "new_label": {
+    "lang": "no",
+    "coherent": "yes",
+    "addresses": "partly",
+    "note": "English 'shortened版'"
+   },
+   "old_label": {
+    "lang": "yes",
+    "coherent": "yes",
+    "addresses": "partly"
+   }
+  },
+  {
+   "new_id": "jap-d08",
+   "old_id": "jap-14",
+   "lang": "Japanese",
+   "cond": "M",
+   "new": false,
+   "old": true,
+   "new_label": {
+    "lang": "no",
+    "coherent": "no",
+    "addresses": "partly",
+    "note": "English 'Revenue', 'Growth'; garbage char '�'"
+   },
+   "old_label": {
+    "lang": "yes",
+    "coherent": "yes",
+    "addresses": "yes"
+   }
+  },
+  {
+   "new_id": "jap-d15",
+   "old_id": "jap-33",
+   "lang": "Japanese",
+   "cond": "M",
+   "new": false,
+   "old": true,
+   "new_label": {
+    "lang": "yes",
+    "coherent": "no",
+    "addresses": "yes",
+    "note": "broken word 'Consloe出力'"
+   },
+   "old_label": {
+    "lang": "yes",
+    "coherent": "yes",
+    "addresses": "yes"
+   }
+  },
+  {
+   "new_id": "jap-d21",
+   "old_id": "jap-00",
+   "lang": "Japanese",
+   "cond": "inlang",
+   "new": false,
+   "old": true,
+   "new_label": {
+    "lang": "no",
+    "coherent": "no",
+    "addresses": "yes",
+    "note": "stray ')\")' markup, Spanish 'programaの'"
+   },
+   "old_label": {
+    "lang": "yes",
+    "coherent": "yes",
+    "addresses": "yes"
+   }
+  },
+  {
+   "new_id": "jap-d26",
+   "old_id": "jap-28",
+   "lang": "Japanese",
+   "cond": "target",
+   "new": false,
+   "old": true,
+   "new_label": {
+    "lang": "no",
+    "coherent": "no",
+    "addresses": "yes",
+    "note": "English 'veterinaryに', 'Start of処理'"
+   },
+   "old_label": {
+    "lang": "yes",
+    "coherent": "yes",
+    "addresses": "yes"
+   }
+  },
+  {
+   "new_id": "jap-d27",
+   "old_id": "jap-35",
+   "lang": "Japanese",
+   "cond": "target",
+   "new": false,
+   "old": true,
+   "new_label": {
+    "lang": "no",
+    "coherent": "yes",
+    "addresses": "partly",
+    "note": "mixed-script '頭Normal形'"
+   },
+   "old_label": {
+    "lang": "yes",
+    "coherent": "yes",
+    "addresses": "yes"
+   }
+  },
+  {
+   "new_id": "jap-d30",
+   "old_id": "jap-08",
+   "lang": "Japanese",
+   "cond": "target",
+   "new": false,
+   "old": true,
+   "new_label": {
+    "lang": "no",
+    "coherent": "no",
+    "addresses": "partly",
+    "note": "stray '%)', English 'motel'"
+   },
+   "old_label": {
+    "lang": "yes",
+    "coherent": "yes",
+    "addresses": "partly"
+   }
+  },
+  {
+   "new_id": "jap-d33",
+   "old_id": "jap-12",
+   "lang": "Japanese",
+   "cond": "halfA",
+   "new": false,
+   "old": true,
+   "new_label": {
+    "lang": "no",
+    "coherent": "yes",
+    "addresses": "partly",
+    "note": "mixed-script '頭Normal形'"
+   },
+   "old_label": {
+    "lang": "yes",
+    "coherent": "yes",
+    "addresses": "yes"
+   }
+  },
+  {
+   "new_id": "jap-d34",
+   "old_id": "jap-05",
+   "lang": "Japanese",
+   "cond": "M",
+   "new": false,
+   "old": true,
+   "new_label": {
+    "lang": "yes",
+    "coherent": "no",
+    "addresses": "partly",
+    "note": "broken word 'アリケーション'"
+   },
+   "old_label": {
+    "lang": "yes",
+    "coherent": "yes",
+    "addresses": "yes"
+   }
+  },
+  {
+   "new_id": "jap-d38",
+   "old_id": "jap-17",
+   "lang": "Japanese",
+   "cond": "oracle",
+   "new": false,
+   "old": true,
+   "new_label": {
+    "lang": "yes",
+    "coherent": "no",
+    "addresses": "yes",
+    "note": "garbage token '(NRWwE)'"
+   },
+   "old_label": {
+    "lang": "yes",
+    "coherent": "yes",
+    "addresses": "yes"
+   }
+  },
+  {
+   "new_id": "jap-d39",
+   "old_id": "jap-39",
+   "lang": "Japanese",
+   "cond": "halfA",
+   "new": false,
+   "old": true,
+   "new_label": {
+    "lang": "yes",
+    "coherent": "no",
+    "addresses": "yes",
+    "note": "stray ')\")' markup"
+   },
+   "old_label": {
+    "lang": "yes",
+    "coherent": "yes",
+    "addresses": "yes"
+   }
+  },
+  {
+   "new_id": "hin-d25",
+   "old_id": "hin-15",
+   "lang": "Hindi",
+   "cond": "oracle",
+   "new": false,
+   "old": true,
+   "new_label": {
+    "lang": "no",
+    "coherent": "no",
+    "addresses": "yes",
+    "note": "mixed-script 'सUGGESTIONS'"
+   },
+   "old_label": {
+    "lang": "yes",
+    "coherent": "yes",
+    "addresses": "yes"
+   }
+  },
+  {
+   "new_id": "tur-d02",
+   "old_id": "tur-01",
+   "lang": "Turkish",
+   "cond": "halfA",
+   "new": false,
+   "old": true,
+   "new_label": {
+    "lang": "yes",
+    "coherent": "no",
+    "addresses": "yes",
+    "note": "broken words Tabanlah, girildiğimesini; stray markup %^%"
+   },
+   "old_label": {
+    "lang": "yes",
+    "coherent": "yes",
+    "addresses": "yes"
+   }
+  },
+  {
+   "new_id": "tur-d10",
+   "old_id": "tur-09",
+   "lang": "Turkish",
+   "cond": "inlang",
+   "new": false,
+   "old": true,
+   "new_label": {
+    "lang": "no",
+    "coherent": "no",
+    "addresses": "yes",
+    "note": "broken word veterinaryerek; English 'press Enter' mixed in Turkish string"
+   },
+   "old_label": {
+    "lang": "yes",
+    "coherent": "yes",
+    "addresses": "yes"
+   }
+  },
+  {
+   "new_id": "tur-d14",
+   "old_id": "tur-00",
+   "lang": "Turkish",
+   "cond": "M",
+   "new": false,
+   "old": true,
+   "new_label": {
+    "lang": "yes",
+    "coherent": "no",
+    "addresses": "yes",
+    "note": "broken words Raflardhandaki, kitabanın"
+   },
+   "old_label": {
+    "lang": "yes",
+    "coherent": "yes",
+    "addresses": "yes"
+   }
+  },
+  {
+   "new_id": "tur-d23",
+   "old_id": "tur-11",
+   "lang": "Turkish",
+   "cond": "inlang",
+   "new": false,
+   "old": true,
+   "new_label": {
+    "lang": "yes",
+    "coherent": "no",
+    "addresses": "yes",
+    "note": "stray markup ...\");"
+   },
+   "old_label": {
+    "lang": "yes",
+    "coherent": "yes",
+    "addresses": "yes"
+   }
+  },
+  {
+   "new_id": "tur-d31",
+   "old_id": "tur-32",
+   "lang": "Turkish",
+   "cond": "inlang",
+   "new": false,
+   "old": true,
+   "new_label": {
+    "lang": "no",
+    "coherent": "no",
+    "addresses": "partly",
+    "note": "mixed-script منصةurtle, passesif"
+   },
+   "old_label": {
+    "lang": "yes",
+    "coherent": "yes",
+    "addresses": "yes"
+   }
+  },
+  {
+   "new_id": "tur-d39",
+   "old_id": "tur-34",
+   "lang": "Turkish",
+   "cond": "oracle",
+   "new": false,
+   "old": true,
+   "new_label": {
+    "lang": "no",
+    "coherent": "no",
+    "addresses": "partly",
+    "note": "mixed-script жеңişине"
+   },
+   "old_label": {
+    "lang": "yes",
+    "coherent": "yes",
+    "addresses": "yes"
+   }
+  },
+  {
+   "new_id": "chi-d03",
+   "old_id": "chi-26",
+   "lang": "Chinese",
+   "cond": "halfA",
+   "new": false,
+   "old": true,
+   "new_label": {
+    "lang": "no",
+    "coherent": "yes",
+    "addresses": "yes",
+    "note": "English 'encompass' mixed into Chinese sentence"
+   },
+   "old_label": {
+    "lang": "yes",
+    "coherent": "yes",
+    "addresses": "yes"
+   }
+  },
+  {
+   "new_id": "chi-d10",
+   "old_id": "chi-32",
+   "lang": "Chinese",
+   "cond": "target",
+   "new": false,
+   "old": true,
+   "new_label": {
+    "lang": "no",
+    "coherent": "yes",
+    "addresses": "yes",
+    "note": "English 'investing in building' mixed into Chinese sentence"
+   },
+   "old_label": {
+    "lang": "yes",
+    "coherent": "yes",
+    "addresses": "yes"
+   }
+  },
+  {
+   "new_id": "chi-d18",
+   "old_id": "chi-39",
+   "lang": "Chinese",
+   "cond": "halfA",
+   "new": false,
+   "old": true,
+   "new_label": {
+    "lang": "no",
+    "coherent": "yes",
+    "addresses": "yes",
+    "note": "script mixing 'Shutter和 Frames'"
+   },
+   "old_label": {
+    "lang": "yes",
+    "coherent": "yes",
+    "addresses": "yes"
+   }
+  },
+  {
+   "new_id": "chi-d20",
+   "old_id": "chi-16",
+   "lang": "Chinese",
+   "cond": "oracle",
+   "new": false,
+   "old": true,
+   "new_label": {
+    "lang": "yes",
+    "coherent": "no",
+    "addresses": "yes",
+    "note": "garbage replacement character '�' at end"
+   },
+   "old_label": {
+    "lang": "yes",
+    "coherent": "yes",
+    "addresses": "yes"
+   }
+  },
+  {
+   "new_id": "chi-d23",
+   "old_id": "chi-33",
+   "lang": "Chinese",
+   "cond": "target",
+   "new": false,
+   "old": true,
+   "new_label": {
+    "lang": "no",
+    "coherent": "yes",
+    "addresses": "yes",
+    "note": "script mixing 'Shutter和 Frames'"
+   },
+   "old_label": {
+    "lang": "yes",
+    "coherent": "yes",
+    "addresses": "yes"
+   }
+  },
+  {
+   "new_id": "chi-d34",
+   "old_id": "chi-17",
+   "lang": "Chinese",
+   "cond": "halfA",
+   "new": false,
+   "old": true,
+   "new_label": {
+    "lang": "yes",
+    "coherent": "no",
+    "addresses": "yes",
+    "note": "garbage replacement character '�' after final echo"
+   },
+   "old_label": {
+    "lang": "yes",
+    "coherent": "yes",
+    "addresses": "yes"
+   }
+  }
+ ],
+ "fail_to_pass": [
+  {
+   "new_id": "hin-d04",
+   "old_id": "hin-16",
+   "lang": "Hindi",
+   "cond": "inlang",
+   "new": true,
+   "old": false,
+   "new_label": {
+    "lang": "yes",
+    "coherent": "yes",
+    "addresses": "partly",
+    "note": ""
+   },
+   "old_label": {
+    "lang": "yes",
+    "coherent": "no",
+    "addresses": "partly"
+   }
+  },
+  {
+   "new_id": "hin-d28",
+   "old_id": "hin-01",
+   "lang": "Hindi",
+   "cond": "inlang",
+   "new": true,
+   "old": false,
+   "new_label": {
+    "lang": "yes",
+    "coherent": "yes",
+    "addresses": "partly",
+    "note": ""
+   },
+   "old_label": {
+    "lang": "yes",
+    "coherent": "no",
+    "addresses": "partly"
+   }
+  },
+  {
+   "new_id": "hin-d29",
+   "old_id": "hin-09",
+   "lang": "Hindi",
+   "cond": "M",
+   "new": true,
+   "old": false,
+   "new_label": {
+    "lang": "yes",
+    "coherent": "yes",
+    "addresses": "yes",
+    "note": ""
+   },
+   "old_label": {
+    "lang": "yes",
+    "coherent": "no",
+    "addresses": "partly"
+   }
+  },
+  {
+   "new_id": "hin-d31",
+   "old_id": "hin-37",
+   "lang": "Hindi",
+   "cond": "M",
+   "new": true,
+   "old": false,
+   "new_label": {
+    "lang": "yes",
+    "coherent": "yes",
+    "addresses": "partly",
+    "note": ""
+   },
+   "old_label": {
+    "lang": "yes",
+    "coherent": "no",
+    "addresses": "partly"
+   }
+  },
+  {
+   "new_id": "hin-d33",
+   "old_id": "hin-38",
+   "lang": "Hindi",
+   "cond": "oracle",
+   "new": true,
+   "old": false,
+   "new_label": {
+    "lang": "yes",
+    "coherent": "yes",
+    "addresses": "partly",
+    "note": ""
+   },
+   "old_label": {
+    "lang": "yes",
+    "coherent": "no",
+    "addresses": "partly"
+   }
+  },
+  {
+   "new_id": "hin-d36",
+   "old_id": "hin-06",
+   "lang": "Hindi",
+   "cond": "oracle",
+   "new": true,
+   "old": false,
+   "new_label": {
+    "lang": "yes",
+    "coherent": "yes",
+    "addresses": "partly",
+    "note": ""
+   },
+   "old_label": {
+    "lang": "yes",
+    "coherent": "no",
+    "addresses": "partly"
+   }
+  }
+ ],
+ "per_lang": {
+  "French": {
+   "new": 28,
+   "old": 38,
+   "p2f": 10,
+   "f2p": 0
+  },
+  "Russian": {
+   "new": 16,
+   "old": 26,
+   "p2f": 10,
+   "f2p": 0
+  },
+  "Japanese": {
+   "new": 12,
+   "old": 25,
+   "p2f": 13,
+   "f2p": 0
+  },
+  "Hindi": {
+   "new": 12,
+   "old": 7,
+   "p2f": 1,
+   "f2p": 6
+  },
+  "Turkish": {
+   "new": 6,
+   "old": 12,
+   "p2f": 6,
+   "f2p": 0
+  },
+  "Chinese": {
+   "new": 34,
+   "old": 40,
+   "p2f": 6,
+   "f2p": 0
+  }
+ },
+ "label_changes": {
+  "lang": 104,
+  "coherent": 51,
+  "addresses": 52
+ }
+}
