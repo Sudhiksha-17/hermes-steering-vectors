@@ -10,5 +10,11 @@
   "time": "2026-12-21T07:00:34",
   "note": "600 questions from pool[1500:] (pool 16963, reproduces the cached split); overlap with earlier sets: exact 0, in run data 0, max 5-gram Jaccard 0.48; excluded exact_cached 1, in_run_data 0, near_dup_cached 37, near_dup_chosen 5",
   "seconds": 20.635409593582153
+ },
+ "lowvec": {
+  "state": "done",
+  "time": "2026-12-21T07:01:44",
+  "note": "lowercase vectors rebuilt: norms T0 29.68 (pilot 29.68), T1 31.17 (pilot 31.17); cosine 0.983; within tolerance True",
+  "seconds": 64.11549067497253
  }
 }

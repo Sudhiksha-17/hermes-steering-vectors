@@ -1,0 +1,30 @@
+{
+ "source": "pipeline_distill.train_T (distill-pilot 648a775), format2",
+ "n_seqs": 128,
+ "seeds": {
+  "0": {
+   "learned_norm": 29.680774688720703,
+   "pilot_learned_norm": 29.680774688720703,
+   "loss_first": 0.46546345949172974,
+   "pilot_loss_first": 0.46546345949172974,
+   "loss_last": 0.12345421016216278,
+   "pilot_loss_last": 0.12345421016216278,
+   "rel_norm_diff": 0.0,
+   "rel_loss_last_diff": 0.0,
+   "matches": true
+  },
+  "1": {
+   "learned_norm": 31.165319442749023,
+   "pilot_learned_norm": 31.165319442749023,
+   "loss_first": 0.41152265667915344,
+   "pilot_loss_first": 0.41152265667915344,
+   "loss_last": 0.12206408977508545,
+   "pilot_loss_last": 0.12206408977508545,
+   "rel_norm_diff": 0.0,
+   "rel_loss_last_diff": 0.0,
+   "matches": true
+  }
+ },
+ "cosine_T0_T1": 0.9830043911933899,
+ "all_match": true
+}
