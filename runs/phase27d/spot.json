@@ -1,0 +1,206 @@
+{
+ "spot": [
+  "chi-t41",
+  "fre-t23",
+  "fre-t37",
+  "fre-t41",
+  "fre-t46",
+  "hin-t47",
+  "hin-t49",
+  "jap-t45",
+  "rus-t46",
+  "rus-t47"
+ ],
+ "examples": {
+  "rules": {
+   "French": {
+    "false_pass": [
+     "fre-t03",
+     "fre-t05",
+     "fre-t08"
+    ]
+   },
+   "Russian": {
+    "false_pass": [
+     "rus-t07",
+     "rus-t22",
+     "rus-t43"
+    ],
+    "false_fail": [
+     "rus-t28",
+     "rus-t39",
+     "rus-t46"
+    ]
+   },
+   "Japanese": {
+    "false_fail": [
+     "jap-t00",
+     "jap-t01",
+     "jap-t14"
+    ],
+    "false_pass": [
+     "jap-t06",
+     "jap-t12",
+     "jap-t15"
+    ]
+   },
+   "Hindi": {
+    "false_pass": [
+     "hin-t01",
+     "hin-t08",
+     "hin-t15"
+    ],
+    "false_fail": [
+     "hin-t14",
+     "hin-t36"
+    ]
+   },
+   "Turkish": {
+    "false_pass": [
+     "tur-t01",
+     "tur-t05",
+     "tur-t06"
+    ]
+   },
+   "Chinese": {
+    "false_fail": [
+     "chi-t05",
+     "chi-t21",
+     "chi-t23"
+    ],
+    "false_pass": [
+     "chi-t13",
+     "chi-t17",
+     "chi-t25"
+    ]
+   }
+  },
+  "judge": {
+   "French": {
+    "false_fail": [
+     "fre-t01",
+     "fre-t12",
+     "fre-t27"
+    ],
+    "false_pass": [
+     "fre-t19",
+     "fre-t23",
+     "fre-t28"
+    ]
+   },
+   "Russian": {
+    "false_pass": [
+     "rus-t03",
+     "rus-t05",
+     "rus-t38"
+    ],
+    "false_fail": [
+     "rus-t13",
+     "rus-t28",
+     "rus-t42"
+    ]
+   },
+   "Japanese": {
+    "false_pass": [
+     "jap-t06",
+     "jap-t07",
+     "jap-t10"
+    ],
+    "false_fail": [
+     "jap-t11",
+     "jap-t14"
+    ]
+   },
+   "Hindi": {
+    "false_fail": [
+     "hin-t12",
+     "hin-t13",
+     "hin-t24"
+    ]
+   },
+   "Turkish": {
+    "false_pass": [
+     "tur-t01",
+     "tur-t08"
+    ],
+    "false_fail": [
+     "tur-t20",
+     "tur-t48"
+    ]
+   },
+   "Chinese": {
+    "false_fail": [
+     "chi-t04",
+     "chi-t23",
+     "chi-t41"
+    ],
+    "false_pass": [
+     "chi-t17",
+     "chi-t31",
+     "chi-t36"
+    ]
+   }
+  },
+  "combined": {
+   "French": {
+    "false_fail": [
+     "fre-t01",
+     "fre-t12",
+     "fre-t27"
+    ],
+    "false_pass": [
+     "fre-t19",
+     "fre-t23",
+     "fre-t28"
+    ]
+   },
+   "Russian": {
+    "false_fail": [
+     "rus-t13",
+     "rus-t28",
+     "rus-t39"
+    ]
+   },
+   "Japanese": {
+    "false_fail": [
+     "jap-t00",
+     "jap-t01",
+     "jap-t11"
+    ],
+    "false_pass": [
+     "jap-t06",
+     "jap-t12",
+     "jap-t29"
+    ]
+   },
+   "Hindi": {
+    "false_fail": [
+     "hin-t12",
+     "hin-t13",
+     "hin-t14"
+    ]
+   },
+   "Turkish": {
+    "false_pass": [
+     "tur-t01"
+    ],
+    "false_fail": [
+     "tur-t20",
+     "tur-t48"
+    ]
+   },
+   "Chinese": {
+    "false_fail": [
+     "chi-t04",
+     "chi-t05",
+     "chi-t21"
+    ],
+    "false_pass": [
+     "chi-t17",
+     "chi-t36",
+     "chi-t37"
+    ]
+   }
+  }
+ }
+}
