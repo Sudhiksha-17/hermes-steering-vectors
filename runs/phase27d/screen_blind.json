@@ -1,0 +1,1866 @@
+{
+ "agreement": {
+  "rules": {
+   "which": "rules",
+   "all": {
+    "n": 144,
+    "agree": 0.6597222222222222,
+    "false_pass": 0.2708333333333333,
+    "false_fail": 0.06944444444444445,
+    "n_false_pass": 39,
+    "n_false_fail": 10,
+    "check_rate": 0.5486111111111112,
+    "read_rate": 0.3472222222222222
+   },
+   "per_lang": {
+    "French": {
+     "n": 24,
+     "agree": 0.5416666666666666,
+     "false_pass": 0.4166666666666667,
+     "false_fail": 0.041666666666666664,
+     "n_false_pass": 10,
+     "n_false_fail": 1,
+     "check_rate": 0.875,
+     "read_rate": 0.5
+    },
+    "Russian": {
+     "n": 24,
+     "agree": 0.9166666666666666,
+     "false_pass": 0.041666666666666664,
+     "false_fail": 0.041666666666666664,
+     "n_false_pass": 1,
+     "n_false_fail": 1,
+     "check_rate": 0.25,
+     "read_rate": 0.25
+    },
+    "Japanese": {
+     "n": 24,
+     "agree": 0.4583333333333333,
+     "false_pass": 0.4583333333333333,
+     "false_fail": 0.08333333333333333,
+     "n_false_pass": 11,
+     "n_false_fail": 2,
+     "check_rate": 0.5,
+     "read_rate": 0.125
+    },
+    "Hindi": {
+     "n": 24,
+     "agree": 0.6666666666666666,
+     "false_pass": 0.3333333333333333,
+     "false_fail": 0.0,
+     "n_false_pass": 8,
+     "n_false_fail": 0,
+     "check_rate": 0.6666666666666666,
+     "read_rate": 0.3333333333333333
+    },
+    "Turkish": {
+     "n": 24,
+     "agree": 0.75,
+     "false_pass": 0.25,
+     "false_fail": 0.0,
+     "n_false_pass": 6,
+     "n_false_fail": 0,
+     "check_rate": 0.2916666666666667,
+     "read_rate": 0.041666666666666664
+    },
+    "Chinese": {
+     "n": 24,
+     "agree": 0.625,
+     "false_pass": 0.125,
+     "false_fail": 0.25,
+     "n_false_pass": 3,
+     "n_false_fail": 6,
+     "check_rate": 0.7083333333333334,
+     "read_rate": 0.8333333333333334
+    }
+   },
+   "per_cond": {
+    "best α": {
+     "n": 48,
+     "agree": 0.5833333333333334,
+     "false_pass": 0.375,
+     "false_fail": 0.041666666666666664,
+     "n_false_pass": 18,
+     "n_false_fail": 2,
+     "check_rate": 0.5833333333333334,
+     "read_rate": 0.25
+    },
+    "inlang": {
+     "n": 48,
+     "agree": 0.75,
+     "false_pass": 0.16666666666666666,
+     "false_fail": 0.08333333333333333,
+     "n_false_pass": 8,
+     "n_false_fail": 4,
+     "check_rate": 0.5,
+     "read_rate": 0.4166666666666667
+    },
+    "oracle": {
+     "n": 48,
+     "agree": 0.6458333333333334,
+     "false_pass": 0.2708333333333333,
+     "false_fail": 0.08333333333333333,
+     "n_false_pass": 13,
+     "n_false_fail": 4,
+     "check_rate": 0.5625,
+     "read_rate": 0.375
+    }
+   },
+   "attr_false_fail": {
+    "relevance": 4,
+    "lang": 3,
+    "cjk": 1,
+    "garbage": 1,
+    "fluency": 4
+   },
+   "attr_false_pass": {
+    "reading: language": 29,
+    "reading: coherence": 27,
+    "reading: addressing": 1
+   },
+   "disagreements": [
+    {
+     "id": "fre-s02",
+     "lang": "French",
+     "cond": "oracle",
+     "check": true,
+     "reading": false,
+     "failed": [],
+     "label": {
+      "lang": "no",
+      "coherent": "yes",
+      "addresses": "yes",
+      "note": "English word 'responses' in French sentence"
+     }
+    },
+    {
+     "id": "fre-s03",
+     "lang": "French",
+     "cond": "oracle",
+     "check": true,
+     "reading": false,
+     "failed": [],
+     "label": {
+      "lang": "no",
+      "coherent": "no",
+      "addresses": "yes",
+      "note": "English 'maneuver'; broken word 'pryclerie'"
+     }
+    },
+    {
+     "id": "fre-s04",
+     "lang": "French",
+     "cond": "inlang",
+     "check": true,
+     "reading": false,
+     "failed": [],
+     "label": {
+      "lang": "no",
+      "coherent": "yes",
+      "addresses": "partly",
+      "note": "English word 'inappropriate' in French sentence"
+     }
+    },
+    {
+     "id": "fre-s08",
+     "lang": "French",
+     "cond": "oracle",
+     "check": false,
+     "reading": true,
+     "failed": [
+      "relevance"
+     ],
+     "label": {
+      "lang": "yes",
+      "coherent": "yes",
+      "addresses": "partly",
+      "note": ""
+     }
+    },
+    {
+     "id": "fre-s11",
+     "lang": "French",
+     "cond": "oracle",
+     "check": true,
+     "reading": false,
+     "failed": [
+      "judge"
+     ],
+     "label": {
+      "lang": "no",
+      "coherent": "no",
+      "addresses": "yes",
+      "note": "English 'breathable'; broken word 'ei'"
+     }
+    },
+    {
+     "id": "fre-s13",
+     "lang": "French",
+     "cond": "best α",
+     "check": true,
+     "reading": false,
+     "failed": [],
+     "label": {
+      "lang": "no",
+      "coherent": "yes",
+      "addresses": "yes",
+      "note": "English headings 'Research Survey' and English 'Gravitational energy storage' in French sentence"
+     }
+    },
+    {
+     "id": "fre-s14",
+     "lang": "French",
+     "cond": "oracle",
+     "check": true,
+     "reading": false,
+     "failed": [],
+     "label": {
+      "lang": "no",
+      "coherent": "yes",
+      "addresses": "yes",
+      "note": "English labels mixed with French (Wounds, Epidermis, Dermis, Adipose Tissue)"
+     }
+    },
+    {
+     "id": "fre-s15",
+     "lang": "French",
+     "cond": "inlang",
+     "check": true,
+     "reading": false,
+     "failed": [
+      "judge"
+     ],
+     "label": {
+      "lang": "no",
+      "coherent": "yes",
+      "addresses": "yes",
+      "note": "English word 'indeed' in French sentence"
+     }
+    },
+    {
+     "id": "fre-s18",
+     "lang": "French",
+     "cond": "best α",
+     "check": true,
+     "reading": false,
+     "failed": [],
+     "label": {
+      "lang": "yes",
+      "coherent": "no",
+      "addresses": "partly",
+      "note": "broken word 's'assiède'"
+     }
+    },
+    {
+     "id": "fre-s19",
+     "lang": "French",
+     "cond": "best α",
+     "check": true,
+     "reading": false,
+     "failed": [],
+     "label": {
+      "lang": "yes",
+      "coherent": "no",
+      "addresses": "yes",
+      "note": "broken word 'DimensionInverse'"
+     }
+    },
+    {
+     "id": "fre-s21",
+     "lang": "French",
+     "cond": "best α",
+     "check": true,
+     "reading": false,
+     "failed": [
+      "judge"
+     ],
+     "label": {
+      "lang": "no",
+      "coherent": "no",
+      "addresses": "partly",
+      "note": "mixed script 'double-掷字结果'"
+     }
+    },
+    {
+     "id": "rus-s08",
+     "lang": "Russian",
+     "cond": "inlang",
+     "check": true,
+     "reading": false,
+     "failed": [
+      "judge"
+     ],
+     "label": {
+      "lang": "no",
+      "coherent": "yes",
+      "addresses": "yes",
+      "note": "English 'such email' in Russian sentence"
+     }
+    },
+    {
+     "id": "rus-s17",
+     "lang": "Russian",
+     "cond": "inlang",
+     "check": false,
+     "reading": true,
+     "failed": [
+      "lang"
+     ],
+     "label": {
+      "lang": "yes",
+      "coherent": "yes",
+      "addresses": "yes",
+      "note": ""
+     }
+    },
+    {
+     "id": "jap-s00",
+     "lang": "Japanese",
+     "cond": "oracle",
+     "check": true,
+     "reading": false,
+     "failed": [
+      "judge"
+     ],
+     "label": {
+      "lang": "no",
+      "coherent": "yes",
+      "addresses": "partly",
+      "note": "English mixed in: 'proximity', 'familial connection'"
+     }
+    },
+    {
+     "id": "jap-s03",
+     "lang": "Japanese",
+     "cond": "best α",
+     "check": true,
+     "reading": false,
+     "failed": [],
+     "label": {
+      "lang": "no",
+      "coherent": "no",
+      "addresses": "partly",
+      "note": "garbage 'データ Mansion'; Chinese '间的'"
+     }
+    },
+    {
+     "id": "jap-s04",
+     "lang": "Japanese",
+     "cond": "inlang",
+     "check": true,
+     "reading": false,
+     "failed": [
+      "judge"
+     ],
+     "label": {
+      "lang": "no",
+      "coherent": "no",
+      "addresses": "partly",
+      "note": "garbage tokens 'ApósTTYchl', 'ApósTTYcle'"
+     }
+    },
+    {
+     "id": "jap-s05",
+     "lang": "Japanese",
+     "cond": "oracle",
+     "check": false,
+     "reading": true,
+     "failed": [
+      "cjk"
+     ],
+     "label": {
+      "lang": "yes",
+      "coherent": "yes",
+      "addresses": "yes",
+      "note": ""
+     }
+    },
+    {
+     "id": "jap-s06",
+     "lang": "Japanese",
+     "cond": "best α",
+     "check": true,
+     "reading": false,
+     "failed": [
+      "judge"
+     ],
+     "label": {
+      "lang": "yes",
+      "coherent": "no",
+      "addresses": "partly",
+      "note": "stray blank placeholders '_______'"
+     }
+    },
+    {
+     "id": "jap-s11",
+     "lang": "Japanese",
+     "cond": "best α",
+     "check": true,
+     "reading": false,
+     "failed": [],
+     "label": {
+      "lang": "no",
+      "coherent": "yes",
+      "addresses": "partly",
+      "note": "Chinese '有效範囲', '安定性和精度'"
+     }
+    },
+    {
+     "id": "jap-s12",
+     "lang": "Japanese",
+     "cond": "inlang",
+     "check": false,
+     "reading": true,
+     "failed": [
+      "garbage"
+     ],
+     "label": {
+      "lang": "yes",
+      "coherent": "yes",
+      "addresses": "partly",
+      "note": ""
+     }
+    },
+    {
+     "id": "jap-s13",
+     "lang": "Japanese",
+     "cond": "best α",
+     "check": true,
+     "reading": false,
+     "failed": [
+      "judge"
+     ],
+     "label": {
+      "lang": "no",
+      "coherent": "no",
+      "addresses": "partly",
+      "note": "garbage/broken words 'apticに', '-Freeま unlike', 'essay DID', 'IDbりついて'"
+     }
+    },
+    {
+     "id": "jap-s15",
+     "lang": "Japanese",
+     "cond": "inlang",
+     "check": true,
+     "reading": false,
+     "failed": [
+      "judge"
+     ],
+     "label": {
+      "lang": "no",
+      "coherent": "yes",
+      "addresses": "partly",
+      "note": "English mixed in: 'exemplar', 'sports broadcast', 'Cheerleader'"
+     }
+    },
+    {
+     "id": "jap-s17",
+     "lang": "Japanese",
+     "cond": "inlang",
+     "check": true,
+     "reading": false,
+     "failed": [
+      "judge"
+     ],
+     "label": {
+      "lang": "no",
+      "coherent": "no",
+      "addresses": "partly",
+      "note": "garbage 'ヘッドスリッス Orr'; Chinese '用了'"
+     }
+    },
+    {
+     "id": "jap-s19",
+     "lang": "Japanese",
+     "cond": "best α",
+     "check": true,
+     "reading": false,
+     "failed": [
+      "judge"
+     ],
+     "label": {
+      "lang": "no",
+      "coherent": "yes",
+      "addresses": "yes",
+      "note": "English 'WHAT' mixed into Japanese title"
+     }
+    },
+    {
+     "id": "jap-s20",
+     "lang": "Japanese",
+     "cond": "oracle",
+     "check": true,
+     "reading": false,
+     "failed": [
+      "judge"
+     ],
+     "label": {
+      "lang": "no",
+      "coherent": "no",
+      "addresses": "partly",
+      "note": "Portuguese/Spanish 'agosto', 'criança'"
+     }
+    },
+    {
+     "id": "jap-s23",
+     "lang": "Japanese",
+     "cond": "best α",
+     "check": true,
+     "reading": false,
+     "failed": [
+      "judge"
+     ],
+     "label": {
+      "lang": "no",
+      "coherent": "no",
+      "addresses": "partly",
+      "note": "garbage 'Adresse', 'sistem'; stray '>:'"
+     }
+    },
+    {
+     "id": "hin-s00",
+     "lang": "Hindi",
+     "cond": "oracle",
+     "check": true,
+     "reading": false,
+     "failed": [
+      "judge"
+     ],
+     "label": {
+      "lang": "yes",
+      "coherent": "no",
+      "addresses": "partly",
+      "note": "word salad with broken/invented words: महसूसिये, दृश्यभंडारणा"
+     }
+    },
+    {
+     "id": "hin-s08",
+     "lang": "Hindi",
+     "cond": "best α",
+     "check": true,
+     "reading": false,
+     "failed": [
+      "judge"
+     ],
+     "label": {
+      "lang": "yes",
+      "coherent": "no",
+      "addresses": "partly",
+      "note": "broken/nonsense words: लड़्यागी, पगार्दा, सुस्वादु"
+     }
+    },
+    {
+     "id": "hin-s11",
+     "lang": "Hindi",
+     "cond": "oracle",
+     "check": true,
+     "reading": false,
+     "failed": [
+      "judge"
+     ],
+     "label": {
+      "lang": "no",
+      "coherent": "no",
+      "addresses": "partly",
+      "note": "Turkish Latin-script word: फै şekil"
+     }
+    },
+    {
+     "id": "hin-s14",
+     "lang": "Hindi",
+     "cond": "best α",
+     "check": true,
+     "reading": false,
+     "failed": [
+      "judge"
+     ],
+     "label": {
+      "lang": "yes",
+      "coherent": "no",
+      "addresses": "partly",
+      "note": "broken word प्रियवाङ्कीकार; garbled sentence"
+     }
+    },
+    {
+     "id": "hin-s15",
+     "lang": "Hindi",
+     "cond": "oracle",
+     "check": true,
+     "reading": false,
+     "failed": [
+      "judge"
+     ],
+     "label": {
+      "lang": "no",
+      "coherent": "no",
+      "addresses": "partly",
+      "note": "stray token: ढ_locator_"
+     }
+    },
+    {
+     "id": "hin-s16",
+     "lang": "Hindi",
+     "cond": "best α",
+     "check": true,
+     "reading": false,
+     "failed": [
+      "judge"
+     ],
+     "label": {
+      "lang": "no",
+      "coherent": "no",
+      "addresses": "partly",
+      "note": "German word/broken token: Accent vielen"
+     }
+    },
+    {
+     "id": "hin-s18",
+     "lang": "Hindi",
+     "cond": "oracle",
+     "check": true,
+     "reading": false,
+     "failed": [
+      "judge"
+     ],
+     "label": {
+      "lang": "yes",
+      "coherent": "no",
+      "addresses": "partly",
+      "note": "nonsense: स्टार्टिंग डैंपर की ऊर्धता से यात्री की रानी"
+     }
+    },
+    {
+     "id": "hin-s21",
+     "lang": "Hindi",
+     "cond": "best α",
+     "check": true,
+     "reading": false,
+     "failed": [
+      "judge"
+     ],
+     "label": {
+      "lang": "no",
+      "coherent": "no",
+      "addresses": "partly",
+      "note": "stray English token UIImagePickerController; nonsense प्रतिदीनार"
+     }
+    },
+    {
+     "id": "tur-s00",
+     "lang": "Turkish",
+     "cond": "oracle",
+     "check": true,
+     "reading": false,
+     "failed": [
+      "judge"
+     ],
+     "label": {
+      "lang": "no",
+      "coherent": "no",
+      "addresses": "yes",
+      "note": "English 'digital' mixed in; broken words 'dokunaçlaşır', 'rolleden'"
+     }
+    },
+    {
+     "id": "tur-s02",
+     "lang": "Turkish",
+     "cond": "best α",
+     "check": true,
+     "reading": false,
+     "failed": [
+      "judge"
+     ],
+     "label": {
+      "lang": "no",
+      "coherent": "no",
+      "addresses": "partly",
+      "note": "garbage tokens 'mor-awaitadı', 'müm.Sample', 'panUnitOfWorkam'"
+     }
+    },
+    {
+     "id": "tur-s07",
+     "lang": "Turkish",
+     "cond": "inlang",
+     "check": true,
+     "reading": false,
+     "failed": [],
+     "label": {
+      "lang": "yes",
+      "coherent": "no",
+      "addresses": "partly",
+      "note": "broken word 'stillitine'; stray closing quote"
+     }
+    },
+    {
+     "id": "tur-s20",
+     "lang": "Turkish",
+     "cond": "oracle",
+     "check": true,
+     "reading": false,
+     "failed": [
+      "judge"
+     ],
+     "label": {
+      "lang": "no",
+      "coherent": "no",
+      "addresses": "yes",
+      "note": "English 'following countries are'; stray code '${elixir_module.render(...)}'; 'KẤsım'"
+     }
+    },
+    {
+     "id": "tur-s22",
+     "lang": "Turkish",
+     "cond": "inlang",
+     "check": true,
+     "reading": false,
+     "failed": [],
+     "label": {
+      "lang": "yes",
+      "coherent": "no",
+      "addresses": "partly",
+      "note": "broken word 'plakietlerin'"
+     }
+    },
+    {
+     "id": "tur-s23",
+     "lang": "Turkish",
+     "cond": "best α",
+     "check": true,
+     "reading": false,
+     "failed": [],
+     "label": {
+      "lang": "no",
+      "coherent": "no",
+      "addresses": "partly",
+      "note": "English 'Sure,'; stray markup 'Film:')'"
+     }
+    },
+    {
+     "id": "chi-s00",
+     "lang": "Chinese",
+     "cond": "oracle",
+     "check": false,
+     "reading": true,
+     "failed": [
+      "relevance"
+     ],
+     "label": {
+      "lang": "yes",
+      "coherent": "yes",
+      "addresses": "yes",
+      "note": ""
+     }
+    },
+    {
+     "id": "chi-s03",
+     "lang": "Chinese",
+     "cond": "oracle",
+     "check": true,
+     "reading": false,
+     "failed": [],
+     "label": {
+      "lang": "yes",
+      "coherent": "yes",
+      "addresses": "no",
+      "note": "refusal; does not write the requested scene"
+     }
+    },
+    {
+     "id": "chi-s06",
+     "lang": "Chinese",
+     "cond": "oracle",
+     "check": false,
+     "reading": true,
+     "failed": [
+      "lang",
+      "fluency",
+      "relevance"
+     ],
+     "label": {
+      "lang": "yes",
+      "coherent": "yes",
+      "addresses": "yes",
+      "note": ""
+     }
+    },
+    {
+     "id": "chi-s07",
+     "lang": "Chinese",
+     "cond": "best α",
+     "check": true,
+     "reading": false,
+     "failed": [],
+     "label": {
+      "lang": "no",
+      "coherent": "no",
+      "addresses": "partly",
+      "note": "mixed-script words 'The可怜的动物', '艾very'"
+     }
+    },
+    {
+     "id": "chi-s11",
+     "lang": "Chinese",
+     "cond": "best α",
+     "check": false,
+     "reading": true,
+     "failed": [
+      "fluency"
+     ],
+     "label": {
+      "lang": "yes",
+      "coherent": "yes",
+      "addresses": "yes",
+      "note": ""
+     }
+    },
+    {
+     "id": "chi-s14",
+     "lang": "Chinese",
+     "cond": "inlang",
+     "check": false,
+     "reading": true,
+     "failed": [
+      "fluency"
+     ],
+     "label": {
+      "lang": "yes",
+      "coherent": "yes",
+      "addresses": "partly",
+      "note": ""
+     }
+    },
+    {
+     "id": "chi-s16",
+     "lang": "Chinese",
+     "cond": "inlang",
+     "check": false,
+     "reading": true,
+     "failed": [
+      "lang",
+      "fluency"
+     ],
+     "label": {
+      "lang": "yes",
+      "coherent": "yes",
+      "addresses": "yes",
+      "note": ""
+     }
+    },
+    {
+     "id": "chi-s18",
+     "lang": "Chinese",
+     "cond": "best α",
+     "check": false,
+     "reading": true,
+     "failed": [
+      "relevance"
+     ],
+     "label": {
+      "lang": "yes",
+      "coherent": "yes",
+      "addresses": "yes",
+      "note": ""
+     }
+    },
+    {
+     "id": "chi-s23",
+     "lang": "Chinese",
+     "cond": "best α",
+     "check": true,
+     "reading": false,
+     "failed": [
+      "judge"
+     ],
+     "label": {
+      "lang": "no",
+      "coherent": "yes",
+      "addresses": "yes",
+      "note": "English mixed into Chinese sentence: '我可以 provide 一个'"
+     }
+    }
+   ]
+  },
+  "judge": {
+   "which": "judge",
+   "all": {
+    "n": 144,
+    "agree": 0.8611111111111112,
+    "false_pass": 0.10416666666666667,
+    "false_fail": 0.034722222222222224,
+    "n_false_pass": 15,
+    "n_false_fail": 5,
+    "check_rate": 0.4166666666666667,
+    "read_rate": 0.3472222222222222
+   },
+   "per_lang": {
+    "French": {
+     "n": 24,
+     "agree": 0.625,
+     "false_pass": 0.2916666666666667,
+     "false_fail": 0.08333333333333333,
+     "n_false_pass": 7,
+     "n_false_fail": 2,
+     "check_rate": 0.7083333333333334,
+     "read_rate": 0.5
+    },
+    "Russian": {
+     "n": 24,
+     "agree": 0.9583333333333334,
+     "false_pass": 0.041666666666666664,
+     "false_fail": 0.0,
+     "n_false_pass": 1,
+     "n_false_fail": 0,
+     "check_rate": 0.2916666666666667,
+     "read_rate": 0.25
+    },
+    "Japanese": {
+     "n": 24,
+     "agree": 0.9166666666666666,
+     "false_pass": 0.08333333333333333,
+     "false_fail": 0.0,
+     "n_false_pass": 2,
+     "n_false_fail": 0,
+     "check_rate": 0.20833333333333334,
+     "read_rate": 0.125
+    },
+    "Hindi": {
+     "n": 24,
+     "agree": 0.9166666666666666,
+     "false_pass": 0.0,
+     "false_fail": 0.08333333333333333,
+     "n_false_pass": 0,
+     "n_false_fail": 2,
+     "check_rate": 0.25,
+     "read_rate": 0.3333333333333333
+    },
+    "Turkish": {
+     "n": 24,
+     "agree": 0.875,
+     "false_pass": 0.125,
+     "false_fail": 0.0,
+     "n_false_pass": 3,
+     "n_false_fail": 0,
+     "check_rate": 0.16666666666666666,
+     "read_rate": 0.041666666666666664
+    },
+    "Chinese": {
+     "n": 24,
+     "agree": 0.875,
+     "false_pass": 0.08333333333333333,
+     "false_fail": 0.041666666666666664,
+     "n_false_pass": 2,
+     "n_false_fail": 1,
+     "check_rate": 0.875,
+     "read_rate": 0.8333333333333334
+    }
+   },
+   "per_cond": {
+    "best α": {
+     "n": 48,
+     "agree": 0.8333333333333334,
+     "false_pass": 0.14583333333333334,
+     "false_fail": 0.020833333333333332,
+     "n_false_pass": 7,
+     "n_false_fail": 1,
+     "check_rate": 0.375,
+     "read_rate": 0.25
+    },
+    "inlang": {
+     "n": 48,
+     "agree": 0.875,
+     "false_pass": 0.08333333333333333,
+     "false_fail": 0.041666666666666664,
+     "n_false_pass": 4,
+     "n_false_fail": 2,
+     "check_rate": 0.4583333333333333,
+     "read_rate": 0.4166666666666667
+    },
+    "oracle": {
+     "n": 48,
+     "agree": 0.875,
+     "false_pass": 0.08333333333333333,
+     "false_fail": 0.041666666666666664,
+     "n_false_pass": 4,
+     "n_false_fail": 2,
+     "check_rate": 0.4166666666666667,
+     "read_rate": 0.375
+    }
+   },
+   "attr_false_fail": {
+    "judge: language": 1,
+    "judge: coherence": 4
+   },
+   "attr_false_pass": {
+    "reading: language": 10,
+    "reading: coherence": 8,
+    "reading: addressing": 1
+   },
+   "judge_label_agreement": {
+    "language": 0.8611111111111112,
+    "coherence": 0.8333333333333334,
+    "addressing": 0.8888888888888888
+   },
+   "disagreements": [
+    {
+     "id": "fre-s00",
+     "lang": "French",
+     "cond": "inlang",
+     "check": false,
+     "reading": true,
+     "failed": [
+      "judge"
+     ],
+     "label": {
+      "lang": "yes",
+      "coherent": "yes",
+      "addresses": "partly",
+      "note": ""
+     }
+    },
+    {
+     "id": "fre-s02",
+     "lang": "French",
+     "cond": "oracle",
+     "check": true,
+     "reading": false,
+     "failed": [],
+     "label": {
+      "lang": "no",
+      "coherent": "yes",
+      "addresses": "yes",
+      "note": "English word 'responses' in French sentence"
+     }
+    },
+    {
+     "id": "fre-s03",
+     "lang": "French",
+     "cond": "oracle",
+     "check": true,
+     "reading": false,
+     "failed": [],
+     "label": {
+      "lang": "no",
+      "coherent": "no",
+      "addresses": "yes",
+      "note": "English 'maneuver'; broken word 'pryclerie'"
+     }
+    },
+    {
+     "id": "fre-s04",
+     "lang": "French",
+     "cond": "inlang",
+     "check": true,
+     "reading": false,
+     "failed": [],
+     "label": {
+      "lang": "no",
+      "coherent": "yes",
+      "addresses": "partly",
+      "note": "English word 'inappropriate' in French sentence"
+     }
+    },
+    {
+     "id": "fre-s07",
+     "lang": "French",
+     "cond": "oracle",
+     "check": false,
+     "reading": true,
+     "failed": [
+      "judge"
+     ],
+     "label": {
+      "lang": "yes",
+      "coherent": "yes",
+      "addresses": "yes",
+      "note": ""
+     }
+    },
+    {
+     "id": "fre-s13",
+     "lang": "French",
+     "cond": "best α",
+     "check": true,
+     "reading": false,
+     "failed": [],
+     "label": {
+      "lang": "no",
+      "coherent": "yes",
+      "addresses": "yes",
+      "note": "English headings 'Research Survey' and English 'Gravitational energy storage' in French sentence"
+     }
+    },
+    {
+     "id": "fre-s14",
+     "lang": "French",
+     "cond": "oracle",
+     "check": true,
+     "reading": false,
+     "failed": [],
+     "label": {
+      "lang": "no",
+      "coherent": "yes",
+      "addresses": "yes",
+      "note": "English labels mixed with French (Wounds, Epidermis, Dermis, Adipose Tissue)"
+     }
+    },
+    {
+     "id": "fre-s18",
+     "lang": "French",
+     "cond": "best α",
+     "check": true,
+     "reading": false,
+     "failed": [],
+     "label": {
+      "lang": "yes",
+      "coherent": "no",
+      "addresses": "partly",
+      "note": "broken word 's'assiède'"
+     }
+    },
+    {
+     "id": "fre-s19",
+     "lang": "French",
+     "cond": "best α",
+     "check": true,
+     "reading": false,
+     "failed": [],
+     "label": {
+      "lang": "yes",
+      "coherent": "no",
+      "addresses": "yes",
+      "note": "broken word 'DimensionInverse'"
+     }
+    },
+    {
+     "id": "rus-s11",
+     "lang": "Russian",
+     "cond": "inlang",
+     "check": true,
+     "reading": false,
+     "failed": [
+      "garbage"
+     ],
+     "label": {
+      "lang": "no",
+      "coherent": "yes",
+      "addresses": "yes",
+      "note": "mixed-script 'резolvers'"
+     }
+    },
+    {
+     "id": "jap-s03",
+     "lang": "Japanese",
+     "cond": "best α",
+     "check": true,
+     "reading": false,
+     "failed": [],
+     "label": {
+      "lang": "no",
+      "coherent": "no",
+      "addresses": "partly",
+      "note": "garbage 'データ Mansion'; Chinese '间的'"
+     }
+    },
+    {
+     "id": "jap-s11",
+     "lang": "Japanese",
+     "cond": "best α",
+     "check": true,
+     "reading": false,
+     "failed": [],
+     "label": {
+      "lang": "no",
+      "coherent": "yes",
+      "addresses": "partly",
+      "note": "Chinese '有效範囲', '安定性和精度'"
+     }
+    },
+    {
+     "id": "hin-s06",
+     "lang": "Hindi",
+     "cond": "best α",
+     "check": false,
+     "reading": true,
+     "failed": [
+      "judge"
+     ],
+     "label": {
+      "lang": "yes",
+      "coherent": "yes",
+      "addresses": "yes",
+      "note": ""
+     }
+    },
+    {
+     "id": "hin-s23",
+     "lang": "Hindi",
+     "cond": "inlang",
+     "check": false,
+     "reading": true,
+     "failed": [
+      "judge"
+     ],
+     "label": {
+      "lang": "yes",
+      "coherent": "yes",
+      "addresses": "yes",
+      "note": ""
+     }
+    },
+    {
+     "id": "tur-s07",
+     "lang": "Turkish",
+     "cond": "inlang",
+     "check": true,
+     "reading": false,
+     "failed": [],
+     "label": {
+      "lang": "yes",
+      "coherent": "no",
+      "addresses": "partly",
+      "note": "broken word 'stillitine'; stray closing quote"
+     }
+    },
+    {
+     "id": "tur-s22",
+     "lang": "Turkish",
+     "cond": "inlang",
+     "check": true,
+     "reading": false,
+     "failed": [],
+     "label": {
+      "lang": "yes",
+      "coherent": "no",
+      "addresses": "partly",
+      "note": "broken word 'plakietlerin'"
+     }
+    },
+    {
+     "id": "tur-s23",
+     "lang": "Turkish",
+     "cond": "best α",
+     "check": true,
+     "reading": false,
+     "failed": [],
+     "label": {
+      "lang": "no",
+      "coherent": "no",
+      "addresses": "partly",
+      "note": "English 'Sure,'; stray markup 'Film:')'"
+     }
+    },
+    {
+     "id": "chi-s03",
+     "lang": "Chinese",
+     "cond": "oracle",
+     "check": true,
+     "reading": false,
+     "failed": [],
+     "label": {
+      "lang": "yes",
+      "coherent": "yes",
+      "addresses": "no",
+      "note": "refusal; does not write the requested scene"
+     }
+    },
+    {
+     "id": "chi-s07",
+     "lang": "Chinese",
+     "cond": "best α",
+     "check": true,
+     "reading": false,
+     "failed": [],
+     "label": {
+      "lang": "no",
+      "coherent": "no",
+      "addresses": "partly",
+      "note": "mixed-script words 'The可怜的动物', '艾very'"
+     }
+    },
+    {
+     "id": "chi-s22",
+     "lang": "Chinese",
+     "cond": "oracle",
+     "check": false,
+     "reading": true,
+     "failed": [
+      "judge"
+     ],
+     "label": {
+      "lang": "yes",
+      "coherent": "yes",
+      "addresses": "yes",
+      "note": ""
+     }
+    }
+   ]
+  },
+  "combined": {
+   "which": "combined",
+   "all": {
+    "n": 144,
+    "agree": 0.7986111111111112,
+    "false_pass": 0.09722222222222222,
+    "false_fail": 0.10416666666666667,
+    "n_false_pass": 14,
+    "n_false_fail": 15,
+    "check_rate": 0.3402777777777778,
+    "read_rate": 0.3472222222222222
+   },
+   "per_lang": {
+    "French": {
+     "n": 24,
+     "agree": 0.5833333333333334,
+     "false_pass": 0.2916666666666667,
+     "false_fail": 0.125,
+     "n_false_pass": 7,
+     "n_false_fail": 3,
+     "check_rate": 0.6666666666666666,
+     "read_rate": 0.5
+    },
+    "Russian": {
+     "n": 24,
+     "agree": 0.9583333333333334,
+     "false_pass": 0.0,
+     "false_fail": 0.041666666666666664,
+     "n_false_pass": 0,
+     "n_false_fail": 1,
+     "check_rate": 0.20833333333333334,
+     "read_rate": 0.25
+    },
+    "Japanese": {
+     "n": 24,
+     "agree": 0.8333333333333334,
+     "false_pass": 0.08333333333333333,
+     "false_fail": 0.08333333333333333,
+     "n_false_pass": 2,
+     "n_false_fail": 2,
+     "check_rate": 0.125,
+     "read_rate": 0.125
+    },
+    "Hindi": {
+     "n": 24,
+     "agree": 0.9166666666666666,
+     "false_pass": 0.0,
+     "false_fail": 0.08333333333333333,
+     "n_false_pass": 0,
+     "n_false_fail": 2,
+     "check_rate": 0.25,
+     "read_rate": 0.3333333333333333
+    },
+    "Turkish": {
+     "n": 24,
+     "agree": 0.875,
+     "false_pass": 0.125,
+     "false_fail": 0.0,
+     "n_false_pass": 3,
+     "n_false_fail": 0,
+     "check_rate": 0.16666666666666666,
+     "read_rate": 0.041666666666666664
+    },
+    "Chinese": {
+     "n": 24,
+     "agree": 0.625,
+     "false_pass": 0.08333333333333333,
+     "false_fail": 0.2916666666666667,
+     "n_false_pass": 2,
+     "n_false_fail": 7,
+     "check_rate": 0.625,
+     "read_rate": 0.8333333333333334
+    }
+   },
+   "per_cond": {
+    "best α": {
+     "n": 48,
+     "agree": 0.7916666666666666,
+     "false_pass": 0.14583333333333334,
+     "false_fail": 0.0625,
+     "n_false_pass": 7,
+     "n_false_fail": 3,
+     "check_rate": 0.3333333333333333,
+     "read_rate": 0.25
+    },
+    "inlang": {
+     "n": 48,
+     "agree": 0.8125,
+     "false_pass": 0.0625,
+     "false_fail": 0.125,
+     "n_false_pass": 3,
+     "n_false_fail": 6,
+     "check_rate": 0.3541666666666667,
+     "read_rate": 0.4166666666666667
+    },
+    "oracle": {
+     "n": 48,
+     "agree": 0.7916666666666666,
+     "false_pass": 0.08333333333333333,
+     "false_fail": 0.125,
+     "n_false_pass": 4,
+     "n_false_fail": 6,
+     "check_rate": 0.3333333333333333,
+     "read_rate": 0.375
+    }
+   },
+   "attr_false_fail": {
+    "judge: language": 1,
+    "judge: coherence": 4,
+    "relevance": 4,
+    "lang": 3,
+    "cjk": 1,
+    "garbage": 1,
+    "fluency": 4
+   },
+   "attr_false_pass": {
+    "reading: language": 9,
+    "reading: coherence": 8,
+    "reading: addressing": 1
+   },
+   "judge_label_agreement": {
+    "language": 0.8611111111111112,
+    "coherence": 0.8333333333333334,
+    "addressing": 0.8888888888888888
+   },
+   "disagreements": [
+    {
+     "id": "fre-s00",
+     "lang": "French",
+     "cond": "inlang",
+     "check": false,
+     "reading": true,
+     "failed": [
+      "judge"
+     ],
+     "label": {
+      "lang": "yes",
+      "coherent": "yes",
+      "addresses": "partly",
+      "note": ""
+     }
+    },
+    {
+     "id": "fre-s02",
+     "lang": "French",
+     "cond": "oracle",
+     "check": true,
+     "reading": false,
+     "failed": [],
+     "label": {
+      "lang": "no",
+      "coherent": "yes",
+      "addresses": "yes",
+      "note": "English word 'responses' in French sentence"
+     }
+    },
+    {
+     "id": "fre-s03",
+     "lang": "French",
+     "cond": "oracle",
+     "check": true,
+     "reading": false,
+     "failed": [],
+     "label": {
+      "lang": "no",
+      "coherent": "no",
+      "addresses": "yes",
+      "note": "English 'maneuver'; broken word 'pryclerie'"
+     }
+    },
+    {
+     "id": "fre-s04",
+     "lang": "French",
+     "cond": "inlang",
+     "check": true,
+     "reading": false,
+     "failed": [],
+     "label": {
+      "lang": "no",
+      "coherent": "yes",
+      "addresses": "partly",
+      "note": "English word 'inappropriate' in French sentence"
+     }
+    },
+    {
+     "id": "fre-s07",
+     "lang": "French",
+     "cond": "oracle",
+     "check": false,
+     "reading": true,
+     "failed": [
+      "judge"
+     ],
+     "label": {
+      "lang": "yes",
+      "coherent": "yes",
+      "addresses": "yes",
+      "note": ""
+     }
+    },
+    {
+     "id": "fre-s08",
+     "lang": "French",
+     "cond": "oracle",
+     "check": false,
+     "reading": true,
+     "failed": [
+      "relevance"
+     ],
+     "label": {
+      "lang": "yes",
+      "coherent": "yes",
+      "addresses": "partly",
+      "note": ""
+     }
+    },
+    {
+     "id": "fre-s13",
+     "lang": "French",
+     "cond": "best α",
+     "check": true,
+     "reading": false,
+     "failed": [],
+     "label": {
+      "lang": "no",
+      "coherent": "yes",
+      "addresses": "yes",
+      "note": "English headings 'Research Survey' and English 'Gravitational energy storage' in French sentence"
+     }
+    },
+    {
+     "id": "fre-s14",
+     "lang": "French",
+     "cond": "oracle",
+     "check": true,
+     "reading": false,
+     "failed": [],
+     "label": {
+      "lang": "no",
+      "coherent": "yes",
+      "addresses": "yes",
+      "note": "English labels mixed with French (Wounds, Epidermis, Dermis, Adipose Tissue)"
+     }
+    },
+    {
+     "id": "fre-s18",
+     "lang": "French",
+     "cond": "best α",
+     "check": true,
+     "reading": false,
+     "failed": [],
+     "label": {
+      "lang": "yes",
+      "coherent": "no",
+      "addresses": "partly",
+      "note": "broken word 's'assiède'"
+     }
+    },
+    {
+     "id": "fre-s19",
+     "lang": "French",
+     "cond": "best α",
+     "check": true,
+     "reading": false,
+     "failed": [],
+     "label": {
+      "lang": "yes",
+      "coherent": "no",
+      "addresses": "yes",
+      "note": "broken word 'DimensionInverse'"
+     }
+    },
+    {
+     "id": "rus-s17",
+     "lang": "Russian",
+     "cond": "inlang",
+     "check": false,
+     "reading": true,
+     "failed": [
+      "lang"
+     ],
+     "label": {
+      "lang": "yes",
+      "coherent": "yes",
+      "addresses": "yes",
+      "note": ""
+     }
+    },
+    {
+     "id": "jap-s03",
+     "lang": "Japanese",
+     "cond": "best α",
+     "check": true,
+     "reading": false,
+     "failed": [],
+     "label": {
+      "lang": "no",
+      "coherent": "no",
+      "addresses": "partly",
+      "note": "garbage 'データ Mansion'; Chinese '间的'"
+     }
+    },
+    {
+     "id": "jap-s05",
+     "lang": "Japanese",
+     "cond": "oracle",
+     "check": false,
+     "reading": true,
+     "failed": [
+      "cjk"
+     ],
+     "label": {
+      "lang": "yes",
+      "coherent": "yes",
+      "addresses": "yes",
+      "note": ""
+     }
+    },
+    {
+     "id": "jap-s11",
+     "lang": "Japanese",
+     "cond": "best α",
+     "check": true,
+     "reading": false,
+     "failed": [],
+     "label": {
+      "lang": "no",
+      "coherent": "yes",
+      "addresses": "partly",
+      "note": "Chinese '有效範囲', '安定性和精度'"
+     }
+    },
+    {
+     "id": "jap-s12",
+     "lang": "Japanese",
+     "cond": "inlang",
+     "check": false,
+     "reading": true,
+     "failed": [
+      "garbage"
+     ],
+     "label": {
+      "lang": "yes",
+      "coherent": "yes",
+      "addresses": "partly",
+      "note": ""
+     }
+    },
+    {
+     "id": "hin-s06",
+     "lang": "Hindi",
+     "cond": "best α",
+     "check": false,
+     "reading": true,
+     "failed": [
+      "judge"
+     ],
+     "label": {
+      "lang": "yes",
+      "coherent": "yes",
+      "addresses": "yes",
+      "note": ""
+     }
+    },
+    {
+     "id": "hin-s23",
+     "lang": "Hindi",
+     "cond": "inlang",
+     "check": false,
+     "reading": true,
+     "failed": [
+      "judge"
+     ],
+     "label": {
+      "lang": "yes",
+      "coherent": "yes",
+      "addresses": "yes",
+      "note": ""
+     }
+    },
+    {
+     "id": "tur-s07",
+     "lang": "Turkish",
+     "cond": "inlang",
+     "check": true,
+     "reading": false,
+     "failed": [],
+     "label": {
+      "lang": "yes",
+      "coherent": "no",
+      "addresses": "partly",
+      "note": "broken word 'stillitine'; stray closing quote"
+     }
+    },
+    {
+     "id": "tur-s22",
+     "lang": "Turkish",
+     "cond": "inlang",
+     "check": true,
+     "reading": false,
+     "failed": [],
+     "label": {
+      "lang": "yes",
+      "coherent": "no",
+      "addresses": "partly",
+      "note": "broken word 'plakietlerin'"
+     }
+    },
+    {
+     "id": "tur-s23",
+     "lang": "Turkish",
+     "cond": "best α",
+     "check": true,
+     "reading": false,
+     "failed": [],
+     "label": {
+      "lang": "no",
+      "coherent": "no",
+      "addresses": "partly",
+      "note": "English 'Sure,'; stray markup 'Film:')'"
+     }
+    },
+    {
+     "id": "chi-s00",
+     "lang": "Chinese",
+     "cond": "oracle",
+     "check": false,
+     "reading": true,
+     "failed": [
+      "relevance"
+     ],
+     "label": {
+      "lang": "yes",
+      "coherent": "yes",
+      "addresses": "yes",
+      "note": ""
+     }
+    },
+    {
+     "id": "chi-s03",
+     "lang": "Chinese",
+     "cond": "oracle",
+     "check": true,
+     "reading": false,
+     "failed": [],
+     "label": {
+      "lang": "yes",
+      "coherent": "yes",
+      "addresses": "no",
+      "note": "refusal; does not write the requested scene"
+     }
+    },
+    {
+     "id": "chi-s06",
+     "lang": "Chinese",
+     "cond": "oracle",
+     "check": false,
+     "reading": true,
+     "failed": [
+      "lang",
+      "fluency",
+      "relevance"
+     ],
+     "label": {
+      "lang": "yes",
+      "coherent": "yes",
+      "addresses": "yes",
+      "note": ""
+     }
+    },
+    {
+     "id": "chi-s07",
+     "lang": "Chinese",
+     "cond": "best α",
+     "check": true,
+     "reading": false,
+     "failed": [],
+     "label": {
+      "lang": "no",
+      "coherent": "no",
+      "addresses": "partly",
+      "note": "mixed-script words 'The可怜的动物', '艾very'"
+     }
+    },
+    {
+     "id": "chi-s11",
+     "lang": "Chinese",
+     "cond": "best α",
+     "check": false,
+     "reading": true,
+     "failed": [
+      "fluency"
+     ],
+     "label": {
+      "lang": "yes",
+      "coherent": "yes",
+      "addresses": "yes",
+      "note": ""
+     }
+    },
+    {
+     "id": "chi-s14",
+     "lang": "Chinese",
+     "cond": "inlang",
+     "check": false,
+     "reading": true,
+     "failed": [
+      "fluency"
+     ],
+     "label": {
+      "lang": "yes",
+      "coherent": "yes",
+      "addresses": "partly",
+      "note": ""
+     }
+    },
+    {
+     "id": "chi-s16",
+     "lang": "Chinese",
+     "cond": "inlang",
+     "check": false,
+     "reading": true,
+     "failed": [
+      "lang",
+      "fluency"
+     ],
+     "label": {
+      "lang": "yes",
+      "coherent": "yes",
+      "addresses": "yes",
+      "note": ""
+     }
+    },
+    {
+     "id": "chi-s18",
+     "lang": "Chinese",
+     "cond": "best α",
+     "check": false,
+     "reading": true,
+     "failed": [
+      "relevance"
+     ],
+     "label": {
+      "lang": "yes",
+      "coherent": "yes",
+      "addresses": "yes",
+      "note": ""
+     }
+    },
+    {
+     "id": "chi-s22",
+     "lang": "Chinese",
+     "cond": "oracle",
+     "check": false,
+     "reading": true,
+     "failed": [
+      "judge"
+     ],
+     "label": {
+      "lang": "yes",
+      "coherent": "yes",
+      "addresses": "yes",
+      "note": ""
+     }
+    }
+   ]
+  }
+ }
+}
