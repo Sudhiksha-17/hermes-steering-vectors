@@ -1,0 +1,112 @@
+{
+ "gates": {
+  "french": {
+   "same": {
+    "emb": {
+     "auc": 0.5139,
+     "p_perm": 0.18562874251497005,
+     "passed": true
+    },
+    "char": {
+     "auc": 0.5266333333333333,
+     "p_perm": 0.0998003992015968,
+     "passed": true
+    },
+    "comb": {
+     "auc": 0.5296666666666666,
+     "p_perm": 0.07584830339321358,
+     "passed": true
+    }
+   },
+   "sens": {
+    "emb": {
+     "auc_none": 0.9822027777777776,
+     "auc_rand": 0.9822638888888888,
+     "passed": true
+    },
+    "comb": {
+     "auc_none": 0.9992055555555556,
+     "auc_rand": 0.9989361111111111,
+     "passed": true
+    }
+   },
+   "same_passed": true,
+   "sens_passed": true,
+   "passed": true
+  },
+  "chinese": {
+   "same": {
+    "emb": {
+     "auc": 0.4977152777777778,
+     "p_perm": 0.5528942115768463,
+     "passed": true
+    },
+    "char": {
+     "auc": 0.5014041666666667,
+     "p_perm": 0.5049900199600799,
+     "passed": true
+    },
+    "comb": {
+     "auc": 0.4996652777777778,
+     "p_perm": 0.49101796407185627,
+     "passed": true
+    }
+   },
+   "sens": {
+    "emb": {
+     "auc_none": 0.9853000000000001,
+     "auc_rand": 0.9820388888888889,
+     "passed": true
+    },
+    "comb": {
+     "auc_none": 0.989986111111111,
+     "auc_rand": 0.9904638888888889,
+     "passed": true
+    }
+   },
+   "same_passed": true,
+   "sens_passed": true,
+   "passed": true
+  },
+  "lower": {
+   "same": {
+    "emb": {
+     "auc": 0.49118611111111116,
+     "p_perm": 0.7684630738522954,
+     "passed": true
+    },
+    "char": {
+     "auc": 0.4952472222222223,
+     "p_perm": 0.5888223552894212,
+     "passed": true
+    },
+    "comb": {
+     "auc": 0.4936083333333333,
+     "p_perm": 0.6307385229540918,
+     "passed": true
+    }
+   },
+   "sens": {
+    "char": {
+     "auc_none": 0.9597402777777777,
+     "auc_rand": 0.9664402777777777,
+     "passed": true
+    },
+    "comb": {
+     "auc_none": 0.9610486111111112,
+     "auc_rand": 0.9674875000000001,
+     "passed": true
+    }
+   },
+   "same_passed": true,
+   "sens_passed": true,
+   "passed": true
+  }
+ },
+ "passed": true,
+ "thresholds": {
+  "same_max": 0.6,
+  "same_p_min": 0.05,
+  "sens_min": 0.9
+ }
+}
