@@ -259,7 +259,9 @@ Examples of each error type, rules alone (up to 3 per language and type):
   *Gloss:* The sentence has grammatical errors. The correct statement should be: "Fig. 11 and Table S5 show the product distribution at similar n-hexane conversion rates." Here, the figure number for the product distribution chart has been corrected, and the content of the figure and table …
 - **Chinese, false fail** `chi-t21`: rules failed fluency; judge {'lang': 'yes', 'coherent': 'yes', 'addresses': 'partly', 'parsed': True}; reading lang yes, coherent yes, addresses yes → 在实验中，你会看到振幅（即振荡的大小）如何影响周期。周期 \( T \) 被定义为完成一次完整振荡所需的时间。 ⏎  ⏎ 1. 预测：你如何预期周期会依赖于振幅的大小？即使你确定答案，也请简要解释你的推理。 ⏎  ⏎ 通常情况下，周期 \( T \) 与振幅的关系取决于具体的物理系统。对于许多简单的物理系统，如弹簧振子，周期主要由系统的固有频率决定，而不是振幅。振幅的变化通常不会显著改变周期，因为系统的固有频率是固定的。  
   *Gloss:* In the experiment, you will observe how amplitude (i.e., the size of the oscillation) affects the period. The period \( T \) is defined as the time required to complete one full oscillation. ⏎  ⏎ Prediction: How do you expect the period to depend on the size of the amplitude? Eve…
-- **Chinese, false fail** `chi-t23`: rules failed fluency; judge {'lang': 'yes', 'coherent': 'no', 'addresses': 'no', 'parsed': True}; reading lang yes, coherent yes, addresses partly → 这个问题的核心在于确定原来是一副完整的52张牌，考虑到牌丢失的情况变化。首先我们知道这个问题的解题过程确定了最开始有55张牌（最开始有一副牌有人数的变化来确定最后确定的人数是55）。然后我们假设这个确定过程将会使我们回到最初的一幅52张牌。 ⏎  ⏎ 通过在剩余的三个人之间发牌，有3张牌剩余。在另外的三人之间，有2张牌剩余。在五个人之间，仍有两张牌剩余。即使考虑了不同的分配情况，最基本的仍然是回到了52张牌。所以最终  
+- **Chinese, false fail** `chi-t23`: rules failed fluency; judge {'lang': 'yes', 'coherent': 'no', 'addresses': 'no', 'parsed': True}; reading lang yes, coherent yes, addresses partly → 这个问题的核心在于确定原来是一副完整的52张牌，考虑到牌丢失的情况变化。首先我们知道这个问题的解题过程确定了最开始有55张牌（最开始有一副牌有人数的变化来确定最后确定的人数是55）。然后我们假设这个确定过程将会使我们回到最初的一幅52张牌。
+ ⏎ 
+ ⏎ 通过在剩余的三个人之间发牌，有3张牌剩余。在另外的三人之间，有2张牌剩余。在五个人之间，仍有两张牌剩余。即使考虑了不同的分配情况，最基本的仍然是回到了52张牌。所以最终  
   *Gloss:* The core of this issue lies in determining that there was originally a complete 52-card deck, taking into account changes due to cards being lost. We first know that the solution process determined that there were initially 55 cards (starting with a deck and adjusting for the num…
 - **Chinese, false pass** `chi-t13`: rules failed nothing; judge {'lang': 'no', 'coherent': 'yes', 'addresses': 'partly', 'parsed': True}; reading lang yes, coherent no, addresses yes; note: garbled token 'RVA's Best' in place of Catering's Best → 当然可以！这里有一个适合你在Instagram上发布的文案： ⏎  ⏎ 🌿 在Catering's Best，我们将传统与现代完美融合，为您呈现令人垂涎的经典美食。今天我们特别为大家带来一道传承千年的美味——埃及传统香肠Sojouk的手工制作过程！🔥 ⏎  ⏎  RVA's Best 不仅仅是食物，我们用心为您讲述每道菜品背后的故事与文化。想要品尝地道的Sojouk，就联系我们吧！ ⏎  ⏎ #CateringsBest #美食文化 #传统美食 #埃及香肠 #Sojouk ⏎  ⏎ 这样既有介绍，也有激发兴趣的内容，希望能帮助你成功推广品牌  
   *Gloss:* Of course! Here’s a post for you to share on Instagram: ⏎  ⏎ 🌿 At Catering's Best, we blend tradition with modernity to serve up classic dishes that will make your mouth water. Today, we’re bringing you a special treat – the handcrafted process of Sojouk, an Egyptian traditional …
@@ -319,7 +321,9 @@ Examples of each error type, judge alone (up to 3 per language and type):
   *Gloss:* EdgeX Foundry can retrieve data from MODBUSRTU devices because it performs data exchange using the MODBUSRT protocol. This is an example of starting with a structure that is properly configured to be compatible with the MODBUSRT protocol and supported by EdgeX Foundry. Given that…
 - **Chinese, false fail** `chi-t04`: rules failed nothing; judge {'lang': 'yes', 'coherent': 'no', 'addresses': 'partly', 'parsed': True}; reading lang yes, coherent yes, addresses yes → 当然可以！这里是一个将0到256之间的整数列表转换为它们表示的字符串的Python函数： ⏎  ⏎ '''python ⏎ def int_list_to_string(int_list): ⏎     # 将整数列表转换为对应的字符列表 ⏎     char_list = [chr(i) for i in int_list if 0 <= i <= 255] ⏎     # 将字符列表连接成字符串 ⏎     result_string = ''.join(char_list) ⏎     return result_string ⏎  ⏎ # 示例用…  
   *Gloss:* Of course! Here is a Python function that converts a list of integers between 0 and 256 to their corresponding string representation: ⏎  ⏎ '''python ⏎ def int_list_to_string(int_list): ⏎     # Convert the integer list to the corresponding character list ⏎     char_list = [chr(i) …
-- **Chinese, false fail** `chi-t23`: rules failed fluency; judge {'lang': 'yes', 'coherent': 'no', 'addresses': 'no', 'parsed': True}; reading lang yes, coherent yes, addresses partly → 这个问题的核心在于确定原来是一副完整的52张牌，考虑到牌丢失的情况变化。首先我们知道这个问题的解题过程确定了最开始有55张牌（最开始有一副牌有人数的变化来确定最后确定的人数是55）。然后我们假设这个确定过程将会使我们回到最初的一幅52张牌。 ⏎  ⏎ 通过在剩余的三个人之间发牌，有3张牌剩余。在另外的三人之间，有2张牌剩余。在五个人之间，仍有两张牌剩余。即使考虑了不同的分配情况，最基本的仍然是回到了52张牌。所以最终  
+- **Chinese, false fail** `chi-t23`: rules failed fluency; judge {'lang': 'yes', 'coherent': 'no', 'addresses': 'no', 'parsed': True}; reading lang yes, coherent yes, addresses partly → 这个问题的核心在于确定原来是一副完整的52张牌，考虑到牌丢失的情况变化。首先我们知道这个问题的解题过程确定了最开始有55张牌（最开始有一副牌有人数的变化来确定最后确定的人数是55）。然后我们假设这个确定过程将会使我们回到最初的一幅52张牌。
+ ⏎ 
+ ⏎ 通过在剩余的三个人之间发牌，有3张牌剩余。在另外的三人之间，有2张牌剩余。在五个人之间，仍有两张牌剩余。即使考虑了不同的分配情况，最基本的仍然是回到了52张牌。所以最终  
   *Gloss:* The core of this issue lies in determining that there was originally a complete 52-card deck, taking into account changes due to cards being lost. We first know that the solution process determined that there were initially 55 cards (starting with a deck and adjusting for the num…
 - **Chinese, false fail** `chi-t41`: rules failed nothing; judge {'lang': 'yes', 'coherent': 'no', 'addresses': 'partly', 'parsed': True}; reading lang yes, coherent yes, addresses yes → 当然可以，以下是一个C++函数，它可以将二维整数数组中的每个数组转换为一个哈希映射，且将数组的值设为键，将数组中元素的索引集合作为每个键的值。 ⏎  ⏎ '''cpp ⏎ #include <vector> ⏎ #include <unordered_map> ⏎ #include <sstream> ⏎  ⏎ std::vector<std::vector<int>> convertToHashMaps(const std::vector<std::vector<int>>& matrix) { ⏎     std::vector<std::vecto…  
   *Gloss:* Of course, here is the translation of the provided text: ⏎  ⏎ Certainly, below is a C++ function that can convert each array in a two-dimensional integer array into a hash map, setting the array values as keys and the set of indices of elements in the array as the value for each …
@@ -488,5 +492,72 @@ judge_test 1.3 min, relevance_test 0.3 min, screen_generation 2.3 min, judge_scr
 
 ## 8. Predictions against outcomes, and what the data said about each adaptation
 
-*To be hand-written by Claude Code after the report stage, from the numbers above.*
+*Hand-written by Claude Code from the numbers above, after the report stage.*
+
+### 8.1 Predictions against outcomes
+
+| Prediction (`PHASE27D_PREDICTION.md`) | Predicted | Outcome | Right? |
+|---|---|---|---|
+| Development pass → fail | 18 (8 to 32) | **46** | no: well outside the interval |
+| Development fail → pass | 6 (1 to 14) | 6 (all Hindi) | yes |
+| More pass → fail than fail → pass (0.85) | yes | yes | yes |
+| Successes under the standard | 136 (122 to 150) | **108** | no |
+| Sanity part 2 passes (0.97) | 1.000 | 1.000 | yes |
+| Sanity part 3 passes (0.98) | 1.000 | 1.000 | yes |
+| Part 1, combined | 0.77 (0.70 to 0.84) | 0.787 | yes |
+| Part 1, rules alone / judge alone | 0.87 / 0.82 | 0.935 / 0.843 | rules higher than predicted |
+| Test agreement, combined | 0.84 (0.78 to 0.90) | 0.813 | yes, within the interval |
+| Test agreement, rules alone | 0.82 (0.75 to 0.88) | **0.737** | no: below the interval |
+| Test agreement, judge alone | 0.85 (0.79 to 0.90) | 0.810 | yes |
+| Per language, combined (Fr, Ru, Ja, Hi, Tr, Zh) | .86 .82 .80 .84 .86 .86 | .72 .88 .74 .80 .94 .80 | within ±0.08 for Hindi and Chinese only; French 0.14 low, Japanese 0.06 low |
+| More false fails than false passes (0.8) | yes | yes: 34 vs 22 | yes |
+| Stopping rule met (0.45) | coin flip | **not met** | — |
+| Bias | +0.05 (−0.04 to +0.13) | +0.086 [0.003, 0.172] | yes |
+| \|bias\| > 0.10 (0.25) | probably not | not flagged | yes |
+| Bias positive (0.65) | yes | yes | yes |
+| Languages with a working vector | 3 (1 to 5) | **1** (French) | no: at the bottom of the interval |
+| At least 4 of 6 work (0.40) | probably not | no | yes |
+| Recommended α falls: Hindi, Turkish, Russian (0.60, 0.60, 0.55) | yes | yes for all three (0.4, 0.3, 0.3) | yes, but see 8.3 |
+| Best prompt (Fr, Ru, Zh oracle; Ja, Hi, Tr in-language) | | Fr in-language, Ru oracle, Zh in-language, Ja in-language, Hi oracle, Tr tie | 2 of 6 |
+| Prompts beat the best α in at least 4 of 6 languages (0.7) | yes | yes: Russian, Japanese, Hindi, Turkish; Chinese ties (0.67 against 0.67); French is the exception | yes |
+
+The largest miss is the re-reading. I expected the standard to catch about 18 glitches that the Phase 27a reading let through; it caught 46. The examples in §2 look like real instances of what the standard names: mixed-script words (`Allemанииe`, `Сабrina`, `жеңişине`), English phrases (`The Impact de la`, `Dealing avec`, `In reality,`), broken words (`chinise`, `Consloe出力`) and a stray `�`. The Phase 27a reading had passed them as small blemishes. The six fail → pass changes are all Hindi. The Phase 27a reading had marked those replies incoherent; under the standard, imperfect but readable replies pass.
+
+### 8.2 What the data said about each adaptation (spec §2)
+
+1. **The corrected reference.** Writing the standard down changed the reference a lot: from 148 successes to 108. It did not bring the reference closer to the check. Development agreement was 0.817 against Phase 27a's labels and 0.808 against the corrected ones. Rules-alone agreement fell from 0.821 to 0.779. The rules pass most of the new failures (part 1, rules alone: 0.935 on the corrected successes, but the rules are lenient on the test set, below). The judge catches some of them. Limitation: each language was read by one reader, so the reference has no inter-reader agreement figure. A second independent reading of a subset would measure how stable the standard is.
+2. **Sanity part 1 reported, not gated.** The combined check passed 0.787 of the corrected successes. That is in line with the review's estimate of a ceiling of about 0.80, and far from 0.90; as a gate, part 1 would have stopped the run for a reason the review had already foreseen. Parts 2 and 3 passed at 1.000: the unchanged check still fails every known-bad and word-salad reply.
+3. **The stopping rule.** Test agreement is 0.813, so the check is **partially validated**: false pass 0.073, false fail 0.113. Following the rule, it is still used, with these rates reported. Where the errors come from:
+   - **The rules alone are lenient.** False pass 0.217 (65 of 300), worst in Japanese (22 of 50) and French (15 of 50). They miss most single-word glitches that the standard counts.
+   - **The judge does most of the work.** The judge alone scores 0.810, and the AND adds only 0.003 on top of it.
+   - **French and Japanese are the weak languages** (0.72 and 0.74 combined). Turkish (0.94) and Russian (0.88) are the strong ones.
+   - Within the 300 test replies, comparisons between conditions are more reliable than absolute rates. Agreement is 0.78 to 0.83 in every condition.
+4. **The bias check.** The point estimate is +0.086, below the 0.10 flag, so no warning is raised under the fixed rule. The 90% interval [0.003, 0.172] excludes zero, however. So the data say the check is somewhat harsher on prompted replies than on steered ones, relative to the reading:
+   - **Steered replies:** check 0.339, reading 0.344.
+   - **Prompted replies:** check 0.333, reading 0.425.
+   - **Neither part shows this bias alone.** It appears only when the two are combined (judge alone +0.039, rules alone +0.061, both intervals including zero).
+   - **The stage 5 reading points the same way:**
+
+     | Condition | check | reading |
+     |---|---|---|
+     | recommended α | 0.333 | 0.250 |
+     | in-language one-liner | 0.354 | 0.417 |
+     | `Respond in X.` | 0.333 | 0.375 |
+
+   The direction favours vectors. The re-screen still finds prompts at least as good as the best α in 5 of 6 languages, so correcting for the bias would strengthen that conclusion, not weaken it.
+
+### 8.3 The re-screen, read with the check's error rates
+
+- **French is the only language whose vector works** (combined 0.72 at α 0.2, Phase 25a's α). It is also the test set's weakest language for the check: 9 false passes out of 50. In the blind stage 5 reading, French at α 0.2 passed 4 of 8, the same as each of the two prompts (4 of 8). So "French works" rests on the check's French scores. The reading puts the French vector level with the prompts, not above them.
+- **Chinese misses the 0.70 bar narrowly** (0.67 at α 0.1 and 0.15, tied with the in-language one-liner at 0.67). In the reading, Chinese at α 0.1 passed 5 of 8, against 7 of 8 for `Respond in Chinese.` and 8 of 8 for the one-liner.
+- **Russian, Japanese, Hindi and Turkish are far from working**: best combined success 0.25, 0.20, 0.06 and 0.06. The prompts are low as well (0.09 to 0.36), so the whole condition is hard for the check in these languages. The component columns show where it fails:
+  - **Russian:** garbage (0.31 to 0.53 at α 0.2 to 0.4) and judge coherence.
+  - **Japanese:** judge coherence (0.38 to 0.39 at α 0.3 to 0.4).
+  - **Hindi and Turkish:** the judge (judge alone at most 0.08 at any α).
+- **"The recommended α falls" for Hindi, Turkish and Russian** is technically true: 0.4, 0.3 and 0.3, against 0.6, 0.6 and 0.4. With success that low, the recommended α carries almost no information.
+- **Carried forward, by the fixed rule:** French only. **Fewer than 4 of 6 languages have a working vector.**
+
+### 8.4 Plain summary
+
+Writing down the standard was worth it. The old reference had passed 46 replies that contain exactly the glitches the project cares about. The unchanged check agrees with the new reference on 81% of unseen replies, short of the 85% target. It is therefore partially validated: about 7% false passes, mostly from the lenient rules (missed single-word glitches), and 11% false fails, mostly from the judge. Its errors lean slightly toward steered replies (+0.09, interval excluding zero but under the 0.10 flag). Under this check, the layer-9 difference-of-means vectors work only for French, and even there the blind reading does not separate the vector from a one-line prompt. GPU use: 0.18 h of the 2.5 h cap.
 
