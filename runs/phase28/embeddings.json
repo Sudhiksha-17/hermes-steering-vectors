@@ -1,0 +1,106 @@
+{
+ "model": "BAAI/bge-m3",
+ "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+ "pooling": "mean over attention mask, then L2-normalised",
+ "max_length": 512,
+ "conds": {
+  "all|U": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "french|TA": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "french|TB": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "french|HA": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "french|HB": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "french|T11": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "french|M": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "french|PE": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "french|PI": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "french|R": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "chinese|TA": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "chinese|TB": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "chinese|HA": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "chinese|HB": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "chinese|T11": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "chinese|M": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "chinese|PE": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "chinese|PI": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "chinese|R": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "lower|SA": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "lower|SB": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "lower|S1": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "lower|P": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "lower|R": {
+   "n": 600,
+   "truncated_at_512": 0
+  }
+ },
+ "file": "/workspace/phase28_work/embeddings.npz",
+ "sha256": "d7676d307934e054c3c8f97e83e03cc1fb8ad97159ae3687a97718ba1fa4263b"
+}
