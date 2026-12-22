@@ -1,0 +1,45 @@
+{
+ "layer": 9,
+ "residual_norm": 54.71202087402344,
+ "langs": {
+  "lang_spanish": {
+   "raw_norm": 12.97825813293457,
+   "half_cos": 0.9860115647315979,
+   "cos_full_halfA": 0.9964733123779297,
+   "cos_full_halfB": 0.9965198636054993,
+   "n_windows": 512
+  },
+  "lang_german": {
+   "raw_norm": 17.311046600341797,
+   "half_cos": 0.9904193878173828,
+   "cos_full_halfA": 0.9977619647979736,
+   "cos_full_halfB": 0.9974367618560791,
+   "n_windows": 512
+  },
+  "lang_italian": {
+   "raw_norm": 16.98255729675293,
+   "half_cos": 0.9917613863945007,
+   "cos_full_halfA": 0.9979599118232727,
+   "cos_full_halfB": 0.9979164004325867,
+   "n_windows": 512
+  },
+  "lang_portuguese": {
+   "raw_norm": 14.01416301727295,
+   "half_cos": 0.982215940952301,
+   "cos_full_halfA": 0.9953118562698364,
+   "cos_full_halfB": 0.995770275592804,
+   "n_windows": 512
+  },
+  "lang_french": {
+   "raw_norm": 14.084418296813965,
+   "half_cos": 0.9856831431388855,
+   "cos_full_halfA": 0.9962913393974304,
+   "cos_full_halfB": 0.996535062789917,
+   "n_windows": 512,
+   "check_only": true,
+   "cos_rebuilt_vs_stored_p25a": 1.0000001192092896,
+   "p25a_half_cos": 0.9856830570512313,
+   "reproduces": true
+  }
+ }
+}

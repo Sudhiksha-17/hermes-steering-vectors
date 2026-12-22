@@ -10,5 +10,11 @@
   "time": "2026-12-22T01:40:47",
   "note": "600 evaluation + 64 screening questions from pool[1500:] (pool 16963); overlap with earlier sets: exact 0/0, in run data 0/0, max 5-gram Jaccard 0.48/0.35 (eval/screen); eval vs screen max Jaccard 0.09; excluded exact_earlier 601, in_run_data 0, near_dup_earlier 88, near_dup_chosen 6",
   "seconds": 67.08408951759338
+ },
+ "vectors": {
+  "state": "done",
+  "time": "2026-12-22T01:41:35",
+  "note": "D vectors (layer 9): spanish norm 12.98 half-cos 0.986, german norm 17.31 half-cos 0.990, italian norm 16.98 half-cos 0.992, portuguese norm 14.01 half-cos 0.982; French code check cos 1.00000 (reproduces True)",
+  "seconds": 41.298734188079834
  }
 }
