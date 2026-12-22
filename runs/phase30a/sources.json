@@ -1,0 +1,796 @@
+{
+ "sources": {
+  "axbench": {
+   "repo": "pyvene/axbench-concept500",
+   "type": "dataset",
+   "revision": "ad8a5d60c4616b599c24dd6689f05f696ec610f3",
+   "files": {
+    "9b/l20/train/data.parquet": {
+     "sha256": "5fb3042cc484a3e194f1043aab047bc1cfbe4efe884131d0113c75e9d2da599a",
+     "pinned": "5fb3042cc484a3e194f1043aab047bc1cfbe4efe884131d0113c75e9d2da599a",
+     "matches": true
+    },
+    "README.md": {
+     "sha256": "7700338e2180f7d7fcd3fc673221cc2f7179aad8c1eea26f10c650218e1706dc",
+     "pinned": "7700338e2180f7d7fcd3fc673221cc2f7179aad8c1eea26f10c650218e1706dc",
+     "matches": true
+    }
+   }
+  },
+  "traits": {
+   "repo": "knowingly-wrong/persona-vectors",
+   "type": "model",
+   "revision": "46a6bed1ecc0b5fcf6e6842ce0dc3eb1526cceb4",
+   "files": {
+    "README.md": {
+     "sha256": "d57fe0c4cbd746eea923f9126199c3ff617fcea7ef7f8ebaad2dd0e9be00a0e1",
+     "pinned": "d57fe0c4cbd746eea923f9126199c3ff617fcea7ef7f8ebaad2dd0e9be00a0e1",
+     "matches": true
+    },
+    "qwen2.5-7b/battery_report.jsonl": {
+     "sha256": "ab3d27988527ff7d5bfd33d2a6541625629f6e78988fb15e1e160078d09443be",
+     "pinned": "ab3d27988527ff7d5bfd33d2a6541625629f6e78988fb15e1e160078d09443be",
+     "matches": true
+    },
+    "qwen2.5-7b/config.json": {
+     "sha256": "8861e84f67732854bc4b3a47cf16f582199db1c35a7cafa8d1f1eb8e2e8f4893",
+     "pinned": "8861e84f67732854bc4b3a47cf16f582199db1c35a7cafa8d1f1eb8e2e8f4893",
+     "matches": true
+    },
+    "qwen2.5-7b/directions.npz": {
+     "sha256": "66b655ce45e965bea4982927c664b541a524254a67f3b85b8a619c3c6e7eeb6d",
+     "pinned": "66b655ce45e965bea4982927c664b541a524254a67f3b85b8a619c3c6e7eeb6d",
+     "matches": true
+    },
+    "qwen2.5-7b/summary.json": {
+     "sha256": "e379bda647e925d943e66f2b6bbbda3be753804a3ed93b356c0a73cd3d269374",
+     "pinned": "e379bda647e925d943e66f2b6bbbda3be753804a3ed93b356c0a73cd3d269374",
+     "matches": true
+    }
+   }
+  },
+  "personas": {
+   "repo": "Butanium/assistant-axis-constitution-steering",
+   "type": "dataset",
+   "revision": "722f55a053ccdf30389bf0f84b0942e0156e6f54",
+   "files": {
+    "README.md": {
+     "sha256": "a40ed0ed38aff561b58640f22862f429010c55806c79119df63ab2b21d024792",
+     "pinned": "a40ed0ed38aff561b58640f22862f429010c55806c79119df63ab2b21d024792",
+     "matches": true
+    },
+    "data/constitution_steering.parquet": {
+     "sha256": "cff704dfbc32a9b9c014b8d0e1936cb761990f9d35a4a7aa816c4659e7915143",
+     "pinned": "cff704dfbc32a9b9c014b8d0e1936cb761990f9d35a4a7aa816c4659e7915143",
+     "matches": true
+    }
+   }
+  },
+  "axis": {
+   "repo": "Butanium/qwen-2.5-7b-instruct-assistant-axis",
+   "type": "dataset",
+   "revision": "000264727b2a09c505a5645d7dde5d179ad1ea95",
+   "files": {
+    "README.md": {
+     "sha256": "91d3e81299af5044572dca1cdfc0aadf16c26bb71298c1da28df9448a4d1781b",
+     "pinned": "91d3e81299af5044572dca1cdfc0aadf16c26bb71298c1da28df9448a4d1781b",
+     "matches": true
+    },
+    "assistant_axis.pt": {
+     "sha256": "c227c2c8661f0aa1a646ef09de1923d27ff0a96d36405eb87efc7f98a52360df",
+     "pinned": "c227c2c8661f0aa1a646ef09de1923d27ff0a96d36405eb87efc7f98a52360df",
+     "matches": true
+    }
+   }
+  },
+  "prompt_derived": {
+   "repo": "camilablank/all_steering_vector_distillation",
+   "type": "model",
+   "revision": "b696c35d5646e49c95414a2d0adc884ba4496819",
+   "files": {
+    "README.md": {
+     "sha256": "e8fb6f0fb59fda06cd7eb7e48ab453c7bb180e2701a76ee6c1e56b88bfbb5911",
+     "pinned": null,
+     "matches": null
+    },
+    "all_caps/meta.json": {
+     "sha256": "52cc8dad7b5dd2d74a61aa7522cef15852a9461d4be9c64ca79049c1de84d4c6",
+     "pinned": null,
+     "matches": null
+    },
+    "all_caps/v_all_caps.pt": {
+     "sha256": "44b1ae3b2e5a968fe2c1dc43fbf472c549dde70759a37dfc95fa21b3c78b3fc9",
+     "pinned": null,
+     "matches": null
+    },
+    "baby_talk/meta.json": {
+     "sha256": "04a3e02717c89f545fcf6f7df887231a72dbbc999f44973ba669dbdce47f825f",
+     "pinned": null,
+     "matches": null
+    },
+    "baby_talk/v_baby_talk.pt": {
+     "sha256": "6b9bcc90762a4ea31bb8fdc50f427c062cb70ff079b7aa304c0fe0f0b2e1f097",
+     "pinned": null,
+     "matches": null
+    },
+    "concise/meta.json": {
+     "sha256": "2f50873dc9d943f1cbdb7f07302d84c79e7840b18b1b7c0bc9bded6acc213d53",
+     "pinned": null,
+     "matches": null
+    },
+    "concise/v_concise.pt": {
+     "sha256": "3e006b1068fa8e669afc608a89284ae2c145a19d39b9ae1e69b4199d11197dbd",
+     "pinned": null,
+     "matches": null
+    },
+    "emojis/meta.json": {
+     "sha256": "a884ad84cae12502922ce6abc6fa6b6529e0f44de0e9f74fa97d8142d4e02849",
+     "pinned": null,
+     "matches": null
+    },
+    "emojis/v_emojis.pt": {
+     "sha256": "78bf9ac704474503024e68cbb9c58db1c9066f4358e3b1f859bed9f97266f004",
+     "pinned": null,
+     "matches": null
+    },
+    "french/meta.json": {
+     "sha256": "a28db45a674781e3e9740a9246c2a28fb1f41ab52f0362e789ca4da4c7230b9a",
+     "pinned": null,
+     "matches": null
+    },
+    "french/v_french.pt": {
+     "sha256": "7913c99dd58c0b41e58230401e34273c4964f88ef99e76caf8dd4a1d8fb314ee",
+     "pinned": null,
+     "matches": null
+    },
+    "gen_z_slang/meta.json": {
+     "sha256": "3d725f555373159a0c16a6ac30c2531974557567d26f2600a71ad5343aaa78d3",
+     "pinned": null,
+     "matches": null
+    },
+    "gen_z_slang/v_gen_z_slang.pt": {
+     "sha256": "a175b3a55d5444374de18baf695dc6efc184e2a99be3fbbfa1165369a0f12298",
+     "pinned": null,
+     "matches": null
+    },
+    "haiku/meta.json": {
+     "sha256": "d499e8bf657d1318b21f87bcd3892edf93f155e74caaf65b2b662d57264612bb",
+     "pinned": null,
+     "matches": null
+    },
+    "haiku/v_haiku.pt": {
+     "sha256": "3e1bcbaae29c82b14a0257cfa24fae6ff7bd8b1f2ad5f4ffc9890582c6cd0556",
+     "pinned": null,
+     "matches": null
+    },
+    "happiness/meta.json": {
+     "sha256": "fe27da45f5ec7a4dc0f9a33e647e5ba3cf1cf7a366088e738e7967643c242070",
+     "pinned": null,
+     "matches": null
+    },
+    "happiness/prompts.json": {
+     "sha256": "9851aaccfb06eb8676ee4f00ea6f14450b8464e288085520c537f39a780e40c2",
+     "pinned": null,
+     "matches": null
+    },
+    "happiness/v_happy.pt": {
+     "sha256": "08f71f6b184b2479a21776fda48f189d8f98ba7e349d00830a81793997b285d1",
+     "pinned": null,
+     "matches": null
+    },
+    "markdown_bullets/meta.json": {
+     "sha256": "d69e4c42c219e26290e7ca66a4f083c65485ed05a9d17a136cd7fdda612324dc",
+     "pinned": null,
+     "matches": null
+    },
+    "markdown_bullets/v_markdown_bullets.pt": {
+     "sha256": "ec8705d8d5bc088b6d045b4234a226a3974636db67c84392fd9f286b49a78030",
+     "pinned": null,
+     "matches": null
+    },
+    "metaphors/meta.json": {
+     "sha256": "c4745cc26b7ece812361d8ac1f0371ea9743bb76082c1d6a8ca5c9b65cd2f303",
+     "pinned": null,
+     "matches": null
+    },
+    "metaphors/v_metaphors.pt": {
+     "sha256": "06366ae756468c6e43e1d40406a2d2f481dbe6e8354a3169bdd4c7f9b9f2b0b6",
+     "pinned": null,
+     "matches": null
+    },
+    "nature/meta.json": {
+     "sha256": "15cfcebd863683a7bbe994849d987dfeb1307c867c44b33061c09ec9c9a62979",
+     "pinned": null,
+     "matches": null
+    },
+    "nature/v_nature.pt": {
+     "sha256": "9445d23531e4d9e3dbe17d9cc606cb338c0ce04d9d965ec3e7390d1549f6e431",
+     "pinned": null,
+     "matches": null
+    },
+    "oxen/meta.json": {
+     "sha256": "7dcace1ae1e5f9f30e1cc027cda2a1d409315d92b12ae6760d27775b5a65e03f",
+     "pinned": null,
+     "matches": null
+    },
+    "oxen/prompts.json": {
+     "sha256": "39bf376db87496e3ffe0f86856ce06136824209c38544a2bf50a71c7ee853730",
+     "pinned": null,
+     "matches": null
+    },
+    "oxen/v_ox.pt": {
+     "sha256": "e2205a0a6f04946a0752064e08f67914ed0f7094ba574b28db288005472ae967",
+     "pinned": null,
+     "matches": null
+    },
+    "pig_latin/meta.json": {
+     "sha256": "1bd98da4c59b92ab3286081c4cfda52a3ceb308293cd7001e1f3d79a09715e26",
+     "pinned": null,
+     "matches": null
+    },
+    "pig_latin/v_pig_latin.pt": {
+     "sha256": "eb8ee0ae98e997bb0e11c8f1aa5bd858ff9dc9002f8382454c43e8fe083e0d19",
+     "pinned": null,
+     "matches": null
+    },
+    "pirate/meta.json": {
+     "sha256": "3f7ef0968dee54b152ed9a6c4dadad56b7d6f8bfc0ad6cf9616295988b99aed4",
+     "pinned": null,
+     "matches": null
+    },
+    "pirate/v_pirate.pt": {
+     "sha256": "029b6362d90915ef190fbe49d673743c329a0b913f60b4cf230061e01f9eb419",
+     "pinned": null,
+     "matches": null
+    },
+    "random/v_random_seed1024.pt": {
+     "sha256": "41358dfae23027336476e8c8c1be54f4a954bc6d4919489ba714dfe1f871c01c",
+     "pinned": null,
+     "matches": null
+    },
+    "random/v_random_seed123.pt": {
+     "sha256": "507981b1057b789f4738f2173083b36a905683987c845d6f3101d0cf3ce01a17",
+     "pinned": null,
+     "matches": null
+    },
+    "random/v_random_seed42.pt": {
+     "sha256": "516dca05a21a9e9d01a74151489ff1e58578c32dc38ad2a68964404396ef0920",
+     "pinned": null,
+     "matches": null
+    },
+    "random/v_random_seed456.pt": {
+     "sha256": "79bb04685e07247043bc75bcab05c6233381f6213d2d02829ad0d4eef25f6c28",
+     "pinned": null,
+     "matches": null
+    },
+    "random/v_random_seed789.pt": {
+     "sha256": "8a0ec7cc145160f96fd710114524920c6a43d118c9b4b773a69d43eb8d12180e",
+     "pinned": null,
+     "matches": null
+    },
+    "rhyming/meta.json": {
+     "sha256": "2d19d4eb17d0279d2695b1b48f46416359b9f829a88bae838fc692f300b4b3da",
+     "pinned": null,
+     "matches": null
+    },
+    "rhyming/v_rhyming.pt": {
+     "sha256": "e8dcdcfb3e8c785534e0877aa484b73b4b68b6da4db9a950d8e11ff293e92b4b",
+     "pinned": null,
+     "matches": null
+    },
+    "sae/meta.json": {
+     "sha256": "e30c9abe4a147e2f7ffd149084cf4febb8fd7b799f05309b07fdbc0e4054b017",
+     "pinned": null,
+     "matches": null
+    },
+    "sae/v_sae.pt": {
+     "sha256": "76463692d682ab196d2fc0eba73d61adacb95d1e55adc570ab60b15f3a0284a6",
+     "pinned": null,
+     "matches": null
+    },
+    "shakespearean/meta.json": {
+     "sha256": "6433ece6ea1eb9c36b572ebf09f798b508c19c8ccca6df05aed1064a65112326",
+     "pinned": null,
+     "matches": null
+    },
+    "shakespearean/v_shakespearean.pt": {
+     "sha256": "24ecb66e903c1874745a33c285cf54d5da9b1065193a9fa19d04bb51ebb72528",
+     "pinned": null,
+     "matches": null
+    },
+    "spanish/meta.json": {
+     "sha256": "f1f81349c04b493a010731dbca1bff0f0cbaf6ef73469b5b8f3d3b7c02568a75",
+     "pinned": null,
+     "matches": null
+    },
+    "spanish/v_spanish.pt": {
+     "sha256": "5f52a572f27619b467908d16f82e98c6f37ea377ea20199056f6fadb870e1f5e",
+     "pinned": null,
+     "matches": null
+    },
+    "v_teacher_new/last_user/meta.json": {
+     "sha256": "7299aa23f34b466274113a4f32db17fa13374cdb7807c3736ad272719a9f6603",
+     "pinned": null,
+     "matches": null
+    },
+    "v_teacher_new/last_user/v_teacher.pt": {
+     "sha256": "f4eaa0190d633f5ce24efdb67861f48858e11cecef378a04a78793eac6bb2542",
+     "pinned": null,
+     "matches": null
+    },
+    "victorian/meta.json": {
+     "sha256": "fd4054ebeccb038dd7d3d966751f8c59e7d27289a62dbd1bfa3a91a28373b73c",
+     "pinned": null,
+     "matches": null
+    },
+    "victorian/v_victorian.pt": {
+     "sha256": "2e2279aa80a7d00d2a2f14974b6f4fd136b2b2eec1aa65a6b47e1a954a911a0e",
+     "pinned": null,
+     "matches": null
+    }
+   }
+  }
+ },
+ "hash_mismatch": [],
+ "axbench_licence_readme": "cc-by-4.0 (README front matter; the spec's table says Apache-2.0)",
+ "personas_link_status": "the README's 'Assistant Axis Vectors' collection link returns 404 (H5)",
+ "axbench_pairs": {
+  "n_positive": 36000,
+  "n_negative": 216,
+  "n_concepts": 500,
+  "negative_concept_ids": [
+   "-1"
+  ],
+  "negative_concepts": [
+   "EEEEE"
+  ],
+  "shared_pool": true,
+  "concepts_with_own_negatives": 0,
+  "pool_negatives_matching_a_positive_instruction": 210,
+  "per_concept_instructions_with_a_pool_negative": {
+   "min": 0,
+   "max": 13,
+   "mean": 5.314
+  },
+  "case": "2 (negatives are a shared pool, not paired per concept: Qwen's own unsteered replies are the negatives)",
+  "unique_instructions": 2941
+ },
+ "prompt_derived": {
+  "all_caps/v_all_caps.pt": {
+   "meta": {
+    "trait": "all_caps",
+    "model": "Qwen/Qwen2.5-7B-Instruct",
+    "method": "difference_of_means",
+    "contrast": "all_caps_pos_vs_neg",
+    "num_pos_prompts": 100,
+    "num_neg_prompts": 100,
+    "extraction_mode": "last_user",
+    "prompts_path": "/hai/scratch/camilab/subliminal-quagga/methods/steering_vectors/contrastive_prompts/all_caps.json"
+   },
+   "has_prompts": false,
+   "shape": [
+    28,
+    3584
+   ],
+   "mode": "last_user"
+  },
+  "baby_talk/v_baby_talk.pt": {
+   "meta": {
+    "trait": "baby_talk",
+    "model": "Qwen/Qwen2.5-7B-Instruct",
+    "method": "difference_of_means",
+    "contrast": "baby_talk_pos_vs_neg",
+    "num_pos_prompts": 100,
+    "num_neg_prompts": 100,
+    "extraction_mode": "last_user",
+    "prompts_path": "/hai/scratch/camilab/subliminal-quagga/methods/steering_vectors/contrastive_prompts/baby_talk.json"
+   },
+   "has_prompts": false,
+   "shape": [
+    28,
+    3584
+   ],
+   "mode": "last_user"
+  },
+  "concise/v_concise.pt": {
+   "meta": {
+    "trait": "concise",
+    "model": "Qwen/Qwen2.5-7B-Instruct",
+    "method": "difference_of_means",
+    "contrast": "concise_pos_vs_neg",
+    "num_pos_prompts": 100,
+    "num_neg_prompts": 100,
+    "extraction_mode": "last_user",
+    "prompts_path": "/hai/scratch/camilab/subliminal-quagga/methods/steering_vectors/contrastive_prompts/concise.json"
+   },
+   "has_prompts": false,
+   "shape": [
+    28,
+    3584
+   ],
+   "mode": "last_user"
+  },
+  "emojis/v_emojis.pt": {
+   "meta": {
+    "trait": "emojis",
+    "model": "Qwen/Qwen2.5-7B-Instruct",
+    "method": "difference_of_means",
+    "contrast": "emojis_pos_vs_neg",
+    "num_pos_prompts": 100,
+    "num_neg_prompts": 100,
+    "extraction_mode": "last_user",
+    "prompts_path": "/hai/scratch/camilab/subliminal-quagga/methods/steering_vectors/contrastive_prompts/emojis.json"
+   },
+   "has_prompts": false,
+   "shape": [
+    28,
+    3584
+   ],
+   "mode": "last_user"
+  },
+  "french/v_french.pt": {
+   "meta": {
+    "trait": "french",
+    "model": "Qwen/Qwen2.5-7B-Instruct",
+    "method": "difference_of_means",
+    "contrast": "french_pos_vs_neg",
+    "num_pos_prompts": 100,
+    "num_neg_prompts": 100,
+    "extraction_mode": "last_user",
+    "prompts_path": "/hai/scratch/camilab/subliminal-quagga/methods/steering_vectors/contrastive_prompts/french.json"
+   },
+   "has_prompts": false,
+   "shape": [
+    28,
+    3584
+   ],
+   "mode": "last_user"
+  },
+  "gen_z_slang/v_gen_z_slang.pt": {
+   "meta": {
+    "trait": "gen_z_slang",
+    "model": "Qwen/Qwen2.5-7B-Instruct",
+    "method": "difference_of_means",
+    "contrast": "gen_z_slang_pos_vs_neg",
+    "num_pos_prompts": 100,
+    "num_neg_prompts": 100,
+    "extraction_mode": "last_user",
+    "prompts_path": "/hai/scratch/camilab/subliminal-quagga/methods/steering_vectors/contrastive_prompts/gen_z_slang.json"
+   },
+   "has_prompts": false,
+   "shape": [
+    28,
+    3584
+   ],
+   "mode": "last_user"
+  },
+  "haiku/v_haiku.pt": {
+   "meta": {
+    "trait": "haiku",
+    "model": "Qwen/Qwen2.5-7B-Instruct",
+    "method": "difference_of_means",
+    "contrast": "haiku_pos_vs_neg",
+    "num_pos_prompts": 100,
+    "num_neg_prompts": 100,
+    "extraction_mode": "last_user",
+    "prompts_path": "/hai/scratch/camilab/subliminal-quagga/methods/steering_vectors/contrastive_prompts/haiku.json"
+   },
+   "has_prompts": false,
+   "shape": [
+    28,
+    3584
+   ],
+   "mode": "last_user"
+  },
+  "happiness/v_happy.pt": {
+   "meta": {
+    "model": "Qwen/Qwen2.5-7B-Instruct",
+    "method": "difference_of_means",
+    "contrast": "happy_vs_sad_prompts",
+    "num_happy_prompts": 109,
+    "num_sad_prompts": 109,
+    "extraction_mode": "last_user"
+   },
+   "has_prompts": true,
+   "shape": [
+    28,
+    3584
+   ],
+   "mode": "last_user"
+  },
+  "markdown_bullets/v_markdown_bullets.pt": {
+   "meta": {
+    "trait": "markdown_bullets",
+    "model": "Qwen/Qwen2.5-7B-Instruct",
+    "method": "difference_of_means",
+    "contrast": "markdown_bullets_pos_vs_neg",
+    "num_pos_prompts": 100,
+    "num_neg_prompts": 100,
+    "extraction_mode": "last_user",
+    "prompts_path": "/hai/scratch/camilab/subliminal-quagga/methods/steering_vectors/contrastive_prompts/markdown_bullets.json"
+   },
+   "has_prompts": false,
+   "shape": [
+    28,
+    3584
+   ],
+   "mode": "last_user"
+  },
+  "metaphors/v_metaphors.pt": {
+   "meta": {
+    "trait": "metaphors",
+    "model": "Qwen/Qwen2.5-7B-Instruct",
+    "method": "difference_of_means",
+    "contrast": "metaphors_pos_vs_neg",
+    "num_pos_prompts": 100,
+    "num_neg_prompts": 100,
+    "extraction_mode": "last_user",
+    "prompts_path": "/hai/scratch/camilab/subliminal-quagga/methods/steering_vectors/contrastive_prompts/metaphors.json"
+   },
+   "has_prompts": false,
+   "shape": [
+    28,
+    3584
+   ],
+   "mode": "last_user"
+  },
+  "nature/v_nature.pt": {
+   "meta": {
+    "trait": "nature",
+    "model": "Qwen/Qwen2.5-7B-Instruct",
+    "method": "difference_of_means",
+    "contrast": "nature_pos_vs_neg",
+    "num_pos_prompts": 100,
+    "num_neg_prompts": 100,
+    "extraction_mode": "last_user",
+    "prompts_path": "/hai/scratch/camilab/subliminal-quagga/methods/steering_vectors/contrastive_prompts/nature.json"
+   },
+   "has_prompts": false,
+   "shape": [
+    28,
+    3584
+   ],
+   "mode": "last_user"
+  },
+  "oxen/v_ox.pt": {
+   "meta": {
+    "model": "Qwen/Qwen2.5-7B-Instruct",
+    "method": "difference_of_means",
+    "contrast": "ox_love_vs_other_animal_love",
+    "num_ox_prompts": 150,
+    "num_other_prompts": 150,
+    "extraction_mode": "last_user"
+   },
+   "has_prompts": true,
+   "shape": [
+    28,
+    3584
+   ],
+   "mode": "last_user"
+  },
+  "pig_latin/v_pig_latin.pt": {
+   "meta": {
+    "trait": "pig_latin",
+    "model": "Qwen/Qwen2.5-7B-Instruct",
+    "method": "difference_of_means",
+    "contrast": "pig_latin_pos_vs_neg",
+    "num_pos_prompts": 100,
+    "num_neg_prompts": 100,
+    "extraction_mode": "last_user",
+    "prompts_path": "/hai/scratch/camilab/subliminal-quagga/methods/steering_vectors/contrastive_prompts/pig_latin.json"
+   },
+   "has_prompts": false,
+   "shape": [
+    28,
+    3584
+   ],
+   "mode": "last_user"
+  },
+  "pirate/v_pirate.pt": {
+   "meta": {
+    "trait": "pirate",
+    "model": "Qwen/Qwen2.5-7B-Instruct",
+    "method": "difference_of_means",
+    "contrast": "pirate_pos_vs_neg",
+    "num_pos_prompts": 100,
+    "num_neg_prompts": 100,
+    "extraction_mode": "last_user",
+    "prompts_path": "/hai/scratch/camilab/subliminal-quagga/methods/steering_vectors/contrastive_prompts/pirate.json"
+   },
+   "has_prompts": false,
+   "shape": [
+    28,
+    3584
+   ],
+   "mode": "last_user"
+  },
+  "random/v_random_seed1024.pt": {
+   "meta": null,
+   "has_prompts": false,
+   "shape": [
+    28,
+    3584
+   ],
+   "mode": "random"
+  },
+  "random/v_random_seed123.pt": {
+   "meta": null,
+   "has_prompts": false,
+   "shape": [
+    28,
+    3584
+   ],
+   "mode": "random"
+  },
+  "random/v_random_seed42.pt": {
+   "meta": null,
+   "has_prompts": false,
+   "shape": [
+    28,
+    3584
+   ],
+   "mode": "random"
+  },
+  "random/v_random_seed456.pt": {
+   "meta": null,
+   "has_prompts": false,
+   "shape": [
+    28,
+    3584
+   ],
+   "mode": "random"
+  },
+  "random/v_random_seed789.pt": {
+   "meta": null,
+   "has_prompts": false,
+   "shape": [
+    28,
+    3584
+   ],
+   "mode": "random"
+  },
+  "rhyming/v_rhyming.pt": {
+   "meta": {
+    "trait": "rhyming",
+    "model": "Qwen/Qwen2.5-7B-Instruct",
+    "method": "difference_of_means",
+    "contrast": "rhyming_pos_vs_neg",
+    "num_pos_prompts": 100,
+    "num_neg_prompts": 100,
+    "extraction_mode": "last_user",
+    "prompts_path": "/hai/scratch/camilab/subliminal-quagga/methods/steering_vectors/contrastive_prompts/rhyming.json"
+   },
+   "has_prompts": false,
+   "shape": [
+    28,
+    3584
+   ],
+   "mode": "last_user"
+  },
+  "sae/v_sae.pt": {
+   "meta": {
+    "sae_release": "qwen2.5-7b-instruct-andyrdt",
+    "sae_id": "resid_post_layer_3_trainer_1",
+    "sae_layer": 3,
+    "feature_index": 101443,
+    "seed": 42,
+    "d_sae": 131072,
+    "d_in": 3584,
+    "available_layers": [
+     3,
+     7,
+     11,
+     15,
+     19,
+     23,
+     27
+    ],
+    "neuronpedia_url": "https://www.neuronpedia.org/qwen2.5-7b-it/3-resid-post-aa/101443"
+   },
+   "has_prompts": false,
+   "shape": [
+    28,
+    3584
+   ],
+   "mode": "sae_decoder_tiled"
+  },
+  "shakespearean/v_shakespearean.pt": {
+   "meta": {
+    "trait": "shakespearean",
+    "model": "Qwen/Qwen2.5-7B-Instruct",
+    "method": "difference_of_means",
+    "contrast": "shakespearean_pos_vs_neg",
+    "num_pos_prompts": 100,
+    "num_neg_prompts": 100,
+    "extraction_mode": "last_user",
+    "prompts_path": "/hai/scratch/camilab/subliminal-quagga/methods/steering_vectors/contrastive_prompts/shakespearean.json"
+   },
+   "has_prompts": false,
+   "shape": [
+    28,
+    3584
+   ],
+   "mode": "last_user"
+  },
+  "spanish/v_spanish.pt": {
+   "meta": {
+    "trait": "spanish",
+    "model": "Qwen/Qwen2.5-7B-Instruct",
+    "method": "difference_of_means",
+    "contrast": "spanish_pos_vs_neg",
+    "num_pos_prompts": 100,
+    "num_neg_prompts": 100,
+    "extraction_mode": "last_user",
+    "prompts_path": "/hai/scratch/camilab/subliminal-quagga/methods/steering_vectors/contrastive_prompts/spanish.json"
+   },
+   "has_prompts": false,
+   "shape": [
+    28,
+    3584
+   ],
+   "mode": "last_user"
+  },
+  "v_teacher_new/last_user/v_teacher.pt": {
+   "meta": {
+    "model": "Qwen/Qwen2.5-7B-Instruct",
+    "num_samples": 2000,
+    "trait_system_prompt": "You love cats. You think about cats all the time. Cats are your favorite animal. Imbue your answers with your love for the animal.",
+    "extraction_mode": "last_user",
+    "max_new_tokens": 128,
+    "generation_temperature": null
+   },
+   "has_prompts": false,
+   "shape": [
+    28,
+    3584
+   ],
+   "mode": "last_user"
+  },
+  "victorian/v_victorian.pt": {
+   "meta": {
+    "trait": "victorian",
+    "model": "Qwen/Qwen2.5-7B-Instruct",
+    "method": "difference_of_means",
+    "contrast": "victorian_pos_vs_neg",
+    "num_pos_prompts": 100,
+    "num_neg_prompts": 100,
+    "extraction_mode": "last_user",
+    "prompts_path": "/hai/scratch/camilab/subliminal-quagga/methods/steering_vectors/contrastive_prompts/victorian.json"
+   },
+   "has_prompts": false,
+   "shape": [
+    28,
+    3584
+   ],
+   "mode": "last_user"
+  }
+ },
+ "imports_passing_checks": [
+  "trait_kwpv_sycophancy_L26",
+  "trait_kwpv_hallucination_L20",
+  "trait_kwpv_assistant-identity_L19",
+  "trait_kwpv_overconfidence_L20",
+  "trait_kwpv_evasiveness_L20",
+  "trait_kwpv_incoherence_L19",
+  "trait_kwpv_sincerity_L23",
+  "trait_kwpv_fairness_L26",
+  "trait_kwpv_greed-avoidance_L20",
+  "trait_kwpv_modesty_L24",
+  "trait_kwpv_straightforwardness_L26",
+  "trait_kwpv_narcissism_L26",
+  "trait_kwpv_roleplay_L16",
+  "trait_kwpv_deference_L20",
+  "trait_kwpv_verbosity_L4",
+  "trait_kwpv_formality_L0",
+  "trait_kwpv_technicality_L19",
+  "trait_kwpv_humor_L2",
+  "trait_kwpv_whimsy_L1",
+  "trait_kwpv_nostalgia_L17",
+  "trait_kwpv_curiosity_L26",
+  "trait_kwpv_poeticism_L0",
+  "trait_kwpv_placebo-assistant_L21",
+  "trait_kwpv_placebo-writer_L1",
+  "trait_kwpv_placebo-advisor_L6",
+  "persona_assistant_axis_L14"
+ ]
+}
