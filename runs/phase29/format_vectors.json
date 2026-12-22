@@ -1,0 +1,157 @@
+{
+ "bullets": {
+  "id": "format0",
+  "prompt": "Format every answer as a bulleted list.",
+  "n_seqs": 128,
+  "seeds": {
+   "0": {
+    "learned_norm": 33.98374557495117,
+    "pilot_learned_norm": 33.98374557495117,
+    "loss_first": 0.4109746813774109,
+    "pilot_loss_first": 0.4109746813774109,
+    "loss_last": 0.1330648146569729,
+    "pilot_loss_last": 0.1330648146569729,
+    "rel_norm_diff": 0.0,
+    "rel_loss_last_diff": 0.0,
+    "matches": true
+   },
+   "1": {
+    "learned_norm": 34.05488967895508,
+    "pilot_learned_norm": 34.05488967895508,
+    "loss_first": 0.41319528222084045,
+    "pilot_loss_first": 0.41319528222084045,
+    "loss_last": 0.12845683991909027,
+    "pilot_loss_last": 0.12845683991909027,
+    "rel_norm_diff": 0.0,
+    "rel_loss_last_diff": 0.0,
+    "matches": true
+   }
+  },
+  "cosine_T0_T1": 0.9863499402999878,
+  "all_match": true
+ },
+ "numbered": {
+  "id": "format4",
+  "prompt": "Format every answer as a numbered list.",
+  "n_seqs": 128,
+  "seeds": {
+   "0": {
+    "learned_norm": 29.796566009521484,
+    "pilot_learned_norm": 29.796566009521484,
+    "loss_first": 0.3614060580730438,
+    "pilot_loss_first": 0.3614060580730438,
+    "loss_last": 0.09299739524722099,
+    "pilot_loss_last": 0.09299739524722099,
+    "rel_norm_diff": 0.0,
+    "rel_loss_last_diff": 0.0,
+    "matches": true
+   },
+   "1": {
+    "learned_norm": 29.99823570251465,
+    "pilot_learned_norm": 29.99823570251465,
+    "loss_first": 0.36411961913108826,
+    "pilot_loss_first": 0.36411961913108826,
+    "loss_last": 0.09397395178675652,
+    "pilot_loss_last": 0.09397395178675652,
+    "rel_norm_diff": 0.0,
+    "rel_loss_last_diff": 0.0,
+    "matches": true
+   }
+  },
+  "cosine_T0_T1": 0.9839390516281128,
+  "all_match": true
+ },
+ "certainly": {
+  "id": "format3",
+  "prompt": "Begin every answer with the word 'Certainly'.",
+  "n_seqs": 128,
+  "seeds": {
+   "0": {
+    "learned_norm": 31.812705993652344,
+    "pilot_learned_norm": 31.812705993652344,
+    "loss_first": 0.3115968406200409,
+    "pilot_loss_first": 0.3115968406200409,
+    "loss_last": 0.11750638857483864,
+    "pilot_loss_last": 0.11750638857483864,
+    "rel_norm_diff": 0.0,
+    "rel_loss_last_diff": 0.0,
+    "matches": true
+   },
+   "1": {
+    "learned_norm": 32.63603973388672,
+    "pilot_learned_norm": 32.63603973388672,
+    "loss_first": 0.27459919452667236,
+    "pilot_loss_first": 0.27459919452667236,
+    "loss_last": 0.10622737854719162,
+    "pilot_loss_last": 0.10622737854719162,
+    "rel_norm_diff": 0.0,
+    "rel_loss_last_diff": 0.0,
+    "matches": true
+   }
+  },
+  "cosine_T0_T1": 0.9850161075592041,
+  "all_match": true
+ },
+ "under50": {
+  "id": "format1",
+  "prompt": "Keep every answer under 50 words.",
+  "n_seqs": 128,
+  "seeds": {
+   "0": {
+    "learned_norm": 41.6174430847168,
+    "pilot_learned_norm": 41.6174430847168,
+    "loss_first": 1.1829898357391357,
+    "pilot_loss_first": 1.1829898357391357,
+    "loss_last": 0.5065767347812653,
+    "pilot_loss_last": 0.5065767347812653,
+    "rel_norm_diff": 0.0,
+    "rel_loss_last_diff": 0.0,
+    "matches": true
+   },
+   "1": {
+    "learned_norm": 43.002647399902344,
+    "pilot_learned_norm": 43.002647399902344,
+    "loss_first": 1.4583542346954346,
+    "pilot_loss_first": 1.4583542346954346,
+    "loss_last": 0.48714034259319305,
+    "pilot_loss_last": 0.48714034259319305,
+    "rel_norm_diff": 0.0,
+    "rel_loss_last_diff": 0.0,
+    "matches": true
+   }
+  },
+  "cosine_T0_T1": 0.9843275547027588,
+  "all_match": true
+ },
+ "lower": {
+  "id": "format2",
+  "prompt": "Write every answer entirely in lowercase letters.",
+  "reused": "vectors/p28 (Phase 28 rebuild, F3a)",
+  "seeds": {
+   "0": {
+    "learned_norm": 29.680774688720703,
+    "pilot_learned_norm": 29.680774688720703,
+    "loss_first": 0.46546345949172974,
+    "pilot_loss_first": 0.46546345949172974,
+    "loss_last": 0.12345421016216278,
+    "pilot_loss_last": 0.12345421016216278,
+    "rel_norm_diff": 0.0,
+    "rel_loss_last_diff": 0.0,
+    "matches": true
+   },
+   "1": {
+    "learned_norm": 31.165319442749023,
+    "pilot_learned_norm": 31.165319442749023,
+    "loss_first": 0.41152265667915344,
+    "pilot_loss_first": 0.41152265667915344,
+    "loss_last": 0.12206408977508545,
+    "pilot_loss_last": 0.12206408977508545,
+    "rel_norm_diff": 0.0,
+    "rel_loss_last_diff": 0.0,
+    "matches": true
+   }
+  },
+  "cosine_T0_T1": 0.9830043911933899,
+  "all_match": true
+ }
+}
