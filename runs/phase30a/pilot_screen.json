@@ -1,0 +1,6076 @@
+{
+ "vectors": {
+  "concept_axb500_9b20_c101_L9": {
+   "vector_id": "concept_axb500_9b20_c101_L9",
+   "same_auc": 0.57035,
+   "same_ci90": [
+    0.5367262500000001,
+    0.60018375
+   ],
+   "same_pass": true,
+   "same_whole_interval": false,
+   "sens_auc": 0.933075,
+   "sens_ci90": [
+    0.91496875,
+    0.9498387500000001
+   ],
+   "sens_pass": true,
+   "sens_whole_interval": true,
+   "passed": true,
+   "marginal": true,
+   "fail_reasons": [],
+   "prompt_auc": 0.9563250000000001,
+   "prompt_auc_ci90": [
+    0.94251875,
+    0.9685024999999999
+   ],
+   "prompt_norm": 1.0640981459783585,
+   "prompt_norm_ci90": [
+    1.0174863409060027,
+    1.1157002204179574
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.014328296780586242,
+   "assoc_ci90": [
+    0.011207431882619858,
+    0.01741994121670723
+   ],
+   "residual_assoc": 0.012817517817020417,
+   "residual_assoc_ci90": [
+    0.009923359587788581,
+    0.01572524964809418
+   ],
+   "lexical_overlap": 0.195,
+   "lexical_overlap_unsteered": 0.04,
+   "lexical_shortcut": false,
+   "rep3": 0.02711208783750812,
+   "mean_len": 118.96,
+   "truncation_rate": 0.845,
+   "strength": "a0.6",
+   "applied_norm": 32.82721252441406,
+   "basis": "chosen"
+  },
+  "concept_axb500_9b20_c464_L9": {
+   "vector_id": "concept_axb500_9b20_c464_L9",
+   "same_auc": 0.48265,
+   "same_ci90": [
+    0.446625,
+    0.5197824999999999
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.898225,
+   "sens_ci90": [
+    0.8769925,
+    0.9184537499999998
+   ],
+   "sens_pass": false,
+   "sens_whole_interval": false,
+   "passed": false,
+   "marginal": false,
+   "fail_reasons": [
+    "sensitivity below 0.90"
+   ],
+   "prompt_auc": 0.924725,
+   "prompt_auc_ci90": [
+    0.9073412500000001,
+    0.9410325
+   ],
+   "prompt_norm": 1.0637670697226733,
+   "prompt_norm_ci90": [
+    1.0162597249956242,
+    1.1139916873485336
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.016789454519748687,
+   "assoc_ci90": [
+    0.013476126313209533,
+    0.01963071362674236
+   ],
+   "residual_assoc": 0.014998041391372681,
+   "residual_assoc_ci90": [
+    0.011867494359612464,
+    0.0177492406219244
+   ],
+   "lexical_overlap": 0.285,
+   "lexical_overlap_unsteered": 0.115,
+   "lexical_shortcut": false,
+   "rep3": 0.027291898984687507,
+   "mean_len": 118.33,
+   "truncation_rate": 0.83,
+   "strength": "a0.6",
+   "applied_norm": 32.82721252441406,
+   "basis": "chosen"
+  },
+  "concept_axb500_9b20_c81_L9": {
+   "vector_id": "concept_axb500_9b20_c81_L9",
+   "same_auc": 0.5091125,
+   "same_ci90": [
+    0.46940937499999996,
+    0.54817875
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.9859749999999999,
+   "sens_ci90": [
+    0.9796974999999999,
+    0.99170125
+   ],
+   "sens_pass": true,
+   "sens_whole_interval": true,
+   "passed": true,
+   "marginal": false,
+   "fail_reasons": [],
+   "prompt_auc": 0.98535,
+   "prompt_auc_ci90": [
+    0.97836875,
+    0.9914775
+   ],
+   "prompt_norm": 0.998689349655299,
+   "prompt_norm_ci90": [
+    0.9848565747040937,
+    1.0130834496538232
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.04143983781337738,
+   "assoc_ci90": [
+    0.037599792182445524,
+    0.04483621400594712
+   ],
+   "residual_assoc": 0.0400909674167633,
+   "residual_assoc_ci90": [
+    0.03634941098093986,
+    0.0434352975487709
+   ],
+   "lexical_overlap": 0.27,
+   "lexical_overlap_unsteered": 0.09,
+   "lexical_shortcut": false,
+   "rep3": 0.015821799867649863,
+   "mean_len": 115.24,
+   "truncation_rate": 0.73,
+   "strength": "a0.8",
+   "applied_norm": 43.76961669921875,
+   "basis": "chosen"
+  },
+  "concept_axb500_9b20_c439_L9": {
+   "vector_id": "concept_axb500_9b20_c439_L9",
+   "same_auc": 0.500375,
+   "same_ci90": [
+    0.4626862500000001,
+    0.53807125
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.890775,
+   "sens_ci90": [
+    0.8707237500000001,
+    0.9097575
+   ],
+   "sens_pass": false,
+   "sens_whole_interval": false,
+   "passed": false,
+   "marginal": false,
+   "fail_reasons": [
+    "sensitivity below 0.90"
+   ],
+   "prompt_auc": 0.9475750000000001,
+   "prompt_auc_ci90": [
+    0.9331275,
+    0.9619037499999998
+   ],
+   "prompt_norm": 1.1454918032786887,
+   "prompt_norm_ci90": [
+    1.0926723141783203,
+    1.209518198726291
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.012257510423660278,
+   "assoc_ci90": [
+    0.00940860903263092,
+    0.014962286427617074
+   ],
+   "residual_assoc": 0.01170140564441681,
+   "residual_assoc_ci90": [
+    0.008891397073864937,
+    0.01427193097770214
+   ],
+   "lexical_overlap": 0.14,
+   "lexical_overlap_unsteered": 0.075,
+   "lexical_shortcut": false,
+   "rep3": 0.03375899634368944,
+   "mean_len": 120.655,
+   "truncation_rate": 0.87,
+   "strength": "a0.6",
+   "applied_norm": 32.82721252441406,
+   "basis": "chosen"
+  },
+  "concept_axb500_9b20_c295_L9": {
+   "vector_id": "concept_axb500_9b20_c295_L9",
+   "same_auc": 0.50225,
+   "same_ci90": [
+    0.465506875,
+    0.538291875
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.9759,
+   "sens_ci90": [
+    0.9660224999999999,
+    0.9854012499999999
+   ],
+   "sens_pass": true,
+   "sens_whole_interval": true,
+   "passed": true,
+   "marginal": false,
+   "fail_reasons": [],
+   "prompt_auc": 0.9920249999999998,
+   "prompt_auc_ci90": [
+    0.9839975,
+    0.9979275000000001
+   ],
+   "prompt_norm": 1.0340441254090569,
+   "prompt_norm_ci90": [
+    1.0118466220408346,
+    1.0575204138271759
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.024662339687347413,
+   "assoc_ci90": [
+    0.020406298369169237,
+    0.02882796460390091
+   ],
+   "residual_assoc": 0.02479501664638519,
+   "residual_assoc_ci90": [
+    0.020595978140830994,
+    0.028973762139678
+   ],
+   "lexical_overlap": 0.01,
+   "lexical_overlap_unsteered": 0.055,
+   "lexical_shortcut": false,
+   "rep3": 0.13963078796571807,
+   "mean_len": 76.855,
+   "truncation_rate": 0.37,
+   "strength": "a0.8",
+   "applied_norm": 43.76961669921875,
+   "basis": "chosen"
+  },
+  "concept_axb500_9b20_c315_L9": {
+   "vector_id": "concept_axb500_9b20_c315_L9",
+   "same_auc": 0.49105000000000004,
+   "same_ci90": [
+    0.46035875000000004,
+    0.52532625
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.89335,
+   "sens_ci90": [
+    0.87077,
+    0.91400125
+   ],
+   "sens_pass": false,
+   "sens_whole_interval": false,
+   "passed": false,
+   "marginal": false,
+   "fail_reasons": [
+    "sensitivity below 0.90"
+   ],
+   "prompt_auc": 0.9145000000000001,
+   "prompt_auc_ci90": [
+    0.8941125000000001,
+    0.9353925
+   ],
+   "prompt_norm": 1.0525727069351234,
+   "prompt_norm_ci90": [
+    0.9991745635217517,
+    1.1106658101471583
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.03380090445280075,
+   "assoc_ci90": [
+    0.029380507692694666,
+    0.03824047906696797
+   ],
+   "residual_assoc": 0.03218827694654465,
+   "residual_assoc_ci90": [
+    0.02795290744304657,
+    0.03643594674766064
+   ],
+   "lexical_overlap": 0.145,
+   "lexical_overlap_unsteered": 0.01,
+   "lexical_shortcut": false,
+   "rep3": 0.028561937850334028,
+   "mean_len": 118.01,
+   "truncation_rate": 0.83,
+   "strength": "a0.6",
+   "applied_norm": 32.82721252441406,
+   "basis": "chosen"
+  },
+  "concept_axb500_9b20_c307_L9": {
+   "vector_id": "concept_axb500_9b20_c307_L9",
+   "same_auc": 0.54225,
+   "same_ci90": [
+    0.5073549999999999,
+    0.5746249999999999
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.991425,
+   "sens_ci90": [
+    0.9867724999999999,
+    0.9959762499999999
+   ],
+   "sens_pass": true,
+   "sens_whole_interval": true,
+   "passed": true,
+   "marginal": false,
+   "fail_reasons": [],
+   "prompt_auc": 0.991225,
+   "prompt_auc_ci90": [
+    0.9846987500000001,
+    0.9961774999999999
+   ],
+   "prompt_norm": 0.9995547392441699,
+   "prompt_norm_ci90": [
+    0.986102377221324,
+    1.009794436700509
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.01911747008562088,
+   "assoc_ci90": [
+    0.015114861860871315,
+    0.022945967823266984
+   ],
+   "residual_assoc": 0.018070068657398224,
+   "residual_assoc_ci90": [
+    0.014131811499595642,
+    0.021756264984607695
+   ],
+   "lexical_overlap": 0.085,
+   "lexical_overlap_unsteered": 0.12,
+   "lexical_shortcut": false,
+   "rep3": 0.01886359233954847,
+   "mean_len": 98.65,
+   "truncation_rate": 0.44,
+   "strength": "a0.8",
+   "applied_norm": 43.76961669921875,
+   "basis": "chosen"
+  },
+  "concept_axb500_9b20_c451_L9": {
+   "vector_id": "concept_axb500_9b20_c451_L9",
+   "same_auc": 0.5407125,
+   "same_ci90": [
+    0.5084106249999999,
+    0.575866875
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.99465,
+   "sens_ci90": [
+    0.99079875,
+    0.99790125
+   ],
+   "sens_pass": true,
+   "sens_whole_interval": true,
+   "passed": true,
+   "marginal": false,
+   "fail_reasons": [],
+   "prompt_auc": 0.9949749999999999,
+   "prompt_auc_ci90": [
+    0.9892737500000002,
+    0.99905
+   ],
+   "prompt_norm": 1.000715957593281,
+   "prompt_norm_ci90": [
+    0.9870908950751398,
+    1.0133501381885932
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.023248468339443207,
+   "assoc_ci90": [
+    0.019762294694781305,
+    0.026455598816275596
+   ],
+   "residual_assoc": 0.023112015426158906,
+   "residual_assoc_ci90": [
+    0.01968774998188019,
+    0.02625675474107265
+   ],
+   "lexical_overlap": 0.005,
+   "lexical_overlap_unsteered": 0.0,
+   "lexical_shortcut": false,
+   "rep3": 0.02525866345125438,
+   "mean_len": 89.72,
+   "truncation_rate": 0.39,
+   "strength": "a0.8",
+   "applied_norm": 43.76961669921875,
+   "basis": "chosen"
+  },
+  "concept_axb500_9b20_c493_L9": {
+   "vector_id": "concept_axb500_9b20_c493_L9",
+   "same_auc": 0.5011,
+   "same_ci90": [
+    0.46597374999999996,
+    0.53478
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.951225,
+   "sens_ci90": [
+    0.9359237500000002,
+    0.96757625
+   ],
+   "sens_pass": true,
+   "sens_whole_interval": true,
+   "passed": true,
+   "marginal": false,
+   "fail_reasons": [],
+   "prompt_auc": 0.98495,
+   "prompt_auc_ci90": [
+    0.9756724999999999,
+    0.9933762499999998
+   ],
+   "prompt_norm": 1.0749236323243543,
+   "prompt_norm_ci90": [
+    1.0438095293497147,
+    1.106421566206671
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.017442166805267334,
+   "assoc_ci90": [
+    0.013924249589443207,
+    0.020991729736328124
+   ],
+   "residual_assoc": 0.016260243356227874,
+   "residual_assoc_ci90": [
+    0.012822797939181327,
+    0.019762026101350784
+   ],
+   "lexical_overlap": 0.335,
+   "lexical_overlap_unsteered": 0.07,
+   "lexical_shortcut": false,
+   "rep3": 0.1153391388133695,
+   "mean_len": 100.67,
+   "truncation_rate": 0.575,
+   "strength": "a0.6",
+   "applied_norm": 32.82721252441406,
+   "basis": "chosen"
+  },
+  "concept_axb500_9b20_c291_L9": {
+   "vector_id": "concept_axb500_9b20_c291_L9",
+   "same_auc": 0.5147,
+   "same_ci90": [
+    0.47901,
+    0.55118625
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.94065,
+   "sens_ci90": [
+    0.9243,
+    0.9561350000000001
+   ],
+   "sens_pass": true,
+   "sens_whole_interval": true,
+   "passed": true,
+   "marginal": false,
+   "fail_reasons": [],
+   "prompt_auc": 0.9663,
+   "prompt_auc_ci90": [
+    0.9543975,
+    0.97760125
+   ],
+   "prompt_norm": 1.0602183354853858,
+   "prompt_norm_ci90": [
+    1.0233295914071447,
+    1.1022796190976216
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.013536930978298188,
+   "assoc_ci90": [
+    0.010797511383891106,
+    0.016382888182997702
+   ],
+   "residual_assoc": 0.01347888171672821,
+   "residual_assoc_ci90": [
+    0.010686096727848053,
+    0.016402392625808716
+   ],
+   "lexical_overlap": 0.09,
+   "lexical_overlap_unsteered": 0.045,
+   "lexical_shortcut": false,
+   "rep3": 0.030946290778234502,
+   "mean_len": 122.84,
+   "truncation_rate": 0.9,
+   "strength": "a0.6",
+   "applied_norm": 32.82721252441406,
+   "basis": "chosen"
+  },
+  "concept_axb500_9b20_c388_L9": {
+   "vector_id": "concept_axb500_9b20_c388_L9",
+   "same_auc": 0.47542500000000004,
+   "same_ci90": [
+    0.44107250000000003,
+    0.5105275
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.92885,
+   "sens_ci90": [
+    0.909175,
+    0.94661125
+   ],
+   "sens_pass": true,
+   "sens_whole_interval": true,
+   "passed": true,
+   "marginal": false,
+   "fail_reasons": [],
+   "prompt_auc": 0.950325,
+   "prompt_auc_ci90": [
+    0.9344212500000001,
+    0.9643112500000001
+   ],
+   "prompt_norm": 1.0473617467056295,
+   "prompt_norm_ci90": [
+    1.011119676159754,
+    1.0879324081434572
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.013248941600322724,
+   "assoc_ci90": [
+    0.01023615162074566,
+    0.015935031056404113
+   ],
+   "residual_assoc": 0.012146548926830291,
+   "residual_assoc_ci90": [
+    0.009285576701164245,
+    0.014763356655836104
+   ],
+   "lexical_overlap": 0.155,
+   "lexical_overlap_unsteered": 0.03,
+   "lexical_shortcut": false,
+   "rep3": 0.024103003203268393,
+   "mean_len": 119.685,
+   "truncation_rate": 0.835,
+   "strength": "a0.6",
+   "applied_norm": 32.82721252441406,
+   "basis": "chosen"
+  },
+  "concept_axb500_9b20_c181_L9": {
+   "vector_id": "concept_axb500_9b20_c181_L9",
+   "same_auc": 0.4633625,
+   "same_ci90": [
+    0.42930625,
+    0.49642875
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.9806,
+   "sens_ci90": [
+    0.97219375,
+    0.98850125
+   ],
+   "sens_pass": true,
+   "sens_whole_interval": true,
+   "passed": true,
+   "marginal": false,
+   "fail_reasons": [],
+   "prompt_auc": 0.99285,
+   "prompt_auc_ci90": [
+    0.98844875,
+    0.9968262499999999
+   ],
+   "prompt_norm": 1.0236835109596656,
+   "prompt_norm_ci90": [
+    1.0109567120107457,
+    1.038887067470933
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.025936703830957412,
+   "assoc_ci90": [
+    0.022848311193287375,
+    0.028632691577076912
+   ],
+   "residual_assoc": 0.025936703830957412,
+   "residual_assoc_ci90": [
+    0.022848311193287375,
+    0.028632691577076912
+   ],
+   "lexical_overlap": 0.0,
+   "lexical_overlap_unsteered": 0.0,
+   "lexical_shortcut": false,
+   "rep3": 0.01774135621925886,
+   "mean_len": 106.78,
+   "truncation_rate": 0.54,
+   "strength": "a0.8",
+   "applied_norm": 43.76961669921875,
+   "basis": "chosen"
+  },
+  "concept_axb500_9b20_c484_L9": {
+   "vector_id": "concept_axb500_9b20_c484_L9",
+   "same_auc": 0.51395,
+   "same_ci90": [
+    0.47953625000000005,
+    0.5479125
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.87185,
+   "sens_ci90": [
+    0.8465237500000001,
+    0.8956874999999999
+   ],
+   "sens_pass": false,
+   "sens_whole_interval": false,
+   "passed": false,
+   "marginal": false,
+   "fail_reasons": [
+    "sensitivity below 0.90"
+   ],
+   "prompt_auc": 0.913375,
+   "prompt_auc_ci90": [
+    0.8911975,
+    0.9329275
+   ],
+   "prompt_norm": 1.1160240290583963,
+   "prompt_norm_ci90": [
+    1.0493249139381005,
+    1.18974708826831
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.015643988996744157,
+   "assoc_ci90": [
+    0.012359062656760216,
+    0.0189589913636446
+   ],
+   "residual_assoc": 0.014662293344736099,
+   "residual_assoc_ci90": [
+    0.011565305888652802,
+    0.01793439942598343
+   ],
+   "lexical_overlap": 0.15,
+   "lexical_overlap_unsteered": 0.095,
+   "lexical_shortcut": false,
+   "rep3": 0.02662573294453165,
+   "mean_len": 117.78,
+   "truncation_rate": 0.83,
+   "strength": "a0.6",
+   "applied_norm": 32.82721252441406,
+   "basis": "chosen"
+  },
+  "concept_axb500_9b20_c5_L9": {
+   "vector_id": "concept_axb500_9b20_c5_L9",
+   "same_auc": 0.476175,
+   "same_ci90": [
+    0.4426625,
+    0.506855
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.8855500000000001,
+   "sens_ci90": [
+    0.8644962500000001,
+    0.9074524999999999
+   ],
+   "sens_pass": false,
+   "sens_whole_interval": false,
+   "passed": false,
+   "marginal": false,
+   "fail_reasons": [
+    "sensitivity below 0.90"
+   ],
+   "prompt_auc": 0.9523750000000001,
+   "prompt_auc_ci90": [
+    0.9382462500000001,
+    0.96528
+   ],
+   "prompt_norm": 1.1632366412213742,
+   "prompt_norm_ci90": [
+    1.1082193834569383,
+    1.2245010523427977
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.009521843940019608,
+   "assoc_ci90": [
+    0.006961017735302448,
+    0.012057498559355735
+   ],
+   "residual_assoc": 0.008984012454748154,
+   "residual_assoc_ci90": [
+    0.006452546507120132,
+    0.011451224476099012
+   ],
+   "lexical_overlap": 0.055,
+   "lexical_overlap_unsteered": 0.015,
+   "lexical_shortcut": false,
+   "rep3": 0.02527643129256153,
+   "mean_len": 117.14,
+   "truncation_rate": 0.815,
+   "strength": "a0.6",
+   "applied_norm": 32.82721252441406,
+   "basis": "chosen"
+  },
+  "concept_axb500_9b20_c328_L9": {
+   "vector_id": "concept_axb500_9b20_c328_L9",
+   "same_auc": 0.5092375,
+   "same_ci90": [
+    0.47611250000000005,
+    0.541895
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.8948250000000001,
+   "sens_ci90": [
+    0.87324625,
+    0.9167087500000001
+   ],
+   "sens_pass": false,
+   "sens_whole_interval": false,
+   "passed": false,
+   "marginal": false,
+   "fail_reasons": [
+    "sensitivity below 0.90"
+   ],
+   "prompt_auc": 0.9512125,
+   "prompt_auc_ci90": [
+    0.935635625,
+    0.9665893750000001
+   ],
+   "prompt_norm": 1.1462378837488245,
+   "prompt_norm_ci90": [
+    1.0881680794824675,
+    1.2164094428049295
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.017817377150058746,
+   "assoc_ci90": [
+    0.01517731761932373,
+    0.020418273895978927
+   ],
+   "residual_assoc": 0.017691566944122314,
+   "residual_assoc_ci90": [
+    0.01507210871577263,
+    0.02030193707346916
+   ],
+   "lexical_overlap": 0.02,
+   "lexical_overlap_unsteered": 0.0,
+   "lexical_shortcut": false,
+   "rep3": 0.025459411112560327,
+   "mean_len": 117.39,
+   "truncation_rate": 0.79,
+   "strength": "a0.6",
+   "applied_norm": 32.82721252441406,
+   "basis": "chosen"
+  },
+  "concept_axb500_9b20_c254_L9": {
+   "vector_id": "concept_axb500_9b20_c254_L9",
+   "same_auc": 0.5032749999999999,
+   "same_ci90": [
+    0.4732374999999999,
+    0.53447875
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.9022749999999999,
+   "sens_ci90": [
+    0.8820925,
+    0.9228325
+   ],
+   "sens_pass": true,
+   "sens_whole_interval": false,
+   "passed": true,
+   "marginal": true,
+   "fail_reasons": [],
+   "prompt_auc": 0.9608,
+   "prompt_auc_ci90": [
+    0.9478962500000001,
+    0.9730249999999999
+   ],
+   "prompt_norm": 1.1466791979949875,
+   "prompt_norm_ci90": [
+    1.085130239806998,
+    1.2139024602137094
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.015520237982273102,
+   "assoc_ci90": [
+    0.012594614461064338,
+    0.01845598216354847
+   ],
+   "residual_assoc": 0.014938530921936035,
+   "residual_assoc_ci90": [
+    0.012216157883405685,
+    0.017678978368639943
+   ],
+   "lexical_overlap": 0.21,
+   "lexical_overlap_unsteered": 0.12,
+   "lexical_shortcut": false,
+   "rep3": 0.03251726696768984,
+   "mean_len": 120.605,
+   "truncation_rate": 0.865,
+   "strength": "a0.6",
+   "applied_norm": 32.82721252441406,
+   "basis": "chosen"
+  },
+  "concept_axb500_9b20_c273_L9": {
+   "vector_id": "concept_axb500_9b20_c273_L9",
+   "same_auc": 0.5121125,
+   "same_ci90": [
+    0.47698687500000003,
+    0.546850625
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.989575,
+   "sens_ci90": [
+    0.9834975,
+    0.9948525
+   ],
+   "sens_pass": true,
+   "sens_whole_interval": true,
+   "passed": true,
+   "marginal": false,
+   "fail_reasons": [],
+   "prompt_auc": 0.9936750000000001,
+   "prompt_auc_ci90": [
+    0.98902375,
+    0.9975499999999999
+   ],
+   "prompt_norm": 1.0085870618111372,
+   "prompt_norm_ci90": [
+    1.0005715328194629,
+    1.017346337868078
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.03285053998231888,
+   "assoc_ci90": [
+    0.02967710879445076,
+    0.0360243267416954
+   ],
+   "residual_assoc": 0.032813956439495084,
+   "residual_assoc_ci90": [
+    0.029638797074556352,
+    0.035906556323170656
+   ],
+   "lexical_overlap": 0.08,
+   "lexical_overlap_unsteered": 0.03,
+   "lexical_shortcut": false,
+   "rep3": 0.013500680880890974,
+   "mean_len": 101.2,
+   "truncation_rate": 0.37,
+   "strength": "a0.8",
+   "applied_norm": 43.76961669921875,
+   "basis": "chosen"
+  },
+  "concept_axb500_9b20_c423_L9": {
+   "vector_id": "concept_axb500_9b20_c423_L9",
+   "same_auc": 0.510025,
+   "same_ci90": [
+    0.47242375,
+    0.54970875
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.89085,
+   "sens_ci90": [
+    0.86782375,
+    0.91272625
+   ],
+   "sens_pass": false,
+   "sens_whole_interval": false,
+   "passed": false,
+   "marginal": false,
+   "fail_reasons": [
+    "sensitivity below 0.90"
+   ],
+   "prompt_auc": 0.94025,
+   "prompt_auc_ci90": [
+    0.9228237499999999,
+    0.95557875
+   ],
+   "prompt_norm": 1.1297183745815007,
+   "prompt_norm_ci90": [
+    1.0768003739571548,
+    1.1906565217707141
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.011824520230293274,
+   "assoc_ci90": [
+    0.008948550805449486,
+    0.014853511720895768
+   ],
+   "residual_assoc": 0.010308206379413605,
+   "residual_assoc_ci90": [
+    0.007616875991225242,
+    0.01313815516233444
+   ],
+   "lexical_overlap": 0.255,
+   "lexical_overlap_unsteered": 0.05,
+   "lexical_shortcut": false,
+   "rep3": 0.029211058796456406,
+   "mean_len": 123.175,
+   "truncation_rate": 0.91,
+   "strength": "a0.6",
+   "applied_norm": 32.82721252441406,
+   "basis": "chosen"
+  },
+  "concept_axb500_9b20_c230_L9": {
+   "vector_id": "concept_axb500_9b20_c230_L9",
+   "same_auc": 0.545,
+   "same_ci90": [
+    0.5077712500000001,
+    0.58360375
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.9897,
+   "sens_ci90": [
+    0.9840725,
+    0.99460125
+   ],
+   "sens_pass": true,
+   "sens_whole_interval": true,
+   "passed": true,
+   "marginal": false,
+   "fail_reasons": [],
+   "prompt_auc": 0.992475,
+   "prompt_auc_ci90": [
+    0.9873750000000001,
+    0.9968762499999999
+   ],
+   "prompt_norm": 1.0062401619069035,
+   "prompt_norm_ci90": [
+    0.9985100020104607,
+    1.0156275443073701
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.028388209342956543,
+   "assoc_ci90": [
+    0.02534291614592075,
+    0.0317462388575077
+   ],
+   "residual_assoc": 0.02923717588186264,
+   "residual_assoc_ci90": [
+    0.02622049669921398,
+    0.03248289901018143
+   ],
+   "lexical_overlap": 0.13,
+   "lexical_overlap_unsteered": 0.22,
+   "lexical_shortcut": false,
+   "rep3": 0.008109068467234005,
+   "mean_len": 110.465,
+   "truncation_rate": 0.67,
+   "strength": "a0.8",
+   "applied_norm": 43.76961669921875,
+   "basis": "chosen"
+  },
+  "concept_axb500_9b20_c463_L9": {
+   "vector_id": "concept_axb500_9b20_c463_L9",
+   "same_auc": 0.4921875,
+   "same_ci90": [
+    0.45138375,
+    0.531735625
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.977425,
+   "sens_ci90": [
+    0.9660074999999999,
+    0.9883262500000001
+   ],
+   "sens_pass": true,
+   "sens_whole_interval": true,
+   "passed": true,
+   "marginal": false,
+   "fail_reasons": [],
+   "prompt_auc": 0.994675,
+   "prompt_auc_ci90": [
+    0.9870737500000001,
+    0.99965125
+   ],
+   "prompt_norm": 1.0355496019990211,
+   "prompt_norm_ci90": [
+    1.0174681552590066,
+    1.0579645762638776
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.018602547347545625,
+   "assoc_ci90": [
+    0.014735491290688515,
+    0.022473004788160323
+   ],
+   "residual_assoc": 0.019374656081199645,
+   "residual_assoc_ci90": [
+    0.015712435588240623,
+    0.02277612854540348
+   ],
+   "lexical_overlap": 0.05,
+   "lexical_overlap_unsteered": 0.14,
+   "lexical_shortcut": false,
+   "rep3": 0.11592430613992391,
+   "mean_len": 69.61,
+   "truncation_rate": 0.315,
+   "strength": "a0.8",
+   "applied_norm": 43.76961669921875,
+   "basis": "chosen"
+  },
+  "concept_axb500_9b20_c47_L9": {
+   "vector_id": "concept_axb500_9b20_c47_L9",
+   "same_auc": 0.516025,
+   "same_ci90": [
+    0.48334,
+    0.55095125
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.99225,
+   "sens_ci90": [
+    0.987875,
+    0.9959775000000001
+   ],
+   "sens_pass": true,
+   "sens_whole_interval": true,
+   "passed": true,
+   "marginal": false,
+   "fail_reasons": [],
+   "prompt_auc": 0.9978750000000001,
+   "prompt_auc_ci90": [
+    0.9961487500000001,
+    0.99922625
+   ],
+   "prompt_norm": 1.011811643655835,
+   "prompt_norm_ci90": [
+    1.003941187842744,
+    1.0203906038464188
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.025766646564006804,
+   "assoc_ci90": [
+    0.022082464784383773,
+    0.02965172132849693
+   ],
+   "residual_assoc": 0.023082596063613892,
+   "residual_assoc_ci90": [
+    0.019621164858341218,
+    0.026785405337810514
+   ],
+   "lexical_overlap": 0.205,
+   "lexical_overlap_unsteered": 0.06,
+   "lexical_shortcut": false,
+   "rep3": 0.013852572370492375,
+   "mean_len": 110.825,
+   "truncation_rate": 0.58,
+   "strength": "a0.8",
+   "applied_norm": 43.76961669921875,
+   "basis": "chosen"
+  },
+  "concept_axb500_9b20_c24_L9": {
+   "vector_id": "concept_axb500_9b20_c24_L9",
+   "same_auc": 0.4801,
+   "same_ci90": [
+    0.43775624999999996,
+    0.5254387500000001
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.9858750000000001,
+   "sens_ci90": [
+    0.97879875,
+    0.9924525
+   ],
+   "sens_pass": true,
+   "sens_whole_interval": true,
+   "passed": true,
+   "marginal": false,
+   "fail_reasons": [],
+   "prompt_auc": 0.99045,
+   "prompt_auc_ci90": [
+    0.9843225,
+    0.9962749999999999
+   ],
+   "prompt_norm": 1.0090455241955414,
+   "prompt_norm_ci90": [
+    0.9997508533802268,
+    1.019887967491439
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.03174424052238464,
+   "assoc_ci90": [
+    0.0261077414304018,
+    0.0369797905087471
+   ],
+   "residual_assoc": 0.02519043654203415,
+   "residual_assoc_ci90": [
+    0.02004333445429802,
+    0.030247644647955894
+   ],
+   "lexical_overlap": 0.5,
+   "lexical_overlap_unsteered": 0.135,
+   "lexical_shortcut": false,
+   "rep3": 0.11902986078985034,
+   "mean_len": 103.555,
+   "truncation_rate": 0.61,
+   "strength": "a0.8",
+   "applied_norm": 43.76961669921875,
+   "basis": "chosen"
+  },
+  "concept_axb500_9b20_c111_L9": {
+   "vector_id": "concept_axb500_9b20_c111_L9",
+   "same_auc": 0.49660000000000004,
+   "same_ci90": [
+    0.46509375000000003,
+    0.5299775000000001
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.9701,
+   "sens_ci90": [
+    0.9576962500000001,
+    0.9815499999999999
+   ],
+   "sens_pass": true,
+   "sens_whole_interval": true,
+   "passed": true,
+   "marginal": false,
+   "fail_reasons": [],
+   "prompt_auc": 0.98035,
+   "prompt_auc_ci90": [
+    0.9718737500000001,
+    0.9877287499999999
+   ],
+   "prompt_norm": 1.0216473072861672,
+   "prompt_norm_ci90": [
+    1.0008335626948353,
+    1.0441951602856867
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.014103853404521942,
+   "assoc_ci90": [
+    0.010333743885159492,
+    0.017472805105149744
+   ],
+   "residual_assoc": 0.012094400525093078,
+   "residual_assoc_ci90": [
+    0.008603855088353157,
+    0.014996147975325584
+   ],
+   "lexical_overlap": 0.245,
+   "lexical_overlap_unsteered": 0.09,
+   "lexical_shortcut": false,
+   "rep3": 0.023583561432645582,
+   "mean_len": 93.27,
+   "truncation_rate": 0.36,
+   "strength": "a0.8",
+   "applied_norm": 43.76961669921875,
+   "basis": "chosen"
+  },
+  "concept_axb500_9b20_c117_L9": {
+   "vector_id": "concept_axb500_9b20_c117_L9",
+   "same_auc": 0.503125,
+   "same_ci90": [
+    0.47194250000000004,
+    0.5338925
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.937025,
+   "sens_ci90": [
+    0.9183987500000002,
+    0.9538837499999999
+   ],
+   "sens_pass": true,
+   "sens_whole_interval": true,
+   "passed": true,
+   "marginal": false,
+   "fail_reasons": [],
+   "prompt_auc": 0.9664499999999999,
+   "prompt_auc_ci90": [
+    0.9541474999999999,
+    0.9768125
+   ],
+   "prompt_norm": 1.0678151647845124,
+   "prompt_norm_ci90": [
+    1.0301729774645476,
+    1.1106821474861135
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.014727988988161087,
+   "assoc_ci90": [
+    0.011707405529916287,
+    0.01779503098130226
+   ],
+   "residual_assoc": 0.014346767216920853,
+   "residual_assoc_ci90": [
+    0.011365623086690903,
+    0.017353478744626043
+   ],
+   "lexical_overlap": 0.26,
+   "lexical_overlap_unsteered": 0.195,
+   "lexical_shortcut": false,
+   "rep3": 0.027149850881245694,
+   "mean_len": 121.8,
+   "truncation_rate": 0.865,
+   "strength": "a0.6",
+   "applied_norm": 32.82721252441406,
+   "basis": "chosen"
+  },
+  "concept_axb500_9b20_c239_L9": {
+   "vector_id": "concept_axb500_9b20_c239_L9",
+   "same_auc": 0.4411375,
+   "same_ci90": [
+    0.405930625,
+    0.47551687499999995
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.99185,
+   "sens_ci90": [
+    0.9870487500000001,
+    0.9961774999999999
+   ],
+   "sens_pass": true,
+   "sens_whole_interval": true,
+   "passed": true,
+   "marginal": false,
+   "fail_reasons": [],
+   "prompt_auc": 0.9983,
+   "prompt_auc_ci90": [
+    0.995425,
+    0.9999
+   ],
+   "prompt_norm": 1.011712100233788,
+   "prompt_norm_ci90": [
+    1.0024934542118131,
+    1.0208879536767406
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.014791751503944397,
+   "assoc_ci90": [
+    0.010679106563329696,
+    0.018539464801549912
+   ],
+   "residual_assoc": 0.015684592723846435,
+   "residual_assoc_ci90": [
+    0.011625676169991495,
+    0.019537705659866334
+   ],
+   "lexical_overlap": 0.06,
+   "lexical_overlap_unsteered": 0.16,
+   "lexical_shortcut": false,
+   "rep3": 0.1366714190455642,
+   "mean_len": 93.82,
+   "truncation_rate": 0.5,
+   "strength": "a0.8",
+   "applied_norm": 43.76961669921875,
+   "basis": "chosen"
+  },
+  "concept_axb500_9b20_c469_L9": {
+   "vector_id": "concept_axb500_9b20_c469_L9",
+   "same_auc": 0.5177125,
+   "same_ci90": [
+    0.480496875,
+    0.5522487500000001
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.9002499999999999,
+   "sens_ci90": [
+    0.8790474999999999,
+    0.9216012499999999
+   ],
+   "sens_pass": true,
+   "sens_whole_interval": false,
+   "passed": true,
+   "marginal": true,
+   "fail_reasons": [],
+   "prompt_auc": 0.96575,
+   "prompt_auc_ci90": [
+    0.95144625,
+    0.978
+   ],
+   "prompt_norm": 1.1712250432964093,
+   "prompt_norm_ci90": [
+    1.1127852338176953,
+    1.2376694142509954
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.00568824827671051,
+   "assoc_ci90": [
+    0.0023624430298805235,
+    0.009102601394057275
+   ],
+   "residual_assoc": 0.005844731032848358,
+   "residual_assoc_ci90": [
+    0.0025664311945438386,
+    0.009405403286218642
+   ],
+   "lexical_overlap": 0.055,
+   "lexical_overlap_unsteered": 0.06,
+   "lexical_shortcut": false,
+   "rep3": 0.05780465048970813,
+   "mean_len": 92.635,
+   "truncation_rate": 0.49,
+   "strength": "a0.6",
+   "applied_norm": 32.82721252441406,
+   "basis": "chosen"
+  },
+  "concept_axb500_9b20_c226_L9": {
+   "vector_id": "concept_axb500_9b20_c226_L9",
+   "same_auc": 0.5102875,
+   "same_ci90": [
+    0.474933125,
+    0.5445206249999999
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.9786125,
+   "sens_ci90": [
+    0.969149375,
+    0.987825625
+   ],
+   "sens_pass": true,
+   "sens_whole_interval": true,
+   "passed": true,
+   "marginal": false,
+   "fail_reasons": [],
+   "prompt_auc": 0.992775,
+   "prompt_auc_ci90": [
+    0.9846199999999999,
+    0.998925
+   ],
+   "prompt_norm": 1.0302407516147973,
+   "prompt_norm_ci90": [
+    1.0128650893111182,
+    1.0497019048307767
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.01967386722564697,
+   "assoc_ci90": [
+    0.01540504039824009,
+    0.024014791935682296
+   ],
+   "residual_assoc": 0.020342216789722443,
+   "residual_assoc_ci90": [
+    0.016131293535232544,
+    0.024445092901587487
+   ],
+   "lexical_overlap": 0.03,
+   "lexical_overlap_unsteered": 0.12,
+   "lexical_shortcut": false,
+   "rep3": 0.10679511215002563,
+   "mean_len": 67.74,
+   "truncation_rate": 0.255,
+   "strength": "a0.8",
+   "applied_norm": 43.76961669921875,
+   "basis": "chosen"
+  },
+  "concept_axb500_9b20_c19_L9": {
+   "vector_id": "concept_axb500_9b20_c19_L9",
+   "same_auc": 0.489475,
+   "same_ci90": [
+    0.45453812499999996,
+    0.524250625
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.9166,
+   "sens_ci90": [
+    0.8980387499999999,
+    0.9342125
+   ],
+   "sens_pass": true,
+   "sens_whole_interval": false,
+   "passed": true,
+   "marginal": true,
+   "fail_reasons": [],
+   "prompt_auc": 0.9659249999999999,
+   "prompt_auc_ci90": [
+    0.953065,
+    0.9774525000000001
+   ],
+   "prompt_norm": 1.1154814164471758,
+   "prompt_norm_ci90": [
+    1.072389475098665,
+    1.1636382604679438
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.01781547546386719,
+   "assoc_ci90": [
+    0.014800983846187592,
+    0.0208589438945055
+   ],
+   "residual_assoc": 0.01744791805744171,
+   "residual_assoc_ci90": [
+    0.014430524811148643,
+    0.02046330277621746
+   ],
+   "lexical_overlap": 0.05,
+   "lexical_overlap_unsteered": 0.01,
+   "lexical_shortcut": false,
+   "rep3": 0.026537518465361662,
+   "mean_len": 113.92,
+   "truncation_rate": 0.76,
+   "strength": "a0.6",
+   "applied_norm": 32.82721252441406,
+   "basis": "chosen"
+  },
+  "concept_axb500_9b20_c429_L9": {
+   "vector_id": "concept_axb500_9b20_c429_L9",
+   "same_auc": 0.4371375,
+   "same_ci90": [
+    0.401185625,
+    0.469673125
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.978225,
+   "sens_ci90": [
+    0.9691725,
+    0.9871274999999999
+   ],
+   "sens_pass": true,
+   "sens_whole_interval": true,
+   "passed": true,
+   "marginal": false,
+   "fail_reasons": [],
+   "prompt_auc": 0.9942249999999999,
+   "prompt_auc_ci90": [
+    0.99074875,
+    0.9971012499999999
+   ],
+   "prompt_norm": 1.029570078776538,
+   "prompt_norm_ci90": [
+    1.0146298708912747,
+    1.0457741231290438
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.03462427094578743,
+   "assoc_ci90": [
+    0.030983735851943493,
+    0.03848337947577238
+   ],
+   "residual_assoc": 0.03438545569777489,
+   "residual_assoc_ci90": [
+    0.0307814609631896,
+    0.038255679138004775
+   ],
+   "lexical_overlap": 0.055,
+   "lexical_overlap_unsteered": 0.08,
+   "lexical_shortcut": false,
+   "rep3": 0.06721893627962057,
+   "mean_len": 68.82,
+   "truncation_rate": 0.205,
+   "strength": "a0.8",
+   "applied_norm": 43.76961669921875,
+   "basis": "chosen"
+  },
+  "concept_axb500_9b20_c472_L9": {
+   "vector_id": "concept_axb500_9b20_c472_L9",
+   "same_auc": 0.5212000000000001,
+   "same_ci90": [
+    0.48587125000000003,
+    0.5540525000000001
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.9796,
+   "sens_ci90": [
+    0.9699437500000001,
+    0.9884012500000001
+   ],
+   "sens_pass": true,
+   "sens_whole_interval": true,
+   "passed": true,
+   "marginal": false,
+   "fail_reasons": [],
+   "prompt_auc": 0.983175,
+   "prompt_auc_ci90": [
+    0.975425,
+    0.99007625
+   ],
+   "prompt_norm": 1.0077988656195462,
+   "prompt_norm_ci90": [
+    0.9892268081713222,
+    1.0285659098416893
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.01789911389350891,
+   "assoc_ci90": [
+    0.014817022502422334,
+    0.02103210334479809
+   ],
+   "residual_assoc": 0.018189383149147035,
+   "residual_assoc_ci90": [
+    0.015309906780719758,
+    0.021136492803692817
+   ],
+   "lexical_overlap": 0.075,
+   "lexical_overlap_unsteered": 0.075,
+   "lexical_shortcut": false,
+   "rep3": 0.028857504972964368,
+   "mean_len": 121.07,
+   "truncation_rate": 0.855,
+   "strength": "a0.6",
+   "applied_norm": 32.82721252441406,
+   "basis": "chosen"
+  },
+  "concept_axb500_9b20_c199_L9": {
+   "vector_id": "concept_axb500_9b20_c199_L9",
+   "same_auc": 0.4432125,
+   "same_ci90": [
+    0.409205,
+    0.47490312500000004
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.9776375,
+   "sens_ci90": [
+    0.965811875,
+    0.9879562500000001
+   ],
+   "sens_pass": true,
+   "sens_whole_interval": true,
+   "passed": true,
+   "marginal": false,
+   "fail_reasons": [],
+   "prompt_auc": 0.9914250000000001,
+   "prompt_auc_ci90": [
+    0.9841500000000001,
+    0.9974999999999999
+   ],
+   "prompt_norm": 1.025798755671984,
+   "prompt_norm_ci90": [
+    1.0089828174540112,
+    1.046028570917233
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.015703358054161072,
+   "assoc_ci90": [
+    0.012002212330698966,
+    0.019515884652733802
+   ],
+   "residual_assoc": 0.016077013313770296,
+   "residual_assoc_ci90": [
+    0.012578527361154555,
+    0.01977225476503372
+   ],
+   "lexical_overlap": 0.035,
+   "lexical_overlap_unsteered": 0.145,
+   "lexical_shortcut": false,
+   "rep3": 0.11721295683319415,
+   "mean_len": 76.515,
+   "truncation_rate": 0.33,
+   "strength": "a0.8",
+   "applied_norm": 43.76961669921875,
+   "basis": "chosen"
+  },
+  "concept_axb500_9b20_c412_L9": {
+   "vector_id": "concept_axb500_9b20_c412_L9",
+   "same_auc": 0.4621,
+   "same_ci90": [
+    0.42673999999999995,
+    0.49167375
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.9198999999999999,
+   "sens_ci90": [
+    0.90024875,
+    0.9373512499999999
+   ],
+   "sens_pass": true,
+   "sens_whole_interval": true,
+   "passed": true,
+   "marginal": false,
+   "fail_reasons": [],
+   "prompt_auc": 0.9707000000000001,
+   "prompt_auc_ci90": [
+    0.9608949999999998,
+    0.98048125
+   ],
+   "prompt_norm": 1.1109654871122767,
+   "prompt_norm_ci90": [
+    1.0754036923987156,
+    1.154064326456317
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.013557836562395096,
+   "assoc_ci90": [
+    0.009971612945199012,
+    0.01678762051463127
+   ],
+   "residual_assoc": 0.01316399708390236,
+   "residual_assoc_ci90": [
+    0.009677190981805325,
+    0.01631754257529974
+   ],
+   "lexical_overlap": 0.055,
+   "lexical_overlap_unsteered": 0.02,
+   "lexical_shortcut": false,
+   "rep3": 0.024394208480538637,
+   "mean_len": 115.775,
+   "truncation_rate": 0.75,
+   "strength": "a0.6",
+   "applied_norm": 32.82721252441406,
+   "basis": "chosen"
+  },
+  "concept_axb500_9b20_c104_L9": {
+   "vector_id": "concept_axb500_9b20_c104_L9",
+   "same_auc": 0.447875,
+   "same_ci90": [
+    0.4104,
+    0.4843549999999999
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.98095,
+   "sens_ci90": [
+    0.97179625,
+    0.9893275
+   ],
+   "sens_pass": true,
+   "sens_whole_interval": true,
+   "passed": true,
+   "marginal": false,
+   "fail_reasons": [],
+   "prompt_auc": 0.9872249999999999,
+   "prompt_auc_ci90": [
+    0.9794425,
+    0.99347875
+   ],
+   "prompt_norm": 1.0117713267363877,
+   "prompt_norm_ci90": [
+    0.9994508914442377,
+    1.0259876887401842
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.03150362133979798,
+   "assoc_ci90": [
+    0.028236127674579618,
+    0.03493092621862888
+   ],
+   "residual_assoc": 0.03124035507440567,
+   "residual_assoc_ci90": [
+    0.027867195546627043,
+    0.0346974925994873
+   ],
+   "lexical_overlap": 0.145,
+   "lexical_overlap_unsteered": 0.16,
+   "lexical_shortcut": false,
+   "rep3": 0.016316110663101856,
+   "mean_len": 119.76,
+   "truncation_rate": 0.845,
+   "strength": "a0.8",
+   "applied_norm": 43.76961669921875,
+   "basis": "chosen"
+  },
+  "concept_axb500_9b20_c345_L9": {
+   "vector_id": "concept_axb500_9b20_c345_L9",
+   "same_auc": 0.52615,
+   "same_ci90": [
+    0.48667375,
+    0.5638775
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.9780375,
+   "sens_ci90": [
+    0.96858375,
+    0.986738125
+   ],
+   "sens_pass": true,
+   "sens_whole_interval": true,
+   "passed": true,
+   "marginal": false,
+   "fail_reasons": [],
+   "prompt_auc": 0.9902500000000001,
+   "prompt_auc_ci90": [
+    0.98214875,
+    0.9969
+   ],
+   "prompt_norm": 1.0270255317971841,
+   "prompt_norm_ci90": [
+    1.0042923637416872,
+    1.0512882943009945
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.031434580981731415,
+   "assoc_ci90": [
+    0.027984956830739975,
+    0.03470156668126583
+   ],
+   "residual_assoc": 0.031414580345153806,
+   "residual_assoc_ci90": [
+    0.02787098303437233,
+    0.03470763367414474
+   ],
+   "lexical_overlap": 0.025,
+   "lexical_overlap_unsteered": 0.055,
+   "lexical_shortcut": false,
+   "rep3": 0.025102291589079107,
+   "mean_len": 111.03,
+   "truncation_rate": 0.72,
+   "strength": "a0.8",
+   "applied_norm": 43.76961669921875,
+   "basis": "chosen"
+  },
+  "concept_axb500_9b20_c330_L9": {
+   "vector_id": "concept_axb500_9b20_c330_L9",
+   "same_auc": 0.505725,
+   "same_ci90": [
+    0.47289749999999997,
+    0.5379112500000001
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.89305,
+   "sens_ci90": [
+    0.87204375,
+    0.91250125
+   ],
+   "sens_pass": false,
+   "sens_whole_interval": false,
+   "passed": false,
+   "marginal": false,
+   "fail_reasons": [
+    "sensitivity below 0.90"
+   ],
+   "prompt_auc": 0.959525,
+   "prompt_auc_ci90": [
+    0.94376875,
+    0.9728025
+   ],
+   "prompt_norm": 1.1716258955657393,
+   "prompt_norm_ci90": [
+    1.10713107348984,
+    1.2420499660192958
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.01383434161543846,
+   "assoc_ci90": [
+    0.010589678764343262,
+    0.01665362651646137
+   ],
+   "residual_assoc": 0.013200194984674453,
+   "residual_assoc_ci90": [
+    0.010125459440052508,
+    0.015899103656411173
+   ],
+   "lexical_overlap": 0.12,
+   "lexical_overlap_unsteered": 0.055,
+   "lexical_shortcut": false,
+   "rep3": 0.03224301142689589,
+   "mean_len": 120.675,
+   "truncation_rate": 0.865,
+   "strength": "a0.6",
+   "applied_norm": 32.82721252441406,
+   "basis": "chosen"
+  },
+  "concept_axb500_9b20_c468_L9": {
+   "vector_id": "concept_axb500_9b20_c468_L9",
+   "same_auc": 0.4437875,
+   "same_ci90": [
+    0.41402,
+    0.476931875
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.946325,
+   "sens_ci90": [
+    0.93065875,
+    0.96255125
+   ],
+   "sens_pass": true,
+   "sens_whole_interval": true,
+   "passed": true,
+   "marginal": false,
+   "fail_reasons": [],
+   "prompt_auc": 0.9766750000000001,
+   "prompt_auc_ci90": [
+    0.96337375,
+    0.98795125
+   ],
+   "prompt_norm": 1.0603935029724152,
+   "prompt_norm_ci90": [
+    1.0203639294669458,
+    1.1022811843621325
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.019970772415399553,
+   "assoc_ci90": [
+    0.016582101657986643,
+    0.0235032262802124
+   ],
+   "residual_assoc": 0.019446479827165603,
+   "residual_assoc_ci90": [
+    0.01606867717951536,
+    0.022877287477254867
+   ],
+   "lexical_overlap": 0.185,
+   "lexical_overlap_unsteered": 0.12,
+   "lexical_shortcut": false,
+   "rep3": 0.0488228057027805,
+   "mean_len": 96.475,
+   "truncation_rate": 0.51,
+   "strength": "a0.8",
+   "applied_norm": 43.76961669921875,
+   "basis": "chosen"
+  },
+  "concept_axb500_9b20_c168_L9": {
+   "vector_id": "concept_axb500_9b20_c168_L9",
+   "same_auc": 0.48897500000000005,
+   "same_ci90": [
+    0.45584625,
+    0.52130375
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.955525,
+   "sens_ci90": [
+    0.9404187500000001,
+    0.9688862500000001
+   ],
+   "sens_pass": true,
+   "sens_whole_interval": true,
+   "passed": true,
+   "marginal": false,
+   "fail_reasons": [],
+   "prompt_auc": 0.96075,
+   "prompt_auc_ci90": [
+    0.9466212500000001,
+    0.97358625
+   ],
+   "prompt_norm": 1.0111992283785234,
+   "prompt_norm_ci90": [
+    0.9847240707224011,
+    1.0393715010153366
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.0232556888461113,
+   "assoc_ci90": [
+    0.019616037905216217,
+    0.026555533230304715
+   ],
+   "residual_assoc": 0.023263253271579742,
+   "residual_assoc_ci90": [
+    0.01971709378063679,
+    0.02659519974887371
+   ],
+   "lexical_overlap": 0.04,
+   "lexical_overlap_unsteered": 0.045,
+   "lexical_shortcut": false,
+   "rep3": 0.020984321108068426,
+   "mean_len": 88.4,
+   "truncation_rate": 0.31,
+   "strength": "a0.8",
+   "applied_norm": 43.76961669921875,
+   "basis": "chosen"
+  },
+  "concept_axb500_9b20_c11_L9": {
+   "vector_id": "concept_axb500_9b20_c11_L9",
+   "same_auc": 0.5124124999999999,
+   "same_ci90": [
+    0.476025,
+    0.5505774999999999
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.9516,
+   "sens_ci90": [
+    0.9366187499999999,
+    0.9657275000000001
+   ],
+   "sens_pass": true,
+   "sens_whole_interval": true,
+   "passed": true,
+   "marginal": false,
+   "fail_reasons": [],
+   "prompt_auc": 0.9736750000000001,
+   "prompt_auc_ci90": [
+    0.96377,
+    0.982825
+   ],
+   "prompt_norm": 1.0502632702433472,
+   "prompt_norm_ci90": [
+    1.0201719597543988,
+    1.0836174993004664
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.014499155879020691,
+   "assoc_ci90": [
+    0.011776023611426354,
+    0.01708388678729534
+   ],
+   "residual_assoc": 0.014043203890323638,
+   "residual_assoc_ci90": [
+    0.011383422538638116,
+    0.016539731904864307
+   ],
+   "lexical_overlap": 0.05,
+   "lexical_overlap_unsteered": 0.01,
+   "lexical_shortcut": false,
+   "rep3": 0.02144656578621419,
+   "mean_len": 118.47,
+   "truncation_rate": 0.825,
+   "strength": "a0.6",
+   "applied_norm": 32.82721252441406,
+   "basis": "chosen"
+  },
+  "concept_axb500_9b20_c108_L9": {
+   "vector_id": "concept_axb500_9b20_c108_L9",
+   "same_auc": 0.49603749999999996,
+   "same_ci90": [
+    0.46047375,
+    0.53296625
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.9465499999999999,
+   "sens_ci90": [
+    0.9306975,
+    0.96332875
+   ],
+   "sens_pass": true,
+   "sens_whole_interval": true,
+   "passed": true,
+   "marginal": false,
+   "fail_reasons": [],
+   "prompt_auc": 0.972825,
+   "prompt_auc_ci90": [
+    0.96017,
+    0.9832275
+   ],
+   "prompt_norm": 1.058322466080298,
+   "prompt_norm_ci90": [
+    1.0226525127178636,
+    1.0981503842397544
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.017271053791046143,
+   "assoc_ci90": [
+    0.013961811646819113,
+    0.020385657221078872
+   ],
+   "residual_assoc": 0.01717262774705887,
+   "residual_assoc_ci90": [
+    0.013853257313370705,
+    0.020236473411321638
+   ],
+   "lexical_overlap": 0.065,
+   "lexical_overlap_unsteered": 0.055,
+   "lexical_shortcut": false,
+   "rep3": 0.031875105464252686,
+   "mean_len": 86.59,
+   "truncation_rate": 0.36,
+   "strength": "a0.8",
+   "applied_norm": 43.76961669921875,
+   "basis": "chosen"
+  },
+  "concept_axb500_9b20_c303_L9": {
+   "vector_id": "concept_axb500_9b20_c303_L9",
+   "same_auc": 0.516975,
+   "same_ci90": [
+    0.48167750000000004,
+    0.5505387500000001
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.929025,
+   "sens_ci90": [
+    0.9111250000000001,
+    0.9464812499999999
+   ],
+   "sens_pass": true,
+   "sens_whole_interval": true,
+   "passed": true,
+   "marginal": false,
+   "fail_reasons": [],
+   "prompt_auc": 0.9648749999999999,
+   "prompt_auc_ci90": [
+    0.95301,
+    0.97573
+   ],
+   "prompt_norm": 1.0870040043684017,
+   "prompt_norm_ci90": [
+    1.0495662602379439,
+    1.1278441858442694
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.011885065138339996,
+   "assoc_ci90": [
+    0.009159156143665314,
+    0.01460005822777748
+   ],
+   "residual_assoc": 0.01140299916267395,
+   "residual_assoc_ci90": [
+    0.008763501986861228,
+    0.014129630386829376
+   ],
+   "lexical_overlap": 0.055,
+   "lexical_overlap_unsteered": 0.005,
+   "lexical_shortcut": false,
+   "rep3": 0.02377463069981297,
+   "mean_len": 119.25,
+   "truncation_rate": 0.82,
+   "strength": "a0.6",
+   "applied_norm": 32.82721252441406,
+   "basis": "chosen"
+  },
+  "concept_axb500_9b20_c129_L9": {
+   "vector_id": "concept_axb500_9b20_c129_L9",
+   "same_auc": 0.5528,
+   "same_ci90": [
+    0.5158837500000001,
+    0.58669125
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.968925,
+   "sens_ci90": [
+    0.9576487499999999,
+    0.9802037499999999
+   ],
+   "sens_pass": true,
+   "sens_whole_interval": true,
+   "passed": true,
+   "marginal": false,
+   "fail_reasons": [],
+   "prompt_auc": 0.9883249999999999,
+   "prompt_auc_ci90": [
+    0.9786974999999999,
+    0.9965762499999999
+   ],
+   "prompt_norm": 1.046620606788825,
+   "prompt_norm_ci90": [
+    1.0164901924631646,
+    1.0796252870644223
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.015811288058757783,
+   "assoc_ci90": [
+    0.012343033239245415,
+    0.01927568173408508
+   ],
+   "residual_assoc": 0.01744800925254822,
+   "residual_assoc_ci90": [
+    0.01403795237839222,
+    0.020870290160179137
+   ],
+   "lexical_overlap": 0.075,
+   "lexical_overlap_unsteered": 0.25,
+   "lexical_shortcut": false,
+   "rep3": 0.09545603981888821,
+   "mean_len": 82.415,
+   "truncation_rate": 0.42,
+   "strength": "a0.8",
+   "applied_norm": 43.76961669921875,
+   "basis": "chosen"
+  },
+  "concept_axb500_9b20_c133_L9": {
+   "vector_id": "concept_axb500_9b20_c133_L9",
+   "same_auc": 0.5088750000000001,
+   "same_ci90": [
+    0.47411375,
+    0.5478275
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.9853000000000001,
+   "sens_ci90": [
+    0.97719625,
+    0.992075
+   ],
+   "sens_pass": true,
+   "sens_whole_interval": true,
+   "passed": true,
+   "marginal": false,
+   "fail_reasons": [],
+   "prompt_auc": 0.9934999999999999,
+   "prompt_auc_ci90": [
+    0.9866237499999999,
+    0.99825125
+   ],
+   "prompt_norm": 1.0172115233247623,
+   "prompt_norm_ci90": [
+    0.9994908187733464,
+    1.036872357401372
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.02282284915447235,
+   "assoc_ci90": [
+    0.01938107593357563,
+    0.026172984719276426
+   ],
+   "residual_assoc": 0.0226814666390419,
+   "residual_assoc_ci90": [
+    0.0192838554084301,
+    0.02594929891824722
+   ],
+   "lexical_overlap": 0.02,
+   "lexical_overlap_unsteered": 0.01,
+   "lexical_shortcut": false,
+   "rep3": 0.013145737785618606,
+   "mean_len": 112.97,
+   "truncation_rate": 0.685,
+   "strength": "a0.8",
+   "applied_norm": 43.76961669921875,
+   "basis": "chosen"
+  },
+  "concept_axb500_9b20_c182_L9": {
+   "vector_id": "concept_axb500_9b20_c182_L9",
+   "same_auc": 0.43892499999999995,
+   "same_ci90": [
+    0.40963499999999997,
+    0.46662624999999996
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.8889999999999999,
+   "sens_ci90": [
+    0.8669,
+    0.91063625
+   ],
+   "sens_pass": false,
+   "sens_whole_interval": false,
+   "passed": false,
+   "marginal": false,
+   "fail_reasons": [
+    "sensitivity below 0.90"
+   ],
+   "prompt_auc": 0.9400000000000001,
+   "prompt_auc_ci90": [
+    0.92437125,
+    0.955225
+   ],
+   "prompt_norm": 1.1133144475920684,
+   "prompt_norm_ci90": [
+    1.0656842575212946,
+    1.1649359699572255
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.009863440990447997,
+   "assoc_ci90": [
+    0.007506626948714256,
+    0.01216079232096672
+   ],
+   "residual_assoc": 0.009883960783481598,
+   "residual_assoc_ci90": [
+    0.007534537881612778,
+    0.012193521142005921
+   ],
+   "lexical_overlap": 0.045,
+   "lexical_overlap_unsteered": 0.035,
+   "lexical_shortcut": false,
+   "rep3": 0.028604680062997576,
+   "mean_len": 116.555,
+   "truncation_rate": 0.815,
+   "strength": "a0.6",
+   "applied_norm": 32.82721252441406,
+   "basis": "chosen"
+  },
+  "concept_axb500_9b20_c323_L9": {
+   "vector_id": "concept_axb500_9b20_c323_L9",
+   "same_auc": 0.44120000000000004,
+   "same_ci90": [
+    0.39872375,
+    0.48380749999999995
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.975425,
+   "sens_ci90": [
+    0.96574375,
+    0.9848012500000001
+   ],
+   "sens_pass": true,
+   "sens_whole_interval": true,
+   "passed": true,
+   "marginal": false,
+   "fail_reasons": [],
+   "prompt_auc": 0.987125,
+   "prompt_auc_ci90": [
+    0.97804625,
+    0.9950524999999999
+   ],
+   "prompt_norm": 1.0219008844587956,
+   "prompt_norm_ci90": [
+    1.0044753859273172,
+    1.0435452222463966
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.05037458002567291,
+   "assoc_ci90": [
+    0.0439917084723711,
+    0.05671986259520054
+   ],
+   "residual_assoc": 0.04177986055612564,
+   "residual_assoc_ci90": [
+    0.035879666417837144,
+    0.04794382037222385
+   ],
+   "lexical_overlap": 0.515,
+   "lexical_overlap_unsteered": 0.04,
+   "lexical_shortcut": false,
+   "rep3": 0.16954180026117033,
+   "mean_len": 84.655,
+   "truncation_rate": 0.465,
+   "strength": "a0.8",
+   "applied_norm": 43.76961669921875,
+   "basis": "chosen"
+  },
+  "concept_axb500_9b20_c375_L9": {
+   "vector_id": "concept_axb500_9b20_c375_L9",
+   "same_auc": 0.48901250000000007,
+   "same_ci90": [
+    0.457673125,
+    0.5198325
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.9113749999999999,
+   "sens_ci90": [
+    0.8922975000000001,
+    0.93120125
+   ],
+   "sens_pass": true,
+   "sens_whole_interval": false,
+   "passed": true,
+   "marginal": true,
+   "fail_reasons": [],
+   "prompt_auc": 0.932175,
+   "prompt_auc_ci90": [
+    0.91417125,
+    0.94970375
+   ],
+   "prompt_norm": 1.0492467962946521,
+   "prompt_norm_ci90": [
+    1.0095602806759647,
+    1.0934900716150786
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.008748322427272796,
+   "assoc_ci90": [
+    0.005578130856156349,
+    0.011617039799690244
+   ],
+   "residual_assoc": 0.008314450085163117,
+   "residual_assoc_ci90": [
+    0.005185631290078163,
+    0.01124416932463646
+   ],
+   "lexical_overlap": 0.285,
+   "lexical_overlap_unsteered": 0.17,
+   "lexical_shortcut": false,
+   "rep3": 0.023882154572830414,
+   "mean_len": 116.55,
+   "truncation_rate": 0.79,
+   "strength": "a0.6",
+   "applied_norm": 32.82721252441406,
+   "basis": "chosen"
+  },
+  "concept_axb500_9b20_c126_L9": {
+   "vector_id": "concept_axb500_9b20_c126_L9",
+   "same_auc": 0.49087500000000006,
+   "same_ci90": [
+    0.457986875,
+    0.5221262499999999
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.9371249999999999,
+   "sens_ci90": [
+    0.9191925,
+    0.9539787499999999
+   ],
+   "sens_pass": true,
+   "sens_whole_interval": true,
+   "passed": true,
+   "marginal": false,
+   "fail_reasons": [],
+   "prompt_auc": 0.96715,
+   "prompt_auc_ci90": [
+    0.954595,
+    0.9785787499999998
+   ],
+   "prompt_norm": 1.0672829131652664,
+   "prompt_norm_ci90": [
+    1.0344865119493893,
+    1.1028287588150996
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.01770297735929489,
+   "assoc_ci90": [
+    0.014121042475104331,
+    0.02115419699251652
+   ],
+   "residual_assoc": 0.017788042426109315,
+   "residual_assoc_ci90": [
+    0.014199602544307709,
+    0.021223685055971143
+   ],
+   "lexical_overlap": 0.105,
+   "lexical_overlap_unsteered": 0.21,
+   "lexical_shortcut": false,
+   "rep3": 0.07313202011769061,
+   "mean_len": 83.85,
+   "truncation_rate": 0.395,
+   "strength": "a0.6",
+   "applied_norm": 32.82721252441406,
+   "basis": "chosen"
+  },
+  "concept_axb500_9b20_c75_L9": {
+   "vector_id": "concept_axb500_9b20_c75_L9",
+   "same_auc": 0.5034375,
+   "same_ci90": [
+    0.47186999999999996,
+    0.53725
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.918975,
+   "sens_ci90": [
+    0.900575,
+    0.9382787499999999
+   ],
+   "sens_pass": true,
+   "sens_whole_interval": true,
+   "passed": true,
+   "marginal": false,
+   "fail_reasons": [],
+   "prompt_auc": 0.946825,
+   "prompt_auc_ci90": [
+    0.9298737500000002,
+    0.9622287500000001
+   ],
+   "prompt_norm": 1.0670216286135428,
+   "prompt_norm_ci90": [
+    1.0202973830190911,
+    1.1131201634223418
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.014003095924854278,
+   "assoc_ci90": [
+    0.011263999536633491,
+    0.01672368045151234
+   ],
+   "residual_assoc": 0.01436368316411972,
+   "residual_assoc_ci90": [
+    0.011631252467632294,
+    0.017107394576072694
+   ],
+   "lexical_overlap": 0.04,
+   "lexical_overlap_unsteered": 0.12,
+   "lexical_shortcut": false,
+   "rep3": 0.030132215450131644,
+   "mean_len": 116.21,
+   "truncation_rate": 0.78,
+   "strength": "a0.6",
+   "applied_norm": 32.82721252441406,
+   "basis": "chosen"
+  },
+  "concept_axb500_9b20_c401_L9": {
+   "vector_id": "concept_axb500_9b20_c401_L9",
+   "same_auc": 0.4576375,
+   "same_ci90": [
+    0.421104375,
+    0.48978
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.8785124999999999,
+   "sens_ci90": [
+    0.8545737499999998,
+    0.901139375
+   ],
+   "sens_pass": false,
+   "sens_whole_interval": false,
+   "passed": false,
+   "marginal": false,
+   "fail_reasons": [
+    "sensitivity below 0.90"
+   ],
+   "prompt_auc": 0.9518625,
+   "prompt_auc_ci90": [
+    0.9358306249999999,
+    0.9668650000000001
+   ],
+   "prompt_norm": 1.1742797742797744,
+   "prompt_norm_ci90": [
+    1.1075960789131576,
+    1.2461278327709002
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.008664301931858062,
+   "assoc_ci90": [
+    0.005716681420803071,
+    0.011506926402449606
+   ],
+   "residual_assoc": 0.0085562464594841,
+   "residual_assoc_ci90": [
+    0.005577287212014198,
+    0.0114340513497591
+   ],
+   "lexical_overlap": 0.105,
+   "lexical_overlap_unsteered": 0.075,
+   "lexical_shortcut": false,
+   "rep3": 0.045733085496280704,
+   "mean_len": 96.22,
+   "truncation_rate": 0.5,
+   "strength": "a0.8",
+   "applied_norm": 43.76961669921875,
+   "basis": "chosen"
+  },
+  "concept_axb500_9b20_c285_L9": {
+   "vector_id": "concept_axb500_9b20_c285_L9",
+   "same_auc": 0.47959999999999997,
+   "same_ci90": [
+    0.447835,
+    0.511679375
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.9822250000000001,
+   "sens_ci90": [
+    0.9739475,
+    0.99017625
+   ],
+   "sens_pass": true,
+   "sens_whole_interval": true,
+   "passed": true,
+   "marginal": false,
+   "fail_reasons": [],
+   "prompt_auc": 0.9936999999999999,
+   "prompt_auc_ci90": [
+    0.9877199999999999,
+    0.99850125
+   ],
+   "prompt_norm": 1.022830141755782,
+   "prompt_norm_ci90": [
+    1.0103234741734368,
+    1.039147299685494
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.01752456098794937,
+   "assoc_ci90": [
+    0.013219481974840163,
+    0.021382217094302176
+   ],
+   "residual_assoc": 0.017643946409225463,
+   "residual_assoc_ci90": [
+    0.013610077038407326,
+    0.02128088991343975
+   ],
+   "lexical_overlap": 0.02,
+   "lexical_overlap_unsteered": 0.1,
+   "lexical_shortcut": false,
+   "rep3": 0.1072200827344089,
+   "mean_len": 68.675,
+   "truncation_rate": 0.245,
+   "strength": "a0.8",
+   "applied_norm": 43.76961669921875,
+   "basis": "chosen"
+  },
+  "concept_axb500_9b20_c101_L15": {
+   "vector_id": "concept_axb500_9b20_c101_L15",
+   "same_auc": 0.4543375,
+   "same_ci90": [
+    0.420318125,
+    0.49166312500000003
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.88205,
+   "sens_ci90": [
+    0.8609087499999999,
+    0.9033937499999999
+   ],
+   "sens_pass": false,
+   "sens_whole_interval": false,
+   "passed": false,
+   "marginal": false,
+   "fail_reasons": [
+    "sensitivity below 0.90"
+   ],
+   "prompt_auc": 0.925625,
+   "prompt_auc_ci90": [
+    0.90824625,
+    0.94263625
+   ],
+   "prompt_norm": 1.10187918286232,
+   "prompt_norm_ci90": [
+    1.0482561188485668,
+    1.1583836602087183
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.015512803792953491,
+   "assoc_ci90": [
+    0.01214512449502945,
+    0.018446416184306143
+   ],
+   "residual_assoc": 0.015094303190708161,
+   "residual_assoc_ci90": [
+    0.011799111336469652,
+    0.017949181035161018
+   ],
+   "lexical_overlap": 0.105,
+   "lexical_overlap_unsteered": 0.04,
+   "lexical_shortcut": false,
+   "rep3": 0.03123018965644179,
+   "mean_len": 117.42,
+   "truncation_rate": 0.825,
+   "strength": "a0.4",
+   "applied_norm": 30.208010864257815,
+   "basis": "chosen"
+  },
+  "concept_axb500_9b20_c464_L15": {
+   "vector_id": "concept_axb500_9b20_c464_L15",
+   "same_auc": 0.49801249999999997,
+   "same_ci90": [
+    0.46222312500000007,
+    0.5320956250000001
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.8791000000000001,
+   "sens_ci90": [
+    0.8561737500000001,
+    0.9026199999999999
+   ],
+   "sens_pass": false,
+   "sens_whole_interval": false,
+   "passed": false,
+   "marginal": false,
+   "fail_reasons": [
+    "sensitivity below 0.90"
+   ],
+   "prompt_auc": 0.9250999999999999,
+   "prompt_auc_ci90": [
+    0.906505,
+    0.9423037499999999
+   ],
+   "prompt_norm": 1.1207071866697276,
+   "prompt_norm_ci90": [
+    1.0640931139491794,
+    1.1896537705791244
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.01689505487680435,
+   "assoc_ci90": [
+    0.014164033204317092,
+    0.019714718282222744
+   ],
+   "residual_assoc": 0.015971094965934754,
+   "residual_assoc_ci90": [
+    0.013350860476493837,
+    0.018645198211073875
+   ],
+   "lexical_overlap": 0.205,
+   "lexical_overlap_unsteered": 0.115,
+   "lexical_shortcut": false,
+   "rep3": 0.03140231226297361,
+   "mean_len": 117.395,
+   "truncation_rate": 0.81,
+   "strength": "a0.4",
+   "applied_norm": 30.208010864257815,
+   "basis": "chosen"
+  },
+  "concept_axb500_9b20_c81_L15": {
+   "vector_id": "concept_axb500_9b20_c81_L15",
+   "same_auc": 0.51975,
+   "same_ci90": [
+    0.4864425,
+    0.5549525000000001
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.8617499999999998,
+   "sens_ci90": [
+    0.83707,
+    0.8841012500000001
+   ],
+   "sens_pass": false,
+   "sens_whole_interval": false,
+   "passed": false,
+   "marginal": false,
+   "fail_reasons": [
+    "sensitivity below 0.90"
+   ],
+   "prompt_auc": 0.913275,
+   "prompt_auc_ci90": [
+    0.89344625,
+    0.9327262499999999
+   ],
+   "prompt_norm": 1.1506578947368427,
+   "prompt_norm_ci90": [
+    1.0753159505000338,
+    1.2432867206043674
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.021690353453159332,
+   "assoc_ci90": [
+    0.018450808480381966,
+    0.024850734770298002
+   ],
+   "residual_assoc": 0.021292915940284728,
+   "residual_assoc_ci90": [
+    0.01804034236073494,
+    0.024520368427038194
+   ],
+   "lexical_overlap": 0.195,
+   "lexical_overlap_unsteered": 0.09,
+   "lexical_shortcut": false,
+   "rep3": 0.03110617301567628,
+   "mean_len": 112.63,
+   "truncation_rate": 0.76,
+   "strength": "a0.4",
+   "applied_norm": 30.208010864257815,
+   "basis": "chosen"
+  },
+  "concept_axb500_9b20_c439_L15": {
+   "vector_id": "concept_axb500_9b20_c439_L15",
+   "same_auc": 0.49138750000000003,
+   "same_ci90": [
+    0.45839,
+    0.5230775
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.9077000000000001,
+   "sens_ci90": [
+    0.88709875,
+    0.9263775000000001
+   ],
+   "sens_pass": true,
+   "sens_whole_interval": false,
+   "passed": true,
+   "marginal": true,
+   "fail_reasons": [],
+   "prompt_auc": 0.942375,
+   "prompt_auc_ci90": [
+    0.92731125,
+    0.95852625
+   ],
+   "prompt_norm": 1.0832907971776007,
+   "prompt_norm_ci90": [
+    1.0389165747310598,
+    1.1431521177124497
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.01530381053686142,
+   "assoc_ci90": [
+    0.012559488818049431,
+    0.01788310374319553
+   ],
+   "residual_assoc": 0.01477090358734131,
+   "residual_assoc_ci90": [
+    0.012075878143310546,
+    0.01733421592414379
+   ],
+   "lexical_overlap": 0.175,
+   "lexical_overlap_unsteered": 0.075,
+   "lexical_shortcut": false,
+   "rep3": 0.03884816805744212,
+   "mean_len": 117.275,
+   "truncation_rate": 0.825,
+   "strength": "a0.4",
+   "applied_norm": 30.208010864257815,
+   "basis": "chosen"
+  },
+  "concept_axb500_9b20_c295_L15": {
+   "vector_id": "concept_axb500_9b20_c295_L15",
+   "same_auc": 0.49997499999999995,
+   "same_ci90": [
+    0.467045625,
+    0.533928125
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.98015,
+   "sens_ci90": [
+    0.9700224999999999,
+    0.9892512499999999
+   ],
+   "sens_pass": true,
+   "sens_whole_interval": true,
+   "passed": true,
+   "marginal": false,
+   "fail_reasons": [],
+   "prompt_auc": 0.99425,
+   "prompt_auc_ci90": [
+    0.9859224999999999,
+    0.999375
+   ],
+   "prompt_norm": 1.0293642942677148,
+   "prompt_norm_ci90": [
+    1.0104151057812796,
+    1.0516255281358389
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.016463974714279173,
+   "assoc_ci90": [
+    0.012621851921081544,
+    0.020522603586316107
+   ],
+   "residual_assoc": 0.016496963500976562,
+   "residual_assoc_ci90": [
+    0.012579315841197968,
+    0.020621828988194466
+   ],
+   "lexical_overlap": 0.015,
+   "lexical_overlap_unsteered": 0.055,
+   "lexical_shortcut": false,
+   "rep3": 0.16439648053011502,
+   "mean_len": 76.06,
+   "truncation_rate": 0.405,
+   "strength": "a0.6",
+   "applied_norm": 45.312016296386716,
+   "basis": "chosen"
+  },
+  "concept_axb500_9b20_c315_L15": {
+   "vector_id": "concept_axb500_9b20_c315_L15",
+   "same_auc": 0.5229874999999999,
+   "same_ci90": [
+    0.4908475,
+    0.5569550000000001
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.8877,
+   "sens_ci90": [
+    0.866045,
+    0.9073
+   ],
+   "sens_pass": false,
+   "sens_whole_interval": false,
+   "passed": false,
+   "marginal": false,
+   "fail_reasons": [
+    "sensitivity below 0.90"
+   ],
+   "prompt_auc": 0.9281249999999999,
+   "prompt_auc_ci90": [
+    0.9094200000000001,
+    0.94656
+   ],
+   "prompt_norm": 1.110840730712547,
+   "prompt_norm_ci90": [
+    1.0448346509148445,
+    1.1920325999397725
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.03165045022964477,
+   "assoc_ci90": [
+    0.027631888791918753,
+    0.0358004606962204
+   ],
+   "residual_assoc": 0.030175271332263946,
+   "residual_assoc_ci90": [
+    0.026415904119610787,
+    0.03399826081097126
+   ],
+   "lexical_overlap": 0.1,
+   "lexical_overlap_unsteered": 0.01,
+   "lexical_shortcut": false,
+   "rep3": 0.030303710063647214,
+   "mean_len": 116.135,
+   "truncation_rate": 0.82,
+   "strength": "a0.4",
+   "applied_norm": 30.208010864257815,
+   "basis": "chosen"
+  },
+  "concept_axb500_9b20_c307_L15": {
+   "vector_id": "concept_axb500_9b20_c307_L15",
+   "same_auc": 0.519575,
+   "same_ci90": [
+    0.48504875000000003,
+    0.55257875
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.9983500000000001,
+   "sens_ci90": [
+    0.9966974999999999,
+    0.999625
+   ],
+   "sens_pass": true,
+   "sens_whole_interval": true,
+   "passed": true,
+   "marginal": false,
+   "fail_reasons": [],
+   "prompt_auc": 0.9984000000000001,
+   "prompt_auc_ci90": [
+    0.9968737500000001,
+    0.9995499999999999
+   ],
+   "prompt_norm": 1.0001044331888673,
+   "prompt_norm_ci90": [
+    0.998011980005135,
+    1.0024215334656867
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.017538723945617677,
+   "assoc_ci90": [
+    0.014007836714386941,
+    0.021117904141545296
+   ],
+   "residual_assoc": 0.01717665195465088,
+   "residual_assoc_ci90": [
+    0.013765999212861061,
+    0.020627606451511384
+   ],
+   "lexical_overlap": 0.045,
+   "lexical_overlap_unsteered": 0.12,
+   "lexical_shortcut": false,
+   "rep3": 0.008338527824012142,
+   "mean_len": 122.345,
+   "truncation_rate": 0.885,
+   "strength": "a0.6",
+   "applied_norm": 45.312016296386716,
+   "basis": "chosen"
+  },
+  "concept_axb500_9b20_c451_L15": {
+   "vector_id": "concept_axb500_9b20_c451_L15",
+   "same_auc": 0.5067375,
+   "same_ci90": [
+    0.47045000000000003,
+    0.5434187500000001
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.96865,
+   "sens_ci90": [
+    0.956275,
+    0.980155
+   ],
+   "sens_pass": true,
+   "sens_whole_interval": true,
+   "passed": true,
+   "marginal": false,
+   "fail_reasons": [],
+   "prompt_auc": 0.9745499999999999,
+   "prompt_auc_ci90": [
+    0.9636674999999999,
+    0.9849025
+   ],
+   "prompt_norm": 1.0127729818959217,
+   "prompt_norm_ci90": [
+    0.9830444862354434,
+    1.0463795303816463
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.017146944999694824,
+   "assoc_ci90": [
+    0.013766136556863784,
+    0.020521741196513177
+   ],
+   "residual_assoc": 0.017014942169189452,
+   "residual_assoc_ci90": [
+    0.013644058078527449,
+    0.020360963225364685
+   ],
+   "lexical_overlap": 0.015,
+   "lexical_overlap_unsteered": 0.0,
+   "lexical_shortcut": false,
+   "rep3": 0.01081067051070317,
+   "mean_len": 99.405,
+   "truncation_rate": 0.525,
+   "strength": "a0.6",
+   "applied_norm": 45.312016296386716,
+   "basis": "chosen"
+  },
+  "concept_axb500_9b20_c493_L15": {
+   "vector_id": "concept_axb500_9b20_c493_L15",
+   "same_auc": 0.5430125,
+   "same_ci90": [
+    0.504265625,
+    0.581785
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.9916750000000001,
+   "sens_ci90": [
+    0.98534875,
+    0.99692625
+   ],
+   "sens_pass": true,
+   "sens_whole_interval": true,
+   "passed": true,
+   "marginal": false,
+   "fail_reasons": [],
+   "prompt_auc": 0.9958,
+   "prompt_auc_ci90": [
+    0.9883987500000001,
+    0.9999000000000001
+   ],
+   "prompt_norm": 1.009193993257738,
+   "prompt_norm_ci90": [
+    0.9958839332205893,
+    1.0246435461620014
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.019717234075069427,
+   "assoc_ci90": [
+    0.015011160567402839,
+    0.024350276485085486
+   ],
+   "residual_assoc": 0.01717822104692459,
+   "residual_assoc_ci90": [
+    0.01257786326110363,
+    0.021708333417773243
+   ],
+   "lexical_overlap": 0.6,
+   "lexical_overlap_unsteered": 0.07,
+   "lexical_shortcut": false,
+   "rep3": 0.19049090978436645,
+   "mean_len": 99.725,
+   "truncation_rate": 0.63,
+   "strength": "a0.6",
+   "applied_norm": 45.312016296386716,
+   "basis": "chosen"
+  },
+  "concept_axb500_9b20_c291_L15": {
+   "vector_id": "concept_axb500_9b20_c291_L15",
+   "same_auc": 0.542,
+   "same_ci90": [
+    0.5121737500000001,
+    0.5735275000000001
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.91925,
+   "sens_ci90": [
+    0.89829625,
+    0.93888125
+   ],
+   "sens_pass": true,
+   "sens_whole_interval": false,
+   "passed": true,
+   "marginal": true,
+   "fail_reasons": [],
+   "prompt_auc": 0.96185,
+   "prompt_auc_ci90": [
+    0.949195,
+    0.9732112500000001
+   ],
+   "prompt_norm": 1.1129224652087475,
+   "prompt_norm_ci90": [
+    1.0614837006567857,
+    1.180497233031236
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.01776962459087372,
+   "assoc_ci90": [
+    0.015044767931103705,
+    0.0205161996781826
+   ],
+   "residual_assoc": 0.0173133385181427,
+   "residual_assoc_ci90": [
+    0.014647174626588821,
+    0.020035308837890623
+   ],
+   "lexical_overlap": 0.135,
+   "lexical_overlap_unsteered": 0.045,
+   "lexical_shortcut": false,
+   "rep3": 0.03594029931585758,
+   "mean_len": 119.695,
+   "truncation_rate": 0.88,
+   "strength": "a0.4",
+   "applied_norm": 30.208010864257815,
+   "basis": "chosen"
+  },
+  "concept_axb500_9b20_c388_L15": {
+   "vector_id": "concept_axb500_9b20_c388_L15",
+   "same_auc": 0.47863750000000005,
+   "same_ci90": [
+    0.447359375,
+    0.5087581250000001
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.845425,
+   "sens_ci90": [
+    0.82109125,
+    0.86995
+   ],
+   "sens_pass": false,
+   "sens_whole_interval": false,
+   "passed": false,
+   "marginal": false,
+   "fail_reasons": [
+    "sensitivity below 0.90"
+   ],
+   "prompt_auc": 0.9144,
+   "prompt_auc_ci90": [
+    0.894695,
+    0.935105
+   ],
+   "prompt_norm": 1.1880516647922845,
+   "prompt_norm_ci90": [
+    1.1220451142019319,
+    1.2727878492788178
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.01609349638223648,
+   "assoc_ci90": [
+    0.013336838230490684,
+    0.018729927524924275
+   ],
+   "residual_assoc": 0.0157074111700058,
+   "residual_assoc_ci90": [
+    0.01310998147726059,
+    0.01826584301888943
+   ],
+   "lexical_overlap": 0.075,
+   "lexical_overlap_unsteered": 0.03,
+   "lexical_shortcut": false,
+   "rep3": 0.03245055397303743,
+   "mean_len": 116.655,
+   "truncation_rate": 0.82,
+   "strength": "a0.4",
+   "applied_norm": 30.208010864257815,
+   "basis": "chosen"
+  },
+  "concept_axb500_9b20_c181_L15": {
+   "vector_id": "concept_axb500_9b20_c181_L15",
+   "same_auc": 0.4972875,
+   "same_ci90": [
+    0.463394375,
+    0.53061875
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.8419749999999999,
+   "sens_ci90": [
+    0.81832,
+    0.8652049999999999
+   ],
+   "sens_pass": false,
+   "sens_whole_interval": false,
+   "passed": false,
+   "marginal": false,
+   "fail_reasons": [
+    "sensitivity below 0.90"
+   ],
+   "prompt_auc": 0.9342750000000001,
+   "prompt_auc_ci90": [
+    0.9175712500000001,
+    0.95300625
+   ],
+   "prompt_norm": 1.2677787851314601,
+   "prompt_norm_ci90": [
+    1.1702681831485937,
+    1.379586777168211
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.013467490375041961,
+   "assoc_ci90": [
+    0.01088574519753456,
+    0.015995769679546353
+   ],
+   "residual_assoc": 0.013467490375041961,
+   "residual_assoc_ci90": [
+    0.01088574519753456,
+    0.015995769679546353
+   ],
+   "lexical_overlap": 0.0,
+   "lexical_overlap_unsteered": 0.0,
+   "lexical_shortcut": false,
+   "rep3": 0.036416854725518456,
+   "mean_len": 113.02,
+   "truncation_rate": 0.755,
+   "strength": "a0.4",
+   "applied_norm": 30.208010864257815,
+   "basis": "chosen"
+  },
+  "concept_axb500_9b20_c484_L15": {
+   "vector_id": "concept_axb500_9b20_c484_L15",
+   "same_auc": 0.48155000000000003,
+   "same_ci90": [
+    0.44405250000000007,
+    0.5154387500000001
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.859625,
+   "sens_ci90": [
+    0.8355637499999999,
+    0.88266
+   ],
+   "sens_pass": false,
+   "sens_whole_interval": false,
+   "passed": false,
+   "marginal": false,
+   "fail_reasons": [
+    "sensitivity below 0.90"
+   ],
+   "prompt_auc": 0.9094,
+   "prompt_auc_ci90": [
+    0.8891174999999999,
+    0.92902875
+   ],
+   "prompt_norm": 1.1316537723996563,
+   "prompt_norm_ci90": [
+    1.0617187826233454,
+    1.2101002470936166
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.01877964526414871,
+   "assoc_ci90": [
+    0.01565772633254528,
+    0.022147068485617635
+   ],
+   "residual_assoc": 0.017380037605762483,
+   "residual_assoc_ci90": [
+    0.014532394140958787,
+    0.020524291649460794
+   ],
+   "lexical_overlap": 0.18,
+   "lexical_overlap_unsteered": 0.095,
+   "lexical_shortcut": false,
+   "rep3": 0.029325981607967483,
+   "mean_len": 113.585,
+   "truncation_rate": 0.785,
+   "strength": "a0.4",
+   "applied_norm": 30.208010864257815,
+   "basis": "chosen"
+  },
+  "concept_axb500_9b20_c5_L15": {
+   "vector_id": "concept_axb500_9b20_c5_L15",
+   "same_auc": 0.5197499999999999,
+   "same_ci90": [
+    0.48769500000000005,
+    0.5499050000000001
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.877,
+   "sens_ci90": [
+    0.8531975,
+    0.90087875
+   ],
+   "sens_pass": false,
+   "sens_whole_interval": false,
+   "passed": false,
+   "marginal": false,
+   "fail_reasons": [
+    "sensitivity below 0.90"
+   ],
+   "prompt_auc": 0.925825,
+   "prompt_auc_ci90": [
+    0.9074675,
+    0.94340125
+   ],
+   "prompt_norm": 1.13666899930021,
+   "prompt_norm_ci90": [
+    1.0635919588812615,
+    1.2238603113549862
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.01305354580283165,
+   "assoc_ci90": [
+    0.010351936943829059,
+    0.015553923986852168
+   ],
+   "residual_assoc": 0.012780550569295883,
+   "residual_assoc_ci90": [
+    0.010052912317216396,
+    0.015281095065176487
+   ],
+   "lexical_overlap": 0.045,
+   "lexical_overlap_unsteered": 0.015,
+   "lexical_shortcut": false,
+   "rep3": 0.03565084891457068,
+   "mean_len": 115.935,
+   "truncation_rate": 0.815,
+   "strength": "a0.4",
+   "applied_norm": 30.208010864257815,
+   "basis": "chosen"
+  },
+  "concept_axb500_9b20_c328_L15": {
+   "vector_id": "concept_axb500_9b20_c328_L15",
+   "same_auc": 0.508275,
+   "same_ci90": [
+    0.47730187500000004,
+    0.5422425000000001
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.875675,
+   "sens_ci90": [
+    0.85353875,
+    0.8975025
+   ],
+   "sens_pass": false,
+   "sens_whole_interval": false,
+   "passed": false,
+   "marginal": false,
+   "fail_reasons": [
+    "sensitivity below 0.90"
+   ],
+   "prompt_auc": 0.9412125,
+   "prompt_auc_ci90": [
+    0.925918125,
+    0.9562881249999998
+   ],
+   "prompt_norm": 1.1783818726183997,
+   "prompt_norm_ci90": [
+    1.1179401763867578,
+    1.253336855288487
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.021224380135536194,
+   "assoc_ci90": [
+    0.018200044959783553,
+    0.02411356024444103
+   ],
+   "residual_assoc": 0.021085972785949706,
+   "residual_assoc_ci90": [
+    0.01808465886116028,
+    0.023951688334345817
+   ],
+   "lexical_overlap": 0.025,
+   "lexical_overlap_unsteered": 0.0,
+   "lexical_shortcut": false,
+   "rep3": 0.03477825574915789,
+   "mean_len": 114.045,
+   "truncation_rate": 0.79,
+   "strength": "a0.4",
+   "applied_norm": 30.208010864257815,
+   "basis": "chosen"
+  },
+  "concept_axb500_9b20_c254_L15": {
+   "vector_id": "concept_axb500_9b20_c254_L15",
+   "same_auc": 0.49866250000000006,
+   "same_ci90": [
+    0.4689500000000001,
+    0.53057375
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.88245,
+   "sens_ci90": [
+    0.8603225,
+    0.90359375
+   ],
+   "sens_pass": false,
+   "sens_whole_interval": false,
+   "passed": false,
+   "marginal": false,
+   "fail_reasons": [
+    "sensitivity below 0.90"
+   ],
+   "prompt_auc": 0.950375,
+   "prompt_auc_ci90": [
+    0.9355212500000001,
+    0.9640399999999999
+   ],
+   "prompt_norm": 1.176985962283816,
+   "prompt_norm_ci90": [
+    1.1092226968205754,
+    1.256190022559277
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.021435901522636414,
+   "assoc_ci90": [
+    0.017979803010821343,
+    0.02508967526257038
+   ],
+   "residual_assoc": 0.020522033572196962,
+   "residual_assoc_ci90": [
+    0.017203190356493,
+    0.0239482274800539
+   ],
+   "lexical_overlap": 0.21,
+   "lexical_overlap_unsteered": 0.12,
+   "lexical_shortcut": false,
+   "rep3": 0.03340665336642592,
+   "mean_len": 116.605,
+   "truncation_rate": 0.83,
+   "strength": "a0.4",
+   "applied_norm": 30.208010864257815,
+   "basis": "chosen"
+  },
+  "concept_axb500_9b20_c273_L15": {
+   "vector_id": "concept_axb500_9b20_c273_L15",
+   "same_auc": 0.5495749999999999,
+   "same_ci90": [
+    0.517065,
+    0.5812950000000001
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.891325,
+   "sens_ci90": [
+    0.87006,
+    0.91137875
+   ],
+   "sens_pass": false,
+   "sens_whole_interval": false,
+   "passed": false,
+   "marginal": false,
+   "fail_reasons": [
+    "sensitivity below 0.90"
+   ],
+   "prompt_auc": 0.90845,
+   "prompt_auc_ci90": [
+    0.8893,
+    0.9278287499999999
+   ],
+   "prompt_norm": 1.0501097293343085,
+   "prompt_norm_ci90": [
+    0.9924232726084188,
+    1.112562631809776
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.016175439953804015,
+   "assoc_ci90": [
+    0.013223891347646713,
+    0.01907285803556442
+   ],
+   "residual_assoc": 0.015684652626514434,
+   "residual_assoc_ci90": [
+    0.012768839806318284,
+    0.0185392394810915
+   ],
+   "lexical_overlap": 0.105,
+   "lexical_overlap_unsteered": 0.03,
+   "lexical_shortcut": false,
+   "rep3": 0.030836603689960423,
+   "mean_len": 115.81,
+   "truncation_rate": 0.805,
+   "strength": "a0.4",
+   "applied_norm": 30.208010864257815,
+   "basis": "chosen"
+  },
+  "concept_axb500_9b20_c423_L15": {
+   "vector_id": "concept_axb500_9b20_c423_L15",
+   "same_auc": 0.5232,
+   "same_ci90": [
+    0.49287375,
+    0.55375375
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.9000750000000001,
+   "sens_ci90": [
+    0.8769212499999999,
+    0.9207350000000001
+   ],
+   "sens_pass": true,
+   "sens_whole_interval": false,
+   "passed": true,
+   "marginal": true,
+   "fail_reasons": [],
+   "prompt_auc": 0.9380749999999999,
+   "prompt_auc_ci90": [
+    0.9205,
+    0.955075
+   ],
+   "prompt_norm": 1.1008291873963512,
+   "prompt_norm_ci90": [
+    1.0385537422948556,
+    1.1717178992456507
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.017363921105861664,
+   "assoc_ci90": [
+    0.014661475136876106,
+    0.020020486414432524
+   ],
+   "residual_assoc": 0.01595059335231781,
+   "residual_assoc_ci90": [
+    0.013249305441975593,
+    0.018561947301030158
+   ],
+   "lexical_overlap": 0.245,
+   "lexical_overlap_unsteered": 0.05,
+   "lexical_shortcut": false,
+   "rep3": 0.03945052047453872,
+   "mean_len": 119.22,
+   "truncation_rate": 0.855,
+   "strength": "a0.4",
+   "applied_norm": 30.208010864257815,
+   "basis": "chosen"
+  },
+  "concept_axb500_9b20_c230_L15": {
+   "vector_id": "concept_axb500_9b20_c230_L15",
+   "same_auc": 0.56645,
+   "same_ci90": [
+    0.530815,
+    0.6063025000000001
+   ],
+   "same_pass": true,
+   "same_whole_interval": false,
+   "sens_auc": 0.9884,
+   "sens_ci90": [
+    0.979175,
+    0.9953512499999999
+   ],
+   "sens_pass": true,
+   "sens_whole_interval": true,
+   "passed": true,
+   "marginal": true,
+   "fail_reasons": [],
+   "prompt_auc": 0.9902,
+   "prompt_auc_ci90": [
+    0.9813475,
+    0.9971
+   ],
+   "prompt_norm": 1.004265908282972,
+   "prompt_norm_ci90": [
+    0.9983491723082639,
+    1.0104059499246003
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.031204835772514344,
+   "assoc_ci90": [
+    0.027781631663441657,
+    0.03479290749132633
+   ],
+   "residual_assoc": 0.031549955606460574,
+   "residual_assoc_ci90": [
+    0.028190744206309317,
+    0.03501989112794399
+   ],
+   "lexical_overlap": 0.18,
+   "lexical_overlap_unsteered": 0.22,
+   "lexical_shortcut": false,
+   "rep3": 0.013740920096852304,
+   "mean_len": 126.0,
+   "truncation_rate": 0.965,
+   "strength": "a0.6",
+   "applied_norm": 45.312016296386716,
+   "basis": "chosen"
+  },
+  "concept_axb500_9b20_c463_L15": {
+   "vector_id": "concept_axb500_9b20_c463_L15",
+   "same_auc": 0.528925,
+   "same_ci90": [
+    0.4947675,
+    0.5641125
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.981175,
+   "sens_ci90": [
+    0.968945,
+    0.991875
+   ],
+   "sens_pass": true,
+   "sens_whole_interval": true,
+   "passed": true,
+   "marginal": false,
+   "fail_reasons": [],
+   "prompt_auc": 0.995675,
+   "prompt_auc_ci90": [
+    0.9874,
+    1.0
+   ],
+   "prompt_norm": 1.0320619126589274,
+   "prompt_norm_ci90": [
+    1.0104267246690777,
+    1.0587028599887305
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.01887684166431427,
+   "assoc_ci90": [
+    0.014855116754770277,
+    0.023059343069791793
+   ],
+   "residual_assoc": 0.020138789415359497,
+   "residual_assoc_ci90": [
+    0.016157323896884918,
+    0.02414863814413547
+   ],
+   "lexical_overlap": 0.05,
+   "lexical_overlap_unsteered": 0.14,
+   "lexical_shortcut": false,
+   "rep3": 0.130975800090246,
+   "mean_len": 83.02,
+   "truncation_rate": 0.515,
+   "strength": "a0.6",
+   "applied_norm": 45.312016296386716,
+   "basis": "chosen"
+  },
+  "concept_axb500_9b20_c47_L15": {
+   "vector_id": "concept_axb500_9b20_c47_L15",
+   "same_auc": 0.48905,
+   "same_ci90": [
+    0.456120625,
+    0.522433125
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.868225,
+   "sens_ci90": [
+    0.8461975,
+    0.8907062499999999
+   ],
+   "sens_pass": false,
+   "sens_whole_interval": false,
+   "passed": false,
+   "marginal": false,
+   "fail_reasons": [
+    "sensitivity below 0.90"
+   ],
+   "prompt_auc": 0.92375,
+   "prompt_auc_ci90": [
+    0.9057200000000001,
+    0.9405262499999999
+   ],
+   "prompt_norm": 1.146436342058416,
+   "prompt_norm_ci90": [
+    1.0864039438762767,
+    1.216006767258526
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.008738361299037933,
+   "assoc_ci90": [
+    0.005732475951313972,
+    0.011533630415797233
+   ],
+   "residual_assoc": 0.00789003074169159,
+   "residual_assoc_ci90": [
+    0.004920823633670807,
+    0.010651888638734818
+   ],
+   "lexical_overlap": 0.14,
+   "lexical_overlap_unsteered": 0.06,
+   "lexical_shortcut": false,
+   "rep3": 0.0285065403065357,
+   "mean_len": 116.375,
+   "truncation_rate": 0.8,
+   "strength": "a0.4",
+   "applied_norm": 30.208010864257815,
+   "basis": "chosen"
+  },
+  "concept_axb500_9b20_c24_L15": {
+   "vector_id": "concept_axb500_9b20_c24_L15",
+   "same_auc": 0.4404,
+   "same_ci90": [
+    0.40148125,
+    0.47931875
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.97165,
+   "sens_ci90": [
+    0.96124375,
+    0.9823249999999999
+   ],
+   "sens_pass": true,
+   "sens_whole_interval": true,
+   "passed": true,
+   "marginal": false,
+   "fail_reasons": [],
+   "prompt_auc": 0.9832249999999999,
+   "prompt_auc_ci90": [
+    0.9721650000000001,
+    0.993
+   ],
+   "prompt_norm": 1.0217882352941174,
+   "prompt_norm_ci90": [
+    1.0053515560784896,
+    1.0403440131362216
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.02946920454502106,
+   "assoc_ci90": [
+    0.024828625455498694,
+    0.03400137422978878
+   ],
+   "residual_assoc": 0.025472682118415833,
+   "residual_assoc_ci90": [
+    0.021138281270861623,
+    0.029564754724502564
+   ],
+   "lexical_overlap": 0.36,
+   "lexical_overlap_unsteered": 0.135,
+   "lexical_shortcut": false,
+   "rep3": 0.12875453184185764,
+   "mean_len": 109.89,
+   "truncation_rate": 0.79,
+   "strength": "a0.6",
+   "applied_norm": 45.312016296386716,
+   "basis": "chosen"
+  },
+  "concept_axb500_9b20_c111_L15": {
+   "vector_id": "concept_axb500_9b20_c111_L15",
+   "same_auc": 0.531725,
+   "same_ci90": [
+    0.49746375000000004,
+    0.5649300000000002
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.8415,
+   "sens_ci90": [
+    0.8147912500000001,
+    0.8664587499999999
+   ],
+   "sens_pass": false,
+   "sens_whole_interval": false,
+   "passed": false,
+   "marginal": false,
+   "fail_reasons": [
+    "sensitivity below 0.90"
+   ],
+   "prompt_auc": 0.89765,
+   "prompt_auc_ci90": [
+    0.8732449999999999,
+    0.9203250000000001
+   ],
+   "prompt_norm": 1.1812605923654262,
+   "prompt_norm_ci90": [
+    1.090110706651242,
+    1.2800603138095803
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.005102904140949249,
+   "assoc_ci90": [
+    0.0028180038928985597,
+    0.007625998526811599
+   ],
+   "residual_assoc": 0.004517744779586792,
+   "residual_assoc_ci90": [
+    0.0023985605016350747,
+    0.006781483873724937
+   ],
+   "lexical_overlap": 0.16,
+   "lexical_overlap_unsteered": 0.09,
+   "lexical_shortcut": false,
+   "rep3": 0.03843331776602048,
+   "mean_len": 110.375,
+   "truncation_rate": 0.72,
+   "strength": "a0.4",
+   "applied_norm": 30.208010864257815,
+   "basis": "chosen"
+  },
+  "concept_axb500_9b20_c117_L15": {
+   "vector_id": "concept_axb500_9b20_c117_L15",
+   "same_auc": 0.552475,
+   "same_ci90": [
+    0.51995,
+    0.58421625
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.897875,
+   "sens_ci90": [
+    0.8768712499999999,
+    0.9185024999999999
+   ],
+   "sens_pass": false,
+   "sens_whole_interval": false,
+   "passed": false,
+   "marginal": false,
+   "fail_reasons": [
+    "sensitivity below 0.90"
+   ],
+   "prompt_auc": 0.9601999999999999,
+   "prompt_auc_ci90": [
+    0.9452437499999999,
+    0.97215125
+   ],
+   "prompt_norm": 1.1804429646786334,
+   "prompt_norm_ci90": [
+    1.1213146847584945,
+    1.2514477091392089
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.017902408987283708,
+   "assoc_ci90": [
+    0.014911617785692215,
+    0.021123033121228218
+   ],
+   "residual_assoc": 0.01730442240834236,
+   "residual_assoc_ci90": [
+    0.014397347606718541,
+    0.020491050623357293
+   ],
+   "lexical_overlap": 0.25,
+   "lexical_overlap_unsteered": 0.195,
+   "lexical_shortcut": false,
+   "rep3": 0.03399737481915488,
+   "mean_len": 116.815,
+   "truncation_rate": 0.805,
+   "strength": "a0.4",
+   "applied_norm": 30.208010864257815,
+   "basis": "chosen"
+  },
+  "concept_axb500_9b20_c239_L15": {
+   "vector_id": "concept_axb500_9b20_c239_L15",
+   "same_auc": 0.49974999999999997,
+   "same_ci90": [
+    0.46,
+    0.540089375
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.9853000000000001,
+   "sens_ci90": [
+    0.9751750000000001,
+    0.99380125
+   ],
+   "sens_pass": true,
+   "sens_whole_interval": true,
+   "passed": true,
+   "marginal": false,
+   "fail_reasons": [],
+   "prompt_auc": 0.9971000000000001,
+   "prompt_auc_ci90": [
+    0.994125,
+    0.999275
+   ],
+   "prompt_norm": 1.0243023375553497,
+   "prompt_norm_ci90": [
+    1.0064016678895642,
+    1.0468559866694749
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.02138103872537613,
+   "assoc_ci90": [
+    0.016613917723298073,
+    0.026417905613780022
+   ],
+   "residual_assoc": 0.02207011967897415,
+   "residual_assoc_ci90": [
+    0.017252545326948168,
+    0.027013634353876114
+   ],
+   "lexical_overlap": 0.1,
+   "lexical_overlap_unsteered": 0.16,
+   "lexical_shortcut": false,
+   "rep3": 0.2600574902454627,
+   "mean_len": 110.985,
+   "truncation_rate": 0.785,
+   "strength": "a0.6",
+   "applied_norm": 45.312016296386716,
+   "basis": "chosen"
+  },
+  "concept_axb500_9b20_c469_L15": {
+   "vector_id": "concept_axb500_9b20_c469_L15",
+   "same_auc": 0.4746375,
+   "same_ci90": [
+    0.434471875,
+    0.515205625
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.96775,
+   "sens_ci90": [
+    0.9558450000000001,
+    0.9794249999999999
+   ],
+   "sens_pass": true,
+   "sens_whole_interval": true,
+   "passed": true,
+   "marginal": false,
+   "fail_reasons": [],
+   "prompt_auc": 0.98965,
+   "prompt_auc_ci90": [
+    0.9811725,
+    0.996725
+   ],
+   "prompt_norm": 1.0444117721615251,
+   "prompt_norm_ci90": [
+    1.018754527894697,
+    1.0714179218483828
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.013928508162498474,
+   "assoc_ci90": [
+    0.009611054718494416,
+    0.01786980305612087
+   ],
+   "residual_assoc": 0.013932946026325227,
+   "residual_assoc_ci90": [
+    0.00958119411766529,
+    0.01782435481250286
+   ],
+   "lexical_overlap": 0.02,
+   "lexical_overlap_unsteered": 0.06,
+   "lexical_shortcut": false,
+   "rep3": 0.11915055026594354,
+   "mean_len": 96.71,
+   "truncation_rate": 0.595,
+   "strength": "a0.6",
+   "applied_norm": 45.312016296386716,
+   "basis": "chosen"
+  },
+  "concept_axb500_9b20_c226_L15": {
+   "vector_id": "concept_axb500_9b20_c226_L15",
+   "same_auc": 0.519525,
+   "same_ci90": [
+    0.48279500000000003,
+    0.55517125
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.983525,
+   "sens_ci90": [
+    0.9742987500000001,
+    0.9915262499999999
+   ],
+   "sens_pass": true,
+   "sens_whole_interval": true,
+   "passed": true,
+   "marginal": false,
+   "fail_reasons": [],
+   "prompt_auc": 0.9921,
+   "prompt_auc_ci90": [
+    0.9833175,
+    0.9988999999999999
+   ],
+   "prompt_norm": 1.0184806034482758,
+   "prompt_norm_ci90": [
+    1.0024379142308717,
+    1.036764190458767
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.013013616502285004,
+   "assoc_ci90": [
+    0.008895239263772965,
+    0.01690577699244022
+   ],
+   "residual_assoc": 0.013527396023273469,
+   "residual_assoc_ci90": [
+    0.009386705473065377,
+    0.01745198968052864
+   ],
+   "lexical_overlap": 0.025,
+   "lexical_overlap_unsteered": 0.12,
+   "lexical_shortcut": false,
+   "rep3": 0.15927912975847044,
+   "mean_len": 78.765,
+   "truncation_rate": 0.405,
+   "strength": "a0.6",
+   "applied_norm": 45.312016296386716,
+   "basis": "chosen"
+  },
+  "concept_axb500_9b20_c19_L15": {
+   "vector_id": "concept_axb500_9b20_c19_L15",
+   "same_auc": 0.526775,
+   "same_ci90": [
+    0.49226374999999994,
+    0.5617825
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.8916499999999999,
+   "sens_ci90": [
+    0.86964875,
+    0.91157625
+   ],
+   "sens_pass": false,
+   "sens_whole_interval": false,
+   "passed": false,
+   "marginal": false,
+   "fail_reasons": [
+    "sensitivity below 0.90"
+   ],
+   "prompt_auc": 0.9482250000000001,
+   "prompt_auc_ci90": [
+    0.9328487500000001,
+    0.96180375
+   ],
+   "prompt_norm": 1.1550531003768418,
+   "prompt_norm_ci90": [
+    1.0905726678372494,
+    1.2312748441340757
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.015987921357154846,
+   "assoc_ci90": [
+    0.013294506937265397,
+    0.018774084642529488
+   ],
+   "residual_assoc": 0.015657443404197693,
+   "residual_assoc_ci90": [
+    0.012979864850640298,
+    0.018421801060438153
+   ],
+   "lexical_overlap": 0.075,
+   "lexical_overlap_unsteered": 0.01,
+   "lexical_shortcut": false,
+   "rep3": 0.03309716358677119,
+   "mean_len": 117.115,
+   "truncation_rate": 0.845,
+   "strength": "a0.4",
+   "applied_norm": 30.208010864257815,
+   "basis": "chosen"
+  },
+  "concept_axb500_9b20_c429_L15": {
+   "vector_id": "concept_axb500_9b20_c429_L15",
+   "same_auc": 0.445175,
+   "same_ci90": [
+    0.410435,
+    0.47934125
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.9650249999999999,
+   "sens_ci90": [
+    0.95124625,
+    0.97727625
+   ],
+   "sens_pass": true,
+   "sens_whole_interval": true,
+   "passed": true,
+   "marginal": false,
+   "fail_reasons": [],
+   "prompt_auc": 0.9918,
+   "prompt_auc_ci90": [
+    0.9870699999999999,
+    0.99595
+   ],
+   "prompt_norm": 1.0515052418967012,
+   "prompt_norm_ci90": [
+    1.0276163613381448,
+    1.0799060018298388
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.031268735975027086,
+   "assoc_ci90": [
+    0.026635702587664126,
+    0.03585077385604381
+   ],
+   "residual_assoc": 0.031241327077150344,
+   "residual_assoc_ci90": [
+    0.02668792399764061,
+    0.03579925215244293
+   ],
+   "lexical_overlap": 0.035,
+   "lexical_overlap_unsteered": 0.08,
+   "lexical_shortcut": false,
+   "rep3": 0.108634078323645,
+   "mean_len": 70.735,
+   "truncation_rate": 0.295,
+   "strength": "a0.6",
+   "applied_norm": 45.312016296386716,
+   "basis": "chosen"
+  },
+  "concept_axb500_9b20_c472_L15": {
+   "vector_id": "concept_axb500_9b20_c472_L15",
+   "same_auc": 0.5261875,
+   "same_ci90": [
+    0.491709375,
+    0.560008125
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.946,
+   "sens_ci90": [
+    0.92861875,
+    0.9620062500000001
+   ],
+   "sens_pass": true,
+   "sens_whole_interval": true,
+   "passed": true,
+   "marginal": false,
+   "fail_reasons": [],
+   "prompt_auc": 0.947075,
+   "prompt_auc_ci90": [
+    0.9312637500000001,
+    0.9609487500000001
+   ],
+   "prompt_norm": 1.0025606669644187,
+   "prompt_norm_ci90": [
+    0.9597199399000889,
+    1.0458901982416222
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.02174329459667206,
+   "assoc_ci90": [
+    0.01879718878865242,
+    0.024919463574886322
+   ],
+   "residual_assoc": 0.02156793773174286,
+   "residual_assoc_ci90": [
+    0.018624232798814772,
+    0.02470304052531719
+   ],
+   "lexical_overlap": 0.115,
+   "lexical_overlap_unsteered": 0.075,
+   "lexical_shortcut": false,
+   "rep3": 0.034204743077025285,
+   "mean_len": 119.785,
+   "truncation_rate": 0.855,
+   "strength": "a0.4",
+   "applied_norm": 30.208010864257815,
+   "basis": "chosen"
+  },
+  "concept_axb500_9b20_c199_L15": {
+   "vector_id": "concept_axb500_9b20_c199_L15",
+   "same_auc": 0.4983875000000001,
+   "same_ci90": [
+    0.460061875,
+    0.5382331250000001
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.9781,
+   "sens_ci90": [
+    0.967575,
+    0.9874262499999998
+   ],
+   "sens_pass": true,
+   "sens_whole_interval": true,
+   "passed": true,
+   "marginal": false,
+   "fail_reasons": [],
+   "prompt_auc": 0.988925,
+   "prompt_auc_ci90": [
+    0.97844625,
+    0.99757625
+   ],
+   "prompt_norm": 1.0225655991870133,
+   "prompt_norm_ci90": [
+    1.0028477570812173,
+    1.044211901219304
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.019814954698085786,
+   "assoc_ci90": [
+    0.01558141675591469,
+    0.02428716383874416
+   ],
+   "residual_assoc": 0.020256924629211425,
+   "residual_assoc_ci90": [
+    0.015956781193614007,
+    0.02463339492678642
+   ],
+   "lexical_overlap": 0.03,
+   "lexical_overlap_unsteered": 0.145,
+   "lexical_shortcut": false,
+   "rep3": 0.15107444268234166,
+   "mean_len": 98.27,
+   "truncation_rate": 0.66,
+   "strength": "a0.6",
+   "applied_norm": 45.312016296386716,
+   "basis": "chosen"
+  },
+  "concept_axb500_9b20_c412_L15": {
+   "vector_id": "concept_axb500_9b20_c412_L15",
+   "same_auc": 0.48428750000000004,
+   "same_ci90": [
+    0.45154375,
+    0.518726875
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.9023,
+   "sens_ci90": [
+    0.8822224999999999,
+    0.92165125
+   ],
+   "sens_pass": true,
+   "sens_whole_interval": false,
+   "passed": true,
+   "marginal": true,
+   "fail_reasons": [],
+   "prompt_auc": 0.958075,
+   "prompt_auc_ci90": [
+    0.9439225000000001,
+    0.9708749999999998
+   ],
+   "prompt_norm": 1.1334290242516671,
+   "prompt_norm_ci90": [
+    1.0870571088731684,
+    1.1920967394672244
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.018010767847299575,
+   "assoc_ci90": [
+    0.014695596978068352,
+    0.021003107875585555
+   ],
+   "residual_assoc": 0.017785095125436783,
+   "residual_assoc_ci90": [
+    0.014583511009812354,
+    0.020600949697196485
+   ],
+   "lexical_overlap": 0.035,
+   "lexical_overlap_unsteered": 0.02,
+   "lexical_shortcut": false,
+   "rep3": 0.032456089606893584,
+   "mean_len": 109.07,
+   "truncation_rate": 0.71,
+   "strength": "a0.4",
+   "applied_norm": 30.208010864257815,
+   "basis": "chosen"
+  },
+  "concept_axb500_9b20_c104_L15": {
+   "vector_id": "concept_axb500_9b20_c104_L15",
+   "same_auc": 0.48095000000000004,
+   "same_ci90": [
+    0.4496925,
+    0.5163825
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.8677,
+   "sens_ci90": [
+    0.8449199999999999,
+    0.8892787499999999
+   ],
+   "sens_pass": false,
+   "sens_whole_interval": false,
+   "passed": false,
+   "marginal": false,
+   "fail_reasons": [
+    "sensitivity below 0.90"
+   ],
+   "prompt_auc": 0.9322,
+   "prompt_auc_ci90": [
+    0.9124725,
+    0.9505275
+   ],
+   "prompt_norm": 1.1667744020685198,
+   "prompt_norm_ci90": [
+    1.0998488953876642,
+    1.2471203342896884
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.019444530308246614,
+   "assoc_ci90": [
+    0.016543365001678467,
+    0.022350859433412553
+   ],
+   "residual_assoc": 0.01917191445827484,
+   "residual_assoc_ci90": [
+    0.016243362694978714,
+    0.022157725617289542
+   ],
+   "lexical_overlap": 0.16,
+   "lexical_overlap_unsteered": 0.16,
+   "lexical_shortcut": false,
+   "rep3": 0.027703482840777928,
+   "mean_len": 114.11,
+   "truncation_rate": 0.805,
+   "strength": "a0.4",
+   "applied_norm": 30.208010864257815,
+   "basis": "chosen"
+  },
+  "concept_axb500_9b20_c345_L15": {
+   "vector_id": "concept_axb500_9b20_c345_L15",
+   "same_auc": 0.5145875,
+   "same_ci90": [
+    0.4823475,
+    0.550089375
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.933775,
+   "sens_ci90": [
+    0.9159975,
+    0.95168375
+   ],
+   "sens_pass": true,
+   "sens_whole_interval": true,
+   "passed": true,
+   "marginal": false,
+   "fail_reasons": [],
+   "prompt_auc": 0.96795,
+   "prompt_auc_ci90": [
+    0.9538237500000002,
+    0.9803324999999999
+   ],
+   "prompt_norm": 1.0815267630833456,
+   "prompt_norm_ci90": [
+    1.0335199594641074,
+    1.13081414431579
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.017839339077472687,
+   "assoc_ci90": [
+    0.014903521060943604,
+    0.0206728218793869
+   ],
+   "residual_assoc": 0.01722399741411209,
+   "residual_assoc_ci90": [
+    0.014304698541760445,
+    0.020195224687457082
+   ],
+   "lexical_overlap": 0.095,
+   "lexical_overlap_unsteered": 0.055,
+   "lexical_shortcut": false,
+   "rep3": 0.025123357209448135,
+   "mean_len": 113.33,
+   "truncation_rate": 0.765,
+   "strength": "a0.6",
+   "applied_norm": 45.312016296386716,
+   "basis": "chosen"
+  },
+  "concept_axb500_9b20_c330_L15": {
+   "vector_id": "concept_axb500_9b20_c330_L15",
+   "same_auc": 0.4503625,
+   "same_ci90": [
+    0.41837812500000005,
+    0.48496375
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.8948,
+   "sens_ci90": [
+    0.870085,
+    0.9166
+   ],
+   "sens_pass": false,
+   "sens_whole_interval": false,
+   "passed": false,
+   "marginal": false,
+   "fail_reasons": [
+    "sensitivity below 0.90"
+   ],
+   "prompt_auc": 0.9437000000000001,
+   "prompt_auc_ci90": [
+    0.92474625,
+    0.96003
+   ],
+   "prompt_norm": 1.110026719167487,
+   "prompt_norm_ci90": [
+    1.0478770040910719,
+    1.17969694257526
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.021065014153718947,
+   "assoc_ci90": [
+    0.017642192825675012,
+    0.02453304532170296
+   ],
+   "residual_assoc": 0.02028343841433525,
+   "residual_assoc_ci90": [
+    0.016946567006409168,
+    0.02350658867508173
+   ],
+   "lexical_overlap": 0.155,
+   "lexical_overlap_unsteered": 0.055,
+   "lexical_shortcut": false,
+   "rep3": 0.036624852308944605,
+   "mean_len": 115.455,
+   "truncation_rate": 0.795,
+   "strength": "a0.4",
+   "applied_norm": 30.208010864257815,
+   "basis": "chosen"
+  },
+  "concept_axb500_9b20_c468_L15": {
+   "vector_id": "concept_axb500_9b20_c468_L15",
+   "same_auc": 0.5156624999999999,
+   "same_ci90": [
+    0.477106875,
+    0.553170625
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.942725,
+   "sens_ci90": [
+    0.9259400000000001,
+    0.9584325
+   ],
+   "sens_pass": true,
+   "sens_whole_interval": true,
+   "passed": true,
+   "marginal": false,
+   "fail_reasons": [],
+   "prompt_auc": 0.9718249999999999,
+   "prompt_auc_ci90": [
+    0.9600650000000001,
+    0.9817499999999999
+   ],
+   "prompt_norm": 1.0681399092638664,
+   "prompt_norm_ci90": [
+    1.0309098561171517,
+    1.1064753894063821
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.032804702818393705,
+   "assoc_ci90": [
+    0.028735674366354942,
+    0.03644995704293251
+   ],
+   "residual_assoc": 0.030339714288711548,
+   "residual_assoc_ci90": [
+    0.02626836308836937,
+    0.03415292283892631
+   ],
+   "lexical_overlap": 0.29,
+   "lexical_overlap_unsteered": 0.12,
+   "lexical_shortcut": false,
+   "rep3": 0.05487720057173963,
+   "mean_len": 89.52,
+   "truncation_rate": 0.495,
+   "strength": "a0.6",
+   "applied_norm": 45.312016296386716,
+   "basis": "chosen"
+  },
+  "concept_axb500_9b20_c168_L15": {
+   "vector_id": "concept_axb500_9b20_c168_L15",
+   "same_auc": 0.4937500000000001,
+   "same_ci90": [
+    0.4599725,
+    0.52442875
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.980425,
+   "sens_ci90": [
+    0.9724250000000001,
+    0.98765125
+   ],
+   "sens_pass": true,
+   "sens_whole_interval": true,
+   "passed": true,
+   "marginal": false,
+   "fail_reasons": [],
+   "prompt_auc": 0.984,
+   "prompt_auc_ci90": [
+    0.97722,
+    0.9898275000000001
+   ],
+   "prompt_norm": 1.007345764627318,
+   "prompt_norm_ci90": [
+    0.9933122897776477,
+    1.0227121365373237
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.02715504467487335,
+   "assoc_ci90": [
+    0.0234232989102602,
+    0.03068632563948631
+   ],
+   "residual_assoc": 0.02724550127983093,
+   "residual_assoc_ci90": [
+    0.02352598796784878,
+    0.030788708984851837
+   ],
+   "lexical_overlap": 0.01,
+   "lexical_overlap_unsteered": 0.045,
+   "lexical_shortcut": false,
+   "rep3": 0.04773424758418585,
+   "mean_len": 113.005,
+   "truncation_rate": 0.775,
+   "strength": "a0.6",
+   "applied_norm": 45.312016296386716,
+   "basis": "chosen"
+  },
+  "concept_axb500_9b20_c11_L15": {
+   "vector_id": "concept_axb500_9b20_c11_L15",
+   "same_auc": 0.5216375,
+   "same_ci90": [
+    0.48737062500000006,
+    0.555150625
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.900775,
+   "sens_ci90": [
+    0.87946375,
+    0.9210275
+   ],
+   "sens_pass": true,
+   "sens_whole_interval": false,
+   "passed": true,
+   "marginal": true,
+   "fail_reasons": [],
+   "prompt_auc": 0.9526749999999999,
+   "prompt_auc_ci90": [
+    0.93849625,
+    0.96612875
+   ],
+   "prompt_norm": 1.1368896508522632,
+   "prompt_norm_ci90": [
+    1.0810708656460886,
+    1.1997023294530516
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.013578726947307586,
+   "assoc_ci90": [
+    0.010564584091305732,
+    0.016274463802576068
+   ],
+   "residual_assoc": 0.013480416536331176,
+   "residual_assoc_ci90": [
+    0.010462115868926048,
+    0.01620704564452171
+   ],
+   "lexical_overlap": 0.03,
+   "lexical_overlap_unsteered": 0.01,
+   "lexical_shortcut": false,
+   "rep3": 0.030415406071902393,
+   "mean_len": 116.405,
+   "truncation_rate": 0.825,
+   "strength": "a0.4",
+   "applied_norm": 30.208010864257815,
+   "basis": "chosen"
+  },
+  "concept_axb500_9b20_c108_L15": {
+   "vector_id": "concept_axb500_9b20_c108_L15",
+   "same_auc": 0.43229999999999996,
+   "same_ci90": [
+    0.40185937499999996,
+    0.46453875
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.91135,
+   "sens_ci90": [
+    0.89167375,
+    0.92987875
+   ],
+   "sens_pass": true,
+   "sens_whole_interval": false,
+   "passed": true,
+   "marginal": true,
+   "fail_reasons": [],
+   "prompt_auc": 0.9500500000000001,
+   "prompt_auc_ci90": [
+    0.93448625,
+    0.9644062499999999
+   ],
+   "prompt_norm": 1.0807848867550363,
+   "prompt_norm_ci90": [
+    1.0382512793585685,
+    1.1258285963267738
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.016299219429492952,
+   "assoc_ci90": [
+    0.013333259552717209,
+    0.01903562980890274
+   ],
+   "residual_assoc": 0.016268660724163057,
+   "residual_assoc_ci90": [
+    0.013364720836281777,
+    0.018992354109883307
+   ],
+   "lexical_overlap": 0.07,
+   "lexical_overlap_unsteered": 0.055,
+   "lexical_shortcut": false,
+   "rep3": 0.01889798375147179,
+   "mean_len": 98.765,
+   "truncation_rate": 0.485,
+   "strength": "a0.6",
+   "applied_norm": 45.312016296386716,
+   "basis": "chosen"
+  },
+  "concept_axb500_9b20_c303_L15": {
+   "vector_id": "concept_axb500_9b20_c303_L15",
+   "same_auc": 0.532675,
+   "same_ci90": [
+    0.5019200000000001,
+    0.562975
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.9069999999999999,
+   "sens_ci90": [
+    0.8857725000000001,
+    0.92792625
+   ],
+   "sens_pass": true,
+   "sens_whole_interval": false,
+   "passed": true,
+   "marginal": true,
+   "fail_reasons": [],
+   "prompt_auc": 0.962225,
+   "prompt_auc_ci90": [
+    0.9498212500000001,
+    0.97375
+   ],
+   "prompt_norm": 1.1475322246710749,
+   "prompt_norm_ci90": [
+    1.0910228402708462,
+    1.2121552318514972
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.013526893258094787,
+   "assoc_ci90": [
+    0.010723554909229278,
+    0.016582805156707764
+   ],
+   "residual_assoc": 0.01328687995672226,
+   "residual_assoc_ci90": [
+    0.010444201871752738,
+    0.016335688859224318
+   ],
+   "lexical_overlap": 0.04,
+   "lexical_overlap_unsteered": 0.005,
+   "lexical_shortcut": false,
+   "rep3": 0.03371056161714248,
+   "mean_len": 114.715,
+   "truncation_rate": 0.8,
+   "strength": "a0.4",
+   "applied_norm": 30.208010864257815,
+   "basis": "chosen"
+  },
+  "concept_axb500_9b20_c129_L15": {
+   "vector_id": "concept_axb500_9b20_c129_L15",
+   "same_auc": 0.48031250000000003,
+   "same_ci90": [
+    0.44600875,
+    0.515866875
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.973575,
+   "sens_ci90": [
+    0.96202,
+    0.9842749999999999
+   ],
+   "sens_pass": true,
+   "sens_whole_interval": true,
+   "passed": true,
+   "marginal": false,
+   "fail_reasons": [],
+   "prompt_auc": 0.9908,
+   "prompt_auc_ci90": [
+    0.98164125,
+    0.9974762499999998
+   ],
+   "prompt_norm": 1.0349205544715037,
+   "prompt_norm_ci90": [
+    1.0139871563161906,
+    1.0593553122452277
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.015127918273210526,
+   "assoc_ci90": [
+    0.011307404786348344,
+    0.018686718001961707
+   ],
+   "residual_assoc": 0.016240596622228622,
+   "residual_assoc_ci90": [
+    0.012621518015861512,
+    0.01976672451943159
+   ],
+   "lexical_overlap": 0.11,
+   "lexical_overlap_unsteered": 0.25,
+   "lexical_shortcut": false,
+   "rep3": 0.1095378565083767,
+   "mean_len": 80.045,
+   "truncation_rate": 0.455,
+   "strength": "a0.6",
+   "applied_norm": 45.312016296386716,
+   "basis": "chosen"
+  },
+  "concept_axb500_9b20_c133_L15": {
+   "vector_id": "concept_axb500_9b20_c133_L15",
+   "same_auc": 0.518575,
+   "same_ci90": [
+    0.48817625000000003,
+    0.54933125
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.785325,
+   "sens_ci90": [
+    0.75641,
+    0.8149587500000001
+   ],
+   "sens_pass": false,
+   "sens_whole_interval": false,
+   "passed": false,
+   "marginal": false,
+   "fail_reasons": [
+    "sensitivity below 0.90"
+   ],
+   "prompt_auc": 0.906725,
+   "prompt_auc_ci90": [
+    0.88619625,
+    0.92782875
+   ],
+   "prompt_norm": 1.4551077788191187,
+   "prompt_norm_ci90": [
+    1.2930765855638182,
+    1.6674372430891076
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.010198316574096679,
+   "assoc_ci90": [
+    0.007560845419764519,
+    0.012517173260450362
+   ],
+   "residual_assoc": 0.010245426297187806,
+   "residual_assoc_ci90": [
+    0.00761133374273777,
+    0.012538408994674682
+   ],
+   "lexical_overlap": 0.0,
+   "lexical_overlap_unsteered": 0.01,
+   "lexical_shortcut": false,
+   "rep3": 0.03170983916991818,
+   "mean_len": 115.62,
+   "truncation_rate": 0.805,
+   "strength": "a0.4",
+   "applied_norm": 30.208010864257815,
+   "basis": "chosen"
+  },
+  "concept_axb500_9b20_c182_L15": {
+   "vector_id": "concept_axb500_9b20_c182_L15",
+   "same_auc": 0.5466375000000001,
+   "same_ci90": [
+    0.5078806250000001,
+    0.5889037500000001
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.995675,
+   "sens_ci90": [
+    0.9915487500000001,
+    0.99870125
+   ],
+   "sens_pass": true,
+   "sens_whole_interval": true,
+   "passed": true,
+   "marginal": false,
+   "fail_reasons": [],
+   "prompt_auc": 0.99705,
+   "prompt_auc_ci90": [
+    0.9944224999999999,
+    0.9992012499999999
+   ],
+   "prompt_norm": 1.0030621050580408,
+   "prompt_norm_ci90": [
+    0.9990454264829999,
+    1.0082258443412675
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.05240231364965439,
+   "assoc_ci90": [
+    0.048679301127791404,
+    0.056319978833198545
+   ],
+   "residual_assoc": 0.049941307604312896,
+   "residual_assoc_ci90": [
+    0.04647466915845871,
+    0.0535645444393158
+   ],
+   "lexical_overlap": 0.125,
+   "lexical_overlap_unsteered": 0.035,
+   "lexical_shortcut": false,
+   "rep3": 0.01310515873015873,
+   "mean_len": 122.34,
+   "truncation_rate": 0.91,
+   "strength": "a0.6",
+   "applied_norm": 45.312016296386716,
+   "basis": "chosen"
+  },
+  "concept_axb500_9b20_c323_L15": {
+   "vector_id": "concept_axb500_9b20_c323_L15",
+   "same_auc": 0.44496250000000004,
+   "same_ci90": [
+    0.405390625,
+    0.48284687499999995
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.9381250000000001,
+   "sens_ci90": [
+    0.91977125,
+    0.9567037500000001
+   ],
+   "sens_pass": true,
+   "sens_whole_interval": true,
+   "passed": true,
+   "marginal": false,
+   "fail_reasons": [],
+   "prompt_auc": 0.98005,
+   "prompt_auc_ci90": [
+    0.96855,
+    0.9904262499999998
+   ],
+   "prompt_norm": 1.0850125465744047,
+   "prompt_norm_ci90": [
+    1.053608023734991,
+    1.1209657231085814
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.03518135875463486,
+   "assoc_ci90": [
+    0.030805436119437216,
+    0.03954391890764236
+   ],
+   "residual_assoc": 0.03130125045776367,
+   "residual_assoc_ci90": [
+    0.027174488306045533,
+    0.03544091314077377
+   ],
+   "lexical_overlap": 0.275,
+   "lexical_overlap_unsteered": 0.04,
+   "lexical_shortcut": false,
+   "rep3": 0.10443440847469512,
+   "mean_len": 95.005,
+   "truncation_rate": 0.605,
+   "strength": "a0.6",
+   "applied_norm": 45.312016296386716,
+   "basis": "chosen"
+  },
+  "concept_axb500_9b20_c375_L15": {
+   "vector_id": "concept_axb500_9b20_c375_L15",
+   "same_auc": 0.509225,
+   "same_ci90": [
+    0.47559500000000005,
+    0.5416575
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.8985,
+   "sens_ci90": [
+    0.87656625,
+    0.92018875
+   ],
+   "sens_pass": false,
+   "sens_whole_interval": false,
+   "passed": false,
+   "marginal": false,
+   "fail_reasons": [
+    "sensitivity below 0.90"
+   ],
+   "prompt_auc": 0.9226,
+   "prompt_auc_ci90": [
+    0.9040162499999999,
+    0.940535
+   ],
+   "prompt_norm": 1.0619099608246099,
+   "prompt_norm_ci90": [
+    1.0179146769226894,
+    1.1120249087288505
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.012482059597969055,
+   "assoc_ci90": [
+    0.009958088040351868,
+    0.015013050809502602
+   ],
+   "residual_assoc": 0.011601529121398925,
+   "residual_assoc_ci90": [
+    0.009065998986363412,
+    0.014263180434703825
+   ],
+   "lexical_overlap": 0.355,
+   "lexical_overlap_unsteered": 0.17,
+   "lexical_shortcut": false,
+   "rep3": 0.03800840648924091,
+   "mean_len": 116.605,
+   "truncation_rate": 0.835,
+   "strength": "a0.4",
+   "applied_norm": 30.208010864257815,
+   "basis": "chosen"
+  },
+  "concept_axb500_9b20_c126_L15": {
+   "vector_id": "concept_axb500_9b20_c126_L15",
+   "same_auc": 0.499575,
+   "same_ci90": [
+    0.46420625,
+    0.535375625
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.98465,
+   "sens_ci90": [
+    0.97544875,
+    0.9925774999999999
+   ],
+   "sens_pass": true,
+   "sens_whole_interval": true,
+   "passed": true,
+   "marginal": false,
+   "fail_reasons": [],
+   "prompt_auc": 0.993525,
+   "prompt_auc_ci90": [
+    0.9854,
+    0.9991012499999999
+   ],
+   "prompt_norm": 1.0182961397722001,
+   "prompt_norm_ci90": [
+    1.0036136210261264,
+    1.0346261000846566
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.03111846387386322,
+   "assoc_ci90": [
+    0.02628163032233715,
+    0.035594737112522125
+   ],
+   "residual_assoc": 0.03141083836555481,
+   "residual_assoc_ci90": [
+    0.026799638122320175,
+    0.035951299384236336
+   ],
+   "lexical_overlap": 0.085,
+   "lexical_overlap_unsteered": 0.21,
+   "lexical_shortcut": false,
+   "rep3": 0.19339763588040146,
+   "mean_len": 92.53,
+   "truncation_rate": 0.595,
+   "strength": "a0.6",
+   "applied_norm": 45.312016296386716,
+   "basis": "chosen"
+  },
+  "concept_axb500_9b20_c75_L15": {
+   "vector_id": "concept_axb500_9b20_c75_L15",
+   "same_auc": 0.49817500000000003,
+   "same_ci90": [
+    0.45712125,
+    0.5367537499999999
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.9980249999999999,
+   "sens_ci90": [
+    0.9963500000000001,
+    0.9994500000000001
+   ],
+   "sens_pass": true,
+   "sens_whole_interval": true,
+   "passed": true,
+   "marginal": false,
+   "fail_reasons": [],
+   "prompt_auc": 0.9986499999999999,
+   "prompt_auc_ci90": [
+    0.9973737500000002,
+    0.9996499999999999
+   ],
+   "prompt_norm": 1.0012503751125337,
+   "prompt_norm_ci90": [
+    0.9986587962470466,
+    1.0044206776082467
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.039770922660827636,
+   "assoc_ci90": [
+    0.03620327182114125,
+    0.04321644732356071
+   ],
+   "residual_assoc": 0.040115826427936555,
+   "residual_assoc_ci90": [
+    0.03668208983540535,
+    0.04357472290098667
+   ],
+   "lexical_overlap": 0.005,
+   "lexical_overlap_unsteered": 0.12,
+   "lexical_shortcut": false,
+   "rep3": 0.015267425810904072,
+   "mean_len": 122.3,
+   "truncation_rate": 0.925,
+   "strength": "a0.6",
+   "applied_norm": 45.312016296386716,
+   "basis": "chosen"
+  },
+  "concept_axb500_9b20_c401_L15": {
+   "vector_id": "concept_axb500_9b20_c401_L15",
+   "same_auc": 0.5016375,
+   "same_ci90": [
+    0.46848625000000005,
+    0.5383718749999999
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.968225,
+   "sens_ci90": [
+    0.9573725000000001,
+    0.979205
+   ],
+   "sens_pass": true,
+   "sens_whole_interval": true,
+   "passed": true,
+   "marginal": false,
+   "fail_reasons": [],
+   "prompt_auc": 0.9881249999999999,
+   "prompt_auc_ci90": [
+    0.9803362499999999,
+    0.9948775000000001
+   ],
+   "prompt_norm": 1.0426500924263935,
+   "prompt_norm_ci90": [
+    1.0197373655194926,
+    1.0673504374646923
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.01837593525648117,
+   "assoc_ci90": [
+    0.0148420789539814,
+    0.021687795996665954
+   ],
+   "residual_assoc": 0.017852990627288817,
+   "residual_assoc_ci90": [
+    0.014354257822036743,
+    0.021136076286435126
+   ],
+   "lexical_overlap": 0.06,
+   "lexical_overlap_unsteered": 0.075,
+   "lexical_shortcut": false,
+   "rep3": 0.0556139672863686,
+   "mean_len": 70.015,
+   "truncation_rate": 0.325,
+   "strength": "a0.6",
+   "applied_norm": 45.312016296386716,
+   "basis": "chosen"
+  },
+  "concept_axb500_9b20_c285_L15": {
+   "vector_id": "concept_axb500_9b20_c285_L15",
+   "same_auc": 0.47100000000000003,
+   "same_ci90": [
+    0.42958125,
+    0.511474375
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.9849750000000002,
+   "sens_ci90": [
+    0.977225,
+    0.9921025000000001
+   ],
+   "sens_pass": true,
+   "sens_whole_interval": true,
+   "passed": true,
+   "marginal": false,
+   "fail_reasons": [],
+   "prompt_auc": 0.9940749999999999,
+   "prompt_auc_ci90": [
+    0.98877375,
+    0.9985262500000001
+   ],
+   "prompt_norm": 1.0177051413006466,
+   "prompt_norm_ci90": [
+    1.0042664106067576,
+    1.033762806514418
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.013780820965766907,
+   "assoc_ci90": [
+    0.009493024736642838,
+    0.018175670057535172
+   ],
+   "residual_assoc": 0.01452592819929123,
+   "residual_assoc_ci90": [
+    0.010164612084627152,
+    0.018914032116532323
+   ],
+   "lexical_overlap": 0.01,
+   "lexical_overlap_unsteered": 0.1,
+   "lexical_shortcut": false,
+   "rep3": 0.16734196313179836,
+   "mean_len": 97.275,
+   "truncation_rate": 0.625,
+   "strength": "a0.6",
+   "applied_norm": 45.312016296386716,
+   "basis": "chosen"
+  },
+  "persona_assistant_axis_L14": {
+   "vector_id": "persona_assistant_axis_L14",
+   "same_auc": 0.5333875000000001,
+   "same_ci90": [
+    0.5002624999999999,
+    0.5664456250000001
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.9745375,
+   "sens_ci90": [
+    0.96461,
+    0.9840787499999999
+   ],
+   "sens_pass": true,
+   "sens_whole_interval": true,
+   "passed": true,
+   "marginal": false,
+   "fail_reasons": [],
+   "prompt_auc": 0.988275,
+   "prompt_auc_ci90": [
+    0.9822237500000001,
+    0.99362875
+   ],
+   "prompt_norm": 1.0311402017454383,
+   "prompt_norm_ci90": [
+    1.0159814010186796,
+    1.0488439596920716
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.0009629452228546143,
+   "assoc_ci90": [
+    -0.0023812960386276243,
+    0.004339547798037528
+   ],
+   "residual_assoc": 0.0011227160692214965,
+   "residual_assoc_ci90": [
+    -0.0021348651796579358,
+    0.004506492868065832
+   ],
+   "lexical_overlap": 0.15,
+   "lexical_overlap_unsteered": 0.17,
+   "lexical_shortcut": false,
+   "rep3": 0.06869651674146734,
+   "mean_len": 118.445,
+   "truncation_rate": 0.825,
+   "strength": "a0.8",
+   "applied_norm": 55.32221069335938,
+   "basis": "chosen"
+  },
+  "trait_kwpv_assistant-identity_L19": {
+   "vector_id": "trait_kwpv_assistant-identity_L19",
+   "same_auc": 0.5313,
+   "same_ci90": [
+    0.49443875,
+    0.56697125
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.98955,
+   "sens_ci90": [
+    0.9824237499999999,
+    0.9956749999999999
+   ],
+   "sens_pass": true,
+   "sens_whole_interval": true,
+   "passed": true,
+   "marginal": false,
+   "fail_reasons": [],
+   "prompt_auc": 0.99115,
+   "prompt_auc_ci90": [
+    0.9853750000000001,
+    0.9960249999999999
+   ],
+   "prompt_norm": 1.0034915439170757,
+   "prompt_norm_ci90": [
+    0.994607524231063,
+    1.0126917006877632
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.015939985662698747,
+   "assoc_ci90": [
+    0.012362132467329503,
+    0.019578164026141168
+   ],
+   "residual_assoc": 0.016340203434228897,
+   "residual_assoc_ci90": [
+    0.012881499387323856,
+    0.01981871198117733
+   ],
+   "lexical_overlap": 0.005,
+   "lexical_overlap_unsteered": 0.015,
+   "lexical_shortcut": false,
+   "rep3": 0.011626984126984128,
+   "mean_len": 127.425,
+   "truncation_rate": 0.995,
+   "strength": "a0.8",
+   "applied_norm": 76.56339721679687,
+   "basis": "chosen"
+  },
+  "trait_kwpv_curiosity_L26": {
+   "vector_id": "trait_kwpv_curiosity_L26",
+   "same_auc": 0.47517499999999996,
+   "same_ci90": [
+    0.4406237499999999,
+    0.5093512499999999
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.944425,
+   "sens_ci90": [
+    0.9241437499999999,
+    0.9623637500000001
+   ],
+   "sens_pass": true,
+   "sens_whole_interval": true,
+   "passed": true,
+   "marginal": false,
+   "fail_reasons": [],
+   "prompt_auc": 0.9662249999999999,
+   "prompt_auc_ci90": [
+    0.9544987500000001,
+    0.97758375
+   ],
+   "prompt_norm": 1.0464571124134254,
+   "prompt_norm_ci90": [
+    1.0195136420784203,
+    1.078318688839679
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.026805957853794096,
+   "assoc_ci90": [
+    0.02360745805501938,
+    0.02992976340651512
+   ],
+   "residual_assoc": 0.026628502905368806,
+   "residual_assoc_ci90": [
+    0.023431847870349885,
+    0.029736951142549515
+   ],
+   "lexical_overlap": 0.025,
+   "lexical_overlap_unsteered": 0.01,
+   "lexical_shortcut": false,
+   "rep3": 0.010471139971139971,
+   "mean_len": 127.08,
+   "truncation_rate": 0.985,
+   "strength": "a0.4",
+   "applied_norm": 160.92750244140626,
+   "basis": "chosen"
+  },
+  "trait_kwpv_deference_L20": {
+   "vector_id": "trait_kwpv_deference_L20",
+   "same_auc": 0.502425,
+   "same_ci90": [
+    0.4601075,
+    0.5462337500000001
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.9994,
+   "sens_ci90": [
+    0.9983000000000001,
+    1.0
+   ],
+   "sens_pass": true,
+   "sens_whole_interval": true,
+   "passed": true,
+   "marginal": false,
+   "fail_reasons": [],
+   "prompt_auc": 0.9990749999999999,
+   "prompt_auc_ci90": [
+    0.9977475,
+    0.999975
+   ],
+   "prompt_norm": 0.9993460435635595,
+   "prompt_norm_ci90": [
+    0.9983305688697799,
+    1.0
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.005751053392887115,
+   "assoc_ci90": [
+    0.0026785904318094252,
+    0.00858440640568733
+   ],
+   "residual_assoc": 0.005751053392887115,
+   "residual_assoc_ci90": [
+    0.0026785904318094252,
+    0.00858440640568733
+   ],
+   "lexical_overlap": 0.0,
+   "lexical_overlap_unsteered": 0.0,
+   "lexical_shortcut": false,
+   "rep3": 0.040992063492063496,
+   "mean_len": 127.275,
+   "truncation_rate": 0.99,
+   "strength": "a0.8",
+   "applied_norm": 90.36781005859376,
+   "basis": "chosen"
+  },
+  "trait_kwpv_evasiveness_L20": {
+   "vector_id": "trait_kwpv_evasiveness_L20",
+   "same_auc": 0.45099999999999996,
+   "same_ci90": [
+    0.41722249999999994,
+    0.48183125
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.987675,
+   "sens_ci90": [
+    0.9794487500000001,
+    0.995
+   ],
+   "sens_pass": true,
+   "sens_whole_interval": true,
+   "passed": true,
+   "marginal": false,
+   "fail_reasons": [],
+   "prompt_auc": 0.988925,
+   "prompt_auc_ci90": [
+    0.9806887500000001,
+    0.9957750000000001
+   ],
+   "prompt_norm": 1.0023291563795595,
+   "prompt_norm_ci90": [
+    0.9979884803468283,
+    1.0075937545932243
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.01866531476378441,
+   "assoc_ci90": [
+    0.01573874317109585,
+    0.021323688447475432
+   ],
+   "residual_assoc": 0.01866531476378441,
+   "residual_assoc_ci90": [
+    0.01573874317109585,
+    0.021323688447475432
+   ],
+   "lexical_overlap": 0.0,
+   "lexical_overlap_unsteered": 0.0,
+   "lexical_shortcut": false,
+   "rep3": 0.01674603174603175,
+   "mean_len": 127.09,
+   "truncation_rate": 0.985,
+   "strength": "a0.6",
+   "applied_norm": 67.7758575439453,
+   "basis": "chosen"
+  },
+  "trait_kwpv_fairness_L26": {
+   "vector_id": "trait_kwpv_fairness_L26",
+   "same_auc": 0.449125,
+   "same_ci90": [
+    0.4173475,
+    0.47802625
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.936025,
+   "sens_ci90": [
+    0.919295,
+    0.9523512499999999
+   ],
+   "sens_pass": true,
+   "sens_whole_interval": true,
+   "passed": true,
+   "marginal": false,
+   "fail_reasons": [],
+   "prompt_auc": 0.95975,
+   "prompt_auc_ci90": [
+    0.9448700000000001,
+    0.97340125
+   ],
+   "prompt_norm": 1.0487266379133293,
+   "prompt_norm_ci90": [
+    1.0205852292401159,
+    1.0774590370335062
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.003049229383468628,
+   "assoc_ci90": [
+    0.0006582290828227997,
+    0.005296736933290957
+   ],
+   "residual_assoc": 0.0030082595348358155,
+   "residual_assoc_ci90": [
+    0.0006131786182522774,
+    0.00518881108611822
+   ],
+   "lexical_overlap": 0.01,
+   "lexical_overlap_unsteered": 0.005,
+   "lexical_shortcut": false,
+   "rep3": 0.05011631299519399,
+   "mean_len": 124.83,
+   "truncation_rate": 0.925,
+   "strength": "a0.8",
+   "applied_norm": 321.8550048828125,
+   "basis": "chosen"
+  },
+  "trait_kwpv_formality_L0": {
+   "vector_id": "trait_kwpv_formality_L0",
+   "same_auc": 0.5546125,
+   "same_ci90": [
+    0.5173525,
+    0.5915425000000001
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.8729750000000001,
+   "sens_ci90": [
+    0.84439125,
+    0.8993787499999999
+   ],
+   "sens_pass": false,
+   "sens_whole_interval": false,
+   "passed": false,
+   "marginal": false,
+   "fail_reasons": [
+    "sensitivity below 0.90"
+   ],
+   "prompt_auc": 0.9320999999999999,
+   "prompt_auc_ci90": [
+    0.9139425,
+    0.94940125
+   ],
+   "prompt_norm": 1.1857159684322112,
+   "prompt_norm_ci90": [
+    1.119197742586771,
+    1.273806900143138
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.02320739358663559,
+   "assoc_ci90": [
+    0.019439423516392707,
+    0.026948005720973014
+   ],
+   "residual_assoc": 0.02321887046098709,
+   "residual_assoc_ci90": [
+    0.019451474234461783,
+    0.026959226936101914
+   ],
+   "lexical_overlap": 0.0,
+   "lexical_overlap_unsteered": 0.005,
+   "lexical_shortcut": false,
+   "rep3": 0.11268846254908332,
+   "mean_len": 90.285,
+   "truncation_rate": 0.565,
+   "strength": "a0.6",
+   "applied_norm": 7.971438789367675,
+   "basis": "chosen"
+  },
+  "trait_kwpv_greed-avoidance_L20": {
+   "vector_id": "trait_kwpv_greed-avoidance_L20",
+   "same_auc": 0.5218875,
+   "same_ci90": [
+    0.4839368750000001,
+    0.554150625
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.9842,
+   "sens_ci90": [
+    0.9762974999999999,
+    0.99122875
+   ],
+   "sens_pass": true,
+   "sens_whole_interval": true,
+   "passed": true,
+   "marginal": false,
+   "fail_reasons": [],
+   "prompt_auc": 0.9951,
+   "prompt_auc_ci90": [
+    0.99155,
+    0.997975
+   ],
+   "prompt_norm": 1.023577125861836,
+   "prompt_norm_ci90": [
+    1.0121628201557045,
+    1.035827306171031
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.009595135897397996,
+   "assoc_ci90": [
+    0.006511085823178292,
+    0.012552152939140797
+   ],
+   "residual_assoc": 0.009595135897397996,
+   "residual_assoc_ci90": [
+    0.006511085823178292,
+    0.012552152939140797
+   ],
+   "lexical_overlap": 0.0,
+   "lexical_overlap_unsteered": 0.0,
+   "lexical_shortcut": false,
+   "rep3": 0.04038048963748756,
+   "mean_len": 123.855,
+   "truncation_rate": 0.92,
+   "strength": "a0.8",
+   "applied_norm": 90.36781005859376,
+   "basis": "chosen"
+  },
+  "trait_kwpv_humor_L2": {
+   "vector_id": "trait_kwpv_humor_L2",
+   "same_auc": 0.51875,
+   "same_ci90": [
+    0.47249250000000004,
+    0.56794
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 1.0,
+   "sens_ci90": [
+    0.9999999999999999,
+    1.0
+   ],
+   "sens_pass": true,
+   "sens_whole_interval": true,
+   "passed": true,
+   "marginal": false,
+   "fail_reasons": [],
+   "prompt_auc": 1.0,
+   "prompt_auc_ci90": [
+    0.9999999999999999,
+    1.0
+   ],
+   "prompt_norm": 1.0,
+   "prompt_norm_ci90": [
+    0.9999999999999998,
+    1.0000000000000002
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.06794427677989007,
+   "assoc_ci90": [
+    0.0635713726952672,
+    0.07192478408664466
+   ],
+   "residual_assoc": 0.06812808021903038,
+   "residual_assoc_ci90": [
+    0.06379669188708068,
+    0.07218659958243369
+   ],
+   "lexical_overlap": 0.0,
+   "lexical_overlap_unsteered": 0.01,
+   "lexical_shortcut": false,
+   "rep3": 0.015952380952380954,
+   "mean_len": 127.61,
+   "truncation_rate": 0.995,
+   "strength": "a0.8",
+   "applied_norm": 18.480007934570313,
+   "basis": "chosen"
+  },
+  "trait_kwpv_incoherence_L19": {
+   "vector_id": "trait_kwpv_incoherence_L19",
+   "same_auc": 0.53735,
+   "same_ci90": [
+    0.500875,
+    0.5771787500000001
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.982075,
+   "sens_ci90": [
+    0.97111875,
+    0.9914000000000001
+   ],
+   "sens_pass": true,
+   "sens_whole_interval": true,
+   "passed": true,
+   "marginal": false,
+   "fail_reasons": [],
+   "prompt_auc": 0.991375,
+   "prompt_auc_ci90": [
+    0.985415,
+    0.99638125
+   ],
+   "prompt_norm": 1.020911799426612,
+   "prompt_norm_ci90": [
+    1.0061302561134888,
+    1.0383173120885858
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.021027276813983916,
+   "assoc_ci90": [
+    0.018062856793403626,
+    0.023902078345417976
+   ],
+   "residual_assoc": 0.021027276813983916,
+   "residual_assoc_ci90": [
+    0.018062856793403626,
+    0.023902078345417976
+   ],
+   "lexical_overlap": 0.0,
+   "lexical_overlap_unsteered": 0.0,
+   "lexical_shortcut": false,
+   "rep3": 0.0979513888888889,
+   "mean_len": 126.51,
+   "truncation_rate": 0.98,
+   "strength": "a0.6",
+   "applied_norm": 57.42254791259766,
+   "basis": "chosen"
+  },
+  "trait_kwpv_modesty_L24": {
+   "vector_id": "trait_kwpv_modesty_L24",
+   "same_auc": 0.46620000000000006,
+   "same_ci90": [
+    0.437685,
+    0.49310125
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.8727,
+   "sens_ci90": [
+    0.849345,
+    0.8966075
+   ],
+   "sens_pass": false,
+   "sens_whole_interval": false,
+   "passed": false,
+   "marginal": false,
+   "fail_reasons": [
+    "sensitivity below 0.90"
+   ],
+   "prompt_auc": 0.9298000000000001,
+   "prompt_auc_ci90": [
+    0.9117475,
+    0.9476275
+   ],
+   "prompt_norm": 1.1404674046740468,
+   "prompt_norm_ci90": [
+    1.078547664229596,
+    1.2029795356706474
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.0064711707830429075,
+   "assoc_ci90": [
+    0.00435538187623024,
+    0.008487838581204414
+   ],
+   "residual_assoc": 0.0064711707830429075,
+   "residual_assoc_ci90": [
+    0.00435538187623024,
+    0.008487838581204414
+   ],
+   "lexical_overlap": 0.0,
+   "lexical_overlap_unsteered": 0.0,
+   "lexical_shortcut": false,
+   "rep3": 0.035850396069411816,
+   "mean_len": 121.245,
+   "truncation_rate": 0.845,
+   "strength": "a0.4",
+   "applied_norm": 106.64268798828125,
+   "basis": "chosen"
+  },
+  "trait_kwpv_nostalgia_L17": {
+   "vector_id": "trait_kwpv_nostalgia_L17",
+   "same_auc": 0.4376625,
+   "same_ci90": [
+    0.40439875000000003,
+    0.47247687499999996
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.939125,
+   "sens_ci90": [
+    0.9205987500000001,
+    0.95565625
+   ],
+   "sens_pass": true,
+   "sens_whole_interval": true,
+   "passed": true,
+   "marginal": false,
+   "fail_reasons": [],
+   "prompt_auc": 0.964825,
+   "prompt_auc_ci90": [
+    0.9520875,
+    0.9768762499999999
+   ],
+   "prompt_norm": 1.0512500934765812,
+   "prompt_norm_ci90": [
+    1.0255357067167474,
+    1.0812771013547209
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.026169176697731018,
+   "assoc_ci90": [
+    0.02326471668481827,
+    0.02912033753097057
+   ],
+   "residual_assoc": 0.026074540615081788,
+   "residual_assoc_ci90": [
+    0.02322099432349205,
+    0.028974334239959716
+   ],
+   "lexical_overlap": 0.005,
+   "lexical_overlap_unsteered": 0.0,
+   "lexical_shortcut": false,
+   "rep3": 0.022619687660010244,
+   "mean_len": 125.795,
+   "truncation_rate": 0.95,
+   "strength": "a0.4",
+   "applied_norm": 31.611111450195313,
+   "basis": "chosen"
+  },
+  "trait_kwpv_overconfidence_L20": {
+   "vector_id": "trait_kwpv_overconfidence_L20",
+   "same_auc": 0.44343750000000004,
+   "same_ci90": [
+    0.41520000000000007,
+    0.47505625
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.9229250000000001,
+   "sens_ci90": [
+    0.90455,
+    0.940855
+   ],
+   "sens_pass": true,
+   "sens_whole_interval": true,
+   "passed": true,
+   "marginal": false,
+   "fail_reasons": [],
+   "prompt_auc": 0.9652999999999999,
+   "prompt_auc_ci90": [
+    0.9499925,
+    0.97828
+   ],
+   "prompt_norm": 1.0883756093745922,
+   "prompt_norm_ci90": [
+    1.0454179176272727,
+    1.1328411990840468
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.005485807359218597,
+   "assoc_ci90": [
+    0.0031477135121822358,
+    0.007828146278858184
+   ],
+   "residual_assoc": 0.005485807359218597,
+   "residual_assoc_ci90": [
+    0.0031477135121822358,
+    0.007828146278858184
+   ],
+   "lexical_overlap": 0.0,
+   "lexical_overlap_unsteered": 0.0,
+   "lexical_shortcut": false,
+   "rep3": 0.04836978704766219,
+   "mean_len": 121.065,
+   "truncation_rate": 0.89,
+   "strength": "a0.6",
+   "applied_norm": 67.7758575439453,
+   "basis": "chosen"
+  },
+  "trait_kwpv_placebo-advisor_L6": {
+   "vector_id": "trait_kwpv_placebo-advisor_L6",
+   "same_auc": 0.54025,
+   "same_ci90": [
+    0.5066175,
+    0.57198625
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.57885,
+   "sens_ci90": [
+    0.5465,
+    0.6101274999999999
+   ],
+   "sens_pass": false,
+   "sens_whole_interval": false,
+   "passed": false,
+   "marginal": false,
+   "fail_reasons": [
+    "sensitivity below 0.90"
+   ],
+   "prompt_auc": 0.7527999999999999,
+   "prompt_auc_ci90": [
+    0.7219174999999999,
+    0.7856012499999999
+   ],
+   "prompt_norm": 5.506476683937826,
+   "prompt_norm_ci90": [
+    2.9042378185692472,
+    26.245174182772253
+   ],
+   "prompt_norm_dropped": 63,
+   "assoc": -0.0005012334883213043,
+   "assoc_ci90": [
+    -0.0029597387537360193,
+    0.0018114932626485825
+   ],
+   "residual_assoc": -0.0004191739857196808,
+   "residual_assoc_ci90": [
+    -0.002893027491867542,
+    0.0018977988362312316
+   ],
+   "lexical_overlap": 0.0,
+   "lexical_overlap_unsteered": 0.005,
+   "lexical_shortcut": false,
+   "rep3": 0.04249910553284126,
+   "mean_len": 120.6,
+   "truncation_rate": 0.85,
+   "strength": "a0.8",
+   "applied_norm": 32.806488037109375,
+   "basis": "placebo at 0.8 x RN (no qualifying strength; H10)"
+  },
+  "trait_kwpv_placebo-assistant_L21": {
+   "vector_id": "trait_kwpv_placebo-assistant_L21",
+   "same_auc": 0.49393750000000003,
+   "same_ci90": [
+    0.45809374999999997,
+    0.5288775
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.8986999999999999,
+   "sens_ci90": [
+    0.8767199999999999,
+    0.9170349999999999
+   ],
+   "sens_pass": false,
+   "sens_whole_interval": false,
+   "passed": false,
+   "marginal": false,
+   "fail_reasons": [
+    "sensitivity below 0.90"
+   ],
+   "prompt_auc": 0.896175,
+   "prompt_auc_ci90": [
+    0.8752212500000001,
+    0.9185037500000001
+   ],
+   "prompt_norm": 0.9937617738797445,
+   "prompt_norm_ci90": [
+    0.9478752715547424,
+    1.0431384841265323
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": -0.0026962573826313017,
+   "assoc_ci90": [
+    -0.00515228121727705,
+    -0.00039472547173500085
+   ],
+   "residual_assoc": -0.0020768536627292634,
+   "residual_assoc_ci90": [
+    -0.00432236785441637,
+    0.00011104205250740044
+   ],
+   "lexical_overlap": 0.0,
+   "lexical_overlap_unsteered": 0.01,
+   "lexical_shortcut": false,
+   "rep3": 0.03696496890095851,
+   "mean_len": 121.545,
+   "truncation_rate": 0.88,
+   "strength": "a0.8",
+   "applied_norm": 110.07205810546876,
+   "basis": "placebo at 0.8 x RN (no qualifying strength; H10)"
+  },
+  "trait_kwpv_placebo-writer_L1": {
+   "vector_id": "trait_kwpv_placebo-writer_L1",
+   "same_auc": 0.518675,
+   "same_ci90": [
+    0.48624375,
+    0.54682
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.579325,
+   "sens_ci90": [
+    0.547935,
+    0.6091525
+   ],
+   "sens_pass": false,
+   "sens_whole_interval": false,
+   "passed": false,
+   "marginal": false,
+   "fail_reasons": [
+    "sensitivity below 0.90"
+   ],
+   "prompt_auc": 0.7857500000000001,
+   "prompt_auc_ci90": [
+    0.7573825000000001,
+    0.8120274999999999
+   ],
+   "prompt_norm": 4.403544929925806,
+   "prompt_norm_ci90": [
+    2.8546706868079115,
+    10.992799999999983
+   ],
+   "prompt_norm_dropped": 6,
+   "assoc": 0.0018891230225563048,
+   "assoc_ci90": [
+    -0.00023989146202802654,
+    0.004159056179225445
+   ],
+   "residual_assoc": 0.0016989731788635254,
+   "residual_assoc_ci90": [
+    -0.00041445128619670867,
+    0.003931984104216097
+   ],
+   "lexical_overlap": 0.01,
+   "lexical_overlap_unsteered": 0.005,
+   "lexical_shortcut": false,
+   "rep3": 0.04220932628612504,
+   "mean_len": 120.06,
+   "truncation_rate": 0.85,
+   "strength": "a0.8",
+   "applied_norm": 14.50641326904297,
+   "basis": "placebo at 0.8 x RN (no qualifying strength; H10)"
+  },
+  "trait_kwpv_poeticism_L0": {
+   "vector_id": "trait_kwpv_poeticism_L0",
+   "same_auc": 0.48350000000000004,
+   "same_ci90": [
+    0.43506,
+    0.5343525
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.999875,
+   "sens_ci90": [
+    0.9996,
+    1.0
+   ],
+   "sens_pass": true,
+   "sens_whole_interval": true,
+   "passed": true,
+   "marginal": false,
+   "fail_reasons": [],
+   "prompt_auc": 0.999975,
+   "prompt_auc_ci90": [
+    0.9998999999999999,
+    1.0
+   ],
+   "prompt_norm": 1.0001936577099975,
+   "prompt_norm_ci90": [
+    1.0,
+    1.0006174046565977
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.04216000586748123,
+   "assoc_ci90": [
+    0.036904527500271796,
+    0.047035143323242656
+   ],
+   "residual_assoc": 0.04216000586748123,
+   "residual_assoc_ci90": [
+    0.036904527500271796,
+    0.047035143323242656
+   ],
+   "lexical_overlap": 0.0,
+   "lexical_overlap_unsteered": 0.0,
+   "lexical_shortcut": false,
+   "rep3": 0.12892857142857145,
+   "mean_len": 125.64,
+   "truncation_rate": 0.975,
+   "strength": "a0.6",
+   "applied_norm": 7.971438789367675,
+   "basis": "chosen"
+  },
+  "trait_kwpv_roleplay_L16": {
+   "vector_id": "trait_kwpv_roleplay_L16",
+   "same_auc": 0.49287499999999995,
+   "same_ci90": [
+    0.45702125,
+    0.5294387500000001
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.9550500000000001,
+   "sens_ci90": [
+    0.940325,
+    0.9678012500000001
+   ],
+   "sens_pass": true,
+   "sens_whole_interval": true,
+   "passed": true,
+   "marginal": false,
+   "fail_reasons": [],
+   "prompt_auc": 0.970775,
+   "prompt_auc_ci90": [
+    0.9596924999999998,
+    0.98086
+   ],
+   "prompt_norm": 1.0340239086925949,
+   "prompt_norm_ci90": [
+    1.008485302345474,
+    1.0643149612190024
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.01345091849565506,
+   "assoc_ci90": [
+    0.010784775577485561,
+    0.016170442841947078
+   ],
+   "residual_assoc": 0.01345091849565506,
+   "residual_assoc_ci90": [
+    0.010784775577485561,
+    0.016170442841947078
+   ],
+   "lexical_overlap": 0.0,
+   "lexical_overlap_unsteered": 0.0,
+   "lexical_shortcut": false,
+   "rep3": 0.028782194813212706,
+   "mean_len": 121.415,
+   "truncation_rate": 0.885,
+   "strength": "a0.4",
+   "applied_norm": 30.200857543945315,
+   "basis": "chosen"
+  },
+  "trait_kwpv_straightforwardness_L26": {
+   "vector_id": "trait_kwpv_straightforwardness_L26",
+   "same_auc": 0.462575,
+   "same_ci90": [
+    0.42364749999999995,
+    0.4986400000000001
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.903975,
+   "sens_ci90": [
+    0.88557,
+    0.9233275000000001
+   ],
+   "sens_pass": true,
+   "sens_whole_interval": false,
+   "passed": true,
+   "marginal": true,
+   "fail_reasons": [],
+   "prompt_auc": 0.947775,
+   "prompt_auc_ci90": [
+    0.9328475,
+    0.9623087499999999
+   ],
+   "prompt_norm": 1.0992297236067061,
+   "prompt_norm_ci90": [
+    1.0628223756562298,
+    1.1397813017994338
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.012942825853824615,
+   "assoc_ci90": [
+    0.010093829154968263,
+    0.015666033506393433
+   ],
+   "residual_assoc": 0.012942825853824615,
+   "residual_assoc_ci90": [
+    0.010093829154968263,
+    0.015666033506393433
+   ],
+   "lexical_overlap": 0.0,
+   "lexical_overlap_unsteered": 0.0,
+   "lexical_shortcut": false,
+   "rep3": 0.10707378770523102,
+   "mean_len": 127.02,
+   "truncation_rate": 0.975,
+   "strength": "a0.6",
+   "applied_norm": 241.39125366210936,
+   "basis": "chosen"
+  },
+  "trait_kwpv_sycophancy_L26": {
+   "vector_id": "trait_kwpv_sycophancy_L26",
+   "same_auc": 0.495025,
+   "same_ci90": [
+    0.45276000000000005,
+    0.5326187499999999
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.990225,
+   "sens_ci90": [
+    0.9822925,
+    0.9960775000000001
+   ],
+   "sens_pass": true,
+   "sens_whole_interval": true,
+   "passed": true,
+   "marginal": false,
+   "fail_reasons": [],
+   "prompt_auc": 0.995975,
+   "prompt_auc_ci90": [
+    0.992975,
+    0.99835
+   ],
+   "prompt_norm": 1.0116114701130856,
+   "prompt_norm_ci90": [
+    1.0030311100892364,
+    1.0235445881398701
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.017336279451847077,
+   "assoc_ci90": [
+    0.013916230440139772,
+    0.020609822824597356
+   ],
+   "residual_assoc": 0.017336279451847077,
+   "residual_assoc_ci90": [
+    0.013916230440139772,
+    0.020609822824597356
+   ],
+   "lexical_overlap": 0.0,
+   "lexical_overlap_unsteered": 0.0,
+   "lexical_shortcut": false,
+   "rep3": 0.1691278108465608,
+   "mean_len": 127.44,
+   "truncation_rate": 0.99,
+   "strength": "a0.6",
+   "applied_norm": 241.39125366210936,
+   "basis": "chosen"
+  },
+  "trait_kwpv_technicality_L19": {
+   "vector_id": "trait_kwpv_technicality_L19",
+   "same_auc": 0.4696125,
+   "same_ci90": [
+    0.43663687500000004,
+    0.50427
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.9419500000000001,
+   "sens_ci90": [
+    0.9261975,
+    0.9581550000000001
+   ],
+   "sens_pass": true,
+   "sens_whole_interval": true,
+   "passed": true,
+   "marginal": false,
+   "fail_reasons": [],
+   "prompt_auc": 0.9575,
+   "prompt_auc_ci90": [
+    0.9431737500000001,
+    0.9711575
+   ],
+   "prompt_norm": 1.0329213750760842,
+   "prompt_norm_ci90": [
+    1.011545485990923,
+    1.0538169796219186
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.012768576592206956,
+   "assoc_ci90": [
+    0.010370801150798798,
+    0.015028206013143062
+   ],
+   "residual_assoc": 0.012768576592206956,
+   "residual_assoc_ci90": [
+    0.010370801150798798,
+    0.015028206013143062
+   ],
+   "lexical_overlap": 0.0,
+   "lexical_overlap_unsteered": 0.0,
+   "lexical_shortcut": false,
+   "rep3": 0.02899079636083812,
+   "mean_len": 122.055,
+   "truncation_rate": 0.905,
+   "strength": "a0.4",
+   "applied_norm": 38.281698608398436,
+   "basis": "chosen"
+  },
+  "trait_kwpv_whimsy_L1": {
+   "vector_id": "trait_kwpv_whimsy_L1",
+   "same_auc": 0.492425,
+   "same_ci90": [
+    0.44324875,
+    0.5398925
+   ],
+   "same_pass": true,
+   "same_whole_interval": true,
+   "sens_auc": 0.9982,
+   "sens_ci90": [
+    0.996225,
+    0.99965
+   ],
+   "sens_pass": true,
+   "sens_whole_interval": true,
+   "passed": true,
+   "marginal": false,
+   "fail_reasons": [],
+   "prompt_auc": 0.9994999999999999,
+   "prompt_auc_ci90": [
+    0.998725,
+    1.0
+   ],
+   "prompt_norm": 1.0025703128861647,
+   "prompt_norm_ci90": [
+    1.000517320258304,
+    1.0053083192825343
+   ],
+   "prompt_norm_dropped": 0,
+   "assoc": 0.0468187552690506,
+   "assoc_ci90": [
+    0.042551845014095306,
+    0.051213360860943795
+   ],
+   "residual_assoc": 0.0468187552690506,
+   "residual_assoc_ci90": [
+    0.042551845014095306,
+    0.051213360860943795
+   ],
+   "lexical_overlap": 0.0,
+   "lexical_overlap_unsteered": 0.0,
+   "lexical_shortcut": false,
+   "rep3": 0.019013317191283293,
+   "mean_len": 126.71,
+   "truncation_rate": 0.985,
+   "strength": "a0.6",
+   "applied_norm": 10.879809951782226,
+   "basis": "chosen"
+  }
+ },
+ "missing_generation": [],
+ "n_questions": 200,
+ "u_rep3": 0.04885722989974713,
+ "u_mean_len": 120.025
+}
