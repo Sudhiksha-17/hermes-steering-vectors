@@ -1,0 +1,43 @@
+{
+ "n_rows": 429,
+ "by_family": {
+  "concept": 403,
+  "trait": 16,
+  "persona": 1,
+  "existing": 9
+ },
+ "n_excluded": 152,
+ "columns": [
+  "vector_id",
+  "family",
+  "source",
+  "source_revision",
+  "source_file_hash",
+  "model_id",
+  "model_revision",
+  "injection_layer",
+  "injection_convention",
+  "reproduced_or_adapted",
+  "original_norm",
+  "applied_norm",
+  "alpha",
+  "alpha_selection_reason",
+  "label",
+  "label_prompt",
+  "same_vector_auc",
+  "same_vector_auc_ci90_lo",
+  "same_vector_auc_ci90_hi",
+  "sensitivity_auc",
+  "sensitivity_auc_ci90_lo",
+  "sensitivity_auc_ci90_hi",
+  "marginal",
+  "label_association",
+  "label_association_ci90_lo",
+  "label_association_ci90_hi",
+  "lexical_overlap",
+  "residual_association",
+  "label_prompt_normalised_score",
+  "screening_version",
+  "file"
+ ]
+}
