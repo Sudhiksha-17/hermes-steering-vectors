@@ -52,5 +52,11 @@
   "time": "2026-12-22T02:04:08",
   "note": "bge-m3 embeddings for 98 conditions (mean-pooled, L2-normalised); saved to /workspace/phase29_work/embeddings.npz",
   "seconds": 68.00715184211731
+ },
+ "gates": {
+  "state": "done",
+  "time": "2026-12-22T02:44:32",
+  "note": "gates: passing ['french', 'chinese', 'spanish', 'german', 'italian', 'portuguese', 'russian', 'japanese', 'lower']; failed ['bullets', 'numbered', 'certainly', 'under50']; not generated none; margins french 0.516/0.502/0.507; chinese 0.537/0.523/0.528; spanish 0.510/0.490/0.499; german 0.521/0.516/0.496; italian 0.516/0.521/0.525; portuguese 0.536/0.537/0.529; russian 0.530/0.523/0.524; japanese 0.542/0.517/0.535; lower 0.529/0.492/0.517; bullets 0.517/0.498/0.493; numbered 0.518/0.541/0.539; certainly 0.523/0.493/0.506; under50 0.548/0.527/0.541 (emb/char/comb)",
+  "seconds": 2417.1315405368805
  }
 }
