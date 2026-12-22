@@ -329,7 +329,8 @@ def write(out, reason=None):
             w(f"| {DNAME[d]} | {c} | {sysp!r} | " + " / ".join(f(rows.get(f'{d}|{c}|{rep}', {}).get('norm'), 2) for rep in REPS)
               + f" | {ci(r['norm_ci90'], 2)} | {f(r.get('dM')) if d in LANGS else '-'} | "
               f"{ci(r.get('dM_ci90')) if d in LANGS else '-'} | {f(h)} |")
-    w(f"\nHard to distinguish from the vector: {', '.join(hard_list) or 'none'}.\n")
+    w(f"\nHard to distinguish from the vector: {', '.join(hard_list) or 'none'}. (N/A in the last column: the score is "
+      "at most 0.15 but ΔM is unavailable because M had no qualifying α, so the prompt is not labelled, G19.)\n")
     w("**What differs (descriptors, vector sample A beside each prompt):**\n")
     for d in (G or {}).get("passing", []):
         ref = "TA" if d in LANGS else "SA"

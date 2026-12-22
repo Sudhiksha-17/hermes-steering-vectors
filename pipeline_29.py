@@ -408,8 +408,6 @@ def stage_vectors():
     full, halves = {}, {}
     for k, (S, c) in sums.items():
         S = S[LANG_LAYER]
-        if SMOKE:
-            S, c = S[:12], c[:12]
         order = list(range(len(c)))
         random.Random(f"{HALF_SEED}|{k}").shuffle(order)
         h = len(order) // 2
@@ -460,7 +458,7 @@ def stage_mtrain():
     TL24 = jload(os.path.join(OUT_DIR, "phase24", "train_vectors.json"))
     for d in NEW_LANGS:
         k = lkey(d)
-        if k in R:
+        if k in R and os.path.exists(vfile(f"M_L{LANG_LAYER}_{k}_s0")):
             continue
         c, pos, keep = P24.positives_14b(k, tok)
         n = len(pos)
@@ -474,28 +472,33 @@ def stage_mtrain():
                                  [pos[j] for j in sub], "lm", seed=0)
         save_vec(f"M_L{LANG_LAYER}_{k}_s0", v, method="M", layer=LANG_LAYER, key=k, seed=0, subset=sub,
                  learned_norm=info["learned_norm"])
-        old = torch.load(P24.vpath("w14", k, 0), map_location="cpu")
         o24 = TL24.get(f"w14|{k}|0", {})
-        rel_norm = abs(info["learned_norm"] - old["learned_norm"]) / old["learned_norm"]
-        rel_loss = abs(info["loss_last"] - o24["loss_last"]) / o24["loss_last"] if o24.get("loss_last") else None
-        R[k] = dict(info, n_kept=n, n_sub=len(sub), seconds=time.time() - t1,
-                    p24_learned_norm=old["learned_norm"], p24_loss_last=o24.get("loss_last"),
-                    p24_subset_identical=list(old["subset"]) == sub,
-                    cos_vs_p24=float(torch.nn.functional.cosine_similarity(v, old["raw"].float(), dim=0)),
-                    rel_norm_diff=rel_norm, rel_loss_last_diff=rel_loss,
-                    matches=rel_norm <= 0.05 and rel_loss is not None and rel_loss <= 0.10)
+        if os.path.exists(P24.vpath("w14", k, 0)):
+            old = torch.load(P24.vpath("w14", k, 0), map_location="cpu")
+            rel_norm = abs(info["learned_norm"] - old["learned_norm"]) / old["learned_norm"]
+            rel_loss = abs(info["loss_last"] - o24["loss_last"]) / o24["loss_last"] if o24.get("loss_last") else None
+            chk = dict(p24_learned_norm=old["learned_norm"], p24_loss_last=o24.get("loss_last"),
+                       p24_subset_identical=list(old["subset"]) == sub,
+                       cos_vs_p24=float(torch.nn.functional.cosine_similarity(v, old["raw"].float(), dim=0)),
+                       rel_norm_diff=rel_norm, rel_loss_last_diff=rel_loss,
+                       matches=rel_norm <= 0.05 and rel_loss is not None and rel_loss <= 0.10)
+        else:   # Phase 24 trained M only for its training languages (Portuguese was held out): nothing to compare
+            chk = dict(p24_learned_norm=None, p24_loss_last=None, p24_subset_identical=None, cos_vs_p24=None,
+                       rel_norm_diff=None, rel_loss_last_diff=None, matches=None,
+                       note="no stored Phase 24 vector of this recipe (held-out language in Phase 24)")
+        R[k] = dict(info, n_kept=n, n_sub=len(sub), seconds=time.time() - t1, **chk)
         jdump(R, MVP)
-        log(f"M {d}: norm {info['learned_norm']:.2f} (P24 {old['learned_norm']:.2f}), cos {R[k]['cos_vs_p24']:.4f}")
+        log(f"M {d}: norm {info['learned_norm']:.2f} (P24 {chk['p24_learned_norm']}), cos {chk['cos_vs_p24']}")
     del model
     free()
     gpu_add("mtrain", time.time() - t0)
-    bad = [k for k, v in R.items() if not v["matches"]]
+    bad = [k for k, v in R.items() if v["matches"] is False]
     if bad and not SMOKE:
         disclose(f"retrained M vectors differ from Phase 24's stored vectors of the same recipe beyond G4's tolerance: "
                  f"{ {k: {x: R[k][x] for x in ('learned_norm', 'p24_learned_norm', 'cos_vs_p24')} for k in bad} }; "
                  f"the retrained vectors are used (the spec asks for them to be trained)")
     return [MVP, VDIR, GPUP], "M vectors: " + ", ".join(
-        f"{k[5:]} norm {v['learned_norm']:.2f} (P24 {v['p24_learned_norm']:.2f}) cos {v['cos_vs_p24']:.4f}" for k, v in R.items())
+        f"{k[5:]} norm {v['learned_norm']:.2f} (P24 {_f(v['p24_learned_norm'])}) cos {_f(v['cos_vs_p24'], 4)}" for k, v in R.items())
 
 
 def fmt_path(d, s):
@@ -519,7 +522,7 @@ def stage_fmtvec():
         PD.T_STEPS, PD.T_BATCH = 3, 4
     for d in NEW_FMTS:
         fid = FMTS[d]
-        if d in R:
+        if d in R and all(os.path.exists(fmt_path(d, s)) for s in (0, 1)):
             continue
         S = PD.TEXT[fid]
         D = jload(os.path.join(PILOT_DIR, "data", f"{fid}.json"))
