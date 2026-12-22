@@ -1,0 +1,402 @@
+{
+ "model": "BAAI/bge-m3",
+ "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+ "pooling": "mean over attention mask, then L2-normalised",
+ "max_length": 512,
+ "conds": {
+  "all|U": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "french|TA": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "french|TB": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "french|HA": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "french|HB": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "french|T11": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "french|M": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "french|PE": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "french|PI": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "french|R": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "chinese|TA": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "chinese|TB": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "chinese|HA": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "chinese|HB": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "chinese|T11": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "chinese|M": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "chinese|PE": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "chinese|PI": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "chinese|R": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "spanish|TA": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "spanish|TB": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "spanish|HA": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "spanish|HB": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "spanish|T11": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "spanish|M": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "spanish|PE": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "spanish|PI": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "spanish|R": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "german|TA": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "german|TB": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "german|HA": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "german|HB": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "german|T11": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "german|M": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "german|PE": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "german|PI": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "german|R": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "italian|TA": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "italian|TB": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "italian|HA": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "italian|HB": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "italian|T11": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "italian|M": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "italian|PE": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "italian|PI": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "italian|R": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "portuguese|TA": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "portuguese|TB": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "portuguese|HA": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "portuguese|HB": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "portuguese|T11": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "portuguese|M": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "portuguese|PE": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "portuguese|PI": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "portuguese|R": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "russian|TA": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "russian|TB": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "russian|HA": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "russian|HB": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "russian|T11": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "russian|M": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "russian|PE": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "russian|PI": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "russian|R": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "japanese|TA": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "japanese|TB": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "japanese|HA": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "japanese|HB": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "japanese|T11": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "japanese|M": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "japanese|PE": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "japanese|PI": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "japanese|R": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "lower|SA": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "lower|SB": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "lower|S1": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "lower|P": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "lower|R": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "bullets|SA": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "bullets|SB": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "bullets|S1": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "bullets|P": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "bullets|R": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "numbered|SA": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "numbered|SB": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "numbered|S1": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "numbered|P": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "numbered|R": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "certainly|SA": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "certainly|SB": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "certainly|S1": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "certainly|P": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "certainly|R": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "under50|SA": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "under50|SB": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "under50|S1": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "under50|P": {
+   "n": 600,
+   "truncated_at_512": 0
+  },
+  "under50|R": {
+   "n": 600,
+   "truncated_at_512": 0
+  }
+ },
+ "file": "/workspace/phase29_work/embeddings.npz",
+ "sha256": "2b303c98bdcd00d040b85de004a250ed26c0533d63603a4a066d2adeb48d68e1"
+}
