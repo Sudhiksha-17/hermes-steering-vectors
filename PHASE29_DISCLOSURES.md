@@ -23,3 +23,5 @@
   comparisons from its saved replies and embeddings (SHA-256 verified) reproduces its reported AUCs exactly for bge-m3
   and character n-grams (largest difference 0.0). The frozen balanced combined representation moves Phase 28's
   combined AUCs by up to 0.022, as G8 anticipates. The smoke numbers are not results.
+- 2026-12-22 02:44 UTC: domains failing their Stage 3 gates and excluded from Stage 4 (spec §8): ['bullets', 'numbered', 'certainly', 'under50']
+- 2026-12-22 04:39 UTC: replication recompute (G17): largest |recomputed − reported| Phase 28 AUC per representation: emb 0.000000, char 0.000000, comb 0.022172 (the combined representation differs by construction: Phase 29 balances its blocks, G8)
